@@ -30,6 +30,22 @@ html.dark body {
   color: #e2e8f0;
 }
 
+/* Barre du chrono : se vide pendant la durée de la carte. */
+@keyframes timer-shrink {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+.timer-bar {
+  transform-origin: left;
+  animation-name: timer-shrink;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
 /* Zones sûres iOS (encoche, barre d'accueil). */
 .safe-area {
   padding-top: env(safe-area-inset-top);

@@ -1,9 +1,59 @@
-import { render, screen } from '@testing-library/react';
+import 'fake-indexeddb/auto';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { describe, expect, it } from 'vitest';
 import App from './App';
+import { db } from './db/db';
 
-describe('App', () => {
-  it('affiche le titre', () => {
+describe('App — parcours Mots', () => {
+  it('accueil → séance → réponses → annuler → terminer → résumé', async () => {
     render(<App />);
-    expect(screen.getByRole('heading', { name: 'Hello FluentFlash' })).toBeInTheDocument();
+
+    // Accueil
+    const start = await screen.findByRole('button', { name: /Séance du jour/ });
+    await waitFor(() => expect(start).toBeEnabled());
+    expect(screen.getByRole('button', { name: /A1/ })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: /C2/ })).toBeDisabled();
+    fireEvent.click(start);
+
+    // 1re carte : question FR→EN, puis « Je l'ai »
+    const gotIt = await screen.findByRole('button', { name: /Je l'ai/ });
+    expect(screen.getByText(/Français → anglais/)).toBeInTheDocument();
+    fireEvent.click(gotIt);
+    fireEvent.click(await screen.findByRole('button', { name: /Trouvé/ }));
+
+    // 2e carte : ratée
+    fireEvent.click(await screen.findByRole('button', { name: /Je l'ai/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Raté/ }));
+    await screen.findByRole('button', { name: /Je l'ai/ });
+    await waitFor(async () => expect(await db.reviews.count()).toBe(2));
+
+    // Annuler la dernière note : retour à la réponse de la 2e carte
+    fireEvent.click(screen.getByRole('button', { name: /Annuler/ }));
+    await screen.findByRole('button', { name: /Trouvé/ });
+    await waitFor(async () => expect(await db.reviews.count()).toBe(1));
+    fireEvent.click(screen.getByRole('button', { name: /Trouvé/ }));
+    await screen.findByRole('button', { name: /Je l'ai/ });
+
+    // Terminer : résumé
+    await act(async () => {
+      fireEvent.click(screen.getByRole('button', { name: /Terminer/ }));
+    });
+    expect(await screen.findByText('Séance terminée')).toBeInTheDocument();
+    expect(screen.getByText('100 %')).toBeInTheDocument();
+    expect(await db.sessions.count()).toBe(1);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Accueil' }));
+    expect(await screen.findByText(/2 \/ 100 cartes/)).toBeInTheDocument();
+  });
+
+  it('ouvre les réglages de séance depuis le choix du module', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Choisir un module/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Mots/ }));
+    expect(await screen.findByRole('dialog', { name: 'Réglages de séance' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'EN → FR' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
+    expect(await screen.findByText(/Anglais → français/)).toBeInTheDocument();
+    expect((await db.settings.get('me'))!.direction).toBe('en-fr');
   });
 });

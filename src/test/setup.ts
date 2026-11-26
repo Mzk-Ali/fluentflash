@@ -1,5 +1,8 @@
 import '@testing-library/jest-dom/vitest';
 
+// jsdom n'implémente pas scrollTo.
+window.scrollTo = () => {};
+
 // jsdom n'implémente pas matchMedia.
 if (!window.matchMedia) {
   window.matchMedia = (query: string) =>
