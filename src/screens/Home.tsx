@@ -23,7 +23,7 @@ interface Props {
 export function Home({ settings, overview, onSettings, onDailySession, onModules }: Props) {
   const goal = settings.dailyGoalCards;
   const today = overview?.today ?? 0;
-  const available = overview ? overview.words.due + overview.words.fresh : 0;
+  const available = overview ? overview.modules.mix.due + overview.modules.mix.fresh : 0;
 
   return (
     <Screen>
@@ -106,8 +106,8 @@ export function Home({ settings, overview, onSettings, onDailySession, onModules
           Séance du jour
           {overview && (
             <span className="ml-2 text-sm font-normal opacity-80">
-              {overview.words.due} à revoir ·{' '}
-              {Math.min(overview.words.fresh, settings.newPerSession)} nouvelles
+              {overview.modules.mix.due} à revoir ·{' '}
+              {Math.min(overview.modules.mix.fresh, settings.newPerSession)} nouvelles
             </span>
           )}
         </button>

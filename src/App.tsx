@@ -9,20 +9,21 @@ import { Modules } from './screens/Modules';
 import { SessionScreen } from './screens/SessionScreen';
 import { SessionSheet } from './screens/SessionSheet';
 import { Summary } from './screens/Summary';
+import type { SessionModule } from './session/catalog';
 import type { SessionSummary } from './session/engine';
 import { createFsrs, type Fsrs } from './srs/fsrs';
 
 type Route =
   | { name: 'home' }
   | { name: 'modules' }
-  | { name: 'session'; onlyKeys?: string[]; id: number }
-  | { name: 'summary'; summary: SessionSummary };
+  | { name: 'session'; module: SessionModule; onlyKeys?: string[]; id: number }
+  | { name: 'summary'; module: SessionModule; summary: SessionSummary };
 
 export default function App() {
   const [settings, setSettings] = useState<Settings | null>(null);
   const [fsrs, setFsrs] = useState<Fsrs | null>(null);
   const [route, setRoute] = useState<Route>({ name: 'home' });
-  const [sheetOpen, setSheetOpen] = useState(false);
+  const [sheet, setSheet] = useState<SessionModule | null>(null);
   const [version, setVersion] = useState(0);
   const overview = useOverview(settings, version);
 
@@ -35,18 +36,20 @@ export default function App() {
   useEffect(() => applyTheme(settings?.theme ?? 'system'), [settings?.theme]);
 
   // Chaque écran s'ouvre en haut de page.
-  useEffect(() => window.scrollTo(0, 0), [route]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [route]);
 
   const updateSettings = async (patch: Partial<Settings>) => {
     setSettings(await saveSettings(db, patch));
   };
 
-  const startSession = (onlyKeys?: string[]) =>
-    setRoute({ name: 'session', onlyKeys, id: Date.now() });
+  const startSession = (module: SessionModule, onlyKeys?: string[]) =>
+    setRoute({ name: 'session', module, onlyKeys, id: Date.now() });
 
-  const sessionDone = (summary: SessionSummary) => {
+  const sessionDone = (module: SessionModule) => (summary: SessionSummary) => {
     setVersion((v) => v + 1);
-    setRoute({ name: 'summary', summary });
+    setRoute({ name: 'summary', module, summary });
   };
 
   if (!settings || !fsrs) {
@@ -64,8 +67,9 @@ export default function App() {
           key={route.id}
           settings={settings}
           fsrs={fsrs}
+          module={route.module}
           onlyKeys={route.onlyKeys}
-          onDone={sessionDone}
+          onDone={sessionDone(route.module)}
         />
       );
     case 'summary':
@@ -73,7 +77,7 @@ export default function App() {
         <Summary
           summary={route.summary}
           onHome={() => setRoute({ name: 'home' })}
-          onReplayMissed={(keys) => startSession(keys)}
+          onReplayMissed={(keys) => startSession(route.module, keys)}
         />
       );
     case 'modules':
@@ -83,16 +87,17 @@ export default function App() {
             settings={settings}
             overview={overview}
             onBack={() => setRoute({ name: 'home' })}
-            onPick={() => setSheetOpen(true)}
+            onPick={(module) => setSheet(module)}
           />
-          {sheetOpen && (
+          {sheet && (
             <SessionSheet
               settings={settings}
-              onClose={() => setSheetOpen(false)}
+              module={sheet}
+              onClose={() => setSheet(null)}
               onStart={async (patch) => {
                 await updateSettings(patch);
-                setSheetOpen(false);
-                startSession();
+                setSheet(null);
+                startSession(sheet);
               }}
             />
           )}
@@ -104,7 +109,7 @@ export default function App() {
           settings={settings}
           overview={overview}
           onSettings={(patch) => void updateSettings(patch)}
-          onDailySession={() => startSession()}
+          onDailySession={() => startSession('mix')}
           onModules={() => setRoute({ name: 'modules' })}
         />
       );

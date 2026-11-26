@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { THEMES } from '../content/schemas';
 import type { DirectionSetting, SessionSize, Settings } from '../db/db';
+import { MODULE_NAMES, type SessionModule } from '../session/catalog';
 import { Chip, primaryButton, Toggle } from '../ui/common';
 
 interface Props {
   settings: Settings;
+  module: SessionModule;
   onClose: () => void;
   onStart: (patch: Partial<Settings>) => void;
 }
@@ -37,7 +39,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 }
 
 /** Réglages de séance (feuille en bas d'écran), valeurs mémorisées. */
-export function SessionSheet({ settings, onClose, onStart }: Props) {
+export function SessionSheet({ settings, module, onClose, onStart }: Props) {
   const [s, setS] = useState(settings);
   const set = (patch: Partial<Settings>) => setS((prev) => ({ ...prev, ...patch }));
   const timerS = Math.round(s.timerMs / 1000);
@@ -52,23 +54,33 @@ export function SessionSheet({ settings, onClose, onStart }: Props) {
         onClick={(e) => e.stopPropagation()}
       >
         <div className="mx-auto mb-2 h-1.5 w-10 rounded-full bg-slate-300 dark:bg-slate-700" />
-        <h2 className="text-xl font-bold">Séance · Mots</h2>
+        <h2 className="text-xl font-bold">Séance · {MODULE_NAMES[module]}</h2>
+        {module === 'builder' && (
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            Mini-phrases à traduire en anglais. Dis-les à voix haute : c'est ce qui donne la
+            fluidité.
+          </p>
+        )}
 
-        <Section title="Sens">
-          <div className="flex flex-wrap gap-2">
-            {DIRECTIONS.map((d) => (
-              <Chip
-                key={d.id}
-                selected={s.direction === d.id}
-                onClick={() => set({ direction: d.id })}
-              >
-                {d.label}
-              </Chip>
-            ))}
-          </div>
-        </Section>
+        {module !== 'builder' && (
+          <Section title="Sens">
+            <div className="flex flex-wrap gap-2">
+              {DIRECTIONS.map((d) => (
+                <Chip
+                  key={d.id}
+                  selected={s.direction === d.id}
+                  onClick={() => set({ direction: d.id })}
+                >
+                  {d.label}
+                </Chip>
+              ))}
+            </div>
+          </Section>
+        )}
 
-        <Section title={`Chrono : ${timerS} s`}>
+        <Section
+          title={`Chrono : ${timerS} s${module === 'word' ? '' : ' (+3 s pour expressions et phrases)'}`}
+        >
           <div className="flex flex-wrap gap-2">
             {TIMERS.map((t) => (
               <Chip key={t} selected={timerS === t} onClick={() => set({ timerMs: t * 1000 })}>

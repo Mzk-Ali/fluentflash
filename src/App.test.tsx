@@ -4,7 +4,17 @@ import { describe, expect, it } from 'vitest';
 import App from './App';
 import { db } from './db/db';
 
-describe('App — parcours Mots', () => {
+/** Attend la question suivante, en validant une éventuelle fiche découverte. */
+async function nextQuestion() {
+  const btn = await screen.findByRole('button', { name: /Je l'ai|Compris/ });
+  if (/Compris/.test(btn.textContent ?? '')) {
+    fireEvent.click(btn);
+    return screen.findByRole('button', { name: /Je l'ai/ });
+  }
+  return btn;
+}
+
+describe('App — parcours', () => {
   it('accueil → séance → réponses → annuler → terminer → résumé', async () => {
     render(<App />);
 
@@ -15,16 +25,14 @@ describe('App — parcours Mots', () => {
     expect(screen.getByRole('button', { name: /C2/ })).toBeDisabled();
     fireEvent.click(start);
 
-    // 1re carte : question FR→EN, puis « Je l'ai »
-    const gotIt = await screen.findByRole('button', { name: /Je l'ai/ });
-    expect(screen.getByText(/Français → anglais/)).toBeInTheDocument();
-    fireEvent.click(gotIt);
+    // 1re carte, puis « Je l'ai »
+    fireEvent.click(await nextQuestion());
     fireEvent.click(await screen.findByRole('button', { name: /Trouvé/ }));
 
     // 2e carte : ratée
-    fireEvent.click(await screen.findByRole('button', { name: /Je l'ai/ }));
+    fireEvent.click(await nextQuestion());
     fireEvent.click(await screen.findByRole('button', { name: /Raté/ }));
-    await screen.findByRole('button', { name: /Je l'ai/ });
+    await nextQuestion();
     await waitFor(async () => expect(await db.reviews.count()).toBe(2));
 
     // Annuler la dernière note : retour à la réponse de la 2e carte
@@ -32,7 +40,7 @@ describe('App — parcours Mots', () => {
     await screen.findByRole('button', { name: /Trouvé/ });
     await waitFor(async () => expect(await db.reviews.count()).toBe(1));
     fireEvent.click(screen.getByRole('button', { name: /Trouvé/ }));
-    await screen.findByRole('button', { name: /Je l'ai/ });
+    await nextQuestion();
 
     // Terminer : résumé
     await act(async () => {
@@ -55,5 +63,21 @@ describe('App — parcours Mots', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
     expect(await screen.findByText(/Anglais → français/)).toBeInTheDocument();
     expect((await db.settings.get('me'))!.direction).toBe('en-fr');
+  });
+
+  it('Sentence builders : fiche découverte puis mini-phrase', async () => {
+    await db.discovered.clear();
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Choisir un module/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Sentence builders/ }));
+    // Pas de choix de sens pour les builders.
+    expect(screen.queryByRole('button', { name: 'EN → FR' })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
+    expect(await screen.findByText('Nouvelle structure')).toBeInTheDocument();
+    expect(screen.queryByTestId('timer')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Compris/ }));
+    expect(await screen.findByText(/Dis-le à voix haute/)).toBeInTheDocument();
+    expect(screen.getByTestId('timer')).toBeInTheDocument();
+    expect(await db.discovered.count()).toBe(1);
   });
 });

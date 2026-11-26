@@ -1,8 +1,9 @@
 /**
  * Moteur d'une séance : relie la file (srs/queue), FSRS, et la base locale.
+ * Fonctionne pour tous les modules à partir des définitions de cartes (catalog).
  * Sans React, pour être testé directement.
  */
-import type { Level, Word } from '../content/schemas';
+import type { Builder, Level } from '../content/schemas';
 import type { FluentDB, SessionRecord, Settings } from '../db/db';
 import { allCards, recordAnswer, undoAnswer } from '../db/repo';
 import type { Fsrs } from '../srs/fsrs';
@@ -17,13 +18,16 @@ import {
   type SessionState,
 } from '../srs/queue';
 import { applyReview, createCardState } from '../srs/review';
-import type { CardState, Direction } from '../srs/types';
-import { prepareWordSession } from './prepare';
+import type { CardState } from '../srs/types';
+import type { CardDef, SessionModule } from './catalog';
+import { prepareSession } from './prepare';
 
 export interface EngineDeps {
   db: FluentDB;
   fsrs: Fsrs;
-  words: readonly Word[];
+  /** Cartes jouables, dans l'ordre d'introduction. */
+  defs: readonly CardDef[];
+  module: SessionModule;
   settings: Settings;
   level: Level;
   now?: () => Date;
@@ -33,8 +37,7 @@ export interface EngineDeps {
 
 export interface CardView {
   key: string;
-  direction: Direction;
-  word: Word;
+  def: CardDef;
   isNew: boolean;
   timerMs: number;
 }
@@ -44,9 +47,9 @@ export interface SessionSummary {
   correct: number;
   newCards: number;
   avgLatencyMs: number | null;
-  missed: Word[];
+  missed: CardDef[];
   missedKeys: string[];
-  mastered: Word[];
+  mastered: CardDef[];
 }
 
 interface UndoEntry {
@@ -61,16 +64,17 @@ interface UndoEntry {
   mastered: string[];
 }
 
-export class WordSessionEngine {
+export class SessionEngine {
   private queue!: SessionState;
   private current: CurrentCard | null = null;
   private cards = new Map<string, CardState>();
+  private discovered = new Set<string>();
   private history: UndoEntry[] = [];
   private latencies: number[] = [];
   private missed: string[] = [];
   private mastered: string[] = [];
   private record!: SessionRecord;
-  private wordById: Map<string, Word>;
+  private defByKey: Map<string, CardDef>;
   private readonly now: () => Date;
   private readonly rng: Rng;
   /** Temps de la réponse annulée, pour revenir directement à l'écran de réponse. */
@@ -79,36 +83,27 @@ export class WordSessionEngine {
   private constructor(private readonly deps: EngineDeps) {
     this.now = deps.now ?? (() => new Date());
     this.rng = deps.rng ?? Math.random;
-    this.wordById = new Map(deps.words.map((w) => [w.id, w]));
+    this.defByKey = new Map(deps.defs.map((d) => [d.key, d]));
   }
 
-  static async start(
-    deps: EngineDeps,
-    opts: { onlyKeys?: string[] } = {},
-  ): Promise<WordSessionEngine> {
-    const e = new WordSessionEngine(deps);
+  static async start(deps: EngineDeps, opts: { onlyKeys?: string[] } = {}): Promise<SessionEngine> {
+    const e = new SessionEngine(deps);
     await e.init(opts.onlyKeys);
     return e;
   }
 
   private async init(onlyKeys?: string[]): Promise<void> {
-    const { db, settings, words } = this.deps;
+    const { db, settings, defs } = this.deps;
     const now = this.now();
-    const cards = await allCards(db);
+    const [cards, discovered] = await Promise.all([allCards(db), db.discovered.toArray()]);
     for (const c of cards) this.cards.set(c.key, c);
-    const prepared = prepareWordSession({
-      words,
-      cards,
-      direction: settings.direction,
-      themeFilter: settings.themeFilter,
-      now,
-      onlyKeys,
-    });
+    for (const d of discovered) this.discovered.add(d.id);
+    const prepared = prepareSession({ defs, cards, now, onlyKeys });
     const size = settings.sessionSize;
     this.queue = createSession({
       ...prepared,
       settings: {
-        targetCards: onlyKeys ? onlyKeys.length : size.kind === 'cards' ? size.value : 999,
+        targetCards: onlyKeys ? prepared.due.length : size.kind === 'cards' ? size.value : 999,
         targetMs: !onlyKeys && size.kind === 'minutes' ? size.value * 60_000 : null,
         newPerSession: settings.newPerSession,
         dailyNewLimit: settings.dailyNewLimit,
@@ -120,7 +115,7 @@ export class WordSessionEngine {
       id: this.deps.newId?.() ?? crypto.randomUUID(),
       start: now.toISOString(),
       level: this.deps.level,
-      module: 'word',
+      module: this.deps.module,
       direction: settings.direction,
       cards: 0,
       correct: 0,
@@ -140,20 +135,37 @@ export class WordSessionEngine {
     }
   }
 
+  /**
+   * Fiche « découverte » à montrer avant la carte en cours : première rencontre
+   * d'un sentence builder (structure, note, exemples, sans chrono).
+   */
+  get discovery(): Builder | null {
+    const def = this.current && this.defByKey.get(this.current.key);
+    if (!def || def.kind !== 'drill' || this.discovered.has(def.builder.id)) return null;
+    return def.builder;
+  }
+
+  /** La fiche découverte a été lue : la mini-phrase peut être posée. */
+  async acknowledgeDiscovery(): Promise<void> {
+    const b = this.discovery;
+    if (!b) return;
+    this.discovered.add(b.id);
+    await this.deps.db.discovered.put({ id: b.id, ts: this.now().toISOString() });
+  }
+
   /** Carte à afficher, ou null si la séance est terminée. */
   get view(): CardView | null {
     const cur = this.current;
     if (!cur) return null;
-    const word = this.wordById.get(cur.entryId);
-    if (!word) return null;
-    const direction = cur.key.split('|')[1] as Direction;
-    const base = this.deps.settings.timerMs;
+    const def = this.defByKey.get(cur.key);
+    if (!def) return null;
+    const base = this.deps.settings.timerMs + def.timerBonusMs;
     const card = this.cards.get(cur.key);
     const timerMs =
       this.deps.settings.fluencyMode && card
         ? fluencyTimerMs(base, fastSuccesses(card, base))
         : base;
-    return { key: cur.key, direction, word, isNew: cur.isNew, timerMs };
+    return { key: cur.key, def, isNew: cur.isNew, timerMs };
   }
 
   get finished(): boolean {
@@ -173,6 +185,7 @@ export class WordSessionEngine {
     const view = this.view;
     const cur = this.current;
     if (!view || !cur) return;
+    const { def } = view;
     const now = this.now();
     const grade = computeGrade({ outcome, latencyMs, timerMs: view.timerMs });
     const previous = this.cards.get(cur.key) ?? null;
@@ -180,7 +193,7 @@ export class WordSessionEngine {
       previous ??
       createCardState(
         this.deps.fsrs,
-        { entryId: cur.entryId, direction: view.direction, level: view.word.level, module: 'word' },
+        { entryId: def.entryId, direction: def.direction, level: def.level, module: def.module },
         now,
       );
     const { card, log } = applyReview(this.deps.fsrs, before, {
@@ -250,16 +263,16 @@ export class WordSessionEngine {
   async finish(): Promise<SessionSummary> {
     this.record = { ...this.record, end: this.now().toISOString() };
     if (this.record.cards > 0) await this.deps.db.sessions.put(this.record);
-    const words = (keys: string[]) =>
-      keys.map((k) => this.wordById.get(k.split('|')[0]!)).filter((w): w is Word => !!w);
+    const defs = (keys: string[]) =>
+      keys.map((k) => this.defByKey.get(k)).filter((d): d is CardDef => !!d);
     return {
       answered: this.record.cards,
       correct: this.record.correct,
       newCards: this.record.newCards,
       avgLatencyMs: this.latencies.length ? average(this.latencies) : null,
-      missed: words(this.missed),
+      missed: defs(this.missed),
       missedKeys: this.missed,
-      mastered: words(this.mastered),
+      mastered: defs(this.mastered),
     };
   }
 }

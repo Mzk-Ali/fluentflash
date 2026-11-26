@@ -1,29 +1,18 @@
 /**
- * Prépare une séance du module Mots : cartes dues, nouvelles candidates,
- * compteurs pour les plafonds. Logique pure, testée.
+ * Prépare une séance : cartes dues, nouvelles candidates, compteurs pour les
+ * plafonds. Logique pure, testée.
  */
-import type { Word } from '../content/schemas';
-import type { DirectionSetting } from '../db/db';
-import {
-  countDue,
-  countNewToday,
-  selectDue,
-  selectNewCandidates,
-  type NewCandidate,
-} from '../srs/planner';
+import { countDue, countNewToday, selectNewCandidates } from '../srs/planner';
+import { isDue, overdueDays } from '../srs/fsrs';
 import type { QueueItem } from '../srs/queue';
-import type { CardState, Direction } from '../srs/types';
-import { cardKey } from '../srs/types';
-
-export const directionsFor = (d: DirectionSetting): Direction[] =>
-  d === 'mixed' ? ['fr-en', 'en-fr'] : [d];
+import type { CardState } from '../srs/types';
+import type { CardDef } from './catalog';
 
 export interface PrepareInput {
-  words: readonly Word[];
+  /** Cartes jouables, dans l'ordre d'introduction. */
+  defs: readonly CardDef[];
   /** Toutes les cartes enregistrées (tous modules). */
   cards: readonly CardState[];
-  direction: DirectionSetting;
-  themeFilter: readonly string[];
   now: Date;
   /** Rejouer uniquement ces cartes (ex. cartes ratées du résumé). */
   onlyKeys?: readonly string[];
@@ -36,39 +25,33 @@ export interface PreparedSession {
   dueBacklog: number;
 }
 
-export function prepareWordSession(input: PrepareInput): PreparedSession {
-  const { words, cards, direction, themeFilter, now, onlyKeys } = input;
-  const dirs = directionsFor(direction);
-  const inTheme = (w: Word) =>
-    themeFilter.length === 0 || w.themes.some((t) => themeFilter.includes(t));
-  const pool = words.filter(inTheme);
-  const entryIds = new Set(pool.map((w) => w.id));
+const toItem = (d: CardDef): QueueItem => ({ key: d.key, entryId: d.entryId, group: d.group });
 
-  const wordCards = cards.filter(
-    (c) => c.module === 'word' && entryIds.has(c.entryId) && dirs.includes(c.direction),
-  );
+export function prepareSession({ defs, cards, now, onlyKeys }: PrepareInput): PreparedSession {
+  const byKey = new Map(defs.map((d) => [d.key, d]));
 
   if (onlyKeys) {
-    const keys = new Set(onlyKeys);
-    const items = [...keys].map((key) => ({ key, entryId: key.split('|')[0]! }));
+    const items = [...new Set(onlyKeys)].flatMap((k) => {
+      const d = byKey.get(k);
+      return d ? [toItem(d)] : [];
+    });
     return { due: items, newCandidates: [], newToday: 0, dueBacklog: 0 };
   }
 
-  // Ordre de fréquence ; en mode mixte, EN→FR seulement après FR→EN.
-  const ordered: NewCandidate[] = [...pool]
-    .sort((a, b) => a.freqRank - b.freqRank)
-    .flatMap((w) =>
-      dirs.map((d) => ({
-        key: cardKey(w.id, d),
-        entryId: w.id,
-        requires: d === 'en-fr' && dirs.includes('fr-en') ? [cardKey(w.id, 'fr-en')] : undefined,
-      })),
-    );
+  const due = cards
+    .filter((c) => byKey.has(c.key) && !c.suspended && isDue(c.fsrs, now))
+    .sort((a, b) => overdueDays(b.fsrs, now) - overdueDays(a.fsrs, now))
+    .map((c) => toItem(byKey.get(c.key)!));
 
   const seen = new Set(cards.map((c) => c.key));
+  const fresh = selectNewCandidates(
+    defs.map((d) => ({ ...toItem(d), requires: d.requires })),
+    seen,
+  ).map((c) => toItem(byKey.get(c.key)!));
+
   return {
-    due: selectDue(wordCards, now),
-    newCandidates: selectNewCandidates(ordered, seen),
+    due,
+    newCandidates: fresh,
     // Plafond quotidien et frein : tous modules confondus.
     newToday: countNewToday(cards, now),
     dueBacklog: countDue(cards, now),

@@ -27,7 +27,16 @@ export type Rng = () => number;
 export interface QueueItem {
   key: string;
   entryId: string;
+  /**
+   * Groupe de cartes qui ne doivent pas se suivre (par défaut : l'entrée).
+   * Ex. : les mini-phrases d'un même sentence builder.
+   */
+  group?: string;
 }
+
+const groupOf = (item: QueueItem) => item.group ?? item.entryId;
+const pick = ({ key, entryId, group }: QueueItem): QueueItem =>
+  group === undefined ? { key, entryId } : { key, entryId, group };
 
 interface LearningItem extends QueueItem {
   isNew: boolean;
@@ -142,7 +151,7 @@ export function targetReached(state: SessionState, now: Date): boolean {
 /** Une carte ne suit jamais la même carte, ni l'autre sens de la même entrée. */
 const conflicts = (state: SessionState, item: QueueItem) =>
   state.lastShown !== null &&
-  (item.key === state.lastShown.key || item.entryId === state.lastShown.entryId);
+  (item.key === state.lastShown.key || groupOf(item) === groupOf(state.lastShown));
 
 /** La carte en réapprentissage qui attend depuis le plus longtemps. */
 function oldest(items: readonly LearningItem[]): LearningItem | undefined {
@@ -170,8 +179,7 @@ function serve(
   extra: { isNew: boolean; streak: number; needed: number },
 ): { state: SessionState; item: CurrentCard } {
   const current: CurrentCard = {
-    key: item.key,
-    entryId: item.entryId,
+    ...pick(item),
     source,
     shownAt: state.position,
     ...extra,
@@ -180,7 +188,7 @@ function serve(
     ...state,
     position: state.position + 1,
     current,
-    lastShown: { key: item.key, entryId: item.entryId },
+    lastShown: pick(item),
     learning:
       source === 'learning' ? state.learning.filter((l) => l.key !== item.key) : state.learning,
     due: source === 'due' ? state.due.filter((d) => d.key !== item.key) : state.due,
@@ -265,7 +273,7 @@ export function answer(state: SessionState, grade: Grade, rng: Rng = Math.random
   const cur = state.current;
   if (!cur) throw new Error('answer : aucune carte en cours');
   const p = cur.shownAt;
-  const base = { key: cur.key, entryId: cur.entryId, isNew: cur.isNew };
+  const base = { ...pick(cur), isNew: cur.isNew };
   let requeue: LearningItem | null = null;
 
   if (grade === 'again') {

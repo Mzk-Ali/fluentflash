@@ -291,6 +291,27 @@ describe('ordre des cartes', () => {
     }
   });
 
+  it('deux cartes du même groupe (mini-phrases d’un builder) ne se suivent pas', () => {
+    // 6 builders × 5 mini-phrases, toutes dues.
+    const due = Array.from({ length: 30 }, (_, i) => {
+      const b = `s_${Math.floor(i / 5)}`;
+      return { key: `${b}#${i % 5}|fr-en`, entryId: `${b}#${i % 5}`, group: b };
+    });
+    for (let seed = 1; seed <= 20; seed++) {
+      const rng = seededRng(seed);
+      const { shown, states } = run({ due, settings: { targetCards: 30 } }, () =>
+        rng() < 0.3 ? 'again' : 'good',
+      );
+      for (let i = 1; i < shown.length; i++) {
+        const before = states[i - 1]!;
+        const prevGroup = shown[i - 1]!.group;
+        const pool = before.position < 30 ? [...before.learning, ...before.due] : before.learning;
+        if (!pool.some((c) => c.group !== prevGroup)) continue;
+        expect(shown[i]!.group).not.toBe(prevGroup);
+      }
+    }
+  });
+
   it('shuffleInChunks mélange sans sortir les cartes de leur paquet', () => {
     const list = Array.from({ length: 25 }, (_, i) => i);
     const out = shuffleInChunks(list, 10, seededRng(4));

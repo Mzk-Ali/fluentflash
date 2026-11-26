@@ -1,3 +1,4 @@
+import { defText } from '../session/catalog';
 import type { SessionSummary } from '../session/engine';
 import { card, primaryButton, Screen, secondaryButton } from '../ui/common';
 
@@ -51,7 +52,7 @@ export function Summary({ summary, onHome, onReplayMissed }: Props) {
       {mastered.length > 0 && (
         <section className={`${card} mt-4 p-4`}>
           <h2 className="font-semibold">🏆 Passées en « maîtrisé »</h2>
-          <p className="mt-1 text-sm">{mastered.map((w) => w.en[0]).join(', ')}</p>
+          <p className="mt-1 text-sm">{mastered.map((d) => defText(d).en).join(', ')}</p>
         </section>
       )}
 
@@ -59,10 +60,12 @@ export function Summary({ summary, onHome, onReplayMissed }: Props) {
         <section className={`${card} mt-4 p-4`}>
           <h2 className="font-semibold">À retravailler ({missed.length})</h2>
           <ul className="mt-2 divide-y divide-slate-100 text-sm dark:divide-slate-800">
-            {missed.map((w) => (
-              <li key={w.id} className="flex justify-between gap-3 py-2">
-                <span>{w.fr}</span>
-                <span className="font-medium">{w.en[0]}</span>
+            {missed.map((d) => (
+              <li key={d.key} className="flex justify-between gap-3 py-2">
+                <span>{defText(d).fr}</span>
+                <span lang="en" className="text-right font-medium">
+                  {defText(d).en}
+                </span>
               </li>
             ))}
           </ul>

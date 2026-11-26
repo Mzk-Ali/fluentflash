@@ -1,16 +1,18 @@
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
-import { levelsFor, loadWordsFor } from '../content/load';
-import type { Word } from '../content/schemas';
+import { levelsFor } from '../content/load';
 import { db, type Settings } from '../db/db';
 import { haptic } from '../lib/haptics';
 import { speak } from '../lib/speech';
-import { WordSessionEngine, type CardView, type SessionSummary } from '../session/engine';
+import { defSpeech, loadDefs, type SessionModule } from '../session/catalog';
+import { SessionEngine, type SessionSummary } from '../session/engine';
 import type { Fsrs } from '../srs/fsrs';
 import { Screen } from '../ui/common';
+import { Answer, Discovery, Question } from './cards';
 
 interface Props {
   settings: Settings;
   fsrs: Fsrs;
+  module: SessionModule;
   /** Rejouer seulement ces cartes (cartes ratées). */
   onlyKeys?: string[];
   onDone: (summary: SessionSummary) => void;
@@ -20,8 +22,8 @@ type Phase = 'question' | 'answer';
 
 const SWIPE_THRESHOLD = 90;
 
-export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
-  const [engine, setEngine] = useState<WordSessionEngine | null>(null);
+export function SessionScreen({ settings, fsrs, module, onlyKeys, onDone }: Props) {
+  const [engine, setEngine] = useState<SessionEngine | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [phase, setPhase] = useState<Phase>('question');
   const [latency, setLatency] = useState<number | null>(null);
@@ -35,9 +37,13 @@ export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
     let cancelled = false;
     (async () => {
       try {
-        const words = await loadWordsFor(levelsFor(settings.level, settings.includeLowerLevels));
-        const e = await WordSessionEngine.start(
-          { db, fsrs, words, settings, level: settings.level },
+        const defs = await loadDefs(module, {
+          levels: levelsFor(settings.level, settings.includeLowerLevels),
+          direction: settings.direction,
+          themeFilter: settings.themeFilter,
+        });
+        const e = await SessionEngine.start(
+          { db, fsrs, defs, module, settings, level: settings.level },
           { onlyKeys },
         );
         if (cancelled) return;
@@ -58,19 +64,22 @@ export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
   }, []);
 
   const view = engine?.view ?? null;
+  const discovery = engine?.discovery ?? null;
 
-  const reveal = (ms: number | null, word: Word) => {
+  const reveal = (ms: number | null, text: string) => {
     setLatency(ms);
     setPhase('answer');
-    if (settings.autoSpeak) speak(word.en[0]!);
+    if (settings.autoSpeak) speak(text);
   };
 
   // Chrono de la question : vibration 1 s avant la fin, révélation à la fin.
+  // Pas de chrono pendant une fiche découverte.
   useEffect(() => {
-    if (!view || phase !== 'question') return;
+    if (!view || phase !== 'question' || discovery) return;
     shownAt.current = performance.now();
+    const text = defSpeech(view.def);
     const timers = [
-      window.setTimeout(() => reveal(null, view.word), view.timerMs),
+      window.setTimeout(() => reveal(null, text), view.timerMs),
       view.timerMs > 1500 && settings.haptics
         ? window.setTimeout(() => haptic('warning'), view.timerMs - 1000)
         : 0,
@@ -81,9 +90,16 @@ export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
   }, [seq, phase]);
 
   const gotIt = () => {
-    if (!view || phase !== 'question') return;
+    if (!view || phase !== 'question' || discovery) return;
     if (settings.haptics) haptic('tap');
-    reveal(Math.round(performance.now() - shownAt.current), view.word);
+    reveal(Math.round(performance.now() - shownAt.current), defSpeech(view.def));
+  };
+
+  const continueAfterDiscovery = async () => {
+    if (!engine) return;
+    if (settings.haptics) haptic('tap');
+    await engine.acknowledgeDiscovery();
+    setSeq((s) => s + 1);
   };
 
   const grade = async (outcome: 'missed' | 'found') => {
@@ -117,18 +133,20 @@ export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
   };
 
   // Raccourcis clavier (utile sur ordinateur) : espace, ←, →, Retour arrière.
-  const keys = useRef({ gotIt, grade, undo });
+  const keys = useRef({ gotIt, grade, undo, continueAfterDiscovery, discovery });
   useEffect(() => {
-    keys.current = { gotIt, grade, undo };
+    keys.current = { gotIt, grade, undo, continueAfterDiscovery, discovery };
   });
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      const k = keys.current;
       if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
-        keys.current.gotIt();
-      } else if (e.key === 'ArrowLeft') void keys.current.grade('missed');
-      else if (e.key === 'ArrowRight') void keys.current.grade('found');
-      else if (e.key === 'Backspace') void keys.current.undo();
+        if (k.discovery) void k.continueAfterDiscovery();
+        else k.gotIt();
+      } else if (e.key === 'ArrowLeft') void k.grade('missed');
+      else if (e.key === 'ArrowRight') void k.grade('found');
+      else if (e.key === 'Backspace') void k.undo();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -178,7 +196,7 @@ export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
         </header>
 
         <div className="mt-1 h-2 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-          {phase === 'question' && (
+          {phase === 'question' && !discovery && (
             <div
               key={seq}
               data-testid="timer"
@@ -188,7 +206,9 @@ export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
           )}
         </div>
 
-        {phase === 'question' ? (
+        {discovery ? (
+          <Discovery builder={discovery} onContinue={() => void continueAfterDiscovery()} />
+        ) : phase === 'question' ? (
           <button
             type="button"
             onClick={gotIt}
@@ -229,157 +249,6 @@ export function SessionScreen({ settings, fsrs, onlyKeys, onDone }: Props) {
         )}
       </div>
     </main>
-  );
-}
-
-function DirectionTag({ view }: { view: CardView }) {
-  return (
-    <span className="flex items-center justify-center gap-2 pt-4 text-xs font-semibold tracking-wide text-slate-400 uppercase">
-      {view.direction === 'fr-en' ? 'Français → anglais' : 'Anglais → français'}
-      {view.isNew && (
-        <span className="rounded-full bg-amber-100 px-2 py-0.5 text-amber-800 normal-case dark:bg-amber-500/20 dark:text-amber-300">
-          nouveau
-        </span>
-      )}
-    </span>
-  );
-}
-
-function Question({ view }: { view: CardView }) {
-  const w = view.word;
-  const frToEn = view.direction === 'fr-en';
-  return (
-    <span className="flex flex-1 flex-col">
-      <DirectionTag view={view} />
-      <span className="flex flex-1 flex-col items-center justify-center px-5">
-        <span className="text-4xl leading-tight font-bold break-words" lang={frToEn ? 'fr' : 'en'}>
-          {frToEn ? w.fr : w.en[0]}
-        </span>
-        {(frToEn ? w.frHint : w.enHint) && (
-          <span className="mt-2 text-lg text-slate-400">({frToEn ? w.frHint : w.enHint})</span>
-        )}
-        <span className="mt-3 text-sm text-slate-400 italic">{POS_FR[w.pos]}</span>
-      </span>
-    </span>
-  );
-}
-
-const POS_FR: Record<string, string> = {
-  noun: 'nom',
-  verb: 'verbe',
-  adj: 'adjectif',
-  adv: 'adverbe',
-  prep: 'préposition',
-  pron: 'pronom',
-  det: 'déterminant',
-  conj: 'conjonction',
-  num: 'nombre',
-  interj: 'interjection',
-};
-
-function Syllables({ word }: { word: Word }) {
-  if (!word.syllables || word.syllables.length < 2 || word.stress === null) return null;
-  return (
-    <span className="text-slate-500 dark:text-slate-400">
-      {word.syllables.map((s, i) => (
-        <span key={i}>
-          {i > 0 && '·'}
-          {i === word.stress ? (
-            <strong className="text-slate-900 dark:text-white">{s.toUpperCase()}</strong>
-          ) : (
-            s
-          )}
-        </span>
-      ))}
-    </span>
-  );
-}
-
-function Answer({ view, latency }: { view: CardView; latency: number | null }) {
-  const w = view.word;
-  const frToEn = view.direction === 'fr-en';
-  const english = (
-    <div lang="en">
-      <div className="flex items-center justify-center gap-2">
-        <span className="text-4xl font-bold">{w.en[0]}</span>
-        <button
-          type="button"
-          aria-label="Écouter"
-          onClick={(e) => {
-            e.stopPropagation();
-            speak(w.en[0]!);
-          }}
-          onPointerDown={(e) => e.stopPropagation()}
-          className="flex h-12 w-12 items-center justify-center rounded-full bg-slate-100 text-2xl active:bg-slate-200 dark:bg-slate-800 dark:active:bg-slate-700"
-        >
-          🔊
-        </button>
-      </div>
-      {w.en.length > 1 && <div className="mt-1 text-lg">{w.en.slice(1).join(' · ')}</div>}
-      {w.enAlt.length > 0 && (
-        <div className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-          aussi : {w.enAlt.join(', ')}
-        </div>
-      )}
-      <div className="mt-2 flex flex-wrap items-center justify-center gap-x-3 text-sm">
-        <span className="text-slate-500 dark:text-slate-400">{w.ipa}</span>
-        <Syllables word={w} />
-      </div>
-    </div>
-  );
-  const french = (
-    <div lang="fr">
-      <span
-        className={frToEn ? 'text-lg text-slate-500 dark:text-slate-400' : 'text-4xl font-bold'}
-      >
-        {w.fr}
-      </span>
-      {w.frHint && <span className="ml-2 text-slate-400">({w.frHint})</span>}
-    </div>
-  );
-
-  return (
-    <div className="flex h-full flex-col">
-      <DirectionTag view={view} />
-      <div className="flex flex-1 flex-col items-center justify-center gap-3 overflow-y-auto px-5 py-3 text-center">
-        {frToEn ? (
-          <>
-            {french}
-            {english}
-          </>
-        ) : (
-          <>
-            {english}
-            {french}
-          </>
-        )}
-        {w.spokenForm && (
-          <div className="text-sm text-slate-500 dark:text-slate-400">
-            À l'oral :{' '}
-            <span lang="en" className="font-medium text-slate-700 dark:text-slate-200">
-              {w.spokenForm}
-            </span>
-          </div>
-        )}
-        {w.falseFriend && (
-          <div className="rounded-xl bg-amber-100 px-3 py-2 text-sm text-amber-900 dark:bg-amber-500/15 dark:text-amber-200">
-            ⚠️ Faux ami : {w.falseFriend}
-          </div>
-        )}
-        <div className="mt-1 text-sm">
-          <p lang="en" className="italic">
-            {w.exampleEn}
-          </p>
-          <p lang="fr" className="text-slate-500 dark:text-slate-400">
-            {w.exampleFr}
-          </p>
-        </div>
-      </div>
-      <div className="pb-3 text-center text-xs text-slate-400 tabular-nums">
-        {latency === null ? 'Temps écoulé' : `${(latency / 1000).toFixed(1).replace('.', ',')} s`}
-        {' · glisse ← raté, → trouvé'}
-      </div>
-    </div>
   );
 }
 

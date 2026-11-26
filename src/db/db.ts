@@ -61,11 +61,18 @@ export interface SessionRecord {
   avgLatencyMs: number;
 }
 
+/** Fiche « découverte » déjà vue (sentence builder, puis règle de grammaire). */
+export interface Discovery {
+  id: string;
+  ts: string;
+}
+
 export class FluentDB extends Dexie {
   cards!: Table<CardState, string>;
   reviews!: Table<ReviewLog, number>;
   sessions!: Table<SessionRecord, string>;
   settings!: Table<Settings, string>;
+  discovered!: Table<Discovery, string>;
 
   constructor(name = 'fluentflash') {
     super(name);
@@ -75,6 +82,8 @@ export class FluentDB extends Dexie {
       sessions: 'id, start',
       settings: 'id',
     });
+    // v2 (phase 4) : fiches découverte des builders. Les tables existantes sont conservées.
+    this.version(2).stores({ discovered: 'id' });
   }
 }
 

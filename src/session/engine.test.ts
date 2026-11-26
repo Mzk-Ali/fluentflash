@@ -1,15 +1,22 @@
 import 'fake-indexeddb/auto';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import a1 from '../data/words/A1.json';
-import type { Word } from '../content/schemas';
+import a1Builders from '../data/builders/A1.json';
+import a1Expressions from '../data/expressions/A1.json';
+import a1Words from '../data/words/A1.json';
+import type { Builder, Expression, Word } from '../content/schemas';
 import { DEFAULT_SETTINGS, FluentDB, type Settings } from '../db/db';
 import { localDay, reviewsPerDay, streak } from '../db/repo';
 import { createFsrs, type Fsrs } from '../srs/fsrs';
 import { seededRng } from '../srs/test-utils';
-import { WordSessionEngine } from './engine';
-import { prepareWordSession } from './prepare';
+import { buildDefs, defText, interleave, type SessionModule } from './catalog';
+import { SessionEngine } from './engine';
+import { prepareSession } from './prepare';
 
-const words = a1 as Word[];
+const content = {
+  words: a1Words as Word[],
+  expressions: a1Expressions as Expression[],
+  builders: a1Builders as Builder[],
+};
 let fsrs: Fsrs;
 let db: FluentDB;
 let t: number;
@@ -30,13 +37,20 @@ const settings = (o: Partial<Settings> = {}): Settings => ({
   ...o,
 });
 
-async function start(o: Partial<Settings> = {}, onlyKeys?: string[]) {
-  return WordSessionEngine.start(
+async function start(
+  o: Partial<Settings> = {},
+  onlyKeys?: string[],
+  module: SessionModule = 'word',
+) {
+  const s = settings(o);
+  const defs = buildDefs(module, content, { direction: s.direction, themeFilter: s.themeFilter });
+  return SessionEngine.start(
     {
       db,
       fsrs,
-      words,
-      settings: settings(o),
+      defs,
+      module,
+      settings: s,
       level: 'A1',
       now: clock,
       rng: seededRng(1),
@@ -46,13 +60,11 @@ async function start(o: Partial<Settings> = {}, onlyKeys?: string[]) {
   );
 }
 
-/** Répond à toute la séance ; `miss` décide des cartes ratées. */
-async function playAll(
-  e: WordSessionEngine,
-  miss: (key: string, n: number) => boolean = () => false,
-) {
+/** Répond à toute la séance (en validant les fiches découverte). */
+async function playAll(e: SessionEngine, miss: (key: string, n: number) => boolean = () => false) {
   let n = 0;
-  while (!e.finished && n < 200) {
+  while (!e.finished && n < 300) {
+    if (e.discovery) await e.acknowledgeDiscovery();
     const v = e.view!;
     t += 4000;
     await e.grade(miss(v.key, n) ? 'missed' : 'found', 1500);
@@ -61,13 +73,14 @@ async function playAll(
   return n;
 }
 
-describe('WordSessionEngine', () => {
+describe('SessionEngine — module Mots', () => {
   it('première séance : des nouvelles cartes FR→EN, du plus fréquent au moins fréquent', async () => {
     const e = await start();
     const v = e.view!;
-    expect(v.direction).toBe('fr-en');
+    expect(v.def.kind).toBe('word');
+    expect(v.def.direction).toBe('fr-en');
     expect(v.isNew).toBe(true);
-    expect(v.word.freqRank).toBeLessThanOrEqual(30);
+    expect(v.def.kind === 'word' && v.def.word.freqRank).toBeLessThanOrEqual(30);
     expect(v.timerMs).toBe(5000);
   });
 
@@ -85,6 +98,7 @@ describe('WordSessionEngine', () => {
     const session = (await reopened.sessions.toArray())[0]!;
     expect(session.cards).toBe(answered);
     expect(session.correct).toBe(answered - 1);
+    expect(session.module).toBe('word');
   });
 
   it('Annuler restaure la carte précédente et supprime la ligne de journal', async () => {
@@ -133,7 +147,7 @@ describe('WordSessionEngine', () => {
     for (let day = 0; day < 3; day++) {
       const e = await start({ direction: 'mixed', sessionSize: { kind: 'cards', value: 30 } });
       while (!e.finished) {
-        shown.push({ key: e.view!.word.id, dir: e.view!.direction });
+        shown.push({ key: e.view!.def.entryId, dir: e.view!.def.direction });
         t += 3000;
         await e.grade('found', 1000);
       }
@@ -159,18 +173,125 @@ describe('WordSessionEngine', () => {
   });
 });
 
-describe('prepareWordSession', () => {
-  it('filtre par thème', () => {
-    const p = prepareWordSession({
-      words,
+describe('SessionEngine — Expressions et Sentence builders', () => {
+  it('expressions : chrono de base + 3 s', async () => {
+    const e = await start({}, undefined, 'expression');
+    expect(e.view!.def.kind).toBe('expression');
+    expect(e.view!.timerMs).toBe(8000);
+  });
+
+  it('builders : fiche découverte à la 1re rencontre, une seule fois par builder', async () => {
+    const e = await start({ sessionSize: { kind: 'cards', value: 15 } }, undefined, 'builder');
+    expect(e.view!.def.kind).toBe('drill');
+    const first = e.discovery!;
+    expect(first).not.toBeNull();
+    await e.acknowledgeDiscovery();
+    expect(e.discovery).toBeNull();
+    expect(await db.discovered.get(first.id)).toBeDefined();
+
+    // Toute la séance : chaque builder n'a sa fiche qu'une fois.
+    const fiches: string[] = [first.id];
+    while (!e.finished) {
+      if (e.discovery) {
+        fiches.push(e.discovery.id);
+        await e.acknowledgeDiscovery();
+      }
+      await e.grade('found', 2000);
+    }
+    expect(new Set(fiches).size).toBe(fiches.length);
+
+    // Séance suivante : plus de fiche pour ces builders.
+    t += 90 * 86_400_000;
+    const next = await start({}, undefined, 'builder');
+    while (!next.finished) {
+      if (next.discovery) expect(fiches).not.toContain(next.discovery.id);
+      if (next.discovery) await next.acknowledgeDiscovery();
+      await next.grade('found', 2000);
+    }
+  });
+
+  it('builders : les mini-phrases alternent entre structures', async () => {
+    const e = await start(
+      { sessionSize: { kind: 'cards', value: 30 }, newPerSession: 20 },
+      undefined,
+      'builder',
+    );
+    const groups: string[] = [];
+    while (!e.finished) {
+      if (e.discovery) await e.acknowledgeDiscovery();
+      groups.push(e.view!.def.group);
+      await e.grade('found', 2000);
+    }
+    expect(groups.length).toBeGreaterThan(10);
+    for (let i = 1; i < groups.length; i++) expect(groups[i]).not.toBe(groups[i - 1]);
+  });
+
+  it('Séance du jour (mix) : mots, expressions et mini-phrases', async () => {
+    const e = await start(
+      { sessionSize: { kind: 'cards', value: 40 }, newPerSession: 20, dailyNewLimit: 40 },
+      undefined,
+      'mix',
+    );
+    const kinds = new Set<string>();
+    await (async () => {
+      while (!e.finished) {
+        if (e.discovery) await e.acknowledgeDiscovery();
+        kinds.add(e.view!.def.kind);
+        await e.grade('found', 2000);
+      }
+    })();
+    expect([...kinds].sort()).toEqual(['drill', 'expression', 'word']);
+    const summary = await e.finish();
+    expect(summary.answered).toBeGreaterThan(0);
+    expect((await db.sessions.toArray())[0]!.module).toBe('mix');
+  });
+});
+
+describe('catalogue et préparation', () => {
+  it('filtre les mots et expressions par thème, pas les builders', () => {
+    const defs = buildDefs('mix', content, { direction: 'fr-en', themeFilter: ['nourriture'] });
+    for (const d of defs) {
+      if (d.kind === 'word') expect(d.word.themes).toContain('nourriture');
+      if (d.kind === 'expression') expect(d.expression.themes).toContain('nourriture');
+    }
+    expect(defs.some((d) => d.kind === 'drill')).toBe(true);
+  });
+
+  it('mini-phrases : une carte par phrase, groupées par builder', () => {
+    const defs = buildDefs('builder', content, { direction: 'mixed', themeFilter: [] });
+    const total = content.builders.reduce((n, b) => n + b.drills.length, 0);
+    expect(defs).toHaveLength(total);
+    expect(defs.every((d) => d.direction === 'fr-en')).toBe(true);
+    const b = content.builders[0]!;
+    const mine = defs.filter((x) => x.group === b.id);
+    // Les 2 exemples de la fiche découverte (#0, #1) passent en dernier.
+    expect(mine.map((x) => x.key)).toEqual(
+      [...b.drills.keys()]
+        .slice(2)
+        .concat([0, 1])
+        .map((i) => `${b.id}#${i}|fr-en`),
+    );
+    const d = mine[0]!;
+    expect(defText(d).en).toBe(b.drills[2]!.en[0]);
+  });
+
+  it('interleave respecte les poids', () => {
+    const out = interleave([
+      { items: ['w1', 'w2', 'w3', 'w4'], weight: 2 },
+      { items: ['x1', 'x2'], weight: 1 },
+    ]);
+    expect(out).toEqual(['w1', 'w2', 'x1', 'w3', 'w4', 'x2']);
+  });
+
+  it('prepareSession ignore les cartes d’autres modules et les clés inconnues', () => {
+    const defs = buildDefs('expression', content, { direction: 'fr-en', themeFilter: [] });
+    const p = prepareSession({
+      defs,
       cards: [],
-      direction: 'fr-en',
-      themeFilter: ['animaux'],
       now: new Date(),
+      onlyKeys: ['inconnue|fr-en', defs[0]!.key],
     });
-    const ids = new Set(p.newCandidates.map((c) => c.entryId));
-    for (const w of words.filter((w) => ids.has(w.id))) expect(w.themes).toContain('animaux');
-    expect(ids.size).toBeGreaterThan(10);
+    expect(p.due.map((d) => d.key)).toEqual([defs[0]!.key]);
   });
 });
 

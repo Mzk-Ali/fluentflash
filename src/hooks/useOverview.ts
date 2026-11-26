@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
-import { levelsFor, loadWords, loadWordsFor, WORD_LEVELS } from '../content/load';
+import { levelsFor, loadWords, WORD_LEVELS } from '../content/load';
 import type { Level } from '../content/schemas';
 import { db, type Settings } from '../db/db';
 import { allCards, localDay, reviewsPerDay, streak } from '../db/repo';
-import { prepareWordSession } from '../session/prepare';
+import { loadDefs, type SessionModule } from '../session/catalog';
+import { prepareSession } from '../session/prepare';
 import { isMastered } from '../srs/mastery';
 
 export interface LevelStats {
@@ -12,13 +13,21 @@ export interface LevelStats {
   mastered: number;
 }
 
+export interface ModuleStats {
+  due: number;
+  fresh: number;
+  mastered: number;
+}
+
 export interface Overview {
   levels: Partial<Record<Level, LevelStats>>;
   today: number;
   streak: number;
-  /** Module Mots pour le(s) niveau(x) et le sens choisis. */
-  words: { due: number; fresh: number; mastered: number };
+  /** Par module, pour le(s) niveau(x) et le sens choisis. */
+  modules: Record<SessionModule, ModuleStats>;
 }
+
+const MODULES: SessionModule[] = ['word', 'expression', 'builder', 'mix'];
 
 /**
  * Chiffres de l'accueil et du choix de module. `version` force le recalcul
@@ -48,25 +57,28 @@ export function useOverview(settings: Settings | null, version: number): Overvie
         };
       }
 
-      const words = await loadWordsFor(levelsFor(settings.level, settings.includeLowerLevels));
-      const prepared = prepareWordSession({
-        words,
-        cards,
+      const opts = {
+        levels: levelsFor(settings.level, settings.includeLowerLevels),
         direction: settings.direction,
         themeFilter: [],
-        now,
-      });
-      const ids = new Set(words.map((w) => w.id));
+      };
+      const modules = {} as Record<SessionModule, ModuleStats>;
+      for (const m of MODULES) {
+        const defs = await loadDefs(m, opts);
+        const keys = new Set(defs.map((d) => d.key));
+        const p = prepareSession({ defs, cards, now });
+        modules[m] = {
+          due: p.due.length,
+          fresh: p.newCandidates.length,
+          mastered: cards.filter((c) => keys.has(c.key) && isMastered(c)).length,
+        };
+      }
+
       const result: Overview = {
         levels,
         today: perDay.get(localDay(now)) ?? 0,
         streak: streak(perDay, settings.dailyGoalCards, now),
-        words: {
-          due: prepared.due.length,
-          fresh: prepared.newCandidates.length,
-          mastered: cards.filter((c) => c.module === 'word' && ids.has(c.entryId) && isMastered(c))
-            .length,
-        },
+        modules,
       };
       if (!cancelled) setOverview(result);
     })();
