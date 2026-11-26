@@ -1,0 +1,1551 @@
+[
+  {
+    "id": "x_a1_0001",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Comment ça va ?",
+    "frHint": null,
+    "en": [
+      "How are you?",
+      "How's it going?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Hi Tom! How are you?",
+    "exampleFr": "Salut Tom ! Comment ça va ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0001.m4a",
+    "falseFriend": null,
+    "spokenForm": "How ya doin'?"
+  },
+  {
+    "id": "x_a1_0002",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je vais bien, merci.",
+    "frHint": null,
+    "en": [
+      "I'm fine, thanks.",
+      "I'm good, thanks.",
+      "I'm well, thank you."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm fine, thanks. And you?",
+    "exampleFr": "Je vais bien, merci. Et toi ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0002.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0003",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Enchanté.",
+    "frHint": null,
+    "en": [
+      "Nice to meet you.",
+      "Pleased to meet you."
+    ],
+    "register": "neutral",
+    "exampleEn": "Hi, I'm Anna. Nice to meet you.",
+    "exampleFr": "Bonjour, je suis Anna. Enchantée.",
+    "themes": [
+      "communication",
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0003.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0004",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je m'appelle Paul.",
+    "frHint": null,
+    "en": [
+      "My name is Paul.",
+      "I'm Paul."
+    ],
+    "register": "neutral",
+    "exampleEn": "Hello, my name is Paul.",
+    "exampleFr": "Bonjour, je m'appelle Paul.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0004.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0005",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Quel âge as-tu ?",
+    "frHint": null,
+    "en": [
+      "How old are you?"
+    ],
+    "register": "neutral",
+    "exampleEn": "How old are you? — I'm twenty-five.",
+    "exampleFr": "Quel âge as-tu ? — J'ai vingt-cinq ans.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0005.m4a",
+    "falseFriend": "≠ What age have you?",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0006",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'ai vingt ans.",
+    "frHint": null,
+    "en": [
+      "I'm twenty.",
+      "I'm twenty years old."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm twenty and my sister is eighteen.",
+    "exampleFr": "J'ai vingt ans et ma sœur en a dix-huit.",
+    "themes": [
+      "personnes",
+      "nombres"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0006.m4a",
+    "falseFriend": "≠ I have twenty years",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0007",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "D'où viens-tu ?",
+    "frHint": null,
+    "en": [
+      "Where are you from?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Where are you from? — I'm from Lyon.",
+    "exampleFr": "D'où viens-tu ? — Je viens de Lyon.",
+    "themes": [
+      "personnes",
+      "voyage"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0007.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0008",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je viens de France.",
+    "frHint": null,
+    "en": [
+      "I'm from France.",
+      "I come from France."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm from France, but I live in London.",
+    "exampleFr": "Je viens de France, mais j'habite à Londres.",
+    "themes": [
+      "personnes",
+      "voyage"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0008.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0009",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "De rien.",
+    "frHint": null,
+    "en": [
+      "You're welcome.",
+      "No problem.",
+      "Don't mention it."
+    ],
+    "register": "neutral",
+    "exampleEn": "Thank you! — You're welcome.",
+    "exampleFr": "Merci ! — De rien.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0009.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0010",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Excusez-moi.",
+    "frHint": "pour attirer l'attention",
+    "en": [
+      "Excuse me."
+    ],
+    "register": "neutral",
+    "exampleEn": "Excuse me, where is the station?",
+    "exampleFr": "Excusez-moi, où est la gare ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0010.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0011",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Pardon ?",
+    "frHint": "je n'ai pas entendu",
+    "en": [
+      "Sorry?",
+      "Pardon?",
+      "Excuse me?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Sorry? Can you say that again?",
+    "exampleFr": "Pardon ? Vous pouvez répéter ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0011.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0012",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je ne comprends pas.",
+    "frHint": null,
+    "en": [
+      "I don't understand."
+    ],
+    "register": "neutral",
+    "exampleEn": "Sorry, I don't understand.",
+    "exampleFr": "Désolé, je ne comprends pas.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0012.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0013",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Vous pouvez répéter ?",
+    "frHint": null,
+    "en": [
+      "Can you repeat that?",
+      "Could you say that again?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Can you repeat that, please?",
+    "exampleFr": "Vous pouvez répéter, s'il vous plaît ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0013.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0014",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Parlez plus lentement, s'il vous plaît.",
+    "frHint": null,
+    "en": [
+      "Please speak more slowly.",
+      "Can you speak more slowly, please?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Please speak more slowly, my English isn't very good.",
+    "exampleFr": "Parlez plus lentement, s'il vous plaît, mon anglais n'est pas très bon.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0014.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0015",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Qu'est-ce que ça veut dire ?",
+    "frHint": null,
+    "en": [
+      "What does that mean?",
+      "What does it mean?"
+    ],
+    "register": "neutral",
+    "exampleEn": "\"Bread\"? What does that mean?",
+    "exampleFr": "« Bread » ? Qu'est-ce que ça veut dire ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0015.m4a",
+    "falseFriend": "≠ What does it want to say?",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0016",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Comment dit-on « pain » en anglais ?",
+    "frHint": null,
+    "en": [
+      "How do you say \"pain\" in English?"
+    ],
+    "register": "neutral",
+    "exampleEn": "How do you say \"pain\" in English? — Bread.",
+    "exampleFr": "Comment dit-on « pain » en anglais ? — Bread.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0016.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0017",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je ne sais pas.",
+    "frHint": null,
+    "en": [
+      "I don't know."
+    ],
+    "register": "neutral",
+    "exampleEn": "Where is Tom? — I don't know.",
+    "exampleFr": "Où est Tom ? — Je ne sais pas.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0017.m4a",
+    "falseFriend": null,
+    "spokenForm": "I dunno"
+  },
+  {
+    "id": "x_a1_0018",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bonne nuit.",
+    "frHint": null,
+    "en": [
+      "Good night.",
+      "Night night."
+    ],
+    "register": "neutral",
+    "exampleEn": "Good night, sleep well!",
+    "exampleFr": "Bonne nuit, dors bien !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0018.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0019",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bonne journée !",
+    "frHint": null,
+    "en": [
+      "Have a nice day!",
+      "Have a good day!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Thanks for your help. Have a nice day!",
+    "exampleFr": "Merci pour votre aide. Bonne journée !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0019.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0020",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "À bientôt !",
+    "frHint": null,
+    "en": [
+      "See you soon!",
+      "See you later!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Bye, see you soon!",
+    "exampleFr": "Salut, à bientôt !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0020.m4a",
+    "falseFriend": null,
+    "spokenForm": "See ya!"
+  },
+  {
+    "id": "x_a1_0021",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "À demain !",
+    "frHint": null,
+    "en": [
+      "See you tomorrow!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Bye Anna, see you tomorrow!",
+    "exampleFr": "Salut Anna, à demain !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0021.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0022",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bon anniversaire !",
+    "frHint": null,
+    "en": [
+      "Happy birthday!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Happy birthday, Tom!",
+    "exampleFr": "Bon anniversaire, Tom !",
+    "themes": [
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0022.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0023",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bon appétit !",
+    "frHint": null,
+    "en": [
+      "Enjoy your meal!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Here's your pizza. Enjoy your meal!",
+    "exampleFr": "Voici votre pizza. Bon appétit !",
+    "themes": [
+      "nourriture"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0023.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0024",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Santé !",
+    "frHint": null,
+    "en": [
+      "Cheers!"
+    ],
+    "register": "informal",
+    "exampleEn": "Cheers! To your new job!",
+    "exampleFr": "Santé ! À ton nouveau travail !",
+    "themes": [
+      "nourriture",
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0024.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0025",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bonne chance !",
+    "frHint": null,
+    "en": [
+      "Good luck!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Good luck with your exam!",
+    "exampleFr": "Bonne chance pour ton examen !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0025.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0026",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Félicitations !",
+    "frHint": null,
+    "en": [
+      "Congratulations!",
+      "Well done!"
+    ],
+    "register": "neutral",
+    "exampleEn": "You passed? Congratulations!",
+    "exampleFr": "Tu as réussi ? Félicitations !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0026.m4a",
+    "falseFriend": null,
+    "spokenForm": "Congrats!"
+  },
+  {
+    "id": "x_a1_0027",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Il fait beau.",
+    "frHint": null,
+    "en": [
+      "It's sunny.",
+      "The weather is nice.",
+      "It's nice out."
+    ],
+    "register": "neutral",
+    "exampleEn": "It's sunny today, let's go to the park.",
+    "exampleFr": "Il fait beau aujourd'hui, allons au parc.",
+    "themes": [
+      "météo"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0027.m4a",
+    "falseFriend": "≠ It makes beautiful",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0028",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Il pleut.",
+    "frHint": null,
+    "en": [
+      "It's raining."
+    ],
+    "register": "neutral",
+    "exampleEn": "Take an umbrella, it's raining.",
+    "exampleFr": "Prends un parapluie, il pleut.",
+    "themes": [
+      "météo"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0028.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0029",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Il fait froid.",
+    "frHint": null,
+    "en": [
+      "It's cold."
+    ],
+    "register": "neutral",
+    "exampleEn": "It's cold, put your coat on.",
+    "exampleFr": "Il fait froid, mets ton manteau.",
+    "themes": [
+      "météo"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0029.m4a",
+    "falseFriend": "≠ It makes cold",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0030",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Quelle heure est-il ?",
+    "frHint": null,
+    "en": [
+      "What time is it?",
+      "What's the time?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Excuse me, what time is it?",
+    "exampleFr": "Excusez-moi, quelle heure est-il ?",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0030.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0031",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Il est trois heures.",
+    "frHint": null,
+    "en": [
+      "It's three o'clock."
+    ],
+    "register": "neutral",
+    "exampleEn": "It's three o'clock, let's go.",
+    "exampleFr": "Il est trois heures, allons-y.",
+    "themes": [
+      "temps",
+      "nombres"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0031.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0032",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "C'est combien ?",
+    "frHint": null,
+    "en": [
+      "How much is it?",
+      "How much does it cost?"
+    ],
+    "register": "neutral",
+    "exampleEn": "How much is this bag?",
+    "exampleFr": "Combien coûte ce sac ?",
+    "themes": [
+      "argent",
+      "shopping"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0032.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0033",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "L'addition, s'il vous plaît.",
+    "frHint": null,
+    "en": [
+      "Can we have the bill, please?",
+      "The bill, please.",
+      "Check, please."
+    ],
+    "register": "neutral",
+    "exampleEn": "Excuse me, can we have the bill, please?",
+    "exampleFr": "Excusez-moi, l'addition, s'il vous plaît.",
+    "themes": [
+      "nourriture",
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0033.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0034",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'ai faim.",
+    "frHint": null,
+    "en": [
+      "I'm hungry."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm hungry. What's for dinner?",
+    "exampleFr": "J'ai faim. Qu'est-ce qu'on mange ce soir ?",
+    "themes": [
+      "nourriture"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0034.m4a",
+    "falseFriend": "≠ I have hunger",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0035",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'ai soif.",
+    "frHint": null,
+    "en": [
+      "I'm thirsty."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm thirsty. Can I have some water?",
+    "exampleFr": "J'ai soif. Je peux avoir de l'eau ?",
+    "themes": [
+      "nourriture"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0035.m4a",
+    "falseFriend": "≠ I have thirst",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0036",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'ai froid.",
+    "frHint": null,
+    "en": [
+      "I'm cold."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm cold, close the window.",
+    "exampleFr": "J'ai froid, ferme la fenêtre.",
+    "themes": [
+      "météo",
+      "corps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0036.m4a",
+    "falseFriend": "≠ I have cold",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0037",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'ai chaud.",
+    "frHint": null,
+    "en": [
+      "I'm hot.",
+      "I'm warm."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm hot, can you open the window?",
+    "exampleFr": "J'ai chaud, tu peux ouvrir la fenêtre ?",
+    "themes": [
+      "météo",
+      "corps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0037.m4a",
+    "falseFriend": "≠ I have hot",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0038",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'ai peur.",
+    "frHint": null,
+    "en": [
+      "I'm scared.",
+      "I'm afraid.",
+      "I'm frightened."
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't turn off the light, I'm scared.",
+    "exampleFr": "N'éteins pas la lumière, j'ai peur.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0038.m4a",
+    "falseFriend": "≠ I have fear",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0039",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Tu as raison.",
+    "frHint": null,
+    "en": [
+      "You're right."
+    ],
+    "register": "neutral",
+    "exampleEn": "You're right, it's too expensive.",
+    "exampleFr": "Tu as raison, c'est trop cher.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0039.m4a",
+    "falseFriend": "≠ You have reason",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0040",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Tu as tort.",
+    "frHint": null,
+    "en": [
+      "You're wrong."
+    ],
+    "register": "neutral",
+    "exampleEn": "No, you're wrong, it's on Monday.",
+    "exampleFr": "Non, tu as tort, c'est lundi.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0040.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0041",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je suis d'accord.",
+    "frHint": null,
+    "en": [
+      "I agree."
+    ],
+    "register": "neutral",
+    "exampleEn": "I agree with you.",
+    "exampleFr": "Je suis d'accord avec toi.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0041.m4a",
+    "falseFriend": "≠ I am agree",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0042",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Pas de problème.",
+    "frHint": null,
+    "en": [
+      "No problem.",
+      "No worries."
+    ],
+    "register": "informal",
+    "exampleEn": "Can you help me? — No problem!",
+    "exampleFr": "Tu peux m'aider ? — Pas de problème !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0042.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0043",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bien sûr !",
+    "frHint": null,
+    "en": [
+      "Of course!",
+      "Sure!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Can I sit here? — Of course!",
+    "exampleFr": "Je peux m'asseoir ici ? — Bien sûr !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0043.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0044",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Attends une minute !",
+    "frHint": null,
+    "en": [
+      "Wait a minute!",
+      "Just a minute!",
+      "Hang on!"
+    ],
+    "register": "informal",
+    "exampleEn": "Wait a minute, I'm coming!",
+    "exampleFr": "Attends une minute, j'arrive !",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0044.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0045",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Allons-y !",
+    "frHint": null,
+    "en": [
+      "Let's go!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Everyone is ready? Let's go!",
+    "exampleFr": "Tout le monde est prêt ? Allons-y !",
+    "themes": [
+      "mouvement"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0045.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0046",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Fais attention !",
+    "frHint": null,
+    "en": [
+      "Be careful!",
+      "Watch out!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Be careful, the road is wet!",
+    "exampleFr": "Fais attention, la route est mouillée !",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0046.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0047",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Entrez !",
+    "frHint": null,
+    "en": [
+      "Come in!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Come in and sit down.",
+    "exampleFr": "Entrez et asseyez-vous.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0047.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0048",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Désolé, je suis en retard.",
+    "frHint": null,
+    "en": [
+      "Sorry I'm late.",
+      "Sorry, I'm late."
+    ],
+    "register": "neutral",
+    "exampleEn": "Sorry I'm late, the bus didn't come.",
+    "exampleFr": "Désolé, je suis en retard, le bus n'est pas venu.",
+    "themes": [
+      "temps",
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0048.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0049",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Où sont les toilettes ?",
+    "frHint": null,
+    "en": [
+      "Where's the toilet?",
+      "Where's the bathroom?",
+      "Where are the restrooms?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Excuse me, where's the toilet?",
+    "exampleFr": "Excusez-moi, où sont les toilettes ?",
+    "themes": [
+      "voyage"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0049.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0050",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je suis perdu.",
+    "frHint": null,
+    "en": [
+      "I'm lost."
+    ],
+    "register": "neutral",
+    "exampleEn": "Can you help me? I'm lost.",
+    "exampleFr": "Vous pouvez m'aider ? Je suis perdu.",
+    "themes": [
+      "voyage"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0050.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0051",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se lever",
+    "frHint": "du lit",
+    "en": [
+      "get up"
+    ],
+    "register": "neutral",
+    "exampleEn": "I get up at seven every day.",
+    "exampleFr": "Je me lève à sept heures tous les jours.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0051.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0052",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se lever",
+    "frHint": "se mettre debout",
+    "en": [
+      "stand up"
+    ],
+    "register": "neutral",
+    "exampleEn": "Please stand up when the teacher comes in.",
+    "exampleFr": "Levez-vous quand le professeur entre.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0052.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0053",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'asseoir",
+    "frHint": null,
+    "en": [
+      "sit down"
+    ],
+    "register": "neutral",
+    "exampleEn": "Sit down, please.",
+    "exampleFr": "Asseyez-vous, s'il vous plaît.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0053.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0054",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "se coucher",
+    "frHint": null,
+    "en": [
+      "go to bed"
+    ],
+    "register": "neutral",
+    "exampleEn": "I go to bed at eleven.",
+    "exampleFr": "Je me couche à onze heures.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0054.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0055",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se réveiller",
+    "frHint": null,
+    "en": [
+      "wake up"
+    ],
+    "register": "neutral",
+    "exampleEn": "I wake up at six.",
+    "exampleFr": "Je me réveille à six heures.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0055.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0056",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "rentrer à la maison",
+    "frHint": null,
+    "en": [
+      "go home",
+      "get home"
+    ],
+    "register": "neutral",
+    "exampleEn": "It's late, I'm going home.",
+    "exampleFr": "Il est tard, je rentre.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0056.m4a",
+    "falseFriend": "≠ go to home",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0057",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "prendre le petit-déjeuner",
+    "frHint": null,
+    "en": [
+      "have breakfast"
+    ],
+    "register": "neutral",
+    "exampleEn": "We have breakfast at eight.",
+    "exampleFr": "Nous prenons le petit-déjeuner à huit heures.",
+    "themes": [
+      "nourriture"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0057.m4a",
+    "falseFriend": "≠ take breakfast",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0058",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "prendre une douche",
+    "frHint": null,
+    "en": [
+      "take a shower",
+      "have a shower"
+    ],
+    "register": "neutral",
+    "exampleEn": "I take a shower every morning.",
+    "exampleFr": "Je prends une douche tous les matins.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0058.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0059",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "faire les courses",
+    "frHint": null,
+    "en": [
+      "do the shopping",
+      "go shopping"
+    ],
+    "register": "neutral",
+    "exampleEn": "I do the shopping on Saturdays.",
+    "exampleFr": "Je fais les courses le samedi.",
+    "themes": [
+      "shopping"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0059.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0060",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "faire ses devoirs",
+    "frHint": null,
+    "en": [
+      "do your homework"
+    ],
+    "register": "neutral",
+    "exampleEn": "Do your homework before dinner.",
+    "exampleFr": "Fais tes devoirs avant le dîner.",
+    "themes": [
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0060.m4a",
+    "falseFriend": "≠ make your homework",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0061",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "regarder la télé",
+    "frHint": null,
+    "en": [
+      "watch TV"
+    ],
+    "register": "neutral",
+    "exampleEn": "We watch TV in the evening.",
+    "exampleFr": "Nous regardons la télé le soir.",
+    "themes": [
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0061.m4a",
+    "falseFriend": "≠ look at TV",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0062",
+    "level": "A1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "écouter de la musique",
+    "frHint": null,
+    "en": [
+      "listen to music"
+    ],
+    "register": "neutral",
+    "exampleEn": "I listen to music on the bus.",
+    "exampleFr": "J'écoute de la musique dans le bus.",
+    "themes": [
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0062.m4a",
+    "falseFriend": "≠ listen music (sans to)",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0063",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "mettre",
+    "frHint": "un vêtement",
+    "en": [
+      "put on"
+    ],
+    "register": "neutral",
+    "exampleEn": "Put on your coat, it's cold.",
+    "exampleFr": "Mets ton manteau, il fait froid.",
+    "themes": [
+      "vêtements"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0063.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0064",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "enlever",
+    "frHint": "un vêtement",
+    "en": [
+      "take off"
+    ],
+    "register": "neutral",
+    "exampleEn": "Take off your shoes, please.",
+    "exampleFr": "Enlève tes chaussures, s'il te plaît.",
+    "themes": [
+      "vêtements"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0064.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0065",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "allumer",
+    "frHint": null,
+    "en": [
+      "turn on",
+      "switch on"
+    ],
+    "register": "neutral",
+    "exampleEn": "Can you turn on the light?",
+    "exampleFr": "Tu peux allumer la lumière ?",
+    "themes": [
+      "maison",
+      "tech"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0065.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0066",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "éteindre",
+    "frHint": null,
+    "en": [
+      "turn off",
+      "switch off"
+    ],
+    "register": "neutral",
+    "exampleEn": "Turn off your phone, please.",
+    "exampleFr": "Éteignez votre téléphone, s'il vous plaît.",
+    "themes": [
+      "maison",
+      "tech"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0066.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0067",
+    "level": "A1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "chercher",
+    "frHint": "essayer de trouver",
+    "en": [
+      "look for"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm looking for my keys.",
+    "exampleFr": "Je cherche mes clés.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0067.m4a",
+    "falseFriend": "≠ search (= fouiller)",
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0068",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "D'accord !",
+    "frHint": null,
+    "en": [
+      "OK!",
+      "All right!",
+      "Sure!"
+    ],
+    "register": "informal",
+    "exampleEn": "Let's meet at six. — OK!",
+    "exampleFr": "On se retrouve à six heures. — D'accord !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0068.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0069",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Moi aussi.",
+    "frHint": null,
+    "en": [
+      "Me too.",
+      "So do I."
+    ],
+    "register": "informal",
+    "exampleEn": "I love pizza! — Me too!",
+    "exampleFr": "J'adore la pizza ! — Moi aussi !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0069.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0070",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bonne idée !",
+    "frHint": null,
+    "en": [
+      "Good idea!",
+      "Great idea!"
+    ],
+    "register": "neutral",
+    "exampleEn": "Let's go to the beach! — Good idea!",
+    "exampleFr": "Allons à la plage ! — Bonne idée !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0070.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_a1_0071",
+    "level": "A1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Tu peux m'aider ?",
+    "frHint": null,
+    "en": [
+      "Can you help me?",
+      "Could you help me?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Excuse me, can you help me?",
+    "exampleFr": "Excusez-moi, vous pouvez m'aider ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_a1_0071.m4a",
+    "falseFriend": null,
+    "spokenForm": null
+  }
+]

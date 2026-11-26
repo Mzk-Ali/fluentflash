@@ -1,0 +1,190 @@
+# A2 — sentence builders
+# = fr | en1;en2 | note | formeOrale
+# - mini-phrase fr | traduction1;traduction2
+= Tu as déjà… ? / Je n'ai jamais… | Have you ever…?;I've never… | Present perfect pour une expérience, sans moment précis : have + participe passé.
+- Tu as déjà mangé des sushis ? | Have you ever eaten sushi?;Have you ever had sushi?
+- Je n'ai jamais vu la mer. | I've never seen the sea.;I have never seen the sea.
+- Tu es déjà allé en Irlande ? | Have you ever been to Ireland?
+- Elle n'a jamais pris l'avion. | She's never flown.;She has never been on a plane.
+
+= Je viens de… | I've just… | have just + participe passé : action très récente.
+- Je viens d'arriver. | I've just arrived.;I have just arrived.
+- Elle vient de partir. | She's just left.;She has just left.
+- Nous venons de manger. | We've just eaten.;We have just eaten.
+- Le film vient de commencer. | The film has just started.;The movie has just started.
+
+= J'ai déjà… / Pas encore | I've already…;… yet | already dans une phrase affirmative ; yet dans une question ou une négation, en fin de phrase.
+- J'ai déjà fini. | I've already finished.;I have already finished.
+- Tu as fini tes devoirs ? | Have you finished your homework yet?;Have you finished your homework?
+- Je n'ai pas encore mangé. | I haven't eaten yet.
+- Elle a déjà visité Rome. | She's already visited Rome.;She has already visited Rome.
+
+= Tu n'es pas obligé de… | You don't have to… | don't have to = pas obligé. Attention : mustn't = interdit !
+- Tu n'es pas obligé de venir. | You don't have to come.
+- Je n'ai pas besoin de travailler demain. | I don't have to work tomorrow.
+- Il n'est pas obligé de payer. | He doesn't have to pay.
+- On n'est pas obligés de partir tôt. | We don't have to leave early.
+
+= Il ne faut pas… / C'est interdit de… | You mustn't…;You can't… | mustn't = interdiction. À l'oral, on dit souvent You can't…
+- Tu ne dois pas fumer ici. | You mustn't smoke here.;You can't smoke here.
+- Il ne faut pas toucher. | You mustn't touch.;You mustn't touch it.
+- Tu ne dois pas le dire à Tom. | You mustn't tell Tom.
+- On ne doit pas courir au bord de la piscine. | You mustn't run by the pool.;You can't run by the pool.
+
+= Tu devrais… | You should… | should + verbe pour donner un conseil. Négatif : shouldn't.
+- Tu devrais te reposer. | You should rest.;You should get some rest.
+- Tu devrais aller voir un médecin. | You should see a doctor.;You should go to the doctor.
+- Tu ne devrais pas boire autant. | You shouldn't drink so much.
+- Qu'est-ce que je devrais faire ? | What should I do?
+
+= Je vais… (décision, promesse) | I'll…;I will… | will : décision prise sur le moment, promesse, offre, prédiction. Négatif : won't.
+- Je te rappelle ce soir. | I'll call you back tonight.;I'll call you back this evening.
+- Je vais t'aider. | I'll help you.
+- Je prends le poulet. | I'll have the chicken.
+- Je ne le dirai à personne. | I won't tell anyone.
+- Il fera beau demain. | It'll be sunny tomorrow.;It will be sunny tomorrow.
+
+= Tu veux… ? (proposer) | Would you like…? | Would you like + nom ; Would you like to + verbe. Plus poli que Do you want…? | Wouldja like…?
+- Tu veux un café ? | Would you like a coffee?
+- Voulez-vous vous asseoir ? | Would you like to sit down?
+- Tu veux venir avec nous ? | Would you like to come with us?
+- Vous voulez autre chose ? | Would you like anything else?
+
+= Et si on… ? / Et… ? | How about…?;What about…? | How about + -ing ou + nom pour proposer.
+- Et si on allait au cinéma ? | How about going to the cinema?;What about going to the cinema?
+- Et une pizza ? | How about a pizza?;What about a pizza?
+- Et si on se retrouvait à six heures ? | How about meeting at six?
+- Et toi ? | What about you?;How about you?
+
+= Pourrais-tu… ? | Could you…? | Demande polie. Encore plus poli : Would you mind + -ing? | Couldja…?
+- Pourriez-vous m'aider ? | Could you help me?
+- Tu pourrais fermer la fenêtre ? | Could you close the window?;Could you shut the window?
+- Pourriez-vous parler plus fort ? | Could you speak louder?;Could you speak up?
+- Tu pourrais m'envoyer l'adresse ? | Could you send me the address?
+
+= Plus… que | …-er than;more… than | Adjectif court : -er than (taller). Adjectif long : more… than. Irréguliers : better, worse.
+- Il est plus grand que moi. | He's taller than me.;He is taller than I am.
+- Le train est plus rapide que le bus. | The train is faster than the bus.
+- Ce livre est plus intéressant que le film. | This book is more interesting than the film.
+- C'est moins cher en ligne. | It's cheaper online.
+- Elle est plus âgée que son frère. | She's older than her brother.
+
+= Le plus… | the -est…;the most… | Superlatif : the + adjectif-est (the tallest) ou the most + adjectif long. Irréguliers : the best, the worst.
+- C'est la plus haute montagne du pays. | It's the highest mountain in the country.
+- C'est le meilleur restaurant de la ville. | It's the best restaurant in town.;It's the best restaurant in the city.
+- C'est le film le plus drôle de l'année. | It's the funniest film of the year.
+- C'est la chose la plus importante. | It's the most important thing.
+
+= Aussi… que | as… as | as + adjectif + as. Négatif : not as… as.
+- Il est aussi grand que son père. | He's as tall as his father.
+- Ce n'est pas aussi cher que je pensais. | It's not as expensive as I thought.;It isn't as expensive as I thought.
+- Elle court aussi vite que moi. | She runs as fast as me.;She runs as fast as I do.
+- Le français est aussi difficile que l'anglais ? | Is French as difficult as English?
+
+= Trop… / Pas assez… | too…;not… enough | too + adjectif ; adjectif + enough (enough se place après l'adjectif).
+- Il fait trop chaud. | It's too hot.
+- Je suis trop fatigué pour sortir. | I'm too tired to go out.
+- Ce n'est pas assez grand. | It's not big enough.;It isn't big enough.
+- Tu n'as pas assez dormi. | You didn't sleep enough.;You haven't slept enough.
+
+= J'étais en train de… | I was + -ing;I was doing… | Passé continu : action en cours à un moment du passé, souvent interrompue (when + prétérit).
+- Je dormais quand tu as appelé. | I was sleeping when you called.
+- Qu'est-ce que tu faisais hier à huit heures ? | What were you doing at eight yesterday?;What were you doing yesterday at eight?
+- Il pleuvait. | It was raining.
+- Nous regardions la télé. | We were watching TV.
+
+= Il y a… (dans le passé) | … ago | ago se place après la durée, avec le prétérit.
+- Je suis arrivé il y a une heure. | I arrived an hour ago.
+- Elle est partie il y a cinq minutes. | She left five minutes ago.
+- C'était il y a longtemps. | It was a long time ago.
+- Je l'ai vu il y a deux jours. | I saw him two days ago.
+
+= Ça vous dérange si… ? | Do you mind if I…? | Réponse polie pour accepter : No, not at all / Go ahead.
+- Ça vous dérange si j'ouvre la fenêtre ? | Do you mind if I open the window?
+- Ça te dérange si je fume ? | Do you mind if I smoke?
+- Ça vous dérange si je m'assieds ici ? | Do you mind if I sit here?
+- Ça te dérange si j'emprunte ta voiture ? | Do you mind if I borrow your car?
+
+= Il faut (une durée) pour… | It takes…;It took… | It takes + durée + to + verbe. Avec une personne : It takes me an hour.
+- Il faut deux heures pour aller à Londres. | It takes two hours to get to London.;It takes two hours to go to London.
+- Ça m'a pris une heure. | It took me an hour.
+- Combien de temps faut-il pour cuire le riz ? | How long does it take to cook rice?;How long does rice take to cook?
+- Ça ne prend que cinq minutes. | It only takes five minutes.
+
+= J'espère que… | I hope…;I hope that… | hope + présent ou will. J'espère que non = I hope not.
+- J'espère que tu vas bien. | I hope you're well.;I hope you are well.
+- J'espère qu'il fera beau. | I hope it'll be sunny.;I hope the weather will be nice.
+- J'espère te revoir bientôt. | I hope to see you again soon.
+- J'espère que non. | I hope not.
+
+= Je vois… demain (projet prévu) | I'm meeting…;I'm seeing… | Présent continu pour un rendez-vous ou un projet déjà organisé.
+- Je vois Tom demain. | I'm seeing Tom tomorrow.;I'm meeting Tom tomorrow.
+- Nous partons vendredi. | We're leaving on Friday.
+- Qu'est-ce que tu fais samedi ? | What are you doing on Saturday?
+- Je dîne chez mes parents ce soir. | I'm having dinner at my parents' tonight.;I'm having dinner with my parents tonight.
+
+= Quand j'étais petit… | When I was a child…;When I was little… | Prétérit pour des souvenirs (ou used to, B1).
+- Quand j'étais petit, j'habitais à la campagne. | When I was a child, I lived in the country.;When I was little, I lived in the countryside.
+- Quand j'étais jeune, je jouais au foot. | When I was young, I played football.
+- Quand elle était petite, elle avait peur du noir. | When she was little, she was afraid of the dark.
+- Quand on était enfants, on allait à la plage. | When we were children, we went to the beach.;When we were kids, we used to go to the beach.
+
+= Si tu veux… | If you want…;If you like… | if + présent dans la condition.
+- Si tu veux, on peut y aller ensemble. | If you want, we can go together.
+- Viens si tu veux. | Come if you want.;Come if you like.
+- Si tu as faim, il y a du pain. | If you're hungry, there's some bread.
+- Si tu as le temps, appelle-moi. | If you have time, call me.
+
+= Je cherche… | I'm looking for… | look for = chercher ; look at = regarder ; look after = s'occuper de.
+- Je cherche la gare. | I'm looking for the station.
+- Je cherche un travail. | I'm looking for a job.
+- Tu cherches quelque chose ? | Are you looking for something?;Are you looking for anything?
+- Nous cherchons un appartement. | We're looking for a flat.;We're looking for an apartment.
+
+= Tu as l'air… / Ça a l'air… | You look…;It looks… | look + adjectif ; look like + nom (on dirait).
+- Tu as l'air fatigué. | You look tired.
+- Ça a l'air délicieux. | It looks delicious.
+- Elle a l'air contente. | She looks happy.
+- On dirait qu'il va pleuvoir. | It looks like rain.;It looks like it's going to rain.
+
+= J'ai peur de… | I'm afraid of…;I'm scared of… | be afraid of + nom ou + -ing.
+- J'ai peur des araignées. | I'm afraid of spiders.;I'm scared of spiders.
+- Il a peur du noir. | He's afraid of the dark.
+- De quoi as-tu peur ? | What are you afraid of?;What are you scared of?
+- Je n'ai pas peur. | I'm not afraid.;I'm not scared.
+
+= J'apprends à… | I'm learning to… | learn to + verbe ; learn + nom (learn English).
+- J'apprends à conduire. | I'm learning to drive.
+- Elle apprend à nager. | She's learning to swim.
+- J'apprends à jouer de la guitare. | I'm learning to play the guitar.
+- Tu apprends à cuisiner ? | Are you learning to cook?
+
+= Je suis sûr que… | I'm sure…;I'm sure that… | Contraire : I'm not sure (if)…
+- Je suis sûr que tu vas réussir. | I'm sure you'll pass.;I'm sure you'll succeed.
+- Je ne suis pas sûr. | I'm not sure.
+- Je suis sûr qu'il va venir. | I'm sure he'll come.;I'm sure he's going to come.
+- Tu en es sûr ? | Are you sure?
+
+= Je suis content de… | I'm happy to…;I'm glad to… | glad / happy + to + verbe, ou + phrase.
+- Je suis content de te voir. | I'm happy to see you.;I'm glad to see you.
+- Nous sommes heureux d'être ici. | We're happy to be here.
+- Ravi de vous aider. | Happy to help.;Glad to help.
+- Je suis content que tu sois venu. | I'm glad you came.
+
+= Je ne sais pas comment… / quoi… | I don't know how to…;I don't know what to… | Question word + to + verbe. | I dunno how to…
+- Je ne sais pas comment faire. | I don't know how to do it.
+- Je ne sais pas quoi dire. | I don't know what to say.
+- Je ne sais pas où aller. | I don't know where to go.
+- Je ne sais pas quoi faire. | I don't know what to do.
+
+= Tu sais… ? | Do you know…? | Question indirecte : l'ordre reste sujet + verbe (where the station is, pas where is the station). | D'you know…?
+- Tu sais où est la gare ? | Do you know where the station is?
+- Tu sais quelle heure il est ? | Do you know what time it is?
+- Vous savez s'il est là ? | Do you know if he's here?;Do you know if he is here?
+- Tu connais Paul ? | Do you know Paul?
+
+= Tu as passé un bon… ? | Did you have a good…? | Question au prétérit : did + sujet + verbe.
+- Tu as passé un bon week-end ? | Did you have a good weekend?;Did you have a nice weekend?
+- Vous avez fait bon voyage ? | Did you have a good trip?;Did you have a good journey?
+- Tu as bien dormi ? | Did you sleep well?
+- Tu t'es bien amusé ? | Did you have fun?;Did you have a good time?

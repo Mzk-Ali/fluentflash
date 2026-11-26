@@ -1,0 +1,104 @@
+# A2 — expressions
+# fr | en1;en2 | kind (expr, phrasal, colloc, idiom) | register (inf, neu, for) | exampleEn | exampleFr | themes | frHint | formeOrale | fauxAmi
+aller chercher / ramasser | pick up | phrasal | neu | I'll pick you up at the station. | Je viendrai te chercher à la gare. | transports; quotidien | quelqu'un, un objet
+rendre | give back | phrasal | neu | Can you give me back my pen? | Tu peux me rendre mon stylo ? | quotidien | un objet
+abandonner / arrêter | give up | phrasal | neu | I gave up smoking last year. | J'ai arrêté de fumer l'année dernière. | quotidien
+découvrir / apprendre | find out | phrasal | neu | I found out the truth yesterday. | J'ai appris la vérité hier. | communication | une information
+s'occuper de | look after;take care of | phrasal | neu | My mum looks after my kids on Wednesdays. | Ma mère s'occupe de mes enfants le mercredi. | famille
+avoir hâte de | look forward to | phrasal | neu | I'm looking forward to the holidays. | J'ai hâte d'être en vacances. | émotions
+chercher | look up | phrasal | neu | Look up the word in the dictionary. | Cherche le mot dans le dictionnaire. | école | dans un dictionnaire
+sortir | go out | phrasal | neu | We go out every Friday night. | Nous sortons tous les vendredis soir. | loisirs | le soir, s'amuser
+revenir | come back | phrasal | neu | Come back soon! | Reviens vite ! | mouvement
+retourner | go back | phrasal | neu | I want to go back to Italy. | Je veux retourner en Italie. | voyage
+monter dans | get on | phrasal | neu | Get on the bus here. | Monte dans le bus ici. | transports | bus, train
+descendre de | get off | phrasal | neu | Get off at the next stop. | Descends au prochain arrêt. | transports | bus, train
+monter dans | get in;get into | phrasal | neu | Get in the car, we're late! | Monte dans la voiture, on est en retard ! | transports | une voiture
+remplir | fill in;fill out | phrasal | neu | Please fill in this form. | Veuillez remplir ce formulaire. | travail | un formulaire
+essayer | try on | phrasal | neu | Can I try on these shoes? | Je peux essayer ces chaussures ? | shopping | un vêtement
+monter le son | turn up | phrasal | neu | Turn up the music! | Monte le son ! | loisirs
+baisser le son | turn down | phrasal | neu | Can you turn down the TV? | Tu peux baisser la télé ? | loisirs
+jeter | throw away | phrasal | neu | Don't throw away the bottles. | Ne jette pas les bouteilles. | maison | à la poubelle
+grandir | grow up | phrasal | neu | I grew up in a small village. | J'ai grandi dans un petit village. | famille
+ralentir | slow down | phrasal | neu | Slow down, you're driving too fast! | Ralentis, tu conduis trop vite ! | transports
+se calmer | calm down | phrasal | neu | Calm down, everything is fine. | Calme-toi, tout va bien. | émotions
+s'allonger | lie down | phrasal | neu | I'm tired, I need to lie down. | Je suis fatigué, j'ai besoin de m'allonger. | santé
+ne plus avoir de | run out of | phrasal | neu | We've run out of milk. | Il n'y a plus de lait. | quotidien
+tomber en panne | break down | phrasal | neu | Our car broke down on the motorway. | Notre voiture est tombée en panne sur l'autoroute. | transports
+s'enregistrer | check in | phrasal | neu | You must check in two hours before the flight. | Il faut s'enregistrer deux heures avant le vol. | voyage | à l'hôtel, à l'aéroport
+quitter l'hôtel | check out | phrasal | neu | We check out at eleven. | Nous quittons l'hôtel à onze heures. | voyage
+continuer | go on;carry on | phrasal | neu | Go on, I'm listening. | Continue, je t'écoute. | communication
+raccrocher | hang up | phrasal | neu | She hung up before I could answer. | Elle a raccroché avant que je puisse répondre. | communication | le téléphone
+rappeler | call back | phrasal | neu | I'm busy, can I call you back? | Je suis occupé, je peux te rappeler ? | communication | au téléphone
+noter | write down;note down | phrasal | neu | Write down my number. | Note mon numéro. | communication | par écrit
+faire du sport | work out;exercise | phrasal | neu | I work out three times a week. | Je fais du sport trois fois par semaine. | sport
+bien s'entendre avec | get on with;get along with | phrasal | neu | I get on well with my sister. | Je m'entends bien avec ma sœur. | famille; personnes
+se préparer | get ready | colloc | neu | Get ready, we leave in ten minutes. | Prépare-toi, on part dans dix minutes. | quotidien
+s'habiller | get dressed | colloc | neu | I get dressed after breakfast. | Je m'habille après le petit-déjeuner. | vêtements
+se marier | get married | colloc | neu | They got married in June. | Ils se sont mariés en juin. | famille
+se perdre | get lost | colloc | neu | We got lost in the old town. | Nous nous sommes perdus dans la vieille ville. | voyage
+aller mieux | get better | colloc | neu | I hope you get better soon. | J'espère que tu iras mieux bientôt. | santé
+trouver un travail | get a job;find a job | colloc | neu | He got a job in a bank. | Il a trouvé un travail dans une banque. | travail
+faire une erreur | make a mistake | colloc | neu | Don't worry, everyone makes mistakes. | Ne t'inquiète pas, tout le monde fait des erreurs. | école | | | ≠ do a mistake
+prendre une décision | make a decision | colloc | neu | I need to make a decision. | Je dois prendre une décision. | travail | | | ≠ take a decision
+se faire des amis | make friends | colloc | neu | It's easy to make friends here. | C'est facile de se faire des amis ici. | personnes
+faire le lit | make the bed | colloc | neu | Make your bed before school. | Fais ton lit avant l'école. | maison
+gagner de l'argent | make money;earn money | colloc | neu | He makes a lot of money. | Il gagne beaucoup d'argent. | argent
+passer un coup de fil | make a phone call;make a call | colloc | neu | I need to make a phone call. | Je dois passer un coup de fil. | communication
+faire la vaisselle | do the dishes;wash up;do the washing-up | colloc | neu | I'll do the dishes after dinner. | Je ferai la vaisselle après le dîner. | maison
+faire la lessive | do the washing;do the laundry | colloc | neu | I do the washing on Sunday. | Je fais la lessive le dimanche. | maison
+faire de son mieux | do your best | colloc | neu | Don't worry, just do your best. | Ne t'inquiète pas, fais de ton mieux. | école; travail
+prendre une photo | take a photo;take a picture | colloc | neu | Can you take a photo of us? | Tu peux nous prendre en photo ? | loisirs | | | ≠ make a photo
+faire une pause | take a break;have a break | colloc | neu | Let's take a break for ten minutes. | Faisons une pause de dix minutes. | travail
+passer un examen | take an exam;sit an exam | colloc | neu | I'm taking my exam on Monday. | Je passe mon examen lundi. | école | | | ≠ pass an exam (= réussir)
+bien s'amuser | have a good time;have fun | colloc | neu | We had a good time at the party. | Nous nous sommes bien amusés à la fête. | loisirs
+faire une fête | have a party;throw a party | colloc | neu | We're having a party on Saturday. | Nous faisons une fête samedi. | loisirs
+faire attention | pay attention | colloc | neu | Pay attention to the teacher. | Fais attention au professeur. | école | être attentif
+se promener | go for a walk;take a walk | colloc | neu | Let's go for a walk in the park. | Allons nous promener au parc. | loisirs
+partir en vacances | go on holiday;go on vacation | colloc | neu | We go on holiday in August. | Nous partons en vacances en août. | voyage
+attraper un rhume | catch a cold | colloc | neu | Put a coat on, or you'll catch a cold. | Mets un manteau, sinon tu vas attraper un rhume. | santé
+rester en contact | keep in touch;stay in touch | colloc | neu | Let's keep in touch! | Restons en contact ! | communication
+dire la vérité | tell the truth | colloc | neu | Always tell the truth. | Dis toujours la vérité. | communication | | | ≠ say the truth
+gagner du temps | save time | colloc | neu | Take the train, you'll save time. | Prends le train, tu gagneras du temps. | temps | | | ≠ win time
+perdre du temps | waste time | colloc | neu | Don't waste time on your phone. | Ne perds pas de temps sur ton téléphone. | temps | | | ≠ lose time
+passer du temps | spend time | colloc | neu | I spend a lot of time with my kids. | Je passe beaucoup de temps avec mes enfants. | temps | | | ≠ pass time
+Ça dépend. | It depends. | expr | neu | Are you coming tomorrow? — It depends. | Tu viens demain ? — Ça dépend. | communication
+Ça m'est égal. | I don't mind.;I don't care. | expr | inf | Pizza or pasta? — I don't mind. | Pizza ou pâtes ? — Ça m'est égal. | communication
+Quoi de neuf ? | What's up?;What's new? | expr | inf | Hey Sam, what's up? | Salut Sam, quoi de neuf ? | communication | | Wassup?
+Pas mal. | Not bad. | expr | inf | How was the film? — Not bad. | C'était comment, le film ? — Pas mal. | communication
+Ça a l'air bien. | Sounds good.;That sounds great. | expr | inf | Dinner at eight? — Sounds good! | Dîner à huit heures ? — Ça me va ! | communication
+Aucune idée. | No idea.;I have no idea. | expr | inf | Where's Tom? — No idea. | Où est Tom ? — Aucune idée. | communication
+Tant pis. | Never mind.;Too bad.;Oh well. | expr | inf | The shop is closed. — Never mind, we'll come back tomorrow. | Le magasin est fermé. — Tant pis, on reviendra demain. | communication
+Moi non plus. | Me neither.;Neither do I. | expr | inf | I don't like coffee. — Me neither. | Je n'aime pas le café. — Moi non plus. | communication
+Qu'est-ce qui ne va pas ? | What's wrong?;What's the matter? | expr | neu | You look sad. What's wrong? | Tu as l'air triste. Qu'est-ce qui ne va pas ? | émotions
+J'ai hâte ! | I can't wait! | expr | inf | We're going to Spain next week. I can't wait! | Nous partons en Espagne la semaine prochaine. J'ai hâte ! | émotions
+Pas encore. | Not yet. | expr | neu | Have you finished? — Not yet. | Tu as fini ? — Pas encore. | temps
+Pas du tout. | Not at all. | expr | neu | Am I disturbing you? — Not at all. | Je te dérange ? — Pas du tout. | communication
+De temps en temps. | From time to time.;Now and then.;Every now and then. | expr | neu | I go to the cinema from time to time. | Je vais au cinéma de temps en temps. | temps
+À mon avis… | In my opinion…;I think… | expr | neu | In my opinion, it's too expensive. | À mon avis, c'est trop cher. | communication | | | ≠ At my opinion
+Par exemple… | For example…;For instance… | expr | neu | I like sports, for example tennis. | J'aime le sport, par exemple le tennis. | communication
+Au fait… | By the way… | expr | inf | By the way, did you call Tom? | Au fait, tu as appelé Tom ? | communication
+Tu plaisantes ! | You're joking!;You're kidding!;No way! | expr | inf | I won the lottery! — You're kidding! | J'ai gagné au loto ! — Tu plaisantes ! | communication
+Tu me manques. | I miss you. | expr | neu | Come back soon, I miss you. | Reviens vite, tu me manques. | émotions | | | ≠ You miss me (= je te manque)
+Ça fait longtemps ! | Long time no see!;It's been a long time! | expr | inf | Hi Anna! Long time no see! | Salut Anna ! Ça fait longtemps ! | communication
+Prends soin de toi. | Take care. | expr | neu | Bye, take care! | Au revoir, prends soin de toi ! | communication
+Bon voyage ! | Have a good trip!;Have a nice trip!;Safe travels! | expr | neu | Have a good trip and call me when you arrive! | Bon voyage, et appelle-moi quand tu arrives ! | voyage
+Après vous. | After you. | expr | for | After you, madam. | Après vous, madame. | communication
+Servez-vous. | Help yourself.;Help yourselves. | expr | neu | There's food in the kitchen, help yourself. | Il y a à manger dans la cuisine, sers-toi. | nourriture
+Ça te va bien. | It suits you.;It looks good on you. | expr | neu | I love your new dress, it suits you. | J'adore ta nouvelle robe, elle te va bien. | vêtements
+Je suis pressé. | I'm in a hurry. | expr | neu | Sorry, I can't talk, I'm in a hurry. | Désolé, je ne peux pas parler, je suis pressé. | temps
+J'ai mal à la tête. | I have a headache.;I've got a headache. | expr | neu | I have a headache, I'm going to bed. | J'ai mal à la tête, je vais me coucher. | santé | | | ≠ I have bad at the head
+J'ai mal au ventre. | I have a stomach ache.;My stomach hurts. | expr | neu | I ate too much, I have a stomach ache. | J'ai trop mangé, j'ai mal au ventre. | santé
+Il y a du monde. | It's busy.;It's crowded. | expr | neu | The beach is crowded today. | Il y a du monde à la plage aujourd'hui. | ville
+C'est complet. | It's full.;It's fully booked. | expr | neu | Sorry, the hotel is fully booked. | Désolé, l'hôtel est complet. | voyage
+Il fait nuit. | It's dark. | expr | neu | It's dark already, let's go home. | Il fait déjà nuit, rentrons. | temps; météo
+Il y a du vent. | It's windy. | expr | neu | It's windy, hold your hat! | Il y a du vent, tiens ton chapeau ! | météo
+Ça sent bon. | It smells good.;That smells nice. | expr | neu | Mmm, it smells good in here! | Mmm, ça sent bon ici ! | nourriture
+Combien de temps ? | How long? | expr | neu | How long are you staying? | Combien de temps restes-tu ? | temps
+Ça prend combien de temps ? | How long does it take? | expr | neu | How long does it take to get to the airport? | Combien de temps faut-il pour aller à l'aéroport ? | temps; transports
+C'est loin ? | Is it far? | expr | neu | Is it far from here? | C'est loin d'ici ? | voyage
+Tout droit. | Straight ahead.;Straight on. | expr | neu | Go straight ahead and turn left. | Allez tout droit et tournez à gauche. | ville; mouvement
+Qu'est-ce que tu veux ? | What do you want? | expr | inf | What do you want for dinner? | Qu'est-ce que tu veux pour le dîner ? | communication | | Whaddya want?
+Donne-moi ça. | Give me that. | expr | inf | Give me that, it's mine! | Donne-moi ça, c'est à moi ! | communication | | Gimme that.
+Laisse-moi voir. | Let me see. | expr | inf | Let me see your photos. | Laisse-moi voir tes photos. | communication | | Lemme see.
+Ça ne me dérange pas. | It's fine with me.;I don't mind. | expr | neu | Can I open the window? — Sure, I don't mind. | Je peux ouvrir la fenêtre ? — Bien sûr, ça ne me dérange pas. | communication | réponse à une demande
+Quel dommage ! | What a shame!;What a pity! | expr | neu | You can't come? What a shame! | Tu ne peux pas venir ? Quel dommage ! | émotions

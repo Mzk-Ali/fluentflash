@@ -1,0 +1,217 @@
+# A1 — grammaire
+# ## titre / rule: / trap: / ex: en | fr / t: fr | en / c: prompt | options | réponse / f: faux | correct / rel: builders
+
+## Le verbe be : am, is, are
+rule: be = être. I am (I'm), he / she / it is ('s), we / you / they are ('re). Négation : am not, isn't, aren't. Question : on inverse le sujet et le verbe (Are you…?).
+trap: be sert aussi pour l'âge et certaines sensations : I'm 20 (j'ai 20 ans), I'm hungry (j'ai faim), I'm cold (j'ai froid).
+ex: I'm a student. | Je suis étudiant.
+ex: She isn't at home. | Elle n'est pas à la maison.
+t: Il est médecin. | He's a doctor.;He is a doctor.
+t: Nous ne sommes pas fatigués. | We aren't tired.;We're not tired.;We are not tired.
+t: J'ai trente ans. | I'm thirty.;I'm thirty years old.;I am thirty.
+c: They ___ my friends. | is;are;am | are
+c: ___ you ready? | Is;Are;Do | Are
+f: I have 25 years. | I'm 25.
+f: She are French. | She's French.
+rel: I'm…
+
+## have et have got
+rule: have = avoir (possession, famille). He / she / it has. En anglais britannique, on dit aussi have got : I've got a car. Question : Do you have…? ou Have you got…?
+trap: avoir faim, avoir froid, avoir raison se traduisent avec be : I'm hungry, I'm cold, you're right.
+ex: I have two sisters. | J'ai deux sœurs.
+ex: Has she got a car? | Est-ce qu'elle a une voiture ?
+t: Il a un chien. | He has a dog.;He's got a dog.
+t: Tu as une voiture ? | Do you have a car?;Have you got a car?
+c: She ___ a big house. | have;has;is | has
+c: I ___ hungry. | have;am;has | am
+f: He have a new phone. | He has a new phone.
+f: I have cold. | I'm cold.
+rel: I have…
+
+## Le présent simple
+rule: Pour les habitudes et les vérités générales : I work, you work… On ajoute -s à la 3e personne du singulier : he works, she watches, it goes.
+trap: Pas de présent simple pour une action en cours : « je mange » (maintenant) = I'm eating.
+ex: I work in a bank. | Je travaille dans une banque.
+ex: She watches TV every evening. | Elle regarde la télé tous les soirs.
+t: Il habite à Londres. | He lives in London.
+t: Elle parle trois langues. | She speaks three languages.
+t: Le magasin ferme à six heures. | The shop closes at six.;The store closes at six.
+c: My father ___ in an office. | work;works;working | works
+c: The children ___ to school by bus. | go;goes;going | go
+f: She like chocolate. | She likes chocolate.
+f: He go to work by car. | He goes to work by car.
+rel: I live in…
+
+## Questions et négations avec do / does
+rule: Question : Do / Does + sujet + verbe ? Négation : don't / doesn't + verbe. Avec does et doesn't, le verbe perd son -s.
+trap: On ne dit pas Like you…? ni I not like : il faut l'auxiliaire do.
+ex: Do you like coffee? | Tu aimes le café ?
+ex: He doesn't eat meat. | Il ne mange pas de viande.
+t: Tu travailles le lundi ? | Do you work on Mondays?;Do you work on Monday?
+t: Elle n'aime pas le thé. | She doesn't like tea.
+t: Où habite-t-il ? | Where does he live?
+c: ___ she speak English? | Do;Does;Is | Does
+c: I ___ understand. | not;don't;doesn't | don't
+f: Does he works here? | Does he work here?
+f: I not like rain. | I don't like rain.
+f: Where you live? | Where do you live?
+rel: Do you…? ; I don't…
+
+## There is / there are
+rule: « Il y a » = there is (+ singulier) / there are (+ pluriel). Négation : there isn't / there aren't. Question : Is there…? / Are there…?
+trap: Ne jamais traduire mot à mot : « il y a » ne se dit pas it has.
+ex: There's a bank near here. | Il y a une banque près d'ici.
+ex: There are two cats in the garden. | Il y a deux chats dans le jardin.
+t: Il y a un problème. | There's a problem.;There is a problem.
+t: Il n'y a pas de pain. | There's no bread.;There isn't any bread.
+t: Il y a des toilettes ici ? | Is there a toilet here?;Are there any toilets here?
+c: There ___ three people in the car. | is;are;have | are
+c: ___ there a hotel in the village? | Are;Is;Has | Is
+f: It has a park near my house. | There's a park near my house.
+f: There is many people here. | There are many people here.
+rel: There is…
+
+## a ou an ?
+rule: a devant un son consonne (a car, a university), an devant un son voyelle (an apple, an hour). C'est le son qui compte, pas la lettre.
+trap: On met a / an devant un métier : She's a doctor (elle est médecin).
+ex: I have an idea. | J'ai une idée.
+ex: He's an engineer. | Il est ingénieur.
+c: She's ___ teacher. | a;an;— | a
+c: I waited for ___ hour. | a;an;the | an
+c: It's ___ university in London. | a;an;the | a
+c: Would you like ___ orange? | a;an;— | an
+t: Je suis infirmière. | I'm a nurse.
+f: My brother is engineer. | My brother is an engineer.
+rel: I'm…
+
+## L'article : the ou rien ?
+rule: Pas d'article pour parler de quelque chose en général : I love music, Dogs are friendly. On utilise the pour une chose précise, déjà connue : The music in this café is too loud.
+trap: Le français dit « la musique », « les chiens » pour une généralité : en anglais, pas de the.
+ex: I like cats. | J'aime les chats.
+ex: The cat on the sofa is mine. | Le chat sur le canapé est à moi.
+t: J'adore le chocolat. | I love chocolate.
+t: La vie est belle. | Life is beautiful.
+t: Les enfants aiment les bonbons. | Children love sweets.;Children love candy.;Kids love candy.
+c: ___ money isn't everything. | The;—;A | —
+c: Can you pass me ___ salt, please? | the;—;a | the
+f: I hate the Mondays. | I hate Mondays.
+f: The life is short. | Life is short.
+rel: I love…
+
+## Les pluriels
+rule: En général, on ajoute -s : car → cars. -es après s, sh, ch, x : buses, watches. Consonne + y → -ies : city → cities. Irréguliers : man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice.
+trap: people est pluriel : people are (jamais people is). Les adjectifs ne prennent jamais de -s : big cars.
+ex: Two children are playing. | Deux enfants jouent.
+ex: These people are very nice. | Ces gens sont très gentils.
+c: I have two ___. | childs;children;childrens | children
+c: There are three ___ in the street. | bus;buses;busses | buses
+c: Many people ___ here. | live;lives | live
+t: J'ai mal aux pieds. | My feet hurt.
+f: The people is friendly. | The people are friendly.
+f: I have two bigs dogs. | I have two big dogs.
+rel: There is…
+
+## Pronoms sujets et compléments
+rule: Sujet : I, you, he, she, it, we, they. Complément (après un verbe ou une préposition) : me, you, him, her, it, us, them.
+trap: it remplace une chose ou un animal (« il » ou « elle »). Après une préposition, toujours le complément : with me, for him.
+ex: I love her. | Je l'aime.
+ex: Call me tomorrow. | Appelle-moi demain.
+c: Can you help ___? | I;me;my | me
+c: This gift is for ___. | they;them;their | them
+c: Where's my bag? — ___'s on the chair. | He;She;It | It
+t: Je le connais. | I know him.
+t: Nous les aimons. | We love them.;We like them.
+f: Give it to I. | Give it to me.
+rel: Can I…?
+
+## Les possessifs : my, your, his, her…
+rule: my, your, his (à lui), her (à elle), its, our, their + nom. Le possessif s'accorde avec le possesseur, pas avec l'objet possédé.
+trap: « sa mère » = his mother (la mère de Paul) ou her mother (la mère de Marie).
+ex: Paul loves his mother. | Paul aime sa mère.
+ex: Marie lives with her father. | Marie habite avec son père.
+c: Anna is with ___ brother. | his;her;its | her
+c: Tom and ___ wife live in Paris. | his;her;their | his
+c: The children are in ___ room. | his;their;her | their
+t: Notre voiture est bleue. | Our car is blue.
+t: C'est son vélo à elle. | It's her bike.
+f: Marie loves his dog. | Marie loves her dog.
+rel: I have…
+
+## can et can't
+rule: can + verbe sans to : capacité (savoir) ou possibilité (pouvoir). Même forme à toutes les personnes. Négation : can't (cannot). Question : Can you…?
+trap: Pas de to après can, et pas de -s : She can swim (pas She cans to swim).
+ex: I can play the piano. | Je sais jouer du piano.
+ex: Can you help me? | Tu peux m'aider ?
+c: She ___ speak four languages. | can;cans;can to | can
+c: I ___ come tomorrow, I'm busy. | can;can't;don't can | can't
+t: Il ne sait pas conduire. | He can't drive.;He cannot drive.
+t: Tu peux répéter ? | Can you repeat that?;Can you say that again?
+f: He can to swim. | He can swim.
+f: Do you can help me? | Can you help me?
+rel: I can… ; Can I…?
+
+## Les prépositions de lieu
+rule: in = dans ; on = sur ; under = sous ; next to = à côté de ; between = entre ; behind = derrière ; in front of = devant ; opposite = en face de.
+trap: On dit on the bus, on the train, on the plane, mais in the car. Et at home, at work, at school.
+ex: The keys are on the table. | Les clés sont sur la table.
+ex: I'm at work. | Je suis au travail.
+c: The cat is ___ the bed. | under;at;between | under
+c: I'm ___ the bus. | in;on;at | on
+c: She's ___ home today. | in;at;on | at
+t: La banque est à côté de la poste. | The bank is next to the post office.
+t: Je suis devant le cinéma. | I'm in front of the cinema.;I'm outside the cinema.
+f: I'm in the bus. | I'm on the bus.
+rel: Where is…?
+
+## La place de l'adjectif
+rule: L'adjectif se place avant le nom et ne s'accorde jamais : a red car, two red cars.
+trap: « une voiture rouge » = a red car (pas a car red). « des amis anciens » = old friends (pas olds friends).
+ex: She has a big house. | Elle a une grande maison.
+ex: I like old films. | J'aime les vieux films.
+t: Une robe bleue. | A blue dress.
+t: J'ai des chaussures neuves. | I have new shoes.;I've got new shoes.
+t: C'est une ville intéressante. | It's an interesting city.;It's an interesting town.
+c: They have ___. | a dog black;a black dog;a blacks dog | a black dog
+f: I bought a car red. | I bought a red car.
+f: They are olds friends. | They are old friends.
+rel: I'm…
+
+## L'impératif
+rule: Pour donner un ordre ou un conseil : verbe seul (Open the door). Négatif : Don't + verbe. Pour proposer : Let's + verbe.
+trap: Pas de sujet à l'impératif, et la négation se fait toujours avec don't : Don't touch (pas Touch not).
+ex: Sit down, please. | Asseyez-vous, s'il vous plaît.
+ex: Don't be late! | Ne sois pas en retard !
+t: Ferme la fenêtre. | Close the window.;Shut the window.
+t: Ne mange pas trop vite. | Don't eat too fast.;Don't eat too quickly.
+t: Allons nous promener. | Let's go for a walk.
+c: ___ worry, it's OK. | Not;Don't;No | Don't
+f: Not touch the oven! | Don't touch the oven!
+f: You open the door, please. | Open the door, please.
+rel: Don't…! ; Let's…
+
+## Le présent continu
+rule: be + verbe-ing : action en cours maintenant ou autour de maintenant. I'm working, she's eating, they're sleeping.
+trap: Le français dit « je mange » : si c'est maintenant, l'anglais dit I'm eating. Certains verbes ne se mettent pas à -ing : like, know, want, understand.
+ex: Look, it's raining! | Regarde, il pleut !
+ex: What are you doing? | Qu'est-ce que tu fais ?
+t: Je travaille en ce moment. | I'm working at the moment.;I'm working right now.
+t: Les enfants dorment. | The children are sleeping.;The kids are sleeping.;The children are asleep.
+c: Be quiet, the baby ___. | sleeps;is sleeping;sleep | is sleeping
+c: She ___ a blue dress today. | wears;is wearing;wear | is wearing
+f: I am understanding you. | I understand you.
+f: Listen! Someone sings. | Listen! Someone is singing.
+rel: I'm doing…
+
+## Les prépositions de temps : at, on, in
+rule: at + heure (at 6 o'clock, at night, at the weekend) ; on + jour ou date (on Monday, on 3 May) ; in + mois, saison, année, partie de la journée (in July, in winter, in 2020, in the morning).
+trap: Pas de préposition devant today, tomorrow, yesterday, next week, last year, this morning.
+ex: The film starts at eight. | Le film commence à huit heures.
+ex: My birthday is in May. | Mon anniversaire est en mai.
+c: I'll see you ___ Monday. | in;on;at | on
+c: We go skiing ___ winter. | in;on;at | in
+c: The shop closes ___ 7 pm. | in;on;at | at
+t: Je travaille le matin. | I work in the morning.
+t: À demain matin. | See you tomorrow morning.
+f: I'll call you in Friday. | I'll call you on Friday.
+f: I met him at last week. | I met him last week.
+rel: What time…?

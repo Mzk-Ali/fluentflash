@@ -1,0 +1,149 @@
+# A1 — lot 1 : pronoms, verbes essentiels, mots-outils
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+I | pron | je | | | | /aɪ/ | grammaire | I am a student. | Je suis étudiant. | | |
+you | pron | tu / vous | | | | /juː/ | grammaire | Are you ready? | Tu es prêt ? | | | ya
+he | pron | il | une personne | | | /hiː/ | grammaire | He is my brother. | C'est mon frère. | | |
+she | pron | elle | une personne | | | /ʃiː/ | grammaire | She works in a bank. | Elle travaille dans une banque. | | |
+it | pron | il / elle | une chose | | | /ɪt/ | grammaire | Where is my bag? It is on the table. | Où est mon sac ? Il est sur la table. | | |
+we | pron | nous | | | | /wiː/ | grammaire | We live in Paris. | Nous habitons à Paris. | | |
+they | pron | ils / elles | | | | /ðeɪ/ | grammaire | They are at school. | Ils sont à l'école. | | |
+my | det | mon / ma / mes | | | | /maɪ/ | grammaire | This is my phone. | C'est mon téléphone. | | |
+your | det | ton / ta / tes | | | | /jʊr/ | grammaire | What is your name? | Comment tu t'appelles ? | | |
+his | det | son / sa / ses | à lui | | | /hɪz/ | grammaire | His car is red. | Sa voiture est rouge. | | |
+her | det | son / sa / ses | à elle | | | /hɝː/ | grammaire | Her sister is a doctor. | Sa sœur est médecin. | | |
+our | det | notre / nos | | | | /aʊr/ | grammaire | Our house is small. | Notre maison est petite. | | |
+their | det | leur / leurs | | | | /ðer/ | grammaire | Their children are nice. | Leurs enfants sont gentils. | | |
+be | verb | être | | | | /biː/ | grammaire | I want to be a teacher. | Je veux être professeur. | | |
+have | verb | avoir | | | | /hæv/ | grammaire | I have two brothers. | J'ai deux frères. | | |
+do | verb | faire | une action, une activité | | | /duː/ | quotidien | What are you doing? | Qu'est-ce que tu fais ? | | |
+make | verb | faire | fabriquer, préparer | | | /meɪk/ | quotidien | I make a cake every Sunday. | Je fais un gâteau tous les dimanches. | | |
+say | verb | dire | des mots | | | /seɪ/ | communication | What did you say? | Qu'est-ce que tu as dit ? | | |
+tell | verb | dire | à quelqu'un | | | /tel/ | communication | Tell me the truth. | Dis-moi la vérité. | | |
+go | verb | aller | | | | /ɡoʊ/ | mouvement | I go to work by bus. | Je vais au travail en bus. | | |
+get | verb | obtenir / recevoir | | | | /ɡet/ | quotidien | I got a letter today. | J'ai reçu une lettre aujourd'hui. | | |
+know | verb | savoir / connaître | | | | /noʊ/ | communication | I don't know his name. | Je ne connais pas son nom. | | |
+think | verb | penser | | | | /θɪŋk/ | communication | I think it's a good idea. | Je pense que c'est une bonne idée. | | |
+take | verb | prendre | | | | /teɪk/ | quotidien | Take an umbrella. | Prends un parapluie. | | |
+see | verb | voir | | | | /siː/ | quotidien | I can see the sea. | Je vois la mer. | | |
+come | verb | venir | | | | /kʌm/ | mouvement | Come here, please. | Viens ici, s'il te plaît. | | |
+want | verb | vouloir | | | | /wɑːnt/ | quotidien | I want a glass of water. | Je veux un verre d'eau. | | |
+look | verb | regarder | diriger les yeux | | | /lʊk/ | quotidien | Look at this picture. | Regarde cette image. | | |
+watch | verb | regarder | un film, un match | | | /wɑːtʃ/ | loisirs | We watch TV every evening. | Nous regardons la télé tous les soirs. | | |
+use | verb | utiliser | | | | /juːz/ | quotidien | Can I use your phone? | Je peux utiliser ton téléphone ? | | |
+find | verb | trouver | | | | /faɪnd/ | quotidien | I can't find my keys. | Je ne trouve pas mes clés. | | |
+give | verb | donner | | | | /ɡɪv/ | quotidien | Give me the book, please. | Donne-moi le livre, s'il te plaît. | | |
+work | verb | travailler | | | | /wɝːk/ | travail | My father works in an office. | Mon père travaille dans un bureau. | | |
+call | verb | appeler | | | | /kɑːl/ | communication | I will call you tomorrow. | Je t'appellerai demain. | | |
+try | verb | essayer | | | | /traɪ/ | quotidien | Try this cake. | Essaie ce gâteau. | | |
+ask | verb | demander | | | | /æsk/ | communication | Can I ask a question? | Je peux poser une question ? | | |
+need | verb | avoir besoin de | | | | /niːd/ | quotidien | I need help. | J'ai besoin d'aide. | | |
+feel | verb | (se) sentir | | | | /fiːl/ | émotions | I feel tired today. | Je me sens fatigué aujourd'hui. | | |
+leave | verb | partir / quitter | | | | /liːv/ | mouvement | The train leaves at six. | Le train part à six heures. | | |
+put | verb | mettre | | | | /pʊt/ | quotidien | Put your bag here. | Mets ton sac ici. | | |
+mean | verb | vouloir dire | | | | /miːn/ | communication | What does this word mean? | Que veut dire ce mot ? | | |
+keep | verb | garder | | | | /kiːp/ | quotidien | Keep the change. | Gardez la monnaie. | | |
+let | verb | laisser | | | | /let/ | quotidien | Let me help you. | Laisse-moi t'aider. | | |
+start | verb | commencer | | begin | | /stɑːrt/ | quotidien | The film starts at eight. | Le film commence à huit heures. | | |
+help | verb | aider | | | | /help/ | quotidien | Can you help me? | Tu peux m'aider ? | | |
+speak | verb | parler | une langue | | | /spiːk/ | communication | Do you speak English? | Tu parles anglais ? | | |
+talk | verb | parler | discuter | | | /tɑːk/ | communication | We talk every day. | Nous parlons tous les jours. | | |
+turn | verb | tourner | | | | /tɝːn/ | mouvement | Turn left at the bank. | Tourne à gauche à la banque. | | |
+show | verb | montrer | | | | /ʃoʊ/ | quotidien | Show me your photos. | Montre-moi tes photos. | | |
+hear | verb | entendre | | | | /hɪr/ | quotidien | I can't hear you. | Je ne t'entends pas. | | |
+listen | verb | écouter | | | LIS-ten | /ˈlɪsən/ | loisirs | Listen to this song. | Écoute cette chanson. | | |
+play | verb | jouer | | | | /pleɪ/ | loisirs | The children play in the garden. | Les enfants jouent dans le jardin. | | |
+run | verb | courir | | | | /rʌn/ | sport | I run every morning. | Je cours tous les matins. | i | |
+walk | verb | marcher | | | | /wɑːk/ | mouvement | I walk to school. | Je vais à l'école à pied. | i | |
+move | verb | bouger / déménager | | | | /muːv/ | mouvement | Don't move! | Ne bouge pas ! | | |
+like | verb | aimer | apprécier | | | /laɪk/ | émotions | I like chocolate. | J'aime le chocolat. | | |
+love | verb | aimer / adorer | très fort | | | /lʌv/ | émotions | I love my family. | J'aime ma famille. | | |
+live | verb | vivre / habiter | | | | /lɪv/ | maison | Where do you live? | Où habites-tu ? | | |
+believe | verb | croire | | | be-LIEVE | /bɪˈliːv/ | communication | I don't believe you. | Je ne te crois pas. | | |
+bring | verb | apporter | | | | /brɪŋ/ | quotidien | Bring a pen to class. | Apporte un stylo en cours. | | |
+happen | verb | se passer | | | HAP-pen | /ˈhæpən/ | quotidien | What happened? | Qu'est-ce qui s'est passé ? | | |
+write | verb | écrire | | | | /raɪt/ | école | Write your name here. | Écris ton nom ici. | i | |
+read | verb | lire | | | | /riːd/ | loisirs | I read a book every week. | Je lis un livre chaque semaine. | i | |
+sit | verb | s'asseoir | | sit down | | /sɪt/ | quotidien | Sit here, next to me. | Assieds-toi ici, à côté de moi. | i | |
+stand | verb | être debout | | | | /stænd/ | quotidien | We stood at the bus stop. | Nous étions debout à l'arrêt de bus. | i | |
+lose | verb | perdre | | | | /luːz/ | quotidien | I lost my phone. | J'ai perdu mon téléphone. | | |
+win | verb | gagner | un match, un prix | | | /wɪn/ | sport | Our team won the match. | Notre équipe a gagné le match. | | |
+pay | verb | payer | | | | /peɪ/ | argent | Can I pay by card? | Je peux payer par carte ? | | |
+meet | verb | rencontrer | | | | /miːt/ | personnes | Nice to meet you. | Enchanté de vous rencontrer. | | |
+learn | verb | apprendre | | | | /lɝːn/ | école | I am learning English. | J'apprends l'anglais. | | |
+study | verb | étudier | | | STUD-y | /ˈstʌdi/ | école | She studies at university. | Elle étudie à l'université. | | |
+understand | verb | comprendre | | | un-der-STAND | /ˌʌndɚˈstænd/ | communication | I don't understand. | Je ne comprends pas. | | |
+change | verb | changer | | | | /tʃeɪndʒ/ | quotidien | I want to change my phone. | Je veux changer de téléphone. | | |
+follow | verb | suivre | | | FOL-low | /ˈfɑːloʊ/ | mouvement | Follow me, please. | Suivez-moi, s'il vous plaît. | | |
+stop | verb | arrêter | | | | /stɑːp/ | mouvement | Stop the car here. | Arrête la voiture ici. | | |
+open | verb | ouvrir | | | O-pen | /ˈoʊpən/ | quotidien | Open the window, please. | Ouvre la fenêtre, s'il te plaît. | i | |
+close | verb | fermer | | shut | | /kloʊz/ | quotidien | Close the door. | Ferme la porte. | i | |
+finish | verb | finir | | end | FIN-ish | /ˈfɪnɪʃ/ | quotidien | I finish work at five. | Je finis le travail à cinq heures. | | |
+wait | verb | attendre | | | | /weɪt/ | quotidien | Wait for me! | Attends-moi ! | | |
+stay | verb | rester | | | | /steɪ/ | quotidien | Stay at home tonight. | Reste à la maison ce soir. | | |
+arrive | verb | arriver | | | ar-RIVE | /əˈraɪv/ | voyage | We arrive at noon. | Nous arrivons à midi. | | |
+eat | verb | manger | | | | /iːt/ | nourriture | We eat at seven. | Nous mangeons à sept heures. | i | |
+drink | verb | boire | | | | /drɪŋk/ | nourriture | Drink some water. | Bois de l'eau. | i | |
+sleep | verb | dormir | | | | /sliːp/ | quotidien | I sleep eight hours a night. | Je dors huit heures par nuit. | i | |
+cook | verb | cuisiner | | | | /kʊk/ | nourriture | My brother cooks very well. | Mon frère cuisine très bien. | i | |
+buy | verb | acheter | | | | /baɪ/ | shopping | I want to buy a new bike. | Je veux acheter un nouveau vélo. | | |
+sell | verb | vendre | | | | /sel/ | shopping | They sell fruit at the market. | Ils vendent des fruits au marché. | | |
+travel | verb | voyager | | | TRAV-el | /ˈtrævəl/ | voyage | I love to travel. | J'adore voyager. | | |
+wash | verb | laver | | | | /wɑːʃ/ | maison | Wash your hands. | Lave-toi les mains. | i | |
+clean | verb | nettoyer | | | | /kliːn/ | maison | I clean the kitchen on Saturday. | Je nettoie la cuisine le samedi. | | |
+answer | verb | répondre | | reply | AN-swer | /ˈænsɚ/ | communication | Answer the question. | Réponds à la question. | | |
+swim | verb | nager | | | | /swɪm/ | sport | Can you swim? | Tu sais nager ? | i | |
+dance | verb | danser | | | | /dæns/ | loisirs | She dances very well. | Elle danse très bien. | i | |
+sing | verb | chanter | | | | /sɪŋ/ | loisirs | We sing in the car. | Nous chantons dans la voiture. | i | |
+drive | verb | conduire | | | | /draɪv/ | transports | Can you drive? | Tu sais conduire ? | i | |
+fly | verb | voler | dans les airs | | | /flaɪ/ | voyage | Birds fly south in winter. | Les oiseaux volent vers le sud en hiver. | i | |
+carry | verb | porter | transporter | | CAR-ry | /ˈkeri/ | quotidien | Can you carry this box? | Tu peux porter cette boîte ? | i | |
+wear | verb | porter | un vêtement | | | /wer/ | vêtements | She wears a blue dress. | Elle porte une robe bleue. | | |
+choose | verb | choisir | | | | /tʃuːz/ | quotidien | Choose a colour. | Choisis une couleur. | | |
+forget | verb | oublier | | | for-GET | /fɚˈɡet/ | quotidien | Don't forget your keys. | N'oublie pas tes clés. | | |
+remember | verb | se souvenir (de) | | | re-MEM-ber | /rɪˈmembɚ/ | quotidien | I remember his face. | Je me souviens de son visage. | | |
+send | verb | envoyer | | | | /send/ | communication | Send me a message. | Envoie-moi un message. | | |
+visit | verb | visiter / rendre visite à | | | VIS-it | /ˈvɪzɪt/ | voyage | We visit my grandmother on Sundays. | Nous rendons visite à ma grand-mère le dimanche. | | |
+laugh | verb | rire | | | | /læf/ | émotions | They laugh at my jokes. | Ils rient de mes blagues. | i | |
+cry | verb | pleurer | | | | /kraɪ/ | émotions | The baby is crying. | Le bébé pleure. | i | |
+smile | verb | sourire | | | | /smaɪl/ | émotions | Smile for the photo! | Souris pour la photo ! | i | |
+can | verb | pouvoir / savoir | capacité | | | /kæn/ | grammaire | I can swim. | Je sais nager. | | |
+and | conj | et | | | | /ænd/ | grammaire | Tea and coffee, please. | Du thé et du café, s'il vous plaît. | | |
+but | conj | mais | | | | /bʌt/ | grammaire | I'm tired but happy. | Je suis fatigué mais content. | | |
+or | conj | ou | | | | /ɔːr/ | grammaire | Tea or coffee? | Thé ou café ? | | |
+because | conj | parce que | | | be-CAUSE | /bɪˈkɑːz/ | grammaire | I'm happy because it's sunny. | Je suis content parce qu'il fait beau. | | | 'cause
+if | conj | si | condition | | | /ɪf/ | grammaire | If it rains, we stay at home. | S'il pleut, nous restons à la maison. | | |
+with | prep | avec | | | | /wɪð/ | grammaire | I live with my parents. | J'habite avec mes parents. | | |
+without | prep | sans | | | with-OUT | /wɪˈðaʊt/ | grammaire | Coffee without sugar, please. | Un café sans sucre, s'il vous plaît. | | |
+for | prep | pour | | | | /fɔːr/ | grammaire | This gift is for you. | Ce cadeau est pour toi. | | |
+in | prep | dans | | | | /ɪn/ | grammaire | The keys are in my bag. | Les clés sont dans mon sac. | | |
+on | prep | sur | | | | /ɑːn/ | grammaire | The book is on the table. | Le livre est sur la table. | | |
+under | prep | sous | | | UN-der | /ˈʌndɚ/ | grammaire | The cat is under the bed. | Le chat est sous le lit. | | |
+from | prep | de | provenance | | | /frʌm/ | grammaire | I'm from Lyon. | Je viens de Lyon. | | |
+about | prep | à propos de / sur | | | a-BOUT | /əˈbaʊt/ | grammaire | It's a book about dogs. | C'est un livre sur les chiens. | | |
+after | prep | après | | | AF-ter | /ˈæftɚ/ | temps | We can talk after lunch. | On peut parler après le déjeuner. | | |
+before | prep | avant | | | be-FORE | /bɪˈfɔːr/ | temps | Wash your hands before dinner. | Lave-toi les mains avant le dîner. | | |
+here | adv | ici | | | | /hɪr/ | grammaire | Come here! | Viens ici ! | | |
+there | adv | là / là-bas | | | | /ðer/ | grammaire | Put it there. | Mets-le là. | | |
+now | adv | maintenant | | | | /naʊ/ | temps | I'm busy now. | Je suis occupé maintenant. | | |
+today | adv | aujourd'hui | | | to-DAY | /təˈdeɪ/ | temps | Today is Monday. | Aujourd'hui, c'est lundi. | | |
+tomorrow | adv | demain | | | to-MOR-row | /təˈmɑːroʊ/ | temps | See you tomorrow! | À demain ! | | |
+yesterday | adv | hier | | | YES-ter-day | /ˈjestɚdeɪ/ | temps | I was sick yesterday. | J'étais malade hier. | | |
+very | adv | très | | | VER-y | /ˈveri/ | grammaire | It's very hot today. | Il fait très chaud aujourd'hui. | | |
+also | adv | aussi | | too | AL-so | /ˈɑːlsoʊ/ | grammaire | I also speak Spanish. | Je parle aussi espagnol. | | |
+again | adv | encore / de nouveau | | | a-GAIN | /əˈɡen/ | temps | Say it again, please. | Redis-le, s'il te plaît. | | |
+always | adv | toujours | | | AL-ways | /ˈɑːlweɪz/ | temps | I always drink coffee in the morning. | Je bois toujours du café le matin. | | |
+never | adv | jamais | | | NEV-er | /ˈnevɚ/ | temps | I never eat meat. | Je ne mange jamais de viande. | | |
+often | adv | souvent | | | OF-ten | /ˈɑːfən/ | temps | We often go to the beach. | Nous allons souvent à la plage. | | |
+sometimes | adv | parfois | | | SOME-times | /ˈsʌmtaɪmz/ | temps | Sometimes I work at home. | Parfois, je travaille à la maison. | | |
+not | adv | ne… pas | | | | /nɑːt/ | grammaire | I'm not hungry. | Je n'ai pas faim. | | |
+yes | adv | oui | | | | /jes/ | communication | Yes, I'm ready. | Oui, je suis prêt. | | | yeah
+no | adv | non | | | | /noʊ/ | communication | No, thank you. | Non, merci. | | | nope
+what | pron | quoi / que | | | | /wʌt/ | grammaire | What do you want? | Qu'est-ce que tu veux ? | | |
+who | pron | qui | | | | /huː/ | grammaire | Who is that man? | Qui est cet homme ? | | |
+where | adv | où | | | | /wer/ | grammaire | Where is the station? | Où est la gare ? | | |
+when | adv | quand | | | | /wen/ | grammaire | When is your birthday? | Quand est ton anniversaire ? | | |
+why | adv | pourquoi | | | | /waɪ/ | grammaire | Why are you sad? | Pourquoi es-tu triste ? | | |
+how | adv | comment | | | | /haʊ/ | grammaire | How are you? | Comment vas-tu ? | | |
+all | det | tout / tous | | | | /ɑːl/ | grammaire | All my friends are here. | Tous mes amis sont là. | | |
+only | adv | seulement | | just | ON-ly | /ˈoʊnli/ | grammaire | I only have ten euros. | J'ai seulement dix euros. | | |
+more | adv | plus | | | | /mɔːr/ | grammaire | I want more time. | Je veux plus de temps. | | |

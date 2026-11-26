@@ -1,0 +1,144 @@
+# A1 — lot 3 : temps, météo, ville, transports, vêtements, animaux, école, loisirs
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+time | noun | temps | qui passe | | | /taɪm/ | temps | I don't have time. | Je n'ai pas le temps. | | |
+day | noun | jour | | | | /deɪ/ | temps | I work five days a week. | Je travaille cinq jours par semaine. | | |
+week | noun | semaine | | | | /wiːk/ | temps | See you next week. | À la semaine prochaine. | | |
+month | noun | mois | | | | /mʌnθ/ | temps | My birthday is next month. | Mon anniversaire, c'est le mois prochain. | | |
+year | noun | an / année | | | | /jɪr/ | temps | I'm thirty years old. | J'ai trente ans. | | |
+hour | noun | heure | une durée | | | /aʊr/ | temps | The film is two hours long. | Le film dure deux heures. | | |
+minute | noun | minute | | | MIN-ute | /ˈmɪnɪt/ | temps | Wait a minute! | Attends une minute ! | | |
+morning | noun | matin | | | MORN-ing | /ˈmɔːrnɪŋ/ | temps | I run in the morning. | Je cours le matin. | | |
+afternoon | noun | après-midi | | | af-ter-NOON | /ˌæftɚˈnuːn/ | temps | See you this afternoon. | À cet après-midi. | | |
+evening | noun | soir / soirée | | | EVE-ning | /ˈiːvnɪŋ/ | temps | What are you doing this evening? | Qu'est-ce que tu fais ce soir ? | | |
+night | noun | nuit | | | | /naɪt/ | temps | Good night! | Bonne nuit ! | i | |
+weekend | noun | week-end | | | WEEK-end | /ˈwiːkend/ | temps | Have a nice weekend! | Bon week-end ! | | |
+birthday | noun | anniversaire | | | BIRTH-day | /ˈbɝːθdeɪ/ | temps; loisirs | Happy birthday! | Joyeux anniversaire ! | i | |
+clock | noun | horloge / pendule | | | | /klɑːk/ | temps; maison | The clock is on the wall. | L'horloge est au mur. | i | |
+watch | noun | montre | | | | /wɑːtʃ/ | temps | I have a new watch. | J'ai une nouvelle montre. | i | |
+Monday | noun | lundi | | | MON-day | /ˈmʌndeɪ/ | temps | I start work on Monday. | Je commence le travail lundi. | | |
+Tuesday | noun | mardi | | | TUES-day | /ˈtuːzdeɪ/ | temps | The museum is closed on Tuesdays. | Le musée est fermé le mardi. | | |
+Wednesday | noun | mercredi | | | WEDNES-day | /ˈwenzdeɪ/ | temps | We have no school on Wednesday afternoon. | Nous n'avons pas école le mercredi après-midi. | | |
+Thursday | noun | jeudi | | | THURS-day | /ˈθɝːzdeɪ/ | temps | See you on Thursday. | À jeudi. | | |
+Friday | noun | vendredi | | | FRI-day | /ˈfraɪdeɪ/ | temps | Friday is my favourite day. | Le vendredi est mon jour préféré. | | |
+Saturday | noun | samedi | | | SAT-ur-day | /ˈsætɚdeɪ/ | temps | I go shopping on Saturday. | Je fais les courses le samedi. | | |
+Sunday | noun | dimanche | | | SUN-day | /ˈsʌndeɪ/ | temps | We have lunch with my parents on Sunday. | Nous déjeunons chez mes parents le dimanche. | | |
+January | noun | janvier | | | JAN-u-ar-y | /ˈdʒænjueri/ | temps | It's cold in January. | Il fait froid en janvier. | | |
+February | noun | février | | | FEB-ru-ar-y | /ˈfebjueri/ | temps | February is a short month. | Février est un mois court. | | |
+March | noun | mars | | | | /mɑːrtʃ/ | temps | Spring starts in March. | Le printemps commence en mars. | | |
+April | noun | avril | | | A-pril | /ˈeɪprəl/ | temps | My birthday is in April. | Mon anniversaire est en avril. | | |
+May | noun | mai | | | | /meɪ/ | temps | We go on holiday in May. | Nous partons en vacances en mai. | | |
+June | noun | juin | | | | /dʒuːn/ | temps | School finishes in June. | L'école finit en juin. | | |
+July | noun | juillet | | | ju-LY | /dʒʊˈlaɪ/ | temps | It's very hot in July. | Il fait très chaud en juillet. | | |
+August | noun | août | | | AU-gust | /ˈɑːɡəst/ | temps | Many shops close in August. | Beaucoup de magasins ferment en août. | | |
+September | noun | septembre | | | sep-TEM-ber | /sepˈtembɚ/ | temps | School starts in September. | L'école commence en septembre. | | |
+October | noun | octobre | | | oc-TO-ber | /ɑːkˈtoʊbɚ/ | temps | The leaves fall in October. | Les feuilles tombent en octobre. | | |
+November | noun | novembre | | | no-VEM-ber | /noʊˈvembɚ/ | temps | It often rains in November. | Il pleut souvent en novembre. | | |
+December | noun | décembre | | | de-CEM-ber | /dɪˈsembɚ/ | temps | Christmas is in December. | Noël est en décembre. | | |
+spring | noun | printemps | | | | /sprɪŋ/ | temps; nature | I love the flowers in spring. | J'adore les fleurs au printemps. | i | |
+summer | noun | été | la saison | | SUM-mer | /ˈsʌmɚ/ | temps | We go to the beach in summer. | Nous allons à la plage en été. | i | |
+autumn | noun | automne | | fall | AU-tumn | /ˈɑːtəm/ | temps; nature | The trees are red in autumn. | Les arbres sont rouges en automne. | i | |
+winter | noun | hiver | | | WIN-ter | /ˈwɪntɚ/ | temps | It snows in winter. | Il neige en hiver. | i | |
+weather | noun | temps | météo | | WEATH-er | /ˈweðɚ/ | météo | The weather is nice today. | Il fait beau aujourd'hui. | | |
+sun | noun | soleil | | | | /sʌn/ | météo; nature | The sun is shining. | Le soleil brille. | i | |
+rain | noun | pluie | | | | /reɪn/ | météo | I love the sound of the rain. | J'adore le bruit de la pluie. | i | |
+snow | noun | neige | | | | /snoʊ/ | météo | The children play in the snow. | Les enfants jouent dans la neige. | i | |
+wind | noun | vent | | | | /wɪnd/ | météo | The wind is very strong today. | Le vent est très fort aujourd'hui. | i | |
+cloud | noun | nuage | | | | /klaʊd/ | météo | There are no clouds in the sky. | Il n'y a pas de nuages dans le ciel. | i | |
+sky | noun | ciel | | | | /skaɪ/ | météo; nature | The sky is blue. | Le ciel est bleu. | i | |
+hot | adj | chaud | très chaud | | | /hɑːt/ | météo | Be careful, the soup is hot. | Attention, la soupe est chaude. | i | |
+warm | adj | chaud | agréablement | | | /wɔːrm/ | météo | It's warm today. | Il fait bon aujourd'hui. | | |
+cold | adj | froid | | | | /koʊld/ | météo | It's cold outside. | Il fait froid dehors. | i | |
+city | noun | ville | grande ville | | CIT-y | /ˈsɪti/ | ville | London is a big city. | Londres est une grande ville. | i | |
+town | noun | ville | petite ville | | | /taʊn/ | ville | I live in a small town. | J'habite dans une petite ville. | i | |
+street | noun | rue | | | | /striːt/ | ville | My house is in this street. | Ma maison est dans cette rue. | i | |
+shop | noun | magasin | | store | | /ʃɑːp/ | ville; shopping | The shop closes at seven. | Le magasin ferme à sept heures. | i | |
+school | noun | école | | | | /skuːl/ | école; ville | My children go to school by bus. | Mes enfants vont à l'école en bus. | i | |
+hospital | noun | hôpital | | | HOS-pi-tal | /ˈhɑːspɪtl̩/ | santé; ville | She works in a hospital. | Elle travaille dans un hôpital. | i | |
+station | noun | gare | | train station | STA-tion | /ˈsteɪʃən/ | transports; ville | Where is the station? | Où est la gare ? | i | |
+airport | noun | aéroport | | | AIR-port | /ˈerpɔːrt/ | voyage; transports | We go to the airport by taxi. | Nous allons à l'aéroport en taxi. | i | |
+bank | noun | banque | | | | /bæŋk/ | argent; ville | The bank is next to the post office. | La banque est à côté de la poste. | i | |
+hotel | noun | hôtel | | | ho-TEL | /hoʊˈtel/ | voyage | Our hotel is near the beach. | Notre hôtel est près de la plage. | i | |
+park | noun | parc | | | | /pɑːrk/ | ville; loisirs | Let's go to the park. | Allons au parc. | i | |
+museum | noun | musée | | | mu-SE-um | /mjuˈziːəm/ | ville; loisirs | The museum is free on Sundays. | Le musée est gratuit le dimanche. | i | |
+library | noun | bibliothèque | | | LI-brar-y | /ˈlaɪbreri/ | ville; école | I study at the library. | J'étudie à la bibliothèque. | i | ≠ librairie (= bookshop) |
+supermarket | noun | supermarché | | | SU-per-mar-ket | /ˈsuːpɚmɑːrkɪt/ | shopping; ville | I go to the supermarket on Saturday. | Je vais au supermarché le samedi. | i | |
+market | noun | marché | | | MAR-ket | /ˈmɑːrkɪt/ | shopping; ville | I buy vegetables at the market. | J'achète des légumes au marché. | i | |
+church | noun | église | | | | /tʃɝːtʃ/ | ville | There is an old church in the village. | Il y a une vieille église dans le village. | i | |
+cinema | noun | cinéma | | movie theater | CIN-e-ma | /ˈsɪnəmə/ | loisirs; ville | Let's go to the cinema tonight. | Allons au cinéma ce soir. | i | |
+car | noun | voiture | | | | /kɑːr/ | transports | My car is blue. | Ma voiture est bleue. | i | |
+bus | noun | bus | | | | /bʌs/ | transports | I take the bus to work. | Je prends le bus pour aller au travail. | i | |
+train | noun | train | | | | /treɪn/ | transports | The train is late. | Le train est en retard. | i | |
+plane | noun | avion | | airplane | | /pleɪn/ | transports; voyage | The plane leaves at ten. | L'avion part à dix heures. | i | |
+bike | noun | vélo | | bicycle | | /baɪk/ | transports; sport | I go to work by bike. | Je vais au travail à vélo. | i | |
+taxi | noun | taxi | | cab | TAX-i | /ˈtæksi/ | transports | Let's take a taxi. | Prenons un taxi. | i | |
+boat | noun | bateau | | | | /boʊt/ | transports | We crossed the lake by boat. | Nous avons traversé le lac en bateau. | i | |
+road | noun | route | | | | /roʊd/ | transports | This road goes to the sea. | Cette route mène à la mer. | i | |
+ticket | noun | billet / ticket | | | TICK-et | /ˈtɪkɪt/ | transports; voyage | Two tickets for London, please. | Deux billets pour Londres, s'il vous plaît. | i | |
+map | noun | carte | géographique | | | /mæp/ | voyage | Do you have a map of the city? | Vous avez un plan de la ville ? | i | |
+clothes | noun | vêtements | | | | /kloʊðz/ | vêtements | I need new clothes. | J'ai besoin de nouveaux vêtements. | i | |
+shirt | noun | chemise | | | | /ʃɝːt/ | vêtements | He wears a white shirt. | Il porte une chemise blanche. | i | |
+T-shirt | noun | tee-shirt | | | | /ˈtiː ʃɝːt/ | vêtements | I wear a T-shirt in summer. | Je porte un tee-shirt en été. | i | |
+dress | noun | robe | | | | /dres/ | vêtements | What a beautiful dress! | Quelle belle robe ! | i | |
+shoe | noun | chaussure | | | | /ʃuː/ | vêtements | These shoes are too small. | Ces chaussures sont trop petites. | i | |
+trousers | noun | pantalon | | pants | TROU-sers | /ˈtraʊzɚz/ | vêtements | These trousers are too long. | Ce pantalon est trop long. | i | |
+jeans | noun | jean | | | | /dʒiːnz/ | vêtements | I always wear jeans. | Je porte toujours un jean. | i | |
+jacket | noun | veste | | | JACK-et | /ˈdʒækɪt/ | vêtements | Take a jacket, it's cold. | Prends une veste, il fait froid. | i | |
+coat | noun | manteau | | | | /koʊt/ | vêtements | Put your coat on. | Mets ton manteau. | i | |
+hat | noun | chapeau | | | | /hæt/ | vêtements | He has a black hat. | Il a un chapeau noir. | i | |
+skirt | noun | jupe | | | | /skɝːt/ | vêtements | She wears a long skirt. | Elle porte une jupe longue. | i | |
+sock | noun | chaussette | | | | /sɑːk/ | vêtements | Where are my socks? | Où sont mes chaussettes ? | i | |
+sweater | noun | pull | | jumper | SWEAT-er | /ˈswetɚ/ | vêtements | Put on a warm sweater. | Mets un pull chaud. | i | |
+bag | noun | sac | | | | /bæɡ/ | vêtements; quotidien | My bag is heavy. | Mon sac est lourd. | i | |
+glasses | noun | lunettes | | | GLASS-es | /ˈɡlæsɪz/ | vêtements; santé | I can't read without my glasses. | Je ne peux pas lire sans mes lunettes. | i | |
+animal | noun | animal | | | AN-i-mal | /ˈænɪməl/ | animaux | What's your favourite animal? | Quel est ton animal préféré ? | i | |
+dog | noun | chien | | | | /dɑːɡ/ | animaux | My dog loves the beach. | Mon chien adore la plage. | i | |
+cat | noun | chat | | | | /kæt/ | animaux | The cat is sleeping on the bed. | Le chat dort sur le lit. | i | |
+bird | noun | oiseau | | | | /bɝːd/ | animaux | A bird is singing in the tree. | Un oiseau chante dans l'arbre. | i | |
+horse | noun | cheval | | | | /hɔːrs/ | animaux | She rides a horse every Sunday. | Elle monte à cheval tous les dimanches. | i | |
+cow | noun | vache | | | | /kaʊ/ | animaux | The cows are in the field. | Les vaches sont dans le pré. | i | |
+pig | noun | cochon | | | | /pɪɡ/ | animaux | The farmer has ten pigs. | Le fermier a dix cochons. | i | |
+sheep | noun | mouton | | | | /ʃiːp/ | animaux | There are sheep on the hill. | Il y a des moutons sur la colline. | i | |
+mouse | noun | souris | l'animal | | | /maʊs/ | animaux | The cat is looking at a mouse. | Le chat regarde une souris. | i | |
+rabbit | noun | lapin | | | RAB-bit | /ˈræbɪt/ | animaux | My daughter has a white rabbit. | Ma fille a un lapin blanc. | i | |
+duck | noun | canard | | | | /dʌk/ | animaux | There are ducks on the lake. | Il y a des canards sur le lac. | i | |
+job | noun | emploi / travail | un poste | | | /dʒɑːb/ | travail | I have a new job. | J'ai un nouveau travail. | | |
+work | noun | travail | l'activité | | | /wɝːk/ | travail | I go to work at eight. | Je vais au travail à huit heures. | | |
+office | noun | bureau | le lieu | | OF-fice | /ˈɑːfɪs/ | travail | Her office is on the third floor. | Son bureau est au troisième étage. | i | |
+desk | noun | bureau | le meuble | | | /desk/ | travail; école | My computer is on my desk. | Mon ordinateur est sur mon bureau. | i | |
+book | noun | livre | | | | /bʊk/ | école; loisirs | This book is very interesting. | Ce livre est très intéressant. | i | |
+pen | noun | stylo | | | | /pen/ | école | Can I borrow your pen? | Je peux emprunter ton stylo ? | i | |
+pencil | noun | crayon | | | PEN-cil | /ˈpensəl/ | école | Write with a pencil. | Écris avec un crayon. | i | |
+paper | noun | papier | | | PA-per | /ˈpeɪpɚ/ | école; travail | I need a piece of paper. | J'ai besoin d'une feuille de papier. | i | |
+computer | noun | ordinateur | | | com-PU-ter | /kəmˈpjuːtɚ/ | tech | My computer is very slow. | Mon ordinateur est très lent. | i | |
+phone | noun | téléphone | | mobile; cell phone | | /foʊn/ | tech; communication | My phone is in my bag. | Mon téléphone est dans mon sac. | i | |
+class | noun | cours / classe | | | | /klæs/ | école | The class starts at nine. | Le cours commence à neuf heures. | | |
+lesson | noun | leçon | | | LES-son | /ˈlesən/ | école | I take piano lessons. | Je prends des leçons de piano. | | |
+homework | noun | devoirs | | | HOME-work | /ˈhoʊmwɝːk/ | école | Did you do your homework? | Tu as fait tes devoirs ? | | |
+word | noun | mot | | | | /wɝːd/ | communication; école | I don't know this word. | Je ne connais pas ce mot. | | |
+question | noun | question | | | QUES-tion | /ˈkwestʃən/ | communication; école | Can I ask you a question? | Je peux te poser une question ? | | |
+English | noun | anglais | la langue | | ENG-lish | /ˈɪŋɡlɪʃ/ | communication | I speak English at work. | Je parle anglais au travail. | | |
+French | noun | français | la langue | | | /frentʃ/ | communication | Do you speak French? | Tu parles français ? | | |
+language | noun | langue | qu'on parle | | LAN-guage | /ˈlæŋɡwɪdʒ/ | communication | She speaks four languages. | Elle parle quatre langues. | | |
+money | noun | argent | monnaie | | MON-ey | /ˈmʌni/ | argent | I don't have much money. | Je n'ai pas beaucoup d'argent. | i | |
+price | noun | prix | ce que ça coûte | | | /praɪs/ | argent; shopping | What's the price of this bag? | Quel est le prix de ce sac ? | | |
+letter | noun | lettre | | | LET-ter | /ˈletɚ/ | communication | I wrote a letter to my grandmother. | J'ai écrit une lettre à ma grand-mère. | i | |
+message | noun | message | | text | MES-sage | /ˈmesɪdʒ/ | communication; tech | I sent you a message. | Je t'ai envoyé un message. | | |
+music | noun | musique | | | MU-sic | /ˈmjuːzɪk/ | loisirs | I listen to music every day. | J'écoute de la musique tous les jours. | i | |
+film | noun | film | | movie | | /fɪlm/ | loisirs | This film is very funny. | Ce film est très drôle. | | |
+game | noun | jeu | | | | /ɡeɪm/ | loisirs | Let's play a game. | Jouons à un jeu. | | |
+sport | noun | sport | | | | /spɔːrt/ | sport | What's your favourite sport? | Quel est ton sport préféré ? | | |
+football | noun | football | | soccer | FOOT-ball | /ˈfʊtbɑːl/ | sport | He plays football on Saturdays. | Il joue au foot le samedi. | i | |
+ball | noun | balle / ballon | | | | /bɑːl/ | sport; loisirs | Throw the ball! | Lance la balle ! | i | |
+party | noun | fête | une soirée | | PAR-ty | /ˈpɑːrti/ | loisirs | Come to my party on Saturday. | Viens à ma fête samedi. | i | |
+holiday | noun | vacances | | vacation | HOL-i-day | /ˈhɑːlədeɪ/ | voyage; loisirs | We are on holiday in Spain. | Nous sommes en vacances en Espagne. | | |
+beach | noun | plage | | | | /biːtʃ/ | voyage; nature | Let's go to the beach. | Allons à la plage. | i | |
+sea | noun | mer | | | | /siː/ | nature; voyage | The sea is warm today. | La mer est chaude aujourd'hui. | i | |
+mountain | noun | montagne | | | MOUN-tain | /ˈmaʊntən/ | nature; voyage | We go to the mountains in winter. | Nous allons à la montagne en hiver. | i | |
+river | noun | rivière / fleuve | | | RIV-er | /ˈrɪvɚ/ | nature | The river is very long. | Le fleuve est très long. | i | |
+tree | noun | arbre | | | | /triː/ | nature | There is a big tree in the garden. | Il y a un grand arbre dans le jardin. | i | |
+flower | noun | fleur | | | FLOW-er | /ˈflaʊɚ/ | nature | I bought flowers for my mother. | J'ai acheté des fleurs pour ma mère. | i | |
+country | noun | pays | | | COUN-try | /ˈkʌntri/ | voyage | France is a beautiful country. | La France est un beau pays. | | |
+world | noun | monde | | | | /wɝːld/ | voyage | I want to travel around the world. | Je veux faire le tour du monde. | | |
+song | noun | chanson | | | | /sɔːŋ/ | loisirs | I love this song. | J'adore cette chanson. | | |
+photo | noun | photo | | picture; photograph | PHO-to | /ˈfoʊtoʊ/ | loisirs | Can you take a photo of us? | Tu peux nous prendre en photo ? | i | |
+guitar | noun | guitare | | | gui-TAR | /ɡɪˈtɑːr/ | loisirs | My son plays the guitar. | Mon fils joue de la guitare. | i | |

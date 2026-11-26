@@ -1,0 +1,32 @@
+# A1 — paires minimales
+# motA | ipaA | motB | ipaB | contraste
+ship | /ʃɪp/ | sheep | /ʃiːp/ | /ɪ/ vs /iː/
+live | /lɪv/ | leave | /liːv/ | /ɪ/ vs /iː/
+sit | /sɪt/ | seat | /siːt/ | /ɪ/ vs /iː/
+fill | /fɪl/ | feel | /fiːl/ | /ɪ/ vs /iː/
+it | /ɪt/ | eat | /iːt/ | /ɪ/ vs /iː/
+bit | /bɪt/ | beat | /biːt/ | /ɪ/ vs /iː/
+chip | /tʃɪp/ | cheap | /tʃiːp/ | /ɪ/ vs /iː/
+full | /fʊl/ | fool | /fuːl/ | /ʊ/ vs /uː/
+pull | /pʊl/ | pool | /puːl/ | /ʊ/ vs /uː/
+look | /lʊk/ | Luke | /luːk/ | /ʊ/ vs /uː/
+hat | /hæt/ | hut | /hʌt/ | /æ/ vs /ʌ/
+cat | /kæt/ | cut | /kʌt/ | /æ/ vs /ʌ/
+bag | /bæɡ/ | bug | /bʌɡ/ | /æ/ vs /ʌ/
+cap | /kæp/ | cup | /kʌp/ | /æ/ vs /ʌ/
+bed | /bed/ | bad | /bæd/ | /e/ vs /æ/
+men | /men/ | man | /mæn/ | /e/ vs /æ/
+pen | /pen/ | pan | /pæn/ | /e/ vs /æ/
+think | /θɪŋk/ | sink | /sɪŋk/ | /θ/ vs /s/
+thick | /θɪk/ | sick | /sɪk/ | /θ/ vs /s/
+mouth | /maʊθ/ | mouse | /maʊs/ | /θ/ vs /s/
+three | /θriː/ | tree | /triː/ | /θ/ vs /t/
+they | /ðeɪ/ | day | /deɪ/ | /ð/ vs /d/
+then | /ðen/ | den | /den/ | /ð/ vs /d/
+hair | /her/ | air | /er/ | /h/ vs h muet
+heat | /hiːt/ | eat | /iːt/ | /h/ vs h muet
+hand | /hænd/ | and | /ænd/ | /h/ vs h muet
+high | /haɪ/ | I | /aɪ/ | /h/ vs h muet
+walk | /wɑːk/ | work | /wɝːk/ | /ɑː/ vs /ɝː/
+wet | /wet/ | vet | /vet/ | /w/ vs /v/
+west | /west/ | vest | /vest/ | /w/ vs /v/

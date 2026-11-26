@@ -1,0 +1,73 @@
+# A1 — expressions
+# fr | en1;en2 | kind (expr, phrasal, colloc, idiom) | register (inf, neu, for) | exampleEn | exampleFr | themes | frHint | formeOrale | fauxAmi
+Comment ça va ? | How are you?;How's it going? | expr | neu | Hi Tom! How are you? | Salut Tom ! Comment ça va ? | communication | | How ya doin'?
+Je vais bien, merci. | I'm fine, thanks.;I'm good, thanks.;I'm well, thank you. | expr | neu | I'm fine, thanks. And you? | Je vais bien, merci. Et toi ? | communication
+Enchanté. | Nice to meet you.;Pleased to meet you. | expr | neu | Hi, I'm Anna. Nice to meet you. | Bonjour, je suis Anna. Enchantée. | communication; personnes
+Je m'appelle Paul. | My name is Paul.;I'm Paul. | expr | neu | Hello, my name is Paul. | Bonjour, je m'appelle Paul. | personnes
+Quel âge as-tu ? | How old are you? | expr | neu | How old are you? — I'm twenty-five. | Quel âge as-tu ? — J'ai vingt-cinq ans. | personnes | | | ≠ What age have you?
+J'ai vingt ans. | I'm twenty.;I'm twenty years old. | expr | neu | I'm twenty and my sister is eighteen. | J'ai vingt ans et ma sœur en a dix-huit. | personnes; nombres | | | ≠ I have twenty years
+D'où viens-tu ? | Where are you from? | expr | neu | Where are you from? — I'm from Lyon. | D'où viens-tu ? — Je viens de Lyon. | personnes; voyage
+Je viens de France. | I'm from France.;I come from France. | expr | neu | I'm from France, but I live in London. | Je viens de France, mais j'habite à Londres. | personnes; voyage
+De rien. | You're welcome.;No problem.;Don't mention it. | expr | neu | Thank you! — You're welcome. | Merci ! — De rien. | communication
+Excusez-moi. | Excuse me. | expr | neu | Excuse me, where is the station? | Excusez-moi, où est la gare ? | communication | pour attirer l'attention
+Pardon ? | Sorry?;Pardon?;Excuse me? | expr | neu | Sorry? Can you say that again? | Pardon ? Vous pouvez répéter ? | communication | je n'ai pas entendu
+Je ne comprends pas. | I don't understand. | expr | neu | Sorry, I don't understand. | Désolé, je ne comprends pas. | communication
+Vous pouvez répéter ? | Can you repeat that?;Could you say that again? | expr | neu | Can you repeat that, please? | Vous pouvez répéter, s'il vous plaît ? | communication
+Parlez plus lentement, s'il vous plaît. | Please speak more slowly.;Can you speak more slowly, please? | expr | neu | Please speak more slowly, my English isn't very good. | Parlez plus lentement, s'il vous plaît, mon anglais n'est pas très bon. | communication
+Qu'est-ce que ça veut dire ? | What does that mean?;What does it mean? | expr | neu | "Bread"? What does that mean? | « Bread » ? Qu'est-ce que ça veut dire ? | communication | | | ≠ What does it want to say?
+Comment dit-on « pain » en anglais ? | How do you say "pain" in English? | expr | neu | How do you say "pain" in English? — Bread. | Comment dit-on « pain » en anglais ? — Bread. | communication
+Je ne sais pas. | I don't know. | expr | neu | Where is Tom? — I don't know. | Où est Tom ? — Je ne sais pas. | communication | | I dunno
+Bonne nuit. | Good night.;Night night. | expr | neu | Good night, sleep well! | Bonne nuit, dors bien ! | communication
+Bonne journée ! | Have a nice day!;Have a good day! | expr | neu | Thanks for your help. Have a nice day! | Merci pour votre aide. Bonne journée ! | communication
+À bientôt ! | See you soon!;See you later! | expr | neu | Bye, see you soon! | Salut, à bientôt ! | communication | | See ya!
+À demain ! | See you tomorrow! | expr | neu | Bye Anna, see you tomorrow! | Salut Anna, à demain ! | communication
+Bon anniversaire ! | Happy birthday! | expr | neu | Happy birthday, Tom! | Bon anniversaire, Tom ! | loisirs
+Bon appétit ! | Enjoy your meal! | expr | neu | Here's your pizza. Enjoy your meal! | Voici votre pizza. Bon appétit ! | nourriture
+Santé ! | Cheers! | expr | inf | Cheers! To your new job! | Santé ! À ton nouveau travail ! | nourriture; loisirs
+Bonne chance ! | Good luck! | expr | neu | Good luck with your exam! | Bonne chance pour ton examen ! | communication
+Félicitations ! | Congratulations!;Well done! | expr | neu | You passed? Congratulations! | Tu as réussi ? Félicitations ! | communication | | Congrats!
+Il fait beau. | It's sunny.;The weather is nice.;It's nice out. | expr | neu | It's sunny today, let's go to the park. | Il fait beau aujourd'hui, allons au parc. | météo | | | ≠ It makes beautiful
+Il pleut. | It's raining. | expr | neu | Take an umbrella, it's raining. | Prends un parapluie, il pleut. | météo
+Il fait froid. | It's cold. | expr | neu | It's cold, put your coat on. | Il fait froid, mets ton manteau. | météo | | | ≠ It makes cold
+Quelle heure est-il ? | What time is it?;What's the time? | expr | neu | Excuse me, what time is it? | Excusez-moi, quelle heure est-il ? | temps
+Il est trois heures. | It's three o'clock. | expr | neu | It's three o'clock, let's go. | Il est trois heures, allons-y. | temps; nombres
+C'est combien ? | How much is it?;How much does it cost? | expr | neu | How much is this bag? | Combien coûte ce sac ? | argent; shopping
+L'addition, s'il vous plaît. | Can we have the bill, please?;The bill, please.;Check, please. | expr | neu | Excuse me, can we have the bill, please? | Excusez-moi, l'addition, s'il vous plaît. | nourriture; argent
+J'ai faim. | I'm hungry. | expr | neu | I'm hungry. What's for dinner? | J'ai faim. Qu'est-ce qu'on mange ce soir ? | nourriture | | | ≠ I have hunger
+J'ai soif. | I'm thirsty. | expr | neu | I'm thirsty. Can I have some water? | J'ai soif. Je peux avoir de l'eau ? | nourriture | | | ≠ I have thirst
+J'ai froid. | I'm cold. | expr | neu | I'm cold, close the window. | J'ai froid, ferme la fenêtre. | météo; corps | | | ≠ I have cold
+J'ai chaud. | I'm hot.;I'm warm. | expr | neu | I'm hot, can you open the window? | J'ai chaud, tu peux ouvrir la fenêtre ? | météo; corps | | | ≠ I have hot
+J'ai peur. | I'm scared.;I'm afraid.;I'm frightened. | expr | neu | Don't turn off the light, I'm scared. | N'éteins pas la lumière, j'ai peur. | émotions | | | ≠ I have fear
+Tu as raison. | You're right. | expr | neu | You're right, it's too expensive. | Tu as raison, c'est trop cher. | communication | | | ≠ You have reason
+Tu as tort. | You're wrong. | expr | neu | No, you're wrong, it's on Monday. | Non, tu as tort, c'est lundi. | communication
+Je suis d'accord. | I agree. | expr | neu | I agree with you. | Je suis d'accord avec toi. | communication | | | ≠ I am agree
+Pas de problème. | No problem.;No worries. | expr | inf | Can you help me? — No problem! | Tu peux m'aider ? — Pas de problème ! | communication
+Bien sûr ! | Of course!;Sure! | expr | neu | Can I sit here? — Of course! | Je peux m'asseoir ici ? — Bien sûr ! | communication
+Attends une minute ! | Wait a minute!;Just a minute!;Hang on! | expr | inf | Wait a minute, I'm coming! | Attends une minute, j'arrive ! | temps
+Allons-y ! | Let's go! | expr | neu | Everyone is ready? Let's go! | Tout le monde est prêt ? Allons-y ! | mouvement
+Fais attention ! | Be careful!;Watch out! | expr | neu | Be careful, the road is wet! | Fais attention, la route est mouillée ! | quotidien
+Entrez ! | Come in! | expr | neu | Come in and sit down. | Entrez et asseyez-vous. | maison
+Désolé, je suis en retard. | Sorry I'm late.;Sorry, I'm late. | expr | neu | Sorry I'm late, the bus didn't come. | Désolé, je suis en retard, le bus n'est pas venu. | temps; communication
+Où sont les toilettes ? | Where's the toilet?;Where's the bathroom?;Where are the restrooms? | expr | neu | Excuse me, where's the toilet? | Excusez-moi, où sont les toilettes ? | voyage
+Je suis perdu. | I'm lost. | expr | neu | Can you help me? I'm lost. | Vous pouvez m'aider ? Je suis perdu. | voyage
+se lever | get up | phrasal | neu | I get up at seven every day. | Je me lève à sept heures tous les jours. | quotidien | du lit
+se lever | stand up | phrasal | neu | Please stand up when the teacher comes in. | Levez-vous quand le professeur entre. | quotidien | se mettre debout
+s'asseoir | sit down | phrasal | neu | Sit down, please. | Asseyez-vous, s'il vous plaît. | quotidien
+se coucher | go to bed | colloc | neu | I go to bed at eleven. | Je me couche à onze heures. | quotidien
+se réveiller | wake up | phrasal | neu | I wake up at six. | Je me réveille à six heures. | quotidien
+rentrer à la maison | go home;get home | colloc | neu | It's late, I'm going home. | Il est tard, je rentre. | maison | | | ≠ go to home
+prendre le petit-déjeuner | have breakfast | colloc | neu | We have breakfast at eight. | Nous prenons le petit-déjeuner à huit heures. | nourriture | | | ≠ take breakfast
+prendre une douche | take a shower;have a shower | colloc | neu | I take a shower every morning. | Je prends une douche tous les matins. | quotidien
+faire les courses | do the shopping;go shopping | colloc | neu | I do the shopping on Saturdays. | Je fais les courses le samedi. | shopping
+faire ses devoirs | do your homework | colloc | neu | Do your homework before dinner. | Fais tes devoirs avant le dîner. | école | | | ≠ make your homework
+regarder la télé | watch TV | colloc | neu | We watch TV in the evening. | Nous regardons la télé le soir. | loisirs | | | ≠ look at TV
+écouter de la musique | listen to music | colloc | neu | I listen to music on the bus. | J'écoute de la musique dans le bus. | loisirs | | | ≠ listen music (sans to)
+mettre | put on | phrasal | neu | Put on your coat, it's cold. | Mets ton manteau, il fait froid. | vêtements | un vêtement
+enlever | take off | phrasal | neu | Take off your shoes, please. | Enlève tes chaussures, s'il te plaît. | vêtements | un vêtement
+allumer | turn on;switch on | phrasal | neu | Can you turn on the light? | Tu peux allumer la lumière ? | maison; tech
+éteindre | turn off;switch off | phrasal | neu | Turn off your phone, please. | Éteignez votre téléphone, s'il vous plaît. | maison; tech
+chercher | look for | phrasal | neu | I'm looking for my keys. | Je cherche mes clés. | quotidien | essayer de trouver | | ≠ search (= fouiller)
+D'accord ! | OK!;All right!;Sure! | expr | inf | Let's meet at six. — OK! | On se retrouve à six heures. — D'accord ! | communication
+Moi aussi. | Me too.;So do I. | expr | inf | I love pizza! — Me too! | J'adore la pizza ! — Moi aussi ! | communication
+Bonne idée ! | Good idea!;Great idea! | expr | neu | Let's go to the beach! — Good idea! | Allons à la plage ! — Bonne idée ! | communication
+Tu peux m'aider ? | Can you help me?;Could you help me? | expr | neu | Excuse me, can you help me? | Excusez-moi, vous pouvez m'aider ? | communication

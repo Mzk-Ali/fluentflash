@@ -1,0 +1,193 @@
+# A1 — sentence builders
+# = fr | en1;en2 | note | formeOrale
+# - mini-phrase fr | traduction1;traduction2
+= Je veux… | I want…;I want to… | want + nom ; want to + verbe. Moins poli que I'd like. | I wanna…
+- Je veux un café. | I want a coffee.
+- Je veux dormir. | I want to sleep.
+- Je veux partir maintenant. | I want to leave now.;I want to go now.
+- Je ne veux pas manger. | I don't want to eat.
+- Tu veux venir ? | Do you want to come?
+
+= Je sais… / Je peux… | I can… | Capacité ou possibilité. can + verbe sans to. Négatif : can't. | I c'n…
+- Je sais nager. | I can swim.
+- Je peux t'aider. | I can help you.
+- Je ne peux pas venir ce soir. | I can't come tonight.
+- Je sais parler anglais. | I can speak English.
+- Tu peux m'appeler demain. | You can call me tomorrow.
+
+= Je peux… ? | Can I…? | Pour demander la permission. Plus poli : May I…? ou Could I…?
+- Je peux m'asseoir ici ? | Can I sit here?
+- Je peux avoir un verre d'eau ? | Can I have a glass of water?
+- Je peux ouvrir la fenêtre ? | Can I open the window?
+- Je peux entrer ? | Can I come in?
+
+= Je dois… / Il faut que je… | I have to…;I must… | have to = obligation extérieure (règle, horaire) ; must = obligation que l'on ressent. | I hafta…;I gotta…
+- Je dois travailler demain. | I have to work tomorrow.
+- Je dois partir. | I have to go.;I have to leave.;I must go.
+- Tu dois manger. | You have to eat.;You must eat.
+- Il doit prendre le bus. | He has to take the bus.
+- Nous devons faire les courses. | We have to do the shopping.
+
+= Je voudrais… / J'aimerais… | I'd like…;I would like… | Plus poli que I want. I'd like + nom ; I'd like to + verbe.
+- Je voudrais un café, s'il vous plaît. | I'd like a coffee, please.;I would like a coffee, please.
+- Je voudrais une chambre pour deux nuits. | I'd like a room for two nights.
+- J'aimerais partir tôt. | I'd like to leave early.
+- J'aimerais apprendre l'espagnol. | I'd like to learn Spanish.
+- Je voudrais réserver une table. | I'd like to book a table.
+
+= Il y a… | There is…;There are… | There is (there's) + singulier ; there are + pluriel. Question : Is there…? / Are there…?
+- Il y a un chat dans le jardin. | There's a cat in the garden.;There is a cat in the garden.
+- Il y a trois chambres. | There are three bedrooms.
+- Il n'y a pas de lait. | There's no milk.;There isn't any milk.
+- Il y a une banque près d'ici ? | Is there a bank near here?
+- Il y a beaucoup de monde. | There are a lot of people.;There are many people.
+
+= Je vais… (futur proche) | I'm going to… | Projet ou intention déjà décidés, ou prédiction évidente. | I'm gonna…
+- Je vais appeler ma mère. | I'm going to call my mother.;I'm going to call my mum.
+- Je vais acheter une voiture. | I'm going to buy a car.
+- Il va pleuvoir. | It's going to rain.
+- On va être en retard. | We're going to be late.
+- Qu'est-ce que tu vas faire ? | What are you going to do?
+
+= J'aime + activité | I like + -ing;I like to… | like + -ing (ou to + verbe) pour une activité.
+- J'aime nager. | I like swimming.;I like to swim.
+- J'aime lire le soir. | I like reading in the evening.;I like to read in the evening.
+- Je n'aime pas cuisiner. | I don't like cooking.;I don't like to cook.
+- Tu aimes danser ? | Do you like dancing?;Do you like to dance?
+- Elle aime voyager. | She likes travelling.;She likes traveling.;She likes to travel.
+
+= J'adore… / Je déteste… | I love…;I hate… | Pas d'article devant un nom général : I love music (pas the music).
+- J'adore la musique. | I love music.
+- Je déteste attendre. | I hate waiting.;I hate to wait.
+- J'adore les chiens. | I love dogs.
+- Il déteste le froid. | He hates the cold.;He hates cold weather.
+
+= Est-ce que tu… ? | Do you…? | Question : do / does + sujet + verbe. Does à la 3e personne du singulier.
+- Tu parles anglais ? | Do you speak English?
+- Tu habites ici ? | Do you live here?
+- Il travaille le samedi ? | Does he work on Saturdays?
+- Tu as des enfants ? | Do you have any children?;Do you have children?;Have you got any children?
+- Tu aimes le thé ? | Do you like tea?
+
+= Je ne… pas | I don't…;I do not… | Négation : don't + verbe ; doesn't à la 3e personne du singulier.
+- Je ne fume pas. | I don't smoke.
+- Il ne mange pas de viande. | He doesn't eat meat.
+- Je ne comprends pas cette question. | I don't understand this question.
+- Nous n'avons pas de voiture. | We don't have a car.;We haven't got a car.
+
+= Je suis en train de… | I'm doing…;I'm + -ing | Présent continu : action en cours maintenant. be + verbe-ing.
+- Je suis en train de manger. | I'm eating.
+- Elle est en train de dormir. | She's sleeping.;She is sleeping.
+- Qu'est-ce que tu fais en ce moment ? | What are you doing at the moment?;What are you doing right now?
+- Nous regardons un film. | We're watching a film.;We're watching a movie.
+
+= Où est… ? / Où sont… ? | Where is…?;Where are…? | Where's = where is.
+- Où est la gare la plus proche ? | Where is the nearest station?;Where's the nearest station?
+- Où sont mes lunettes ? | Where are my glasses?
+- Où est ton frère ? | Where is your brother?;Where's your brother?
+- Où sont les enfants ? | Where are the children?;Where are the kids?
+
+= Combien… ? | How much…?;How many…? | How much + indénombrable (argent, temps) ; how many + nom pluriel.
+- Combien coûte ce livre ? | How much is this book?;How much does this book cost?
+- Combien d'enfants as-tu ? | How many children do you have?;How many children have you got?
+- Combien de temps as-tu ? | How much time do you have?;How much time have you got?
+- Combien de personnes viennent ? | How many people are coming?
+
+= C'est… | It's…;This is… | This is pour présenter quelqu'un ou se présenter au téléphone.
+- C'est mon frère. | This is my brother.
+- C'est facile. | It's easy.
+- Allô, c'est Marie. | Hi, it's Marie.;Hello, this is Marie.
+- C'est trop cher. | It's too expensive.
+
+= J'ai… (possession) | I have…;I've got… | have ou have got (plus britannique). Question : Do you have…? / Have you got…?
+- J'ai une sœur. | I have a sister.;I've got a sister.
+- Il a une grande maison. | He has a big house.;He's got a big house.
+- Nous avons un chien. | We have a dog.;We've got a dog.
+- Tu as un stylo ? | Do you have a pen?;Have you got a pen?
+
+= N'oublie pas de… | Don't forget to… | Don't forget + to + verbe, ou + nom.
+- N'oublie pas d'acheter du pain. | Don't forget to buy bread.;Don't forget to buy some bread.
+- N'oublie pas de m'appeler. | Don't forget to call me.
+- N'oubliez pas vos billets. | Don't forget your tickets.
+- N'oublie pas de fermer la porte. | Don't forget to close the door.
+
+= Allons… / On… ? | Let's…;Shall we…? | Let's + verbe pour proposer de faire quelque chose ensemble. Négatif : Let's not…
+- Allons au cinéma. | Let's go to the cinema.;Let's go to the movies.
+- Mangeons dehors ce soir. | Let's eat out tonight.
+- Prenons un taxi. | Let's take a taxi.;Let's get a taxi.
+- Ne restons pas ici. | Let's not stay here.
+- On commence ? | Shall we start?;Let's start.
+
+= Je suis… (état, métier) | I'm…;I am… | be + adjectif (I'm tired) ; a / an devant un métier : I'm a teacher.
+- Je suis fatigué. | I'm tired.
+- Je suis en retard. | I'm late.
+- Elle est malade. | She's sick.;She's ill.
+- Nous sommes prêts. | We're ready.
+- Je suis professeur. | I'm a teacher.
+
+= J'étais… / C'était… | I was…;It was… | Passé de be : was (I, he, she, it), were (you, we, they).
+- J'étais fatigué hier soir. | I was tired last night.
+- C'était super ! | It was great!
+- Ils étaient à la maison. | They were at home.
+- Où étais-tu ? | Where were you?
+
+= Hier, j'ai… (prétérit) | Yesterday I…;I… yesterday | Prétérit : verbe + -ed, ou forme irrégulière (went, saw, bought). Négatif : didn't + verbe.
+- Hier, j'ai travaillé. | Yesterday I worked.;I worked yesterday.
+- J'ai vu un bon film hier. | I saw a good film yesterday.;I saw a good movie yesterday.
+- Nous sommes allés à la plage. | We went to the beach.
+- Elle a acheté une robe. | She bought a dress.
+- Je n'ai pas dormi. | I didn't sleep.
+
+= Pourquoi… ? Parce que… | Why…?;Because… | Why + question ; réponse avec because.
+- Pourquoi tu ris ? | Why are you laughing?
+- Parce que c'est drôle. | Because it's funny.
+- Pourquoi est-il en retard ? | Why is he late?
+- Parce qu'il a raté le bus. | Because he missed the bus.
+
+= Qu'est-ce que tu… ? | What do you…? | What + do / does + sujet + verbe.
+- Qu'est-ce que tu fais le week-end ? | What do you do at the weekend?;What do you do on weekends?
+- Qu'est-ce que tu manges le matin ? | What do you eat in the morning?
+- Qu'est-ce qu'il fait comme travail ? | What does he do?;What's his job?
+- Qu'est-ce que tu veux boire ? | What do you want to drink?;What would you like to drink?
+
+= À quelle heure… ? | What time…? | What time + do / does + sujet + verbe ?
+- À quelle heure commence le film ? | What time does the film start?;What time does the movie start?
+- À quelle heure tu te lèves ? | What time do you get up?
+- À quelle heure ouvre la banque ? | What time does the bank open?
+- À quelle heure on se retrouve ? | What time shall we meet?;What time are we meeting?
+
+= J'ai besoin de… | I need…;I need to… | need + nom ; need to + verbe.
+- J'ai besoin d'un médecin. | I need a doctor.
+- J'ai besoin de dormir. | I need to sleep.
+- Tu as besoin d'aide ? | Do you need help?;Do you need any help?
+- Nous avons besoin de plus de temps. | We need more time.
+
+= Quel / Quelle… ? | What…?;Which…? | Which quand le choix est limité. Quel temps fait-il ? = What's the weather like?
+- Quelle est ta couleur préférée ? | What's your favourite colour?;What's your favorite color?
+- Quel bus va à la gare ? | Which bus goes to the station?;What bus goes to the station?
+- Quel jour sommes-nous ? | What day is it today?;What day is it?
+- Quel temps fait-il ? | What's the weather like?;How's the weather?
+
+= Je pense que… | I think…;I think that… | Négatif : I don't think… (et non I think… not).
+- Je pense que c'est vrai. | I think it's true.;I think that's true.
+- Je ne pense pas. | I don't think so.
+- Je pense qu'il va pleuvoir. | I think it's going to rain.;I think it will rain.
+- Tu penses que c'est une bonne idée ? | Do you think it's a good idea?
+
+= Ne… pas ! (ordre) | Don't…! | Impératif négatif : Don't + verbe.
+- Ne touche pas ! | Don't touch!;Don't touch it!
+- Ne t'inquiète pas. | Don't worry.
+- Ne parle pas si fort. | Don't speak so loudly.;Don't talk so loud.
+- Ne sois pas triste. | Don't be sad.
+
+= J'habite… | I live in…;I live… | in + ville / pays ; on + étage ou rue ; at + adresse précise.
+- J'habite à Paris. | I live in Paris.
+- J'habite avec ma copine. | I live with my girlfriend.
+- Elle habite au deuxième étage. | She lives on the second floor.
+- Où habites-tu ? | Where do you live?
+
+= Je préfère… | I prefer… | prefer A to B. Préférence ponctuelle : I'd rather (B1).
+- Je préfère le thé. | I prefer tea.
+- Je préfère rester à la maison. | I prefer to stay at home.;I prefer staying at home.
+- Elle préfère les chats aux chiens. | She prefers cats to dogs.
+- Tu préfères la mer ou la montagne ? | Do you prefer the sea or the mountains?

@@ -1,0 +1,134 @@
+# A2 — lot 1 : verbes
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+become | verb | devenir | | | be-COME | /bɪˈkʌm/ | quotidien | She wants to become a doctor. | Elle veut devenir médecin. | | |
+agree | verb | être d'accord | | | a-GREE | /əˈɡriː/ | communication | I agree with you. | Je suis d'accord avec toi. | | |
+spend | verb | dépenser / passer (du temps) | | | | /spend/ | argent; temps | I spent two weeks in Spain. | J'ai passé deux semaines en Espagne. | | |
+seem | verb | sembler | | | | /siːm/ | description | You seem tired. | Tu as l'air fatigué. | | |
+hope | verb | espérer | | | | /hoʊp/ | émotions | I hope you're well. | J'espère que tu vas bien. | | |
+decide | verb | décider | | | de-CIDE | /dɪˈsaɪd/ | quotidien | We decided to stay at home. | Nous avons décidé de rester à la maison. | | |
+explain | verb | expliquer | | | ex-PLAIN | /ɪkˈspleɪn/ | communication | Can you explain this word? | Tu peux expliquer ce mot ? | | |
+hold | verb | tenir | | | | /hoʊld/ | quotidien | Hold my bag, please. | Tiens mon sac, s'il te plaît. | i | |
+grow | verb | grandir / pousser | | | | /ɡroʊ/ | nature | Children grow fast. | Les enfants grandissent vite. | i | |
+offer | verb | offrir / proposer | | | OF-fer | /ˈɑːfɚ/ | communication | He offered me a coffee. | Il m'a proposé un café. | | |
+build | verb | construire | | | | /bɪld/ | maison | They are building a new school. | Ils construisent une nouvelle école. | i | |
+break | verb | casser | | | | /breɪk/ | quotidien | I broke a glass. | J'ai cassé un verre. | i | |
+catch | verb | attraper | | | | /kætʃ/ | sport | Catch the ball! | Attrape la balle ! | i | |
+check | verb | vérifier | | | | /tʃek/ | travail | Check your answers. | Vérifie tes réponses. | | |
+climb | verb | grimper / escalader | | | | /klaɪm/ | sport | We climbed the mountain. | Nous avons escaladé la montagne. | i | |
+collect | verb | collectionner / ramasser | | | col-LECT | /kəˈlekt/ | loisirs | He collects stamps. | Il collectionne les timbres. | | |
+compare | verb | comparer | | | com-PARE | /kəmˈper/ | quotidien | Compare the two prices. | Compare les deux prix. | | |
+complain | verb | se plaindre | | | com-PLAIN | /kəmˈpleɪn/ | communication | He always complains about the weather. | Il se plaint toujours du temps. | | |
+continue | verb | continuer | | | con-TIN-ue | /kənˈtɪnjuː/ | quotidien | Please continue. | Continuez, s'il vous plaît. | | |
+cut | verb | couper | | | | /kʌt/ | nourriture | Cut the bread, please. | Coupe le pain, s'il te plaît. | i | |
+describe | verb | décrire | | | de-SCRIBE | /dɪˈskraɪb/ | communication | Describe your house. | Décris ta maison. | | |
+die | verb | mourir | | | | /daɪ/ | santé | My grandfather died last year. | Mon grand-père est mort l'année dernière. | | |
+discover | verb | découvrir | | | dis-COV-er | /dɪˈskʌvɚ/ | voyage | We discovered a small beach. | Nous avons découvert une petite plage. | | |
+dream | verb | rêver | | | | /driːm/ | émotions | I dream of a house by the sea. | Je rêve d'une maison au bord de la mer. | | |
+earn | verb | gagner | de l'argent | | | /ɝːn/ | argent; travail | She earns a good salary. | Elle gagne bien sa vie. | | |
+enjoy | verb | apprécier / prendre plaisir à | | | en-JOY | /ɪnˈdʒɔɪ/ | émotions; loisirs | Enjoy your meal! | Bon appétit ! | | |
+fail | verb | échouer / rater | un examen | | | /feɪl/ | école | He failed his driving test. | Il a raté son permis. | | |
+feed | verb | nourrir | | | | /fiːd/ | animaux | Don't forget to feed the cat. | N'oublie pas de nourrir le chat. | i | |
+fight | verb | se battre | | | | /faɪt/ | émotions | The two boys are fighting. | Les deux garçons se battent. | i | |
+fill | verb | remplir | | | | /fɪl/ | quotidien | Fill the bottle with water. | Remplis la bouteille d'eau. | | |
+fix | verb | réparer | | repair | | /fɪks/ | maison | Can you fix my bike? | Tu peux réparer mon vélo ? | i | |
+guess | verb | deviner | | | | /ɡes/ | communication | Guess who I saw today! | Devine qui j'ai vu aujourd'hui ! | | |
+hang | verb | accrocher / suspendre | | | | /hæŋ/ | maison | Hang your coat here. | Accroche ton manteau ici. | | |
+hide | verb | cacher | | | | /haɪd/ | quotidien | The cat is hiding under the bed. | Le chat se cache sous le lit. | i | |
+hit | verb | frapper | donner un coup | | | /hɪt/ | sport | He hit the ball very hard. | Il a frappé la balle très fort. | | |
+knock | verb | frapper | à la porte | | | /nɑːk/ | maison | Someone is knocking at the door. | Quelqu'un frappe à la porte. | i | |
+hurry | verb | se dépêcher | | | HUR-ry | /ˈhɝːi/ | temps | Hurry up, we're late! | Dépêche-toi, on est en retard ! | | |
+imagine | verb | imaginer | | | i-MAG-ine | /ɪˈmædʒɪn/ | émotions | Imagine a world without cars. | Imagine un monde sans voitures. | | |
+improve | verb | améliorer | | | im-PROVE | /ɪmˈpruːv/ | école | I want to improve my English. | Je veux améliorer mon anglais. | | |
+invite | verb | inviter | | | in-VITE | /ɪnˈvaɪt/ | loisirs | We invited ten friends. | Nous avons invité dix amis. | | |
+join | verb | rejoindre / s'inscrire à | | | | /dʒɔɪn/ | loisirs | Join us for dinner! | Viens dîner avec nous ! | | |
+kill | verb | tuer | | | | /kɪl/ | santé | Smoking kills. | Fumer tue. | | |
+land | verb | atterrir | | | | /lænd/ | voyage | The plane lands at six. | L'avion atterrit à six heures. | i | |
+lie | verb | mentir | | | | /laɪ/ | communication | Don't lie to me. | Ne me mens pas. | | |
+marry | verb | épouser / se marier avec | | | MAR-ry | /ˈmeri/ | famille | Will you marry me? | Veux-tu m'épouser ? | | |
+miss | verb | manquer / rater | le bus, quelqu'un | | | /mɪs/ | transports; émotions | I missed the bus. | J'ai raté le bus. | | |
+mix | verb | mélanger | | | | /mɪks/ | nourriture | Mix the eggs and the sugar. | Mélange les œufs et le sucre. | i | |
+order | verb | commander | | | OR-der | /ˈɔːrdɚ/ | nourriture; shopping | Are you ready to order? | Vous êtes prêts à commander ? | | |
+pack | verb | faire ses bagages | | | | /pæk/ | voyage | I need to pack my suitcase. | Je dois faire ma valise. | i | |
+pass | verb | réussir | un examen | | | /pæs/ | école | I passed my exam! | J'ai réussi mon examen ! | | ≠ passer un examen (= take an exam) |
+pick | verb | cueillir / ramasser | | | | /pɪk/ | nature | We picked apples in the garden. | Nous avons cueilli des pommes dans le jardin. | i | |
+plan | verb | prévoir / planifier | | | | /plæn/ | quotidien | We are planning a trip to Rome. | Nous prévoyons un voyage à Rome. | | |
+practise | verb | pratiquer / s'exercer | | practice | PRAC-tise | /ˈpræktɪs/ | école | I practise the piano every day. | Je m'exerce au piano tous les jours. | | |
+prefer | verb | préférer | | | pre-FER | /prɪˈfɝː/ | émotions | I prefer tea to coffee. | Je préfère le thé au café. | | |
+prepare | verb | préparer | | | pre-PARE | /prɪˈper/ | quotidien | I'm preparing dinner. | Je prépare le dîner. | | |
+promise | verb | promettre | | | PROM-ise | /ˈprɑːmɪs/ | communication | I promise I'll call you. | Je te promets que je t'appellerai. | | |
+protect | verb | protéger | | | pro-TECT | /prəˈtekt/ | quotidien | Sunglasses protect your eyes. | Les lunettes de soleil protègent les yeux. | | |
+pull | verb | tirer | | | | /pʊl/ | mouvement | Pull the door. | Tirez la porte. | i | |
+push | verb | pousser | appuyer, bousculer | | | /pʊʃ/ | mouvement | Push the button. | Appuie sur le bouton. | i | |
+reach | verb | atteindre | | | | /riːtʃ/ | mouvement | I can't reach the top shelf. | Je n'arrive pas à atteindre l'étagère du haut. | | |
+receive | verb | recevoir | | | re-CEIVE | /rɪˈsiːv/ | communication | Did you receive my email? | Tu as reçu mon e-mail ? | | |
+recognize | verb | reconnaître | | recognise | REC-og-nize | /ˈrekəɡnaɪz/ | personnes | I didn't recognize you! | Je ne t'avais pas reconnu ! | | |
+relax | verb | se détendre | | | re-LAX | /rɪˈlæks/ | loisirs | I relax on the sofa after work. | Je me détends sur le canapé après le travail. | i | |
+rent | verb | louer | un appartement, une voiture | hire | | /rent/ | maison; argent | We rented a car for the holidays. | Nous avons loué une voiture pour les vacances. | | |
+return | verb | revenir / rendre | | | re-TURN | /rɪˈtɝːn/ | voyage | I'll return the book tomorrow. | Je rendrai le livre demain. | | |
+ride | verb | monter à / faire du | cheval, vélo | | | /raɪd/ | sport; transports | I ride my bike to work. | Je vais au travail à vélo. | i | |
+ring | verb | sonner | | | | /rɪŋ/ | communication | Your phone is ringing. | Ton téléphone sonne. | | |
+save | verb | économiser / sauver | | | | /seɪv/ | argent | I save money every month. | J'économise de l'argent tous les mois. | | |
+share | verb | partager | | | | /ʃer/ | quotidien | Let's share the pizza. | Partageons la pizza. | | |
+shout | verb | crier | | yell | | /ʃaʊt/ | communication | Don't shout, I can hear you. | Ne crie pas, je t'entends. | i | |
+sign | verb | signer | | | | /saɪn/ | travail | Sign here, please. | Signez ici, s'il vous plaît. | i | |
+smell | verb | sentir | une odeur | | | /smel/ | corps | It smells good in here! | Ça sent bon ici ! | i | |
+smoke | verb | fumer | | | | /smoʊk/ | santé | Do you smoke? | Tu fumes ? | i | |
+solve | verb | résoudre | | | | /sɑːlv/ | travail | We need to solve this problem. | Nous devons résoudre ce problème. | | |
+steal | verb | voler | dérober | | | /stiːl/ | ville | Someone stole my bike. | Quelqu'un a volé mon vélo. | | |
+succeed | verb | réussir | atteindre son but | | suc-CEED | /səkˈsiːd/ | travail | If you work hard, you will succeed. | Si tu travailles dur, tu réussiras. | | |
+suggest | verb | suggérer | | | sug-GEST | /səɡˈdʒest/ | communication | I suggest we take a taxi. | Je suggère qu'on prenne un taxi. | | |
+taste | verb | goûter / avoir le goût de | | | | /teɪst/ | nourriture | Taste this soup. | Goûte cette soupe. | | |
+thank | verb | remercier | | | | /θæŋk/ | communication | I want to thank you for your help. | Je veux te remercier pour ton aide. | | |
+throw | verb | lancer / jeter | | | | /θroʊ/ | sport | Throw me the ball! | Lance-moi la balle ! | i | |
+touch | verb | toucher | | | | /tʌtʃ/ | corps | Don't touch the oven! | Ne touche pas au four ! | | |
+train | verb | s'entraîner | | | | /treɪn/ | sport | I train three times a week. | Je m'entraîne trois fois par semaine. | | |
+translate | verb | traduire | | | trans-LATE | /trænsˈleɪt/ | communication | Can you translate this sentence? | Tu peux traduire cette phrase ? | | |
+trust | verb | faire confiance à | | | | /trʌst/ | émotions | I trust you. | Je te fais confiance. | | |
+worry | verb | s'inquiéter | | | WOR-ry | /ˈwɝːi/ | émotions | Don't worry, everything is fine. | Ne t'inquiète pas, tout va bien. | | |
+wake | verb | se réveiller / réveiller | | wake up | | /weɪk/ | quotidien | Don't wake the baby. | Ne réveille pas le bébé. | | |
+wish | verb | souhaiter | | | | /wɪʃ/ | émotions | I wish you a happy birthday. | Je te souhaite un joyeux anniversaire. | | |
+wonder | verb | se demander | | | WON-der | /ˈwʌndɚ/ | communication | I wonder where she is. | Je me demande où elle est. | | |
+argue | verb | se disputer | | | AR-gue | /ˈɑːrɡjuː/ | émotions; famille | My parents never argue. | Mes parents ne se disputent jamais. | | |
+avoid | verb | éviter | | | a-VOID | /əˈvɔɪd/ | quotidien | Avoid the city centre at rush hour. | Évite le centre-ville aux heures de pointe. | | |
+bake | verb | faire cuire au four | | | | /beɪk/ | nourriture | I bake bread on Sundays. | Je fais du pain le dimanche. | i | |
+belong | verb | appartenir à | | | be-LONG | /bɪˈlɑːŋ/ | quotidien | This bag belongs to my sister. | Ce sac appartient à ma sœur. | | |
+book | verb | réserver | | reserve | | /bʊk/ | voyage | I booked a table for two. | J'ai réservé une table pour deux. | | |
+boil | verb | bouillir / faire bouillir | | | | /bɔɪl/ | nourriture | Boil the water for the pasta. | Fais bouillir l'eau pour les pâtes. | i | |
+burn | verb | brûler | | | | /bɝːn/ | quotidien | Careful, you'll burn yourself! | Attention, tu vas te brûler ! | | |
+celebrate | verb | fêter / célébrer | | | CEL-e-brate | /ˈseləbreɪt/ | loisirs | Let's celebrate your birthday! | Fêtons ton anniversaire ! | i | |
+deliver | verb | livrer | | | de-LIV-er | /dɪˈlɪvɚ/ | shopping | They deliver pizzas until midnight. | Ils livrent des pizzas jusqu'à minuit. | | |
+depend | verb | dépendre (de) | | | de-PEND | /dɪˈpend/ | quotidien | It depends on the weather. | Ça dépend du temps. | | |
+drop | verb | laisser tomber | | | | /drɑːp/ | mouvement | I dropped my phone. | J'ai fait tomber mon téléphone. | | |
+enter | verb | entrer (dans) | | | EN-ter | /ˈentɚ/ | mouvement | Please enter the room. | Entrez dans la pièce, s'il vous plaît. | | |
+forgive | verb | pardonner | | | for-GIVE | /fɚˈɡɪv/ | émotions | Please forgive me. | Pardonne-moi, s'il te plaît. | | |
+lock | verb | fermer à clé | | | | /lɑːk/ | maison | Did you lock the door? | Tu as fermé la porte à clé ? | | |
+measure | verb | mesurer | | | MEAS-ure | /ˈmeʒɚ/ | maison | Measure the window. | Mesure la fenêtre. | | |
+notice | verb | remarquer | | | NO-tice | /ˈnoʊtɪs/ | quotidien | Did you notice his new car? | Tu as remarqué sa nouvelle voiture ? | | ≠ notice (fr) = instructions |
+own | verb | posséder | | | | /oʊn/ | argent | They own two houses. | Ils possèdent deux maisons. | | |
+print | verb | imprimer | | | | /prɪnt/ | tech; travail | Can you print this document? | Tu peux imprimer ce document ? | | |
+rest | verb | se reposer | | | | /rest/ | santé | You need to rest. | Tu as besoin de te reposer. | | |
+shake | verb | secouer | | | | /ʃeɪk/ | mouvement | Shake the bottle before use. | Agiter la bouteille avant utilisation. | | |
+ski | verb | skier | | | | /skiː/ | sport | We ski every winter. | Nous skions chaque hiver. | i | |
+snow | verb | neiger | | | | /snoʊ/ | météo | It's snowing! | Il neige ! | i | |
+tidy | verb | ranger | | tidy up | TI-dy | /ˈtaɪdi/ | maison | Tidy your room! | Range ta chambre ! | | |
+type | verb | taper | au clavier | | | /taɪp/ | tech | I type very fast. | Je tape très vite. | | |
+wrap | verb | emballer | | | | /ræp/ | loisirs | I need to wrap the presents. | Je dois emballer les cadeaux. | | |
+download | verb | télécharger | | | DOWN-load | /ˈdaʊnloʊd/ | tech | Download the app. | Télécharge l'application. | | |
+click | verb | cliquer | | | | /klɪk/ | tech | Click on the link. | Clique sur le lien. | | |
+delete | verb | supprimer / effacer | | | de-LETE | /dɪˈliːt/ | tech | I deleted the photo. | J'ai supprimé la photo. | | |
+chat | verb | discuter / bavarder | | | | /tʃæt/ | communication | We chatted for hours. | Nous avons discuté pendant des heures. | | |
+accept | verb | accepter | | | ac-CEPT | /əkˈsept/ | communication | Do you accept credit cards? | Vous acceptez les cartes bancaires ? | | |
+add | verb | ajouter | | | | /æd/ | quotidien | Add some salt. | Ajoute un peu de sel. | | |
+cancel | verb | annuler | | | CAN-cel | /ˈkænsəl/ | voyage | Our flight was cancelled. | Notre vol a été annulé. | | |
+cross | verb | traverser | | | | /krɑːs/ | ville | Cross the street carefully. | Traverse la rue prudemment. | i | |
+introduce | verb | présenter | une personne | | in-tro-DUCE | /ˌɪntrəˈduːs/ | personnes | Let me introduce my wife. | Permettez-moi de vous présenter ma femme. | | ≠ introduire (= insert) |
+kick | verb | donner un coup de pied | | | | /kɪk/ | sport | Kick the ball! | Tape dans le ballon ! | i | |
+park | verb | se garer | | | | /pɑːrk/ | transports | You can't park here. | Tu ne peux pas te garer ici. | | |
+waste | verb | gaspiller / perdre | du temps, de l'argent | | | /weɪst/ | argent; temps | Don't waste your time. | Ne perds pas ton temps. | | |
+hug | verb | serrer dans ses bras | | | | /hʌɡ/ | émotions | She hugged her mother. | Elle a serré sa mère dans ses bras. | i | |
+copy | verb | copier | | | COP-y | /ˈkɑːpi/ | école; tech | Don't copy your friend's homework. | Ne copie pas les devoirs de ton ami. | | |
+shine | verb | briller | | | | /ʃaɪn/ | météo | The sun is shining. | Le soleil brille. | | |
+allow | verb | permettre / autoriser | | let | al-LOW | /əˈlaʊ/ | quotidien | Dogs are not allowed here. | Les chiens ne sont pas autorisés ici. | | |
+appear | verb | apparaître | | | ap-PEAR | /əˈpɪr/ | quotidien | A man appeared at the door. | Un homme est apparu à la porte. | | |
+borrow | verb | emprunter | | | BOR-row | /ˈbɑːroʊ/ | argent | Can I borrow your pen? | Je peux emprunter ton stylo ? | | |
+lend | verb | prêter | | | | /lend/ | argent | Can you lend me ten euros? | Tu peux me prêter dix euros ? | | |

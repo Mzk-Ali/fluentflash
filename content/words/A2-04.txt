@@ -1,0 +1,116 @@
+# A2 — lot 4 : noms abstraits, école, travail, vie sociale
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+thing | noun | chose | | | | /θɪŋ/ | quotidien | I have many things to do. | J'ai beaucoup de choses à faire. | | |
+way | noun | chemin / façon | | | | /weɪ/ | quotidien | Is this the way to the station? | C'est le chemin pour la gare ? | | |
+life | noun | vie | | | | /laɪf/ | quotidien | Life is beautiful. | La vie est belle. | | |
+place | noun | endroit / lieu | | | | /pleɪs/ | ville; voyage | This is a nice place for a picnic. | C'est un bel endroit pour un pique-nique. | | |
+idea | noun | idée | | | i-DE-a | /aɪˈdiːə/ | communication | That's a good idea! | C'est une bonne idée ! | | |
+problem | noun | problème | | issue | PROB-lem | /ˈprɑːbləm/ | quotidien | No problem! | Pas de problème ! | | |
+part | noun | partie | | | | /pɑːrt/ | quotidien | The first part of the film is boring. | La première partie du film est ennuyeuse. | | |
+number | noun | nombre / numéro | | | NUM-ber | /ˈnʌmbɚ/ | nombres | What's your phone number? | Quel est ton numéro de téléphone ? | | |
+story | noun | histoire | un récit | | STO-ry | /ˈstɔːri/ | loisirs | Tell me a story. | Raconte-moi une histoire. | | |
+history | noun | histoire | le passé | | HIS-to-ry | /ˈhɪstəri/ | école | I love history. | J'adore l'histoire. | | |
+information | noun | informations / renseignements | | | in-for-MA-tion | /ˌɪnfɚˈmeɪʃən/ | communication | I need more information. | J'ai besoin de plus d'informations. | | |
+result | noun | résultat | | | re-SULT | /rɪˈzʌlt/ | école; travail | The exam results are good. | Les résultats de l'examen sont bons. | | |
+reason | noun | raison | | | REA-son | /ˈriːzən/ | communication | What's the reason? | Quelle est la raison ? | | |
+mistake | noun | erreur / faute | | error | mis-TAKE | /mɪˈsteɪk/ | école | Everyone makes mistakes. | Tout le monde fait des erreurs. | | |
+choice | noun | choix | | | | /tʃɔɪs/ | quotidien | You have no choice. | Tu n'as pas le choix. | | |
+plan | noun | plan / programme | | | | /plæn/ | quotidien | What are your plans for the weekend? | Qu'est-ce que tu as prévu ce week-end ? | | |
+future | noun | avenir / futur | | | FU-ture | /ˈfjuːtʃɚ/ | temps | Think about your future. | Pense à ton avenir. | | |
+past | noun | passé | | | | /pæst/ | temps | Forget the past. | Oublie le passé. | | |
+end | noun | fin | | | | /end/ | temps | See you at the end of the week. | À la fin de la semaine. | | |
+beginning | noun | début | | start | be-GIN-ning | /bɪˈɡɪnɪŋ/ | temps | I didn't see the beginning of the film. | Je n'ai pas vu le début du film. | | |
+middle | noun | milieu | | | MID-dle | /ˈmɪdl̩/ | quotidien | There's a table in the middle of the room. | Il y a une table au milieu de la pièce. | | |
+side | noun | côté | | | | /saɪd/ | quotidien | Drive on the left side. | Roule du côté gauche. | | |
+top | noun | haut / sommet | | | | /tɑːp/ | quotidien | We climbed to the top of the hill. | Nous sommes montés au sommet de la colline. | | |
+bottom | noun | bas / fond | | | BOT-tom | /ˈbɑːtəm/ | quotidien | Sign at the bottom of the page. | Signez en bas de la page. | | |
+front | noun | avant / devant | | | | /frʌnt/ | quotidien | Sit at the front of the bus. | Assieds-toi à l'avant du bus. | | |
+noise | noun | bruit | | | | /nɔɪz/ | ville | What's that noise? | C'est quoi, ce bruit ? | | |
+sound | noun | son | | | | /saʊnd/ | loisirs | I love the sound of the sea. | J'adore le bruit de la mer. | | |
+voice | noun | voix | | | | /vɔɪs/ | communication | She has a beautiful voice. | Elle a une belle voix. | | |
+colour | noun | couleur | | color | COL-our | /ˈkʌlɚ/ | couleurs | What colour is your car? | De quelle couleur est ta voiture ? | | |
+shape | noun | forme | | | | /ʃeɪp/ | description | The table is round in shape. | La table est de forme ronde. | | |
+age | noun | âge | | | | /eɪdʒ/ | personnes | What's your age? | Quel âge as-tu ? | | |
+address | noun | adresse | | | AD-dress | /ˈædres/ | communication | What's your address? | Quelle est ton adresse ? | | |
+dream | noun | rêve | | | | /driːm/ | émotions | I had a strange dream last night. | J'ai fait un rêve bizarre cette nuit. | | |
+fun | noun | plaisir / amusement | | | | /fʌn/ | loisirs | Have fun! | Amuse-toi bien ! | | |
+joke | noun | blague | | | | /dʒoʊk/ | communication | He tells funny jokes. | Il raconte des blagues drôles. | | |
+luck | noun | chance | | | | /lʌk/ | émotions | Good luck! | Bonne chance ! | | |
+chance | noun | occasion / possibilité | | opportunity | | /tʃæns/ | quotidien | This is your chance! | C'est ton occasion ! | | ≠ chance (= luck) |
+danger | noun | danger | | | DAN-ger | /ˈdeɪndʒɚ/ | santé | Danger! Do not enter. | Danger ! Entrée interdite. | | |
+fear | noun | peur | | | | /fɪr/ | émotions | He has a fear of flying. | Il a peur de l'avion. | | |
+love | noun | amour | | | | /lʌv/ | émotions | Love is all you need. | L'amour est tout ce dont tu as besoin. | i | |
+surprise | noun | surprise | | | sur-PRISE | /sɚˈpraɪz/ | émotions | What a nice surprise! | Quelle belle surprise ! | | |
+feeling | noun | sentiment / sensation | | | FEEL-ing | /ˈfiːlɪŋ/ | émotions | I have a strange feeling. | J'ai une drôle d'impression. | | |
+advice | noun | conseil(s) | | | ad-VICE | /ədˈvaɪs/ | communication | Can you give me some advice? | Tu peux me donner un conseil ? | | ≠ avis (= opinion) |
+answer | noun | réponse | | reply | AN-swer | /ˈænsɚ/ | communication; école | I don't know the answer. | Je ne connais pas la réponse. | | |
+conversation | noun | conversation | | | con-ver-SA-tion | /ˌkɑːnvɚˈseɪʃən/ | communication | We had a long conversation. | Nous avons eu une longue conversation. | | |
+example | noun | exemple | | | ex-AM-ple | /ɪɡˈzæmpəl/ | école | Can you give me an example? | Tu peux me donner un exemple ? | | |
+exam | noun | examen | | | ex-AM | /ɪɡˈzæm/ | école | I have an exam tomorrow. | J'ai un examen demain. | i | |
+test | noun | test / contrôle | | | | /test/ | école | We have a maths test on Friday. | Nous avons un contrôle de maths vendredi. | | |
+mark | noun | note | scolaire | grade | | /mɑːrk/ | école | I got a good mark in English. | J'ai eu une bonne note en anglais. | | |
+subject | noun | matière / sujet | | | SUB-ject | /ˈsʌbdʒekt/ | école | What's your favourite subject? | Quelle est ta matière préférée ? | | |
+maths | noun | maths | | math | | /mæθs/ | école | Maths is my favourite subject. | Les maths sont ma matière préférée. | | |
+science | noun | sciences | | | SCI-ence | /ˈsaɪəns/ | école | We have science on Tuesday. | Nous avons sciences le mardi. | | |
+geography | noun | géographie | | | ge-OG-ra-phy | /dʒiˈɑːɡrəfi/ | école | I'm good at geography. | Je suis bon en géographie. | | |
+sentence | noun | phrase | | | SEN-tence | /ˈsentəns/ | communication; école | Write a sentence with this word. | Écris une phrase avec ce mot. | | ≠ sentence (= peine, condamnation) |
+dictionary | noun | dictionnaire | | | DIC-tion-ar-y | /ˈdɪkʃəneri/ | école | Look it up in the dictionary. | Cherche-le dans le dictionnaire. | i | |
+page | noun | page | | | | /peɪdʒ/ | école | Open your books at page ten. | Ouvrez vos livres à la page dix. | | |
+course | noun | cours / formation | un programme | | | /kɔːrs/ | école; travail | I'm doing an English course. | Je suis une formation d'anglais. | | |
+meeting | noun | réunion | | | MEET-ing | /ˈmiːtɪŋ/ | travail | I have a meeting at ten. | J'ai une réunion à dix heures. | i | |
+interview | noun | entretien / interview | | | IN-ter-view | /ˈɪntɚvjuː/ | travail | I have a job interview tomorrow. | J'ai un entretien d'embauche demain. | | |
+company | noun | entreprise / société | | firm | COM-pa-ny | /ˈkʌmpəni/ | travail | She works for a big company. | Elle travaille pour une grande entreprise. | | |
+business | noun | affaires / commerce | | | BUSI-ness | /ˈbɪznəs/ | travail; argent | He's in Paris on business. | Il est à Paris pour affaires. | | |
+career | noun | carrière | | | ca-REER | /kəˈrɪr/ | travail | She wants a career in music. | Elle veut faire carrière dans la musique. | | |
+project | noun | projet | | | PROJ-ect | /ˈprɑːdʒekt/ | travail; école | We're working on a new project. | Nous travaillons sur un nouveau projet. | | |
+report | noun | rapport / reportage | | | re-PORT | /rɪˈpɔːrt/ | travail | I have to write a report. | Je dois écrire un rapport. | | |
+document | noun | document | | | DOC-u-ment | /ˈdɑːkjəmənt/ | travail | Sign this document, please. | Signez ce document, s'il vous plaît. | | |
+colleague | noun | collègue | | coworker | COL-league | /ˈkɑːliːɡ/ | travail | My colleagues are very nice. | Mes collègues sont très sympas. | | |
+experience | noun | expérience | vécue | | ex-PE-ri-ence | /ɪkˈspɪriəns/ | travail | Do you have any experience? | Avez-vous de l'expérience ? | | ≠ expérience scientifique (= experiment) |
+skill | noun | compétence / savoir-faire | | | | /skɪl/ | travail | Communication is an important skill. | La communication est une compétence importante. | | |
+break | noun | pause | | | | /breɪk/ | travail; école | Let's take a break. | Faisons une pause. | | |
+rule | noun | règle | une loi | | | /ruːl/ | quotidien | Those are the rules. | Ce sont les règles. | | |
+group | noun | groupe | | | | /ɡruːp/ | personnes | We work in groups. | Nous travaillons en groupe. | | |
+club | noun | club | | | | /klʌb/ | loisirs | I'm in a tennis club. | Je suis dans un club de tennis. | | |
+member | noun | membre | | | MEM-ber | /ˈmembɚ/ | personnes | She's a member of the team. | Elle est membre de l'équipe. | | |
+culture | noun | culture | | | CUL-ture | /ˈkʌltʃɚ/ | voyage | I love Japanese culture. | J'adore la culture japonaise. | | |
+tradition | noun | tradition | | | tra-DI-tion | /trəˈdɪʃən/ | voyage | It's an old tradition. | C'est une vieille tradition. | | |
+festival | noun | festival / fête | | | FES-ti-val | /ˈfestəvəl/ | loisirs | We go to a music festival every summer. | Nous allons à un festival de musique chaque été. | i | |
+Christmas | noun | Noël | | | CHRIST-mas | /ˈkrɪsməs/ | temps; loisirs | Merry Christmas! | Joyeux Noël ! | i | |
+Easter | noun | Pâques | | | EAS-ter | /ˈiːstɚ/ | temps; loisirs | The children look for eggs at Easter. | Les enfants cherchent des œufs à Pâques. | i | |
+wedding | noun | mariage | la cérémonie | | WED-ding | /ˈwedɪŋ/ | famille; loisirs | We're going to a wedding on Saturday. | Nous allons à un mariage samedi. | i | |
+invitation | noun | invitation | | | in-vi-TA-tion | /ˌɪnvəˈteɪʃən/ | loisirs | Thanks for the invitation. | Merci pour l'invitation. | i | |
+visit | noun | visite | | | VIS-it | /ˈvɪzɪt/ | voyage | This is my first visit to London. | C'est ma première visite à Londres. | | |
+moment | noun | moment / instant | | | MO-ment | /ˈmoʊmənt/ | temps | Wait a moment, please. | Un instant, s'il vous plaît. | | |
+date | noun | date / rendez-vous amoureux | | | | /deɪt/ | temps | What's the date today? | On est le combien aujourd'hui ? | | |
+calendar | noun | calendrier | | | CAL-en-dar | /ˈkæləndɚ/ | temps | Write it on the calendar. | Écris-le sur le calendrier. | i | |
+century | noun | siècle | | | CEN-tu-ry | /ˈsentʃəri/ | temps | This house is from the 18th century. | Cette maison date du XVIIIe siècle. | | |
+activity | noun | activité | | | ac-TIV-i-ty | /ækˈtɪvəti/ | loisirs | There are many activities for children. | Il y a beaucoup d'activités pour les enfants. | | |
+adventure | noun | aventure | | | ad-VEN-ture | /ədˈventʃɚ/ | voyage; loisirs | Our trip was a real adventure. | Notre voyage a été une vraie aventure. | | |
+difference | noun | différence | | | DIF-fer-ence | /ˈdɪfɚəns/ | description | What's the difference? | Quelle est la différence ? | | |
+kind | noun | sorte / genre | | sort | | /kaɪnd/ | description | What kind of music do you like? | Quel genre de musique aimes-tu ? | | |
+type | noun | type | | | | /taɪp/ | description | What type of car is it? | C'est quel type de voiture ? | | |
+piece | noun | morceau / bout | | | | /piːs/ | quotidien | Would you like a piece of cake? | Tu veux un morceau de gâteau ? | | |
+half | noun | moitié / demi | | | | /hæf/ | nombres | Half of the class is sick. | La moitié de la classe est malade. | | |
+pair | noun | paire | | | | /per/ | vêtements | I need a new pair of shoes. | J'ai besoin d'une nouvelle paire de chaussures. | | |
+list | noun | liste | | | | /lɪst/ | quotidien | Make a shopping list. | Fais une liste de courses. | i | |
+note | noun | note / mot | écrit | | | /noʊt/ | communication | I left a note on the table. | J'ai laissé un mot sur la table. | | |
+sign | noun | panneau / signe | | | | /saɪn/ | ville; communication | Read the sign. | Lis le panneau. | i | |
+secret | noun | secret | | | SE-cret | /ˈsiːkrət/ | communication | Can you keep a secret? | Tu sais garder un secret ? | | |
+truth | noun | vérité | | | | /truːθ/ | communication | Tell me the truth. | Dis-moi la vérité. | | |
+lie | noun | mensonge | | | | /laɪ/ | communication | That's a lie! | C'est un mensonge ! | | |
+peace | noun | paix | | | | /piːs/ | quotidien | We want peace. | Nous voulons la paix. | | |
+war | noun | guerre | | | | /wɔːr/ | quotidien | My grandfather was in the war. | Mon grand-père a fait la guerre. | | |
+fire | noun | feu / incendie | | | | /faɪr/ | maison; nature | We sat around the fire. | Nous étions assis autour du feu. | i | |
+energy | noun | énergie | | | EN-er-gy | /ˈenɚdʒi/ | santé | I have no energy today. | Je n'ai pas d'énergie aujourd'hui. | | |
+metal | noun | métal | | | MET-al | /ˈmetəl/ | maison | The chair is made of metal. | La chaise est en métal. | | |
+plastic | noun | plastique | | | PLAS-tic | /ˈplæstɪk/ | maison; nature | Don't use plastic bags. | N'utilise pas de sacs en plastique. | | |
+gold | noun | or | le métal | | | /ɡoʊld/ | argent | Her ring is made of gold. | Sa bague est en or. | i | |
+silver | noun | argent | le métal | | SIL-ver | /ˈsɪlvɚ/ | argent | He won a silver medal. | Il a gagné une médaille d'argent. | i | |
+pollution | noun | pollution | | | pol-LU-tion | /pəˈluːʃən/ | nature; ville | Pollution is a big problem in cities. | La pollution est un gros problème dans les villes. | i | |
+diet | noun | alimentation / régime | | | DI-et | /ˈdaɪət/ | santé; nourriture | A good diet is important. | Une bonne alimentation est importante. | | |
+exercise | noun | exercice | | | EX-er-cise | /ˈeksɚsaɪz/ | sport; école | Exercise is good for your heart. | L'exercice est bon pour le cœur. | | |
+sleep | noun | sommeil | | | | /sliːp/ | santé | I need more sleep. | J'ai besoin de plus de sommeil. | | |
+habit | noun | habitude | | | HAB-it | /ˈhæbɪt/ | quotidien | Smoking is a bad habit. | Fumer est une mauvaise habitude. | | |
+appointment | noun | rendez-vous | médecin, travail | | ap-POINT-ment | /əˈpɔɪntmənt/ | santé; travail | I have a doctor's appointment at three. | J'ai rendez-vous chez le médecin à trois heures. | | |
+emergency | noun | urgence | | | e-MER-gen-cy | /ɪˈmɝːdʒənsi/ | santé | In an emergency, call 112. | En cas d'urgence, appelle le 112. | | |

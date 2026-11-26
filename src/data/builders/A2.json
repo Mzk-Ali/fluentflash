@@ -1,0 +1,1263 @@
+[
+  {
+    "id": "s_a2_0001",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Tu as déjà… ? / Je n'ai jamais…",
+    "en": [
+      "Have you ever…?",
+      "I've never…"
+    ],
+    "note": "Present perfect pour une expérience, sans moment précis : have + participe passé.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0001.m4a",
+    "drills": [
+      {
+        "fr": "Tu as déjà mangé des sushis ?",
+        "en": [
+          "Have you ever eaten sushi?",
+          "Have you ever had sushi?"
+        ]
+      },
+      {
+        "fr": "Je n'ai jamais vu la mer.",
+        "en": [
+          "I've never seen the sea.",
+          "I have never seen the sea."
+        ]
+      },
+      {
+        "fr": "Tu es déjà allé en Irlande ?",
+        "en": [
+          "Have you ever been to Ireland?"
+        ]
+      },
+      {
+        "fr": "Elle n'a jamais pris l'avion.",
+        "en": [
+          "She's never flown.",
+          "She has never been on a plane."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0002",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Je viens de…",
+    "en": [
+      "I've just…"
+    ],
+    "note": "have just + participe passé : action très récente.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0002.m4a",
+    "drills": [
+      {
+        "fr": "Je viens d'arriver.",
+        "en": [
+          "I've just arrived.",
+          "I have just arrived."
+        ]
+      },
+      {
+        "fr": "Elle vient de partir.",
+        "en": [
+          "She's just left.",
+          "She has just left."
+        ]
+      },
+      {
+        "fr": "Nous venons de manger.",
+        "en": [
+          "We've just eaten.",
+          "We have just eaten."
+        ]
+      },
+      {
+        "fr": "Le film vient de commencer.",
+        "en": [
+          "The film has just started.",
+          "The movie has just started."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0003",
+    "level": "A2",
+    "type": "builder",
+    "fr": "J'ai déjà… / Pas encore",
+    "en": [
+      "I've already…",
+      "… yet"
+    ],
+    "note": "already dans une phrase affirmative ; yet dans une question ou une négation, en fin de phrase.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0003.m4a",
+    "drills": [
+      {
+        "fr": "J'ai déjà fini.",
+        "en": [
+          "I've already finished.",
+          "I have already finished."
+        ]
+      },
+      {
+        "fr": "Tu as fini tes devoirs ?",
+        "en": [
+          "Have you finished your homework yet?",
+          "Have you finished your homework?"
+        ]
+      },
+      {
+        "fr": "Je n'ai pas encore mangé.",
+        "en": [
+          "I haven't eaten yet."
+        ]
+      },
+      {
+        "fr": "Elle a déjà visité Rome.",
+        "en": [
+          "She's already visited Rome.",
+          "She has already visited Rome."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0004",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Tu n'es pas obligé de…",
+    "en": [
+      "You don't have to…"
+    ],
+    "note": "don't have to = pas obligé. Attention : mustn't = interdit !",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0004.m4a",
+    "drills": [
+      {
+        "fr": "Tu n'es pas obligé de venir.",
+        "en": [
+          "You don't have to come."
+        ]
+      },
+      {
+        "fr": "Je n'ai pas besoin de travailler demain.",
+        "en": [
+          "I don't have to work tomorrow."
+        ]
+      },
+      {
+        "fr": "Il n'est pas obligé de payer.",
+        "en": [
+          "He doesn't have to pay."
+        ]
+      },
+      {
+        "fr": "On n'est pas obligés de partir tôt.",
+        "en": [
+          "We don't have to leave early."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0005",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Il ne faut pas… / C'est interdit de…",
+    "en": [
+      "You mustn't…",
+      "You can't…"
+    ],
+    "note": "mustn't = interdiction. À l'oral, on dit souvent You can't…",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0005.m4a",
+    "drills": [
+      {
+        "fr": "Tu ne dois pas fumer ici.",
+        "en": [
+          "You mustn't smoke here.",
+          "You can't smoke here."
+        ]
+      },
+      {
+        "fr": "Il ne faut pas toucher.",
+        "en": [
+          "You mustn't touch.",
+          "You mustn't touch it."
+        ]
+      },
+      {
+        "fr": "Tu ne dois pas le dire à Tom.",
+        "en": [
+          "You mustn't tell Tom."
+        ]
+      },
+      {
+        "fr": "On ne doit pas courir au bord de la piscine.",
+        "en": [
+          "You mustn't run by the pool.",
+          "You can't run by the pool."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0006",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Tu devrais…",
+    "en": [
+      "You should…"
+    ],
+    "note": "should + verbe pour donner un conseil. Négatif : shouldn't.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0006.m4a",
+    "drills": [
+      {
+        "fr": "Tu devrais te reposer.",
+        "en": [
+          "You should rest.",
+          "You should get some rest."
+        ]
+      },
+      {
+        "fr": "Tu devrais aller voir un médecin.",
+        "en": [
+          "You should see a doctor.",
+          "You should go to the doctor."
+        ]
+      },
+      {
+        "fr": "Tu ne devrais pas boire autant.",
+        "en": [
+          "You shouldn't drink so much."
+        ]
+      },
+      {
+        "fr": "Qu'est-ce que je devrais faire ?",
+        "en": [
+          "What should I do?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0007",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Je vais… (décision, promesse)",
+    "en": [
+      "I'll…",
+      "I will…"
+    ],
+    "note": "will : décision prise sur le moment, promesse, offre, prédiction. Négatif : won't.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0007.m4a",
+    "drills": [
+      {
+        "fr": "Je te rappelle ce soir.",
+        "en": [
+          "I'll call you back tonight.",
+          "I'll call you back this evening."
+        ]
+      },
+      {
+        "fr": "Je vais t'aider.",
+        "en": [
+          "I'll help you."
+        ]
+      },
+      {
+        "fr": "Je prends le poulet.",
+        "en": [
+          "I'll have the chicken."
+        ]
+      },
+      {
+        "fr": "Je ne le dirai à personne.",
+        "en": [
+          "I won't tell anyone."
+        ]
+      },
+      {
+        "fr": "Il fera beau demain.",
+        "en": [
+          "It'll be sunny tomorrow.",
+          "It will be sunny tomorrow."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0008",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Tu veux… ? (proposer)",
+    "en": [
+      "Would you like…?"
+    ],
+    "note": "Would you like + nom ; Would you like to + verbe. Plus poli que Do you want…?",
+    "spokenForm": "Wouldja like…?",
+    "audio": "audio/en_US/s_a2_0008.m4a",
+    "drills": [
+      {
+        "fr": "Tu veux un café ?",
+        "en": [
+          "Would you like a coffee?"
+        ]
+      },
+      {
+        "fr": "Voulez-vous vous asseoir ?",
+        "en": [
+          "Would you like to sit down?"
+        ]
+      },
+      {
+        "fr": "Tu veux venir avec nous ?",
+        "en": [
+          "Would you like to come with us?"
+        ]
+      },
+      {
+        "fr": "Vous voulez autre chose ?",
+        "en": [
+          "Would you like anything else?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0009",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Et si on… ? / Et… ?",
+    "en": [
+      "How about…?",
+      "What about…?"
+    ],
+    "note": "How about + -ing ou + nom pour proposer.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0009.m4a",
+    "drills": [
+      {
+        "fr": "Et si on allait au cinéma ?",
+        "en": [
+          "How about going to the cinema?",
+          "What about going to the cinema?"
+        ]
+      },
+      {
+        "fr": "Et une pizza ?",
+        "en": [
+          "How about a pizza?",
+          "What about a pizza?"
+        ]
+      },
+      {
+        "fr": "Et si on se retrouvait à six heures ?",
+        "en": [
+          "How about meeting at six?"
+        ]
+      },
+      {
+        "fr": "Et toi ?",
+        "en": [
+          "What about you?",
+          "How about you?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0010",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Pourrais-tu… ?",
+    "en": [
+      "Could you…?"
+    ],
+    "note": "Demande polie. Encore plus poli : Would you mind + -ing?",
+    "spokenForm": "Couldja…?",
+    "audio": "audio/en_US/s_a2_0010.m4a",
+    "drills": [
+      {
+        "fr": "Pourriez-vous m'aider ?",
+        "en": [
+          "Could you help me?"
+        ]
+      },
+      {
+        "fr": "Tu pourrais fermer la fenêtre ?",
+        "en": [
+          "Could you close the window?",
+          "Could you shut the window?"
+        ]
+      },
+      {
+        "fr": "Pourriez-vous parler plus fort ?",
+        "en": [
+          "Could you speak louder?",
+          "Could you speak up?"
+        ]
+      },
+      {
+        "fr": "Tu pourrais m'envoyer l'adresse ?",
+        "en": [
+          "Could you send me the address?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0011",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Plus… que",
+    "en": [
+      "…-er than",
+      "more… than"
+    ],
+    "note": "Adjectif court : -er than (taller). Adjectif long : more… than. Irréguliers : better, worse.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0011.m4a",
+    "drills": [
+      {
+        "fr": "Il est plus grand que moi.",
+        "en": [
+          "He's taller than me.",
+          "He is taller than I am."
+        ]
+      },
+      {
+        "fr": "Le train est plus rapide que le bus.",
+        "en": [
+          "The train is faster than the bus."
+        ]
+      },
+      {
+        "fr": "Ce livre est plus intéressant que le film.",
+        "en": [
+          "This book is more interesting than the film."
+        ]
+      },
+      {
+        "fr": "C'est moins cher en ligne.",
+        "en": [
+          "It's cheaper online."
+        ]
+      },
+      {
+        "fr": "Elle est plus âgée que son frère.",
+        "en": [
+          "She's older than her brother."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0012",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Le plus…",
+    "en": [
+      "the -est…",
+      "the most…"
+    ],
+    "note": "Superlatif : the + adjectif-est (the tallest) ou the most + adjectif long. Irréguliers : the best, the worst.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0012.m4a",
+    "drills": [
+      {
+        "fr": "C'est la plus haute montagne du pays.",
+        "en": [
+          "It's the highest mountain in the country."
+        ]
+      },
+      {
+        "fr": "C'est le meilleur restaurant de la ville.",
+        "en": [
+          "It's the best restaurant in town.",
+          "It's the best restaurant in the city."
+        ]
+      },
+      {
+        "fr": "C'est le film le plus drôle de l'année.",
+        "en": [
+          "It's the funniest film of the year."
+        ]
+      },
+      {
+        "fr": "C'est la chose la plus importante.",
+        "en": [
+          "It's the most important thing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0013",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Aussi… que",
+    "en": [
+      "as… as"
+    ],
+    "note": "as + adjectif + as. Négatif : not as… as.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0013.m4a",
+    "drills": [
+      {
+        "fr": "Il est aussi grand que son père.",
+        "en": [
+          "He's as tall as his father."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas aussi cher que je pensais.",
+        "en": [
+          "It's not as expensive as I thought.",
+          "It isn't as expensive as I thought."
+        ]
+      },
+      {
+        "fr": "Elle court aussi vite que moi.",
+        "en": [
+          "She runs as fast as me.",
+          "She runs as fast as I do."
+        ]
+      },
+      {
+        "fr": "Le français est aussi difficile que l'anglais ?",
+        "en": [
+          "Is French as difficult as English?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0014",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Trop… / Pas assez…",
+    "en": [
+      "too…",
+      "not… enough"
+    ],
+    "note": "too + adjectif ; adjectif + enough (enough se place après l'adjectif).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0014.m4a",
+    "drills": [
+      {
+        "fr": "Il fait trop chaud.",
+        "en": [
+          "It's too hot."
+        ]
+      },
+      {
+        "fr": "Je suis trop fatigué pour sortir.",
+        "en": [
+          "I'm too tired to go out."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas assez grand.",
+        "en": [
+          "It's not big enough.",
+          "It isn't big enough."
+        ]
+      },
+      {
+        "fr": "Tu n'as pas assez dormi.",
+        "en": [
+          "You didn't sleep enough.",
+          "You haven't slept enough."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0015",
+    "level": "A2",
+    "type": "builder",
+    "fr": "J'étais en train de…",
+    "en": [
+      "I was + -ing",
+      "I was doing…"
+    ],
+    "note": "Passé continu : action en cours à un moment du passé, souvent interrompue (when + prétérit).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0015.m4a",
+    "drills": [
+      {
+        "fr": "Je dormais quand tu as appelé.",
+        "en": [
+          "I was sleeping when you called."
+        ]
+      },
+      {
+        "fr": "Qu'est-ce que tu faisais hier à huit heures ?",
+        "en": [
+          "What were you doing at eight yesterday?",
+          "What were you doing yesterday at eight?"
+        ]
+      },
+      {
+        "fr": "Il pleuvait.",
+        "en": [
+          "It was raining."
+        ]
+      },
+      {
+        "fr": "Nous regardions la télé.",
+        "en": [
+          "We were watching TV."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0016",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Il y a… (dans le passé)",
+    "en": [
+      "… ago"
+    ],
+    "note": "ago se place après la durée, avec le prétérit.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0016.m4a",
+    "drills": [
+      {
+        "fr": "Je suis arrivé il y a une heure.",
+        "en": [
+          "I arrived an hour ago."
+        ]
+      },
+      {
+        "fr": "Elle est partie il y a cinq minutes.",
+        "en": [
+          "She left five minutes ago."
+        ]
+      },
+      {
+        "fr": "C'était il y a longtemps.",
+        "en": [
+          "It was a long time ago."
+        ]
+      },
+      {
+        "fr": "Je l'ai vu il y a deux jours.",
+        "en": [
+          "I saw him two days ago."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0017",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Ça vous dérange si… ?",
+    "en": [
+      "Do you mind if I…?"
+    ],
+    "note": "Réponse polie pour accepter : No, not at all / Go ahead.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0017.m4a",
+    "drills": [
+      {
+        "fr": "Ça vous dérange si j'ouvre la fenêtre ?",
+        "en": [
+          "Do you mind if I open the window?"
+        ]
+      },
+      {
+        "fr": "Ça te dérange si je fume ?",
+        "en": [
+          "Do you mind if I smoke?"
+        ]
+      },
+      {
+        "fr": "Ça vous dérange si je m'assieds ici ?",
+        "en": [
+          "Do you mind if I sit here?"
+        ]
+      },
+      {
+        "fr": "Ça te dérange si j'emprunte ta voiture ?",
+        "en": [
+          "Do you mind if I borrow your car?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0018",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Il faut (une durée) pour…",
+    "en": [
+      "It takes…",
+      "It took…"
+    ],
+    "note": "It takes + durée + to + verbe. Avec une personne : It takes me an hour.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0018.m4a",
+    "drills": [
+      {
+        "fr": "Il faut deux heures pour aller à Londres.",
+        "en": [
+          "It takes two hours to get to London.",
+          "It takes two hours to go to London."
+        ]
+      },
+      {
+        "fr": "Ça m'a pris une heure.",
+        "en": [
+          "It took me an hour."
+        ]
+      },
+      {
+        "fr": "Combien de temps faut-il pour cuire le riz ?",
+        "en": [
+          "How long does it take to cook rice?",
+          "How long does rice take to cook?"
+        ]
+      },
+      {
+        "fr": "Ça ne prend que cinq minutes.",
+        "en": [
+          "It only takes five minutes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0019",
+    "level": "A2",
+    "type": "builder",
+    "fr": "J'espère que…",
+    "en": [
+      "I hope…",
+      "I hope that…"
+    ],
+    "note": "hope + présent ou will. J'espère que non = I hope not.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0019.m4a",
+    "drills": [
+      {
+        "fr": "J'espère que tu vas bien.",
+        "en": [
+          "I hope you're well.",
+          "I hope you are well."
+        ]
+      },
+      {
+        "fr": "J'espère qu'il fera beau.",
+        "en": [
+          "I hope it'll be sunny.",
+          "I hope the weather will be nice."
+        ]
+      },
+      {
+        "fr": "J'espère te revoir bientôt.",
+        "en": [
+          "I hope to see you again soon."
+        ]
+      },
+      {
+        "fr": "J'espère que non.",
+        "en": [
+          "I hope not."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0020",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Je vois… demain (projet prévu)",
+    "en": [
+      "I'm meeting…",
+      "I'm seeing…"
+    ],
+    "note": "Présent continu pour un rendez-vous ou un projet déjà organisé.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0020.m4a",
+    "drills": [
+      {
+        "fr": "Je vois Tom demain.",
+        "en": [
+          "I'm seeing Tom tomorrow.",
+          "I'm meeting Tom tomorrow."
+        ]
+      },
+      {
+        "fr": "Nous partons vendredi.",
+        "en": [
+          "We're leaving on Friday."
+        ]
+      },
+      {
+        "fr": "Qu'est-ce que tu fais samedi ?",
+        "en": [
+          "What are you doing on Saturday?"
+        ]
+      },
+      {
+        "fr": "Je dîne chez mes parents ce soir.",
+        "en": [
+          "I'm having dinner at my parents' tonight.",
+          "I'm having dinner with my parents tonight."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0021",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Quand j'étais petit…",
+    "en": [
+      "When I was a child…",
+      "When I was little…"
+    ],
+    "note": "Prétérit pour des souvenirs (ou used to, B1).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0021.m4a",
+    "drills": [
+      {
+        "fr": "Quand j'étais petit, j'habitais à la campagne.",
+        "en": [
+          "When I was a child, I lived in the country.",
+          "When I was little, I lived in the countryside."
+        ]
+      },
+      {
+        "fr": "Quand j'étais jeune, je jouais au foot.",
+        "en": [
+          "When I was young, I played football."
+        ]
+      },
+      {
+        "fr": "Quand elle était petite, elle avait peur du noir.",
+        "en": [
+          "When she was little, she was afraid of the dark."
+        ]
+      },
+      {
+        "fr": "Quand on était enfants, on allait à la plage.",
+        "en": [
+          "When we were children, we went to the beach.",
+          "When we were kids, we used to go to the beach."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0022",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Si tu veux…",
+    "en": [
+      "If you want…",
+      "If you like…"
+    ],
+    "note": "if + présent dans la condition.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0022.m4a",
+    "drills": [
+      {
+        "fr": "Si tu veux, on peut y aller ensemble.",
+        "en": [
+          "If you want, we can go together."
+        ]
+      },
+      {
+        "fr": "Viens si tu veux.",
+        "en": [
+          "Come if you want.",
+          "Come if you like."
+        ]
+      },
+      {
+        "fr": "Si tu as faim, il y a du pain.",
+        "en": [
+          "If you're hungry, there's some bread."
+        ]
+      },
+      {
+        "fr": "Si tu as le temps, appelle-moi.",
+        "en": [
+          "If you have time, call me."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0023",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Je cherche…",
+    "en": [
+      "I'm looking for…"
+    ],
+    "note": "look for = chercher ; look at = regarder ; look after = s'occuper de.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0023.m4a",
+    "drills": [
+      {
+        "fr": "Je cherche la gare.",
+        "en": [
+          "I'm looking for the station."
+        ]
+      },
+      {
+        "fr": "Je cherche un travail.",
+        "en": [
+          "I'm looking for a job."
+        ]
+      },
+      {
+        "fr": "Tu cherches quelque chose ?",
+        "en": [
+          "Are you looking for something?",
+          "Are you looking for anything?"
+        ]
+      },
+      {
+        "fr": "Nous cherchons un appartement.",
+        "en": [
+          "We're looking for a flat.",
+          "We're looking for an apartment."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0024",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Tu as l'air… / Ça a l'air…",
+    "en": [
+      "You look…",
+      "It looks…"
+    ],
+    "note": "look + adjectif ; look like + nom (on dirait).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0024.m4a",
+    "drills": [
+      {
+        "fr": "Tu as l'air fatigué.",
+        "en": [
+          "You look tired."
+        ]
+      },
+      {
+        "fr": "Ça a l'air délicieux.",
+        "en": [
+          "It looks delicious."
+        ]
+      },
+      {
+        "fr": "Elle a l'air contente.",
+        "en": [
+          "She looks happy."
+        ]
+      },
+      {
+        "fr": "On dirait qu'il va pleuvoir.",
+        "en": [
+          "It looks like rain.",
+          "It looks like it's going to rain."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0025",
+    "level": "A2",
+    "type": "builder",
+    "fr": "J'ai peur de…",
+    "en": [
+      "I'm afraid of…",
+      "I'm scared of…"
+    ],
+    "note": "be afraid of + nom ou + -ing.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0025.m4a",
+    "drills": [
+      {
+        "fr": "J'ai peur des araignées.",
+        "en": [
+          "I'm afraid of spiders.",
+          "I'm scared of spiders."
+        ]
+      },
+      {
+        "fr": "Il a peur du noir.",
+        "en": [
+          "He's afraid of the dark."
+        ]
+      },
+      {
+        "fr": "De quoi as-tu peur ?",
+        "en": [
+          "What are you afraid of?",
+          "What are you scared of?"
+        ]
+      },
+      {
+        "fr": "Je n'ai pas peur.",
+        "en": [
+          "I'm not afraid.",
+          "I'm not scared."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0026",
+    "level": "A2",
+    "type": "builder",
+    "fr": "J'apprends à…",
+    "en": [
+      "I'm learning to…"
+    ],
+    "note": "learn to + verbe ; learn + nom (learn English).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0026.m4a",
+    "drills": [
+      {
+        "fr": "J'apprends à conduire.",
+        "en": [
+          "I'm learning to drive."
+        ]
+      },
+      {
+        "fr": "Elle apprend à nager.",
+        "en": [
+          "She's learning to swim."
+        ]
+      },
+      {
+        "fr": "J'apprends à jouer de la guitare.",
+        "en": [
+          "I'm learning to play the guitar."
+        ]
+      },
+      {
+        "fr": "Tu apprends à cuisiner ?",
+        "en": [
+          "Are you learning to cook?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0027",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Je suis sûr que…",
+    "en": [
+      "I'm sure…",
+      "I'm sure that…"
+    ],
+    "note": "Contraire : I'm not sure (if)…",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0027.m4a",
+    "drills": [
+      {
+        "fr": "Je suis sûr que tu vas réussir.",
+        "en": [
+          "I'm sure you'll pass.",
+          "I'm sure you'll succeed."
+        ]
+      },
+      {
+        "fr": "Je ne suis pas sûr.",
+        "en": [
+          "I'm not sure."
+        ]
+      },
+      {
+        "fr": "Je suis sûr qu'il va venir.",
+        "en": [
+          "I'm sure he'll come.",
+          "I'm sure he's going to come."
+        ]
+      },
+      {
+        "fr": "Tu en es sûr ?",
+        "en": [
+          "Are you sure?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0028",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Je suis content de…",
+    "en": [
+      "I'm happy to…",
+      "I'm glad to…"
+    ],
+    "note": "glad / happy + to + verbe, ou + phrase.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0028.m4a",
+    "drills": [
+      {
+        "fr": "Je suis content de te voir.",
+        "en": [
+          "I'm happy to see you.",
+          "I'm glad to see you."
+        ]
+      },
+      {
+        "fr": "Nous sommes heureux d'être ici.",
+        "en": [
+          "We're happy to be here."
+        ]
+      },
+      {
+        "fr": "Ravi de vous aider.",
+        "en": [
+          "Happy to help.",
+          "Glad to help."
+        ]
+      },
+      {
+        "fr": "Je suis content que tu sois venu.",
+        "en": [
+          "I'm glad you came."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0029",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Je ne sais pas comment… / quoi…",
+    "en": [
+      "I don't know how to…",
+      "I don't know what to…"
+    ],
+    "note": "Question word + to + verbe.",
+    "spokenForm": "I dunno how to…",
+    "audio": "audio/en_US/s_a2_0029.m4a",
+    "drills": [
+      {
+        "fr": "Je ne sais pas comment faire.",
+        "en": [
+          "I don't know how to do it."
+        ]
+      },
+      {
+        "fr": "Je ne sais pas quoi dire.",
+        "en": [
+          "I don't know what to say."
+        ]
+      },
+      {
+        "fr": "Je ne sais pas où aller.",
+        "en": [
+          "I don't know where to go."
+        ]
+      },
+      {
+        "fr": "Je ne sais pas quoi faire.",
+        "en": [
+          "I don't know what to do."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0030",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Tu sais… ?",
+    "en": [
+      "Do you know…?"
+    ],
+    "note": "Question indirecte : l'ordre reste sujet + verbe (where the station is, pas where is the station).",
+    "spokenForm": "D'you know…?",
+    "audio": "audio/en_US/s_a2_0030.m4a",
+    "drills": [
+      {
+        "fr": "Tu sais où est la gare ?",
+        "en": [
+          "Do you know where the station is?"
+        ]
+      },
+      {
+        "fr": "Tu sais quelle heure il est ?",
+        "en": [
+          "Do you know what time it is?"
+        ]
+      },
+      {
+        "fr": "Vous savez s'il est là ?",
+        "en": [
+          "Do you know if he's here?",
+          "Do you know if he is here?"
+        ]
+      },
+      {
+        "fr": "Tu connais Paul ?",
+        "en": [
+          "Do you know Paul?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a2_0031",
+    "level": "A2",
+    "type": "builder",
+    "fr": "Tu as passé un bon… ?",
+    "en": [
+      "Did you have a good…?"
+    ],
+    "note": "Question au prétérit : did + sujet + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a2_0031.m4a",
+    "drills": [
+      {
+        "fr": "Tu as passé un bon week-end ?",
+        "en": [
+          "Did you have a good weekend?",
+          "Did you have a nice weekend?"
+        ]
+      },
+      {
+        "fr": "Vous avez fait bon voyage ?",
+        "en": [
+          "Did you have a good trip?",
+          "Did you have a good journey?"
+        ]
+      },
+      {
+        "fr": "Tu as bien dormi ?",
+        "en": [
+          "Did you sleep well?"
+        ]
+      },
+      {
+        "fr": "Tu t'es bien amusé ?",
+        "en": [
+          "Did you have fun?",
+          "Did you have a good time?"
+        ]
+      }
+    ]
+  }
+]

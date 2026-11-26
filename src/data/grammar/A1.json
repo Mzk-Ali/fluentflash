@@ -1,0 +1,1171 @@
+[
+  {
+    "id": "g_a1_0001",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Le verbe be : am, is, are",
+    "rule": "be = être. I am (I'm), he / she / it is ('s), we / you / they are ('re). Négation : am not, isn't, aren't. Question : on inverse le sujet et le verbe (Are you…?).",
+    "frTrap": "be sert aussi pour l'âge et certaines sensations : I'm 20 (j'ai 20 ans), I'm hungry (j'ai faim), I'm cold (j'ai froid).",
+    "examples": [
+      {
+        "en": "I'm a student.",
+        "fr": "Je suis étudiant."
+      },
+      {
+        "en": "She isn't at home.",
+        "fr": "Elle n'est pas à la maison."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il est médecin.",
+        "en": [
+          "He's a doctor.",
+          "He is a doctor."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nous ne sommes pas fatigués.",
+        "en": [
+          "We aren't tired.",
+          "We're not tired.",
+          "We are not tired."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai trente ans.",
+        "en": [
+          "I'm thirty.",
+          "I'm thirty years old.",
+          "I am thirty."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "They ___ my friends.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": "are"
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ you ready?",
+        "options": [
+          "Is",
+          "Are",
+          "Do"
+        ],
+        "answer": "Are"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I have 25 years.",
+        "answer": "I'm 25."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She are French.",
+        "answer": "She's French."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0019"
+    ]
+  },
+  {
+    "id": "g_a1_0002",
+    "level": "A1",
+    "type": "grammar",
+    "title": "have et have got",
+    "rule": "have = avoir (possession, famille). He / she / it has. En anglais britannique, on dit aussi have got : I've got a car. Question : Do you have…? ou Have you got…?",
+    "frTrap": "avoir faim, avoir froid, avoir raison se traduisent avec be : I'm hungry, I'm cold, you're right.",
+    "examples": [
+      {
+        "en": "I have two sisters.",
+        "fr": "J'ai deux sœurs."
+      },
+      {
+        "en": "Has she got a car?",
+        "fr": "Est-ce qu'elle a une voiture ?"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il a un chien.",
+        "en": [
+          "He has a dog.",
+          "He's got a dog."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Tu as une voiture ?",
+        "en": [
+          "Do you have a car?",
+          "Have you got a car?"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "She ___ a big house.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": "has"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ hungry.",
+        "options": [
+          "have",
+          "am",
+          "has"
+        ],
+        "answer": "am"
+      },
+      {
+        "kind": "fix",
+        "prompt": "He have a new phone.",
+        "answer": "He has a new phone."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I have cold.",
+        "answer": "I'm cold."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0016"
+    ]
+  },
+  {
+    "id": "g_a1_0003",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Le présent simple",
+    "rule": "Pour les habitudes et les vérités générales : I work, you work… On ajoute -s à la 3e personne du singulier : he works, she watches, it goes.",
+    "frTrap": "Pas de présent simple pour une action en cours : « je mange » (maintenant) = I'm eating.",
+    "examples": [
+      {
+        "en": "I work in a bank.",
+        "fr": "Je travaille dans une banque."
+      },
+      {
+        "en": "She watches TV every evening.",
+        "fr": "Elle regarde la télé tous les soirs."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il habite à Londres.",
+        "en": [
+          "He lives in London."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle parle trois langues.",
+        "en": [
+          "She speaks three languages."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Le magasin ferme à six heures.",
+        "en": [
+          "The shop closes at six.",
+          "The store closes at six."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "My father ___ in an office.",
+        "options": [
+          "work",
+          "works",
+          "working"
+        ],
+        "answer": "works"
+      },
+      {
+        "kind": "choose",
+        "prompt": "The children ___ to school by bus.",
+        "options": [
+          "go",
+          "goes",
+          "going"
+        ],
+        "answer": "go"
+      },
+      {
+        "kind": "fix",
+        "prompt": "She like chocolate.",
+        "answer": "She likes chocolate."
+      },
+      {
+        "kind": "fix",
+        "prompt": "He go to work by car.",
+        "answer": "He goes to work by car."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0029"
+    ]
+  },
+  {
+    "id": "g_a1_0004",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Questions et négations avec do / does",
+    "rule": "Question : Do / Does + sujet + verbe ? Négation : don't / doesn't + verbe. Avec does et doesn't, le verbe perd son -s.",
+    "frTrap": "On ne dit pas Like you…? ni I not like : il faut l'auxiliaire do.",
+    "examples": [
+      {
+        "en": "Do you like coffee?",
+        "fr": "Tu aimes le café ?"
+      },
+      {
+        "en": "He doesn't eat meat.",
+        "fr": "Il ne mange pas de viande."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Tu travailles le lundi ?",
+        "en": [
+          "Do you work on Mondays?",
+          "Do you work on Monday?"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle n'aime pas le thé.",
+        "en": [
+          "She doesn't like tea."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Où habite-t-il ?",
+        "en": [
+          "Where does he live?"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ she speak English?",
+        "options": [
+          "Do",
+          "Does",
+          "Is"
+        ],
+        "answer": "Does"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ understand.",
+        "options": [
+          "not",
+          "don't",
+          "doesn't"
+        ],
+        "answer": "don't"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Does he works here?",
+        "answer": "Does he work here?"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I not like rain.",
+        "answer": "I don't like rain."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Where you live?",
+        "answer": "Where do you live?"
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0010",
+      "s_a1_0011"
+    ]
+  },
+  {
+    "id": "g_a1_0005",
+    "level": "A1",
+    "type": "grammar",
+    "title": "There is / there are",
+    "rule": "« Il y a » = there is (+ singulier) / there are (+ pluriel). Négation : there isn't / there aren't. Question : Is there…? / Are there…?",
+    "frTrap": "Ne jamais traduire mot à mot : « il y a » ne se dit pas it has.",
+    "examples": [
+      {
+        "en": "There's a bank near here.",
+        "fr": "Il y a une banque près d'ici."
+      },
+      {
+        "en": "There are two cats in the garden.",
+        "fr": "Il y a deux chats dans le jardin."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il y a un problème.",
+        "en": [
+          "There's a problem.",
+          "There is a problem."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il n'y a pas de pain.",
+        "en": [
+          "There's no bread.",
+          "There isn't any bread."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il y a des toilettes ici ?",
+        "en": [
+          "Is there a toilet here?",
+          "Are there any toilets here?"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "There ___ three people in the car.",
+        "options": [
+          "is",
+          "are",
+          "have"
+        ],
+        "answer": "are"
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ there a hotel in the village?",
+        "options": [
+          "Are",
+          "Is",
+          "Has"
+        ],
+        "answer": "Is"
+      },
+      {
+        "kind": "fix",
+        "prompt": "It has a park near my house.",
+        "answer": "There's a park near my house."
+      },
+      {
+        "kind": "fix",
+        "prompt": "There is many people here.",
+        "answer": "There are many people here."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0006"
+    ]
+  },
+  {
+    "id": "g_a1_0006",
+    "level": "A1",
+    "type": "grammar",
+    "title": "a ou an ?",
+    "rule": "a devant un son consonne (a car, a university), an devant un son voyelle (an apple, an hour). C'est le son qui compte, pas la lettre.",
+    "frTrap": "On met a / an devant un métier : She's a doctor (elle est médecin).",
+    "examples": [
+      {
+        "en": "I have an idea.",
+        "fr": "J'ai une idée."
+      },
+      {
+        "en": "He's an engineer.",
+        "fr": "Il est ingénieur."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "She's ___ teacher.",
+        "options": [
+          "a",
+          "an",
+          "—"
+        ],
+        "answer": "a"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I waited for ___ hour.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": "an"
+      },
+      {
+        "kind": "choose",
+        "prompt": "It's ___ university in London.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": "a"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Would you like ___ orange?",
+        "options": [
+          "a",
+          "an",
+          "—"
+        ],
+        "answer": "an"
+      },
+      {
+        "kind": "translate",
+        "fr": "Je suis infirmière.",
+        "en": [
+          "I'm a nurse."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "My brother is engineer.",
+        "answer": "My brother is an engineer."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0019"
+    ]
+  },
+  {
+    "id": "g_a1_0007",
+    "level": "A1",
+    "type": "grammar",
+    "title": "L'article : the ou rien ?",
+    "rule": "Pas d'article pour parler de quelque chose en général : I love music, Dogs are friendly. On utilise the pour une chose précise, déjà connue : The music in this café is too loud.",
+    "frTrap": "Le français dit « la musique », « les chiens » pour une généralité : en anglais, pas de the.",
+    "examples": [
+      {
+        "en": "I like cats.",
+        "fr": "J'aime les chats."
+      },
+      {
+        "en": "The cat on the sofa is mine.",
+        "fr": "Le chat sur le canapé est à moi."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "J'adore le chocolat.",
+        "en": [
+          "I love chocolate."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "La vie est belle.",
+        "en": [
+          "Life is beautiful."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Les enfants aiment les bonbons.",
+        "en": [
+          "Children love sweets.",
+          "Children love candy.",
+          "Kids love candy."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ money isn't everything.",
+        "options": [
+          "The",
+          "—",
+          "A"
+        ],
+        "answer": "—"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Can you pass me ___ salt, please?",
+        "options": [
+          "the",
+          "—",
+          "a"
+        ],
+        "answer": "the"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I hate the Mondays.",
+        "answer": "I hate Mondays."
+      },
+      {
+        "kind": "fix",
+        "prompt": "The life is short.",
+        "answer": "Life is short."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0009"
+    ]
+  },
+  {
+    "id": "g_a1_0008",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Les pluriels",
+    "rule": "En général, on ajoute -s : car → cars. -es après s, sh, ch, x : buses, watches. Consonne + y → -ies : city → cities. Irréguliers : man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice.",
+    "frTrap": "people est pluriel : people are (jamais people is). Les adjectifs ne prennent jamais de -s : big cars.",
+    "examples": [
+      {
+        "en": "Two children are playing.",
+        "fr": "Deux enfants jouent."
+      },
+      {
+        "en": "These people are very nice.",
+        "fr": "Ces gens sont très gentils."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "I have two ___.",
+        "options": [
+          "childs",
+          "children",
+          "childrens"
+        ],
+        "answer": "children"
+      },
+      {
+        "kind": "choose",
+        "prompt": "There are three ___ in the street.",
+        "options": [
+          "bus",
+          "buses",
+          "busses"
+        ],
+        "answer": "buses"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Many people ___ here.",
+        "options": [
+          "live",
+          "lives"
+        ],
+        "answer": "live"
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai mal aux pieds.",
+        "en": [
+          "My feet hurt."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "The people is friendly.",
+        "answer": "The people are friendly."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I have two bigs dogs.",
+        "answer": "I have two big dogs."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0006"
+    ]
+  },
+  {
+    "id": "g_a1_0009",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Pronoms sujets et compléments",
+    "rule": "Sujet : I, you, he, she, it, we, they. Complément (après un verbe ou une préposition) : me, you, him, her, it, us, them.",
+    "frTrap": "it remplace une chose ou un animal (« il » ou « elle »). Après une préposition, toujours le complément : with me, for him.",
+    "examples": [
+      {
+        "en": "I love her.",
+        "fr": "Je l'aime."
+      },
+      {
+        "en": "Call me tomorrow.",
+        "fr": "Appelle-moi demain."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "Can you help ___?",
+        "options": [
+          "I",
+          "me",
+          "my"
+        ],
+        "answer": "me"
+      },
+      {
+        "kind": "choose",
+        "prompt": "This gift is for ___.",
+        "options": [
+          "they",
+          "them",
+          "their"
+        ],
+        "answer": "them"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Where's my bag? — ___'s on the chair.",
+        "options": [
+          "He",
+          "She",
+          "It"
+        ],
+        "answer": "It"
+      },
+      {
+        "kind": "translate",
+        "fr": "Je le connais.",
+        "en": [
+          "I know him."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nous les aimons.",
+        "en": [
+          "We love them.",
+          "We like them."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "Give it to I.",
+        "answer": "Give it to me."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0003"
+    ]
+  },
+  {
+    "id": "g_a1_0010",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Les possessifs : my, your, his, her…",
+    "rule": "my, your, his (à lui), her (à elle), its, our, their + nom. Le possessif s'accorde avec le possesseur, pas avec l'objet possédé.",
+    "frTrap": "« sa mère » = his mother (la mère de Paul) ou her mother (la mère de Marie).",
+    "examples": [
+      {
+        "en": "Paul loves his mother.",
+        "fr": "Paul aime sa mère."
+      },
+      {
+        "en": "Marie lives with her father.",
+        "fr": "Marie habite avec son père."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "Anna is with ___ brother.",
+        "options": [
+          "his",
+          "her",
+          "its"
+        ],
+        "answer": "her"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Tom and ___ wife live in Paris.",
+        "options": [
+          "his",
+          "her",
+          "their"
+        ],
+        "answer": "his"
+      },
+      {
+        "kind": "choose",
+        "prompt": "The children are in ___ room.",
+        "options": [
+          "his",
+          "their",
+          "her"
+        ],
+        "answer": "their"
+      },
+      {
+        "kind": "translate",
+        "fr": "Notre voiture est bleue.",
+        "en": [
+          "Our car is blue."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est son vélo à elle.",
+        "en": [
+          "It's her bike."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "Marie loves his dog.",
+        "answer": "Marie loves her dog."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0016"
+    ]
+  },
+  {
+    "id": "g_a1_0011",
+    "level": "A1",
+    "type": "grammar",
+    "title": "can et can't",
+    "rule": "can + verbe sans to : capacité (savoir) ou possibilité (pouvoir). Même forme à toutes les personnes. Négation : can't (cannot). Question : Can you…?",
+    "frTrap": "Pas de to après can, et pas de -s : She can swim (pas She cans to swim).",
+    "examples": [
+      {
+        "en": "I can play the piano.",
+        "fr": "Je sais jouer du piano."
+      },
+      {
+        "en": "Can you help me?",
+        "fr": "Tu peux m'aider ?"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "She ___ speak four languages.",
+        "options": [
+          "can",
+          "cans",
+          "can to"
+        ],
+        "answer": "can"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ come tomorrow, I'm busy.",
+        "options": [
+          "can",
+          "can't",
+          "don't can"
+        ],
+        "answer": "can't"
+      },
+      {
+        "kind": "translate",
+        "fr": "Il ne sait pas conduire.",
+        "en": [
+          "He can't drive.",
+          "He cannot drive."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Tu peux répéter ?",
+        "en": [
+          "Can you repeat that?",
+          "Can you say that again?"
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "He can to swim.",
+        "answer": "He can swim."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Do you can help me?",
+        "answer": "Can you help me?"
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0002",
+      "s_a1_0003"
+    ]
+  },
+  {
+    "id": "g_a1_0012",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Les prépositions de lieu",
+    "rule": "in = dans ; on = sur ; under = sous ; next to = à côté de ; between = entre ; behind = derrière ; in front of = devant ; opposite = en face de.",
+    "frTrap": "On dit on the bus, on the train, on the plane, mais in the car. Et at home, at work, at school.",
+    "examples": [
+      {
+        "en": "The keys are on the table.",
+        "fr": "Les clés sont sur la table."
+      },
+      {
+        "en": "I'm at work.",
+        "fr": "Je suis au travail."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "The cat is ___ the bed.",
+        "options": [
+          "under",
+          "at",
+          "between"
+        ],
+        "answer": "under"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I'm ___ the bus.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "on"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She's ___ home today.",
+        "options": [
+          "in",
+          "at",
+          "on"
+        ],
+        "answer": "at"
+      },
+      {
+        "kind": "translate",
+        "fr": "La banque est à côté de la poste.",
+        "en": [
+          "The bank is next to the post office."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Je suis devant le cinéma.",
+        "en": [
+          "I'm in front of the cinema.",
+          "I'm outside the cinema."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "I'm in the bus.",
+        "answer": "I'm on the bus."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0013"
+    ]
+  },
+  {
+    "id": "g_a1_0013",
+    "level": "A1",
+    "type": "grammar",
+    "title": "La place de l'adjectif",
+    "rule": "L'adjectif se place avant le nom et ne s'accorde jamais : a red car, two red cars.",
+    "frTrap": "« une voiture rouge » = a red car (pas a car red). « des amis anciens » = old friends (pas olds friends).",
+    "examples": [
+      {
+        "en": "She has a big house.",
+        "fr": "Elle a une grande maison."
+      },
+      {
+        "en": "I like old films.",
+        "fr": "J'aime les vieux films."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Une robe bleue.",
+        "en": [
+          "A blue dress."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai des chaussures neuves.",
+        "en": [
+          "I have new shoes.",
+          "I've got new shoes."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est une ville intéressante.",
+        "en": [
+          "It's an interesting city.",
+          "It's an interesting town."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "They have ___.",
+        "options": [
+          "a dog black",
+          "a black dog",
+          "a blacks dog"
+        ],
+        "answer": "a black dog"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I bought a car red.",
+        "answer": "I bought a red car."
+      },
+      {
+        "kind": "fix",
+        "prompt": "They are olds friends.",
+        "answer": "They are old friends."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0019"
+    ]
+  },
+  {
+    "id": "g_a1_0014",
+    "level": "A1",
+    "type": "grammar",
+    "title": "L'impératif",
+    "rule": "Pour donner un ordre ou un conseil : verbe seul (Open the door). Négatif : Don't + verbe. Pour proposer : Let's + verbe.",
+    "frTrap": "Pas de sujet à l'impératif, et la négation se fait toujours avec don't : Don't touch (pas Touch not).",
+    "examples": [
+      {
+        "en": "Sit down, please.",
+        "fr": "Asseyez-vous, s'il vous plaît."
+      },
+      {
+        "en": "Don't be late!",
+        "fr": "Ne sois pas en retard !"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Ferme la fenêtre.",
+        "en": [
+          "Close the window.",
+          "Shut the window."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ne mange pas trop vite.",
+        "en": [
+          "Don't eat too fast.",
+          "Don't eat too quickly."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Allons nous promener.",
+        "en": [
+          "Let's go for a walk."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ worry, it's OK.",
+        "options": [
+          "Not",
+          "Don't",
+          "No"
+        ],
+        "answer": "Don't"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Not touch the oven!",
+        "answer": "Don't touch the oven!"
+      },
+      {
+        "kind": "fix",
+        "prompt": "You open the door, please.",
+        "answer": "Open the door, please."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0028",
+      "s_a1_0018"
+    ]
+  },
+  {
+    "id": "g_a1_0015",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Le présent continu",
+    "rule": "be + verbe-ing : action en cours maintenant ou autour de maintenant. I'm working, she's eating, they're sleeping.",
+    "frTrap": "Le français dit « je mange » : si c'est maintenant, l'anglais dit I'm eating. Certains verbes ne se mettent pas à -ing : like, know, want, understand.",
+    "examples": [
+      {
+        "en": "Look, it's raining!",
+        "fr": "Regarde, il pleut !"
+      },
+      {
+        "en": "What are you doing?",
+        "fr": "Qu'est-ce que tu fais ?"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Je travaille en ce moment.",
+        "en": [
+          "I'm working at the moment.",
+          "I'm working right now."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Les enfants dorment.",
+        "en": [
+          "The children are sleeping.",
+          "The kids are sleeping.",
+          "The children are asleep."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Be quiet, the baby ___.",
+        "options": [
+          "sleeps",
+          "is sleeping",
+          "sleep"
+        ],
+        "answer": "is sleeping"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She ___ a blue dress today.",
+        "options": [
+          "wears",
+          "is wearing",
+          "wear"
+        ],
+        "answer": "is wearing"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I am understanding you.",
+        "answer": "I understand you."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Listen! Someone sings.",
+        "answer": "Listen! Someone is singing."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0012"
+    ]
+  },
+  {
+    "id": "g_a1_0016",
+    "level": "A1",
+    "type": "grammar",
+    "title": "Les prépositions de temps : at, on, in",
+    "rule": "at + heure (at 6 o'clock, at night, at the weekend) ; on + jour ou date (on Monday, on 3 May) ; in + mois, saison, année, partie de la journée (in July, in winter, in 2020, in the morning).",
+    "frTrap": "Pas de préposition devant today, tomorrow, yesterday, next week, last year, this morning.",
+    "examples": [
+      {
+        "en": "The film starts at eight.",
+        "fr": "Le film commence à huit heures."
+      },
+      {
+        "en": "My birthday is in May.",
+        "fr": "Mon anniversaire est en mai."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "I'll see you ___ Monday.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "on"
+      },
+      {
+        "kind": "choose",
+        "prompt": "We go skiing ___ winter.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "in"
+      },
+      {
+        "kind": "choose",
+        "prompt": "The shop closes ___ 7 pm.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "at"
+      },
+      {
+        "kind": "translate",
+        "fr": "Je travaille le matin.",
+        "en": [
+          "I work in the morning."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "À demain matin.",
+        "en": [
+          "See you tomorrow morning."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "I'll call you in Friday.",
+        "answer": "I'll call you on Friday."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I met him at last week.",
+        "answer": "I met him last week."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0024"
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "p_a1_0001",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɪ/ vs /iː/",
+    "a": {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "audio": "audio/en_US/p_a1_0001_a.m4a"
+    },
+    "b": {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "audio": "audio/en_US/p_a1_0001_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0002",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɪ/ vs /iː/",
+    "a": {
+      "word": "live",
+      "ipa": "/lɪv/",
+      "audio": "audio/en_US/p_a1_0002_a.m4a"
+    },
+    "b": {
+      "word": "leave",
+      "ipa": "/liːv/",
+      "audio": "audio/en_US/p_a1_0002_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0003",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɪ/ vs /iː/",
+    "a": {
+      "word": "sit",
+      "ipa": "/sɪt/",
+      "audio": "audio/en_US/p_a1_0003_a.m4a"
+    },
+    "b": {
+      "word": "seat",
+      "ipa": "/siːt/",
+      "audio": "audio/en_US/p_a1_0003_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0004",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɪ/ vs /iː/",
+    "a": {
+      "word": "fill",
+      "ipa": "/fɪl/",
+      "audio": "audio/en_US/p_a1_0004_a.m4a"
+    },
+    "b": {
+      "word": "feel",
+      "ipa": "/fiːl/",
+      "audio": "audio/en_US/p_a1_0004_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0005",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɪ/ vs /iː/",
+    "a": {
+      "word": "it",
+      "ipa": "/ɪt/",
+      "audio": "audio/en_US/p_a1_0005_a.m4a"
+    },
+    "b": {
+      "word": "eat",
+      "ipa": "/iːt/",
+      "audio": "audio/en_US/p_a1_0005_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0006",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɪ/ vs /iː/",
+    "a": {
+      "word": "bit",
+      "ipa": "/bɪt/",
+      "audio": "audio/en_US/p_a1_0006_a.m4a"
+    },
+    "b": {
+      "word": "beat",
+      "ipa": "/biːt/",
+      "audio": "audio/en_US/p_a1_0006_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0007",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɪ/ vs /iː/",
+    "a": {
+      "word": "chip",
+      "ipa": "/tʃɪp/",
+      "audio": "audio/en_US/p_a1_0007_a.m4a"
+    },
+    "b": {
+      "word": "cheap",
+      "ipa": "/tʃiːp/",
+      "audio": "audio/en_US/p_a1_0007_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0008",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ʊ/ vs /uː/",
+    "a": {
+      "word": "full",
+      "ipa": "/fʊl/",
+      "audio": "audio/en_US/p_a1_0008_a.m4a"
+    },
+    "b": {
+      "word": "fool",
+      "ipa": "/fuːl/",
+      "audio": "audio/en_US/p_a1_0008_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0009",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ʊ/ vs /uː/",
+    "a": {
+      "word": "pull",
+      "ipa": "/pʊl/",
+      "audio": "audio/en_US/p_a1_0009_a.m4a"
+    },
+    "b": {
+      "word": "pool",
+      "ipa": "/puːl/",
+      "audio": "audio/en_US/p_a1_0009_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0010",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ʊ/ vs /uː/",
+    "a": {
+      "word": "look",
+      "ipa": "/lʊk/",
+      "audio": "audio/en_US/p_a1_0010_a.m4a"
+    },
+    "b": {
+      "word": "Luke",
+      "ipa": "/luːk/",
+      "audio": "audio/en_US/p_a1_0010_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0011",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/æ/ vs /ʌ/",
+    "a": {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "audio": "audio/en_US/p_a1_0011_a.m4a"
+    },
+    "b": {
+      "word": "hut",
+      "ipa": "/hʌt/",
+      "audio": "audio/en_US/p_a1_0011_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0012",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/æ/ vs /ʌ/",
+    "a": {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "audio": "audio/en_US/p_a1_0012_a.m4a"
+    },
+    "b": {
+      "word": "cut",
+      "ipa": "/kʌt/",
+      "audio": "audio/en_US/p_a1_0012_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0013",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/æ/ vs /ʌ/",
+    "a": {
+      "word": "bag",
+      "ipa": "/bæɡ/",
+      "audio": "audio/en_US/p_a1_0013_a.m4a"
+    },
+    "b": {
+      "word": "bug",
+      "ipa": "/bʌɡ/",
+      "audio": "audio/en_US/p_a1_0013_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0014",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/æ/ vs /ʌ/",
+    "a": {
+      "word": "cap",
+      "ipa": "/kæp/",
+      "audio": "audio/en_US/p_a1_0014_a.m4a"
+    },
+    "b": {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "audio": "audio/en_US/p_a1_0014_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0015",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/e/ vs /æ/",
+    "a": {
+      "word": "bed",
+      "ipa": "/bed/",
+      "audio": "audio/en_US/p_a1_0015_a.m4a"
+    },
+    "b": {
+      "word": "bad",
+      "ipa": "/bæd/",
+      "audio": "audio/en_US/p_a1_0015_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0016",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/e/ vs /æ/",
+    "a": {
+      "word": "men",
+      "ipa": "/men/",
+      "audio": "audio/en_US/p_a1_0016_a.m4a"
+    },
+    "b": {
+      "word": "man",
+      "ipa": "/mæn/",
+      "audio": "audio/en_US/p_a1_0016_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0017",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/e/ vs /æ/",
+    "a": {
+      "word": "pen",
+      "ipa": "/pen/",
+      "audio": "audio/en_US/p_a1_0017_a.m4a"
+    },
+    "b": {
+      "word": "pan",
+      "ipa": "/pæn/",
+      "audio": "audio/en_US/p_a1_0017_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0018",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/θ/ vs /s/",
+    "a": {
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "audio": "audio/en_US/p_a1_0018_a.m4a"
+    },
+    "b": {
+      "word": "sink",
+      "ipa": "/sɪŋk/",
+      "audio": "audio/en_US/p_a1_0018_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0019",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/θ/ vs /s/",
+    "a": {
+      "word": "thick",
+      "ipa": "/θɪk/",
+      "audio": "audio/en_US/p_a1_0019_a.m4a"
+    },
+    "b": {
+      "word": "sick",
+      "ipa": "/sɪk/",
+      "audio": "audio/en_US/p_a1_0019_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0020",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/θ/ vs /s/",
+    "a": {
+      "word": "mouth",
+      "ipa": "/maʊθ/",
+      "audio": "audio/en_US/p_a1_0020_a.m4a"
+    },
+    "b": {
+      "word": "mouse",
+      "ipa": "/maʊs/",
+      "audio": "audio/en_US/p_a1_0020_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0021",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/θ/ vs /t/",
+    "a": {
+      "word": "three",
+      "ipa": "/θriː/",
+      "audio": "audio/en_US/p_a1_0021_a.m4a"
+    },
+    "b": {
+      "word": "tree",
+      "ipa": "/triː/",
+      "audio": "audio/en_US/p_a1_0021_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0022",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ð/ vs /d/",
+    "a": {
+      "word": "they",
+      "ipa": "/ðeɪ/",
+      "audio": "audio/en_US/p_a1_0022_a.m4a"
+    },
+    "b": {
+      "word": "day",
+      "ipa": "/deɪ/",
+      "audio": "audio/en_US/p_a1_0022_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0023",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ð/ vs /d/",
+    "a": {
+      "word": "then",
+      "ipa": "/ðen/",
+      "audio": "audio/en_US/p_a1_0023_a.m4a"
+    },
+    "b": {
+      "word": "den",
+      "ipa": "/den/",
+      "audio": "audio/en_US/p_a1_0023_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0024",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/h/ vs h muet",
+    "a": {
+      "word": "hair",
+      "ipa": "/her/",
+      "audio": "audio/en_US/p_a1_0024_a.m4a"
+    },
+    "b": {
+      "word": "air",
+      "ipa": "/er/",
+      "audio": "audio/en_US/p_a1_0024_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0025",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/h/ vs h muet",
+    "a": {
+      "word": "heat",
+      "ipa": "/hiːt/",
+      "audio": "audio/en_US/p_a1_0025_a.m4a"
+    },
+    "b": {
+      "word": "eat",
+      "ipa": "/iːt/",
+      "audio": "audio/en_US/p_a1_0025_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0026",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/h/ vs h muet",
+    "a": {
+      "word": "hand",
+      "ipa": "/hænd/",
+      "audio": "audio/en_US/p_a1_0026_a.m4a"
+    },
+    "b": {
+      "word": "and",
+      "ipa": "/ænd/",
+      "audio": "audio/en_US/p_a1_0026_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0027",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/h/ vs h muet",
+    "a": {
+      "word": "high",
+      "ipa": "/haɪ/",
+      "audio": "audio/en_US/p_a1_0027_a.m4a"
+    },
+    "b": {
+      "word": "I",
+      "ipa": "/aɪ/",
+      "audio": "audio/en_US/p_a1_0027_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0028",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/ɑː/ vs /ɝː/",
+    "a": {
+      "word": "walk",
+      "ipa": "/wɑːk/",
+      "audio": "audio/en_US/p_a1_0028_a.m4a"
+    },
+    "b": {
+      "word": "work",
+      "ipa": "/wɝːk/",
+      "audio": "audio/en_US/p_a1_0028_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0029",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/w/ vs /v/",
+    "a": {
+      "word": "wet",
+      "ipa": "/wet/",
+      "audio": "audio/en_US/p_a1_0029_a.m4a"
+    },
+    "b": {
+      "word": "vet",
+      "ipa": "/vet/",
+      "audio": "audio/en_US/p_a1_0029_b.m4a"
+    }
+  },
+  {
+    "id": "p_a1_0030",
+    "level": "A1",
+    "type": "pair",
+    "contrast": "/w/ vs /v/",
+    "a": {
+      "word": "west",
+      "ipa": "/west/",
+      "audio": "audio/en_US/p_a1_0030_a.m4a"
+    },
+    "b": {
+      "word": "vest",
+      "ipa": "/vest/",
+      "audio": "audio/en_US/p_a1_0030_b.m4a"
+    }
+  }
+]

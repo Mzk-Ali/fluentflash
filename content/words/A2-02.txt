@@ -1,0 +1,123 @@
+# A2 — lot 2 : personnes, métiers, santé, maison, nourriture, animaux
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+neighbour | noun | voisin / voisine | | neighbor | NEIGH-bour | /ˈneɪbɚ/ | personnes | Our neighbours are very friendly. | Nos voisins sont très sympathiques. | | |
+uncle | noun | oncle | | | UN-cle | /ˈʌŋkəl/ | famille | My uncle lives in Canada. | Mon oncle habite au Canada. | i | |
+aunt | noun | tante | | | | /ænt/ | famille | My aunt is a teacher. | Ma tante est professeure. | i | |
+cousin | noun | cousin / cousine | | | COUS-in | /ˈkʌzən/ | famille | I have ten cousins. | J'ai dix cousins. | | |
+boyfriend | noun | petit ami | | | BOY-friend | /ˈbɔɪfrend/ | personnes | Her boyfriend is Spanish. | Son petit ami est espagnol. | i | |
+girlfriend | noun | petite amie | | | GIRL-friend | /ˈɡɝːlfrend/ | personnes | His girlfriend is very funny. | Sa petite amie est très drôle. | i | |
+couple | noun | couple | | | COU-ple | /ˈkʌpəl/ | personnes | They are a lovely couple. | Ils forment un joli couple. | i | |
+guest | noun | invité / invitée | | | | /ɡest/ | personnes; loisirs | We have guests tonight. | Nous avons des invités ce soir. | | |
+adult | noun | adulte | | grown-up | a-DULT | /əˈdʌlt/ | personnes | The ticket is ten euros for adults. | Le billet coûte dix euros pour les adultes. | | |
+teenager | noun | adolescent / ado | | teen | TEEN-a-ger | /ˈtiːneɪdʒɚ/ | personnes | Teenagers sleep a lot. | Les ados dorment beaucoup. | i | |
+king | noun | roi | | | | /kɪŋ/ | personnes | The king lives in a palace. | Le roi vit dans un palais. | i | |
+queen | noun | reine | | | | /kwiːn/ | personnes | The queen visited the city. | La reine a visité la ville. | i | |
+boss | noun | patron / chef | au travail | | | /bɑːs/ | travail | My boss is very nice. | Mon patron est très sympa. | | |
+customer | noun | client / cliente | | client | CUS-tom-er | /ˈkʌstəmɚ/ | shopping; travail | The customer wants a refund. | Le client veut un remboursement. | | |
+engineer | noun | ingénieur | | | en-gi-NEER | /ˌendʒɪˈnɪr/ | travail | My sister is an engineer. | Ma sœur est ingénieure. | i | |
+lawyer | noun | avocat / avocate | le métier | | LAW-yer | /ˈlɔɪɚ/ | travail | You need a good lawyer. | Tu as besoin d'un bon avocat. | i | |
+journalist | noun | journaliste | | | JOUR-nal-ist | /ˈdʒɝːnəlɪst/ | travail | The journalist asked many questions. | Le journaliste a posé beaucoup de questions. | i | |
+actor | noun | acteur / actrice | | actress | AC-tor | /ˈæktɚ/ | loisirs; travail | He is a famous actor. | C'est un acteur célèbre. | i | |
+artist | noun | artiste | | | AR-tist | /ˈɑːrtɪst/ | loisirs; travail | The artist painted the wall. | L'artiste a peint le mur. | i | |
+singer | noun | chanteur / chanteuse | | | SING-er | /ˈsɪŋɚ/ | loisirs | She is my favourite singer. | C'est ma chanteuse préférée. | i | |
+dentist | noun | dentiste | | | DEN-tist | /ˈdentɪst/ | santé; travail | I'm going to the dentist tomorrow. | Je vais chez le dentiste demain. | i | |
+chef | noun | chef cuisinier | | cook | | /ʃef/ | nourriture; travail | The chef prepared a special dish. | Le chef a préparé un plat spécial. | i | |
+pilot | noun | pilote | | | PI-lot | /ˈpaɪlət/ | voyage; travail | The pilot speaks to the passengers. | Le pilote parle aux passagers. | i | |
+manager | noun | directeur / responsable | | | MAN-a-ger | /ˈmænɪdʒɚ/ | travail | I want to speak to the manager. | Je veux parler au responsable. | | |
+secretary | noun | secrétaire | | | SEC-re-tar-y | /ˈsekrəteri/ | travail | Ask the secretary. | Demande à la secrétaire. | | |
+scientist | noun | scientifique | | | SCI-en-tist | /ˈsaɪəntɪst/ | travail | Scientists study the climate. | Les scientifiques étudient le climat. | i | |
+soldier | noun | soldat | | | SOL-dier | /ˈsoʊldʒɚ/ | travail | The soldiers are at the border. | Les soldats sont à la frontière. | i | |
+mechanic | noun | mécanicien | | | me-CHAN-ic | /məˈkænɪk/ | travail; transports | The mechanic is fixing my car. | Le mécanicien répare ma voiture. | i | |
+hairdresser | noun | coiffeur / coiffeuse | | | HAIR-dress-er | /ˈherdresɚ/ | travail | I'm going to the hairdresser. | Je vais chez le coiffeur. | i | |
+shop assistant | noun | vendeur / vendeuse | | salesperson | | /ˈʃɑːp əsɪstənt/ | shopping; travail | The shop assistant was very helpful. | La vendeuse a été très serviable. | i | |
+tourist | noun | touriste | | | TOUR-ist | /ˈtʊrɪst/ | voyage | The city is full of tourists. | La ville est pleine de touristes. | i | |
+passenger | noun | passager / passagère | | | PAS-sen-ger | /ˈpæsəndʒɚ/ | transports; voyage | The bus has fifty passengers. | Le bus a cinquante passagers. | | |
+health | noun | santé | | | | /helθ/ | santé | Sport is good for your health. | Le sport est bon pour la santé. | | |
+illness | noun | maladie | | disease | ILL-ness | /ˈɪlnəs/ | santé | He has a serious illness. | Il a une maladie grave. | | |
+pain | noun | douleur | | | | /peɪn/ | santé | I have a pain in my back. | J'ai une douleur dans le dos. | | ≠ pain (= bread) |
+headache | noun | mal de tête | | | HEAD-ache | /ˈhedeɪk/ | santé | I have a terrible headache. | J'ai un terrible mal de tête. | i | |
+cold [illness] | noun | rhume | | | | /koʊld/ | santé | I have a cold. | J'ai un rhume. | i | |
+fever | noun | fièvre | | temperature | FE-ver | /ˈfiːvɚ/ | santé | The child has a fever. | L'enfant a de la fièvre. | i | |
+cough | noun | toux | | | | /kɑːf/ | santé | I have a bad cough. | J'ai une mauvaise toux. | | |
+medicine | noun | médicament | | | MED-i-cine | /ˈmedəsən/ | santé | Take this medicine twice a day. | Prends ce médicament deux fois par jour. | i | |
+accident | noun | accident | | | AC-ci-dent | /ˈæksədənt/ | transports; santé | There was an accident on the road. | Il y a eu un accident sur la route. | i | |
+blood | noun | sang | | | | /blʌd/ | corps; santé | They took a blood test. | Ils ont fait une prise de sang. | | |
+bone | noun | os | | | | /boʊn/ | corps | The dog is eating a bone. | Le chien mange un os. | i | |
+skin | noun | peau | | | | /skɪn/ | corps | Protect your skin from the sun. | Protège ta peau du soleil. | | |
+shoulder | noun | épaule | | | SHOUL-der | /ˈʃoʊldɚ/ | corps | My shoulder hurts. | J'ai mal à l'épaule. | i | |
+stomach | noun | ventre / estomac | | tummy | STOM-ach | /ˈstʌmək/ | corps | I have a stomach ache. | J'ai mal au ventre. | i | |
+tongue | noun | langue | l'organe | | | /tʌŋ/ | corps | Show me your tongue. | Montre-moi ta langue. | i | |
+toe | noun | orteil | | | | /toʊ/ | corps | I hurt my toe. | Je me suis fait mal à l'orteil. | i | |
+brain | noun | cerveau | | | | /breɪn/ | corps | The brain needs sleep. | Le cerveau a besoin de sommeil. | i | |
+pharmacy | noun | pharmacie | | chemist's; drugstore | PHAR-ma-cy | /ˈfɑːrməsi/ | santé; ville | Is there a pharmacy near here? | Il y a une pharmacie près d'ici ? | i | |
+ambulance | noun | ambulance | | | AM-bu-lance | /ˈæmbjələns/ | santé | Call an ambulance! | Appelle une ambulance ! | i | |
+stairs | noun | escalier | | | | /sterz/ | maison | Take the stairs. | Prends l'escalier. | i | |
+roof | noun | toit | | | | /ruːf/ | maison | There's a cat on the roof. | Il y a un chat sur le toit. | i | |
+garage | noun | garage | | | ga-RAGE | /ɡəˈrɑːʒ/ | maison; transports | The car is in the garage. | La voiture est au garage. | i | |
+balcony | noun | balcon | | | BAL-co-ny | /ˈbælkəni/ | maison | We have breakfast on the balcony. | Nous prenons le petit-déjeuner sur le balcon. | i | |
+cupboard | noun | placard | | closet | CUP-board | /ˈkʌbɚd/ | maison | The plates are in the cupboard. | Les assiettes sont dans le placard. | i | |
+shelf | noun | étagère | | | | /ʃelf/ | maison | Put the books on the shelf. | Mets les livres sur l'étagère. | i | |
+drawer | noun | tiroir | | | | /drɔːr/ | maison | The knives are in the drawer. | Les couteaux sont dans le tiroir. | i | |
+carpet | noun | tapis / moquette | | rug | CAR-pet | /ˈkɑːrpɪt/ | maison | The carpet is very soft. | Le tapis est très doux. | i | |
+curtain | noun | rideau | | | CUR-tain | /ˈkɝːtən/ | maison | Close the curtains. | Ferme les rideaux. | i | |
+pillow | noun | oreiller | | | PIL-low | /ˈpɪloʊ/ | maison | I need another pillow. | J'ai besoin d'un autre oreiller. | i | |
+blanket | noun | couverture | | | BLAN-ket | /ˈblæŋkɪt/ | maison | It's cold, take a blanket. | Il fait froid, prends une couverture. | i | |
+toilet | noun | toilettes | | restroom; bathroom | TOI-let | /ˈtɔɪlət/ | maison | Where is the toilet, please? | Où sont les toilettes, s'il vous plaît ? | i | |
+bath | noun | bain / baignoire | | bathtub | | /bæθ/ | maison | I'm having a bath. | Je prends un bain. | i | |
+sink | noun | évier / lavabo | | | | /sɪŋk/ | maison | Put the dishes in the sink. | Mets la vaisselle dans l'évier. | i | |
+washing machine | noun | lave-linge | | | | /ˈwɑːʃɪŋ məʃiːn/ | maison | The washing machine is broken. | Le lave-linge est en panne. | i | |
+dishwasher | noun | lave-vaisselle | | | DISH-wash-er | /ˈdɪʃwɑːʃɚ/ | maison | Put the cups in the dishwasher. | Mets les tasses dans le lave-vaisselle. | i | |
+microwave | noun | micro-ondes | | | MI-cro-wave | /ˈmaɪkrəweɪv/ | maison | Heat it in the microwave. | Réchauffe-le au micro-ondes. | i | |
+light | noun | lumière | | | | /laɪt/ | maison | Turn off the light. | Éteins la lumière. | i | |
+candle | noun | bougie | | | CAN-dle | /ˈkændl̩/ | maison | There are ten candles on the cake. | Il y a dix bougies sur le gâteau. | i | |
+furniture | noun | meubles | | | FUR-ni-ture | /ˈfɝːnɪtʃɚ/ | maison | We bought new furniture. | Nous avons acheté de nouveaux meubles. | i | |
+armchair | noun | fauteuil | | | ARM-chair | /ˈɑːrmtʃer/ | maison | Grandpa is sleeping in his armchair. | Papi dort dans son fauteuil. | i | |
+gate | noun | portail / porte d'embarquement | | | | /ɡeɪt/ | maison; voyage | Close the gate, please. | Ferme le portail, s'il te plaît. | i | |
+meal | noun | repas | | | | /miːl/ | nourriture | Breakfast is the most important meal. | Le petit-déjeuner est le repas le plus important. | | |
+dessert | noun | dessert | | | des-SERT | /dɪˈzɝːt/ | nourriture | What's for dessert? | Qu'est-ce qu'il y a comme dessert ? | i | |
+snack | noun | en-cas / goûter | | | | /snæk/ | nourriture | I have a snack at four o'clock. | Je prends un goûter à quatre heures. | | |
+oil | noun | huile | | | | /ɔɪl/ | nourriture | Cook the onions in oil. | Fais cuire les oignons dans l'huile. | i | |
+pepper | noun | poivre / poivron | | | PEP-per | /ˈpepɚ/ | nourriture | Salt and pepper, please. | Le sel et le poivre, s'il vous plaît. | i | |
+flour | noun | farine | | | | /flaʊr/ | nourriture | You need flour to make bread. | Il faut de la farine pour faire du pain. | i | |
+jam | noun | confiture | | | | /dʒæm/ | nourriture | I like bread with jam. | J'aime le pain avec de la confiture. | i | |
+yogurt | noun | yaourt | | yoghurt | YO-gurt | /ˈjoʊɡɚt/ | nourriture | I eat a yogurt every morning. | Je mange un yaourt tous les matins. | i | |
+cereal | noun | céréales | | | CE-re-al | /ˈsɪriəl/ | nourriture | The kids eat cereal for breakfast. | Les enfants mangent des céréales au petit-déjeuner. | i | |
+beef | noun | bœuf | la viande | | | /biːf/ | nourriture | I don't eat beef. | Je ne mange pas de bœuf. | i | |
+pork | noun | porc | la viande | | | /pɔːrk/ | nourriture | Is there pork in this? | Il y a du porc là-dedans ? | | |
+lamb | noun | agneau | | | | /læm/ | nourriture; animaux | We eat lamb at Easter. | Nous mangeons de l'agneau à Pâques. | i | |
+sausage | noun | saucisse | | | SAU-sage | /ˈsɑːsɪdʒ/ | nourriture | Sausages and chips, please. | Des saucisses-frites, s'il vous plaît. | i | |
+grape | noun | raisin | | | | /ɡreɪp/ | nourriture | These grapes are sweet. | Ce raisin est sucré. | i | ≠ raisin sec (= raisin) |
+pear | noun | poire | | | | /per/ | nourriture | Would you like a pear? | Tu veux une poire ? | i | |
+peach | noun | pêche | le fruit | | | /piːtʃ/ | nourriture | Peaches are good in summer. | Les pêches sont bonnes en été. | i | |
+cherry | noun | cerise | | | CHER-ry | /ˈtʃeri/ | nourriture | I love cherries. | J'adore les cerises. | i | |
+pineapple | noun | ananas | | | PINE-ap-ple | /ˈpaɪnæpl̩/ | nourriture | Do you want some pineapple? | Tu veux de l'ananas ? | i | |
+mushroom | noun | champignon | | | MUSH-room | /ˈmʌʃruːm/ | nourriture; nature | A mushroom pizza, please. | Une pizza aux champignons, s'il vous plaît. | i | |
+garlic | noun | ail | | | GAR-lic | /ˈɡɑːrlɪk/ | nourriture | Add some garlic. | Ajoute un peu d'ail. | i | |
+bean | noun | haricot | | | | /biːn/ | nourriture | I like green beans. | J'aime les haricots verts. | i | |
+pea | noun | petit pois | | | | /piː/ | nourriture | Eat your peas! | Mange tes petits pois ! | i | |
+lettuce | noun | laitue | | | LET-tuce | /ˈletɪs/ | nourriture | Wash the lettuce. | Lave la laitue. | i | |
+cucumber | noun | concombre | | | CU-cum-ber | /ˈkjuːkʌmbɚ/ | nourriture | Cut the cucumber into slices. | Coupe le concombre en rondelles. | i | |
+nut | noun | noix / fruit à coque | | | | /nʌt/ | nourriture | Squirrels eat nuts. | Les écureuils mangent des noix. | i | |
+fries | noun | frites | | chips | | /fraɪz/ | nourriture | A burger and fries, please. | Un hamburger et des frites, s'il vous plaît. | i | |
+steak | noun | steak | | | | /steɪk/ | nourriture | How would you like your steak? | Comment voulez-vous votre steak ? | i | |
+candy | noun | bonbons | | sweets | CAN-dy | /ˈkændi/ | nourriture | Too much candy is bad for your teeth. | Trop de bonbons, c'est mauvais pour les dents. | i | |
+insect | noun | insecte | | bug | IN-sect | /ˈɪnsekt/ | animaux | I don't like insects. | Je n'aime pas les insectes. | i | |
+fly [insect] | noun | mouche | | | | /flaɪ/ | animaux | There's a fly in my soup! | Il y a une mouche dans ma soupe ! | i | |
+bee | noun | abeille | | | | /biː/ | animaux; nature | Bees make honey. | Les abeilles font du miel. | i | |
+spider | noun | araignée | | | SPI-der | /ˈspaɪdɚ/ | animaux | There's a spider in the bath! | Il y a une araignée dans la baignoire ! | i | |
+butterfly | noun | papillon | | | BUT-ter-fly | /ˈbʌtɚflaɪ/ | animaux; nature | Look at that beautiful butterfly. | Regarde ce beau papillon. | i | |
+frog | noun | grenouille | | | | /frɑːɡ/ | animaux | Frogs live near water. | Les grenouilles vivent près de l'eau. | i | |
+tiger | noun | tigre | | | TI-ger | /ˈtaɪɡɚ/ | animaux | The tiger is a big cat. | Le tigre est un grand félin. | i | |
+wolf | noun | loup | | | | /wʊlf/ | animaux | Wolves live in groups. | Les loups vivent en groupe. | i | |
+fox | noun | renard | | | | /fɑːks/ | animaux | A fox came into the garden. | Un renard est entré dans le jardin. | i | |
+goat | noun | chèvre | | | | /ɡoʊt/ | animaux | This cheese is made from goat's milk. | Ce fromage est fait avec du lait de chèvre. | i | |
+hen | noun | poule | | | | /hen/ | animaux | The hens give us eggs. | Les poules nous donnent des œufs. | i | |
+whale | noun | baleine | | | | /weɪl/ | animaux | We saw a whale from the boat. | Nous avons vu une baleine depuis le bateau. | i | |
+shark | noun | requin | | | | /ʃɑːrk/ | animaux | Are there sharks here? | Il y a des requins ici ? | i | |
+dolphin | noun | dauphin | | | DOL-phin | /ˈdɑːlfɪn/ | animaux | Dolphins are very intelligent. | Les dauphins sont très intelligents. | i | |
+giraffe | noun | girafe | | | gi-RAFFE | /dʒəˈræf/ | animaux | Giraffes eat leaves. | Les girafes mangent des feuilles. | i | |
+zebra | noun | zèbre | | | ZE-bra | /ˈziːbrə/ | animaux | Zebras are black and white. | Les zèbres sont noirs et blancs. | i | |
+camel | noun | chameau | | | CAM-el | /ˈkæməl/ | animaux | We rode a camel in the desert. | Nous avons fait du chameau dans le désert. | i | |
+pet | noun | animal de compagnie | | | | /pet/ | animaux | Do you have a pet? | Tu as un animal de compagnie ? | i | |
+tail | noun | queue | d'un animal | | | /teɪl/ | animaux | The dog is wagging its tail. | Le chien remue la queue. | i | |
+wing | noun | aile | | | | /wɪŋ/ | animaux | The bird has a broken wing. | L'oiseau a une aile cassée. | i | |

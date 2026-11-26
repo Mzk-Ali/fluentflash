@@ -1,0 +1,1285 @@
+[
+  {
+    "id": "s_a1_0001",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je veux…",
+    "en": [
+      "I want…",
+      "I want to…"
+    ],
+    "note": "want + nom ; want to + verbe. Moins poli que I'd like.",
+    "spokenForm": "I wanna…",
+    "audio": "audio/en_US/s_a1_0001.m4a",
+    "drills": [
+      {
+        "fr": "Je veux un café.",
+        "en": [
+          "I want a coffee."
+        ]
+      },
+      {
+        "fr": "Je veux dormir.",
+        "en": [
+          "I want to sleep."
+        ]
+      },
+      {
+        "fr": "Je veux partir maintenant.",
+        "en": [
+          "I want to leave now.",
+          "I want to go now."
+        ]
+      },
+      {
+        "fr": "Je ne veux pas manger.",
+        "en": [
+          "I don't want to eat."
+        ]
+      },
+      {
+        "fr": "Tu veux venir ?",
+        "en": [
+          "Do you want to come?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0002",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je sais… / Je peux…",
+    "en": [
+      "I can…"
+    ],
+    "note": "Capacité ou possibilité. can + verbe sans to. Négatif : can't.",
+    "spokenForm": "I c'n…",
+    "audio": "audio/en_US/s_a1_0002.m4a",
+    "drills": [
+      {
+        "fr": "Je sais nager.",
+        "en": [
+          "I can swim."
+        ]
+      },
+      {
+        "fr": "Je peux t'aider.",
+        "en": [
+          "I can help you."
+        ]
+      },
+      {
+        "fr": "Je ne peux pas venir ce soir.",
+        "en": [
+          "I can't come tonight."
+        ]
+      },
+      {
+        "fr": "Je sais parler anglais.",
+        "en": [
+          "I can speak English."
+        ]
+      },
+      {
+        "fr": "Tu peux m'appeler demain.",
+        "en": [
+          "You can call me tomorrow."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0003",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je peux… ?",
+    "en": [
+      "Can I…?"
+    ],
+    "note": "Pour demander la permission. Plus poli : May I…? ou Could I…?",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0003.m4a",
+    "drills": [
+      {
+        "fr": "Je peux m'asseoir ici ?",
+        "en": [
+          "Can I sit here?"
+        ]
+      },
+      {
+        "fr": "Je peux avoir un verre d'eau ?",
+        "en": [
+          "Can I have a glass of water?"
+        ]
+      },
+      {
+        "fr": "Je peux ouvrir la fenêtre ?",
+        "en": [
+          "Can I open the window?"
+        ]
+      },
+      {
+        "fr": "Je peux entrer ?",
+        "en": [
+          "Can I come in?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0004",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je dois… / Il faut que je…",
+    "en": [
+      "I have to…",
+      "I must…"
+    ],
+    "note": "have to = obligation extérieure (règle, horaire) ; must = obligation que l'on ressent.",
+    "spokenForm": "I hafta…;I gotta…",
+    "audio": "audio/en_US/s_a1_0004.m4a",
+    "drills": [
+      {
+        "fr": "Je dois travailler demain.",
+        "en": [
+          "I have to work tomorrow."
+        ]
+      },
+      {
+        "fr": "Je dois partir.",
+        "en": [
+          "I have to go.",
+          "I have to leave.",
+          "I must go."
+        ]
+      },
+      {
+        "fr": "Tu dois manger.",
+        "en": [
+          "You have to eat.",
+          "You must eat."
+        ]
+      },
+      {
+        "fr": "Il doit prendre le bus.",
+        "en": [
+          "He has to take the bus."
+        ]
+      },
+      {
+        "fr": "Nous devons faire les courses.",
+        "en": [
+          "We have to do the shopping."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0005",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je voudrais… / J'aimerais…",
+    "en": [
+      "I'd like…",
+      "I would like…"
+    ],
+    "note": "Plus poli que I want. I'd like + nom ; I'd like to + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0005.m4a",
+    "drills": [
+      {
+        "fr": "Je voudrais un café, s'il vous plaît.",
+        "en": [
+          "I'd like a coffee, please.",
+          "I would like a coffee, please."
+        ]
+      },
+      {
+        "fr": "Je voudrais une chambre pour deux nuits.",
+        "en": [
+          "I'd like a room for two nights."
+        ]
+      },
+      {
+        "fr": "J'aimerais partir tôt.",
+        "en": [
+          "I'd like to leave early."
+        ]
+      },
+      {
+        "fr": "J'aimerais apprendre l'espagnol.",
+        "en": [
+          "I'd like to learn Spanish."
+        ]
+      },
+      {
+        "fr": "Je voudrais réserver une table.",
+        "en": [
+          "I'd like to book a table."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0006",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Il y a…",
+    "en": [
+      "There is…",
+      "There are…"
+    ],
+    "note": "There is (there's) + singulier ; there are + pluriel. Question : Is there…? / Are there…?",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0006.m4a",
+    "drills": [
+      {
+        "fr": "Il y a un chat dans le jardin.",
+        "en": [
+          "There's a cat in the garden.",
+          "There is a cat in the garden."
+        ]
+      },
+      {
+        "fr": "Il y a trois chambres.",
+        "en": [
+          "There are three bedrooms."
+        ]
+      },
+      {
+        "fr": "Il n'y a pas de lait.",
+        "en": [
+          "There's no milk.",
+          "There isn't any milk."
+        ]
+      },
+      {
+        "fr": "Il y a une banque près d'ici ?",
+        "en": [
+          "Is there a bank near here?"
+        ]
+      },
+      {
+        "fr": "Il y a beaucoup de monde.",
+        "en": [
+          "There are a lot of people.",
+          "There are many people."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0007",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je vais… (futur proche)",
+    "en": [
+      "I'm going to…"
+    ],
+    "note": "Projet ou intention déjà décidés, ou prédiction évidente.",
+    "spokenForm": "I'm gonna…",
+    "audio": "audio/en_US/s_a1_0007.m4a",
+    "drills": [
+      {
+        "fr": "Je vais appeler ma mère.",
+        "en": [
+          "I'm going to call my mother.",
+          "I'm going to call my mum."
+        ]
+      },
+      {
+        "fr": "Je vais acheter une voiture.",
+        "en": [
+          "I'm going to buy a car."
+        ]
+      },
+      {
+        "fr": "Il va pleuvoir.",
+        "en": [
+          "It's going to rain."
+        ]
+      },
+      {
+        "fr": "On va être en retard.",
+        "en": [
+          "We're going to be late."
+        ]
+      },
+      {
+        "fr": "Qu'est-ce que tu vas faire ?",
+        "en": [
+          "What are you going to do?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0008",
+    "level": "A1",
+    "type": "builder",
+    "fr": "J'aime + activité",
+    "en": [
+      "I like + -ing",
+      "I like to…"
+    ],
+    "note": "like + -ing (ou to + verbe) pour une activité.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0008.m4a",
+    "drills": [
+      {
+        "fr": "J'aime nager.",
+        "en": [
+          "I like swimming.",
+          "I like to swim."
+        ]
+      },
+      {
+        "fr": "J'aime lire le soir.",
+        "en": [
+          "I like reading in the evening.",
+          "I like to read in the evening."
+        ]
+      },
+      {
+        "fr": "Je n'aime pas cuisiner.",
+        "en": [
+          "I don't like cooking.",
+          "I don't like to cook."
+        ]
+      },
+      {
+        "fr": "Tu aimes danser ?",
+        "en": [
+          "Do you like dancing?",
+          "Do you like to dance?"
+        ]
+      },
+      {
+        "fr": "Elle aime voyager.",
+        "en": [
+          "She likes travelling.",
+          "She likes traveling.",
+          "She likes to travel."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0009",
+    "level": "A1",
+    "type": "builder",
+    "fr": "J'adore… / Je déteste…",
+    "en": [
+      "I love…",
+      "I hate…"
+    ],
+    "note": "Pas d'article devant un nom général : I love music (pas the music).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0009.m4a",
+    "drills": [
+      {
+        "fr": "J'adore la musique.",
+        "en": [
+          "I love music."
+        ]
+      },
+      {
+        "fr": "Je déteste attendre.",
+        "en": [
+          "I hate waiting.",
+          "I hate to wait."
+        ]
+      },
+      {
+        "fr": "J'adore les chiens.",
+        "en": [
+          "I love dogs."
+        ]
+      },
+      {
+        "fr": "Il déteste le froid.",
+        "en": [
+          "He hates the cold.",
+          "He hates cold weather."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0010",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Est-ce que tu… ?",
+    "en": [
+      "Do you…?"
+    ],
+    "note": "Question : do / does + sujet + verbe. Does à la 3e personne du singulier.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0010.m4a",
+    "drills": [
+      {
+        "fr": "Tu parles anglais ?",
+        "en": [
+          "Do you speak English?"
+        ]
+      },
+      {
+        "fr": "Tu habites ici ?",
+        "en": [
+          "Do you live here?"
+        ]
+      },
+      {
+        "fr": "Il travaille le samedi ?",
+        "en": [
+          "Does he work on Saturdays?"
+        ]
+      },
+      {
+        "fr": "Tu as des enfants ?",
+        "en": [
+          "Do you have any children?",
+          "Do you have children?",
+          "Have you got any children?"
+        ]
+      },
+      {
+        "fr": "Tu aimes le thé ?",
+        "en": [
+          "Do you like tea?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0011",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je ne… pas",
+    "en": [
+      "I don't…",
+      "I do not…"
+    ],
+    "note": "Négation : don't + verbe ; doesn't à la 3e personne du singulier.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0011.m4a",
+    "drills": [
+      {
+        "fr": "Je ne fume pas.",
+        "en": [
+          "I don't smoke."
+        ]
+      },
+      {
+        "fr": "Il ne mange pas de viande.",
+        "en": [
+          "He doesn't eat meat."
+        ]
+      },
+      {
+        "fr": "Je ne comprends pas cette question.",
+        "en": [
+          "I don't understand this question."
+        ]
+      },
+      {
+        "fr": "Nous n'avons pas de voiture.",
+        "en": [
+          "We don't have a car.",
+          "We haven't got a car."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0012",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je suis en train de…",
+    "en": [
+      "I'm doing…",
+      "I'm + -ing"
+    ],
+    "note": "Présent continu : action en cours maintenant. be + verbe-ing.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0012.m4a",
+    "drills": [
+      {
+        "fr": "Je suis en train de manger.",
+        "en": [
+          "I'm eating."
+        ]
+      },
+      {
+        "fr": "Elle est en train de dormir.",
+        "en": [
+          "She's sleeping.",
+          "She is sleeping."
+        ]
+      },
+      {
+        "fr": "Qu'est-ce que tu fais en ce moment ?",
+        "en": [
+          "What are you doing at the moment?",
+          "What are you doing right now?"
+        ]
+      },
+      {
+        "fr": "Nous regardons un film.",
+        "en": [
+          "We're watching a film.",
+          "We're watching a movie."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0013",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Où est… ? / Où sont… ?",
+    "en": [
+      "Where is…?",
+      "Where are…?"
+    ],
+    "note": "Where's = where is.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0013.m4a",
+    "drills": [
+      {
+        "fr": "Où est la gare la plus proche ?",
+        "en": [
+          "Where is the nearest station?",
+          "Where's the nearest station?"
+        ]
+      },
+      {
+        "fr": "Où sont mes lunettes ?",
+        "en": [
+          "Where are my glasses?"
+        ]
+      },
+      {
+        "fr": "Où est ton frère ?",
+        "en": [
+          "Where is your brother?",
+          "Where's your brother?"
+        ]
+      },
+      {
+        "fr": "Où sont les enfants ?",
+        "en": [
+          "Where are the children?",
+          "Where are the kids?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0014",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Combien… ?",
+    "en": [
+      "How much…?",
+      "How many…?"
+    ],
+    "note": "How much + indénombrable (argent, temps) ; how many + nom pluriel.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0014.m4a",
+    "drills": [
+      {
+        "fr": "Combien coûte ce livre ?",
+        "en": [
+          "How much is this book?",
+          "How much does this book cost?"
+        ]
+      },
+      {
+        "fr": "Combien d'enfants as-tu ?",
+        "en": [
+          "How many children do you have?",
+          "How many children have you got?"
+        ]
+      },
+      {
+        "fr": "Combien de temps as-tu ?",
+        "en": [
+          "How much time do you have?",
+          "How much time have you got?"
+        ]
+      },
+      {
+        "fr": "Combien de personnes viennent ?",
+        "en": [
+          "How many people are coming?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0015",
+    "level": "A1",
+    "type": "builder",
+    "fr": "C'est…",
+    "en": [
+      "It's…",
+      "This is…"
+    ],
+    "note": "This is pour présenter quelqu'un ou se présenter au téléphone.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0015.m4a",
+    "drills": [
+      {
+        "fr": "C'est mon frère.",
+        "en": [
+          "This is my brother."
+        ]
+      },
+      {
+        "fr": "C'est facile.",
+        "en": [
+          "It's easy."
+        ]
+      },
+      {
+        "fr": "Allô, c'est Marie.",
+        "en": [
+          "Hi, it's Marie.",
+          "Hello, this is Marie."
+        ]
+      },
+      {
+        "fr": "C'est trop cher.",
+        "en": [
+          "It's too expensive."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0016",
+    "level": "A1",
+    "type": "builder",
+    "fr": "J'ai… (possession)",
+    "en": [
+      "I have…",
+      "I've got…"
+    ],
+    "note": "have ou have got (plus britannique). Question : Do you have…? / Have you got…?",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0016.m4a",
+    "drills": [
+      {
+        "fr": "J'ai une sœur.",
+        "en": [
+          "I have a sister.",
+          "I've got a sister."
+        ]
+      },
+      {
+        "fr": "Il a une grande maison.",
+        "en": [
+          "He has a big house.",
+          "He's got a big house."
+        ]
+      },
+      {
+        "fr": "Nous avons un chien.",
+        "en": [
+          "We have a dog.",
+          "We've got a dog."
+        ]
+      },
+      {
+        "fr": "Tu as un stylo ?",
+        "en": [
+          "Do you have a pen?",
+          "Have you got a pen?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0017",
+    "level": "A1",
+    "type": "builder",
+    "fr": "N'oublie pas de…",
+    "en": [
+      "Don't forget to…"
+    ],
+    "note": "Don't forget + to + verbe, ou + nom.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0017.m4a",
+    "drills": [
+      {
+        "fr": "N'oublie pas d'acheter du pain.",
+        "en": [
+          "Don't forget to buy bread.",
+          "Don't forget to buy some bread."
+        ]
+      },
+      {
+        "fr": "N'oublie pas de m'appeler.",
+        "en": [
+          "Don't forget to call me."
+        ]
+      },
+      {
+        "fr": "N'oubliez pas vos billets.",
+        "en": [
+          "Don't forget your tickets."
+        ]
+      },
+      {
+        "fr": "N'oublie pas de fermer la porte.",
+        "en": [
+          "Don't forget to close the door."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0018",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Allons… / On… ?",
+    "en": [
+      "Let's…",
+      "Shall we…?"
+    ],
+    "note": "Let's + verbe pour proposer de faire quelque chose ensemble. Négatif : Let's not…",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0018.m4a",
+    "drills": [
+      {
+        "fr": "Allons au cinéma.",
+        "en": [
+          "Let's go to the cinema.",
+          "Let's go to the movies."
+        ]
+      },
+      {
+        "fr": "Mangeons dehors ce soir.",
+        "en": [
+          "Let's eat out tonight."
+        ]
+      },
+      {
+        "fr": "Prenons un taxi.",
+        "en": [
+          "Let's take a taxi.",
+          "Let's get a taxi."
+        ]
+      },
+      {
+        "fr": "Ne restons pas ici.",
+        "en": [
+          "Let's not stay here."
+        ]
+      },
+      {
+        "fr": "On commence ?",
+        "en": [
+          "Shall we start?",
+          "Let's start."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0019",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je suis… (état, métier)",
+    "en": [
+      "I'm…",
+      "I am…"
+    ],
+    "note": "be + adjectif (I'm tired) ; a / an devant un métier : I'm a teacher.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0019.m4a",
+    "drills": [
+      {
+        "fr": "Je suis fatigué.",
+        "en": [
+          "I'm tired."
+        ]
+      },
+      {
+        "fr": "Je suis en retard.",
+        "en": [
+          "I'm late."
+        ]
+      },
+      {
+        "fr": "Elle est malade.",
+        "en": [
+          "She's sick.",
+          "She's ill."
+        ]
+      },
+      {
+        "fr": "Nous sommes prêts.",
+        "en": [
+          "We're ready."
+        ]
+      },
+      {
+        "fr": "Je suis professeur.",
+        "en": [
+          "I'm a teacher."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0020",
+    "level": "A1",
+    "type": "builder",
+    "fr": "J'étais… / C'était…",
+    "en": [
+      "I was…",
+      "It was…"
+    ],
+    "note": "Passé de be : was (I, he, she, it), were (you, we, they).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0020.m4a",
+    "drills": [
+      {
+        "fr": "J'étais fatigué hier soir.",
+        "en": [
+          "I was tired last night."
+        ]
+      },
+      {
+        "fr": "C'était super !",
+        "en": [
+          "It was great!"
+        ]
+      },
+      {
+        "fr": "Ils étaient à la maison.",
+        "en": [
+          "They were at home."
+        ]
+      },
+      {
+        "fr": "Où étais-tu ?",
+        "en": [
+          "Where were you?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0021",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Hier, j'ai… (prétérit)",
+    "en": [
+      "Yesterday I…",
+      "I… yesterday"
+    ],
+    "note": "Prétérit : verbe + -ed, ou forme irrégulière (went, saw, bought). Négatif : didn't + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0021.m4a",
+    "drills": [
+      {
+        "fr": "Hier, j'ai travaillé.",
+        "en": [
+          "Yesterday I worked.",
+          "I worked yesterday."
+        ]
+      },
+      {
+        "fr": "J'ai vu un bon film hier.",
+        "en": [
+          "I saw a good film yesterday.",
+          "I saw a good movie yesterday."
+        ]
+      },
+      {
+        "fr": "Nous sommes allés à la plage.",
+        "en": [
+          "We went to the beach."
+        ]
+      },
+      {
+        "fr": "Elle a acheté une robe.",
+        "en": [
+          "She bought a dress."
+        ]
+      },
+      {
+        "fr": "Je n'ai pas dormi.",
+        "en": [
+          "I didn't sleep."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0022",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Pourquoi… ? Parce que…",
+    "en": [
+      "Why…?",
+      "Because…"
+    ],
+    "note": "Why + question ; réponse avec because.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0022.m4a",
+    "drills": [
+      {
+        "fr": "Pourquoi tu ris ?",
+        "en": [
+          "Why are you laughing?"
+        ]
+      },
+      {
+        "fr": "Parce que c'est drôle.",
+        "en": [
+          "Because it's funny."
+        ]
+      },
+      {
+        "fr": "Pourquoi est-il en retard ?",
+        "en": [
+          "Why is he late?"
+        ]
+      },
+      {
+        "fr": "Parce qu'il a raté le bus.",
+        "en": [
+          "Because he missed the bus."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0023",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Qu'est-ce que tu… ?",
+    "en": [
+      "What do you…?"
+    ],
+    "note": "What + do / does + sujet + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0023.m4a",
+    "drills": [
+      {
+        "fr": "Qu'est-ce que tu fais le week-end ?",
+        "en": [
+          "What do you do at the weekend?",
+          "What do you do on weekends?"
+        ]
+      },
+      {
+        "fr": "Qu'est-ce que tu manges le matin ?",
+        "en": [
+          "What do you eat in the morning?"
+        ]
+      },
+      {
+        "fr": "Qu'est-ce qu'il fait comme travail ?",
+        "en": [
+          "What does he do?",
+          "What's his job?"
+        ]
+      },
+      {
+        "fr": "Qu'est-ce que tu veux boire ?",
+        "en": [
+          "What do you want to drink?",
+          "What would you like to drink?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0024",
+    "level": "A1",
+    "type": "builder",
+    "fr": "À quelle heure… ?",
+    "en": [
+      "What time…?"
+    ],
+    "note": "What time + do / does + sujet + verbe ?",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0024.m4a",
+    "drills": [
+      {
+        "fr": "À quelle heure commence le film ?",
+        "en": [
+          "What time does the film start?",
+          "What time does the movie start?"
+        ]
+      },
+      {
+        "fr": "À quelle heure tu te lèves ?",
+        "en": [
+          "What time do you get up?"
+        ]
+      },
+      {
+        "fr": "À quelle heure ouvre la banque ?",
+        "en": [
+          "What time does the bank open?"
+        ]
+      },
+      {
+        "fr": "À quelle heure on se retrouve ?",
+        "en": [
+          "What time shall we meet?",
+          "What time are we meeting?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0025",
+    "level": "A1",
+    "type": "builder",
+    "fr": "J'ai besoin de…",
+    "en": [
+      "I need…",
+      "I need to…"
+    ],
+    "note": "need + nom ; need to + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0025.m4a",
+    "drills": [
+      {
+        "fr": "J'ai besoin d'un médecin.",
+        "en": [
+          "I need a doctor."
+        ]
+      },
+      {
+        "fr": "J'ai besoin de dormir.",
+        "en": [
+          "I need to sleep."
+        ]
+      },
+      {
+        "fr": "Tu as besoin d'aide ?",
+        "en": [
+          "Do you need help?",
+          "Do you need any help?"
+        ]
+      },
+      {
+        "fr": "Nous avons besoin de plus de temps.",
+        "en": [
+          "We need more time."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0026",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Quel / Quelle… ?",
+    "en": [
+      "What…?",
+      "Which…?"
+    ],
+    "note": "Which quand le choix est limité. Quel temps fait-il ? = What's the weather like?",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0026.m4a",
+    "drills": [
+      {
+        "fr": "Quelle est ta couleur préférée ?",
+        "en": [
+          "What's your favourite colour?",
+          "What's your favorite color?"
+        ]
+      },
+      {
+        "fr": "Quel bus va à la gare ?",
+        "en": [
+          "Which bus goes to the station?",
+          "What bus goes to the station?"
+        ]
+      },
+      {
+        "fr": "Quel jour sommes-nous ?",
+        "en": [
+          "What day is it today?",
+          "What day is it?"
+        ]
+      },
+      {
+        "fr": "Quel temps fait-il ?",
+        "en": [
+          "What's the weather like?",
+          "How's the weather?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0027",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je pense que…",
+    "en": [
+      "I think…",
+      "I think that…"
+    ],
+    "note": "Négatif : I don't think… (et non I think… not).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0027.m4a",
+    "drills": [
+      {
+        "fr": "Je pense que c'est vrai.",
+        "en": [
+          "I think it's true.",
+          "I think that's true."
+        ]
+      },
+      {
+        "fr": "Je ne pense pas.",
+        "en": [
+          "I don't think so."
+        ]
+      },
+      {
+        "fr": "Je pense qu'il va pleuvoir.",
+        "en": [
+          "I think it's going to rain.",
+          "I think it will rain."
+        ]
+      },
+      {
+        "fr": "Tu penses que c'est une bonne idée ?",
+        "en": [
+          "Do you think it's a good idea?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0028",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Ne… pas ! (ordre)",
+    "en": [
+      "Don't…!"
+    ],
+    "note": "Impératif négatif : Don't + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0028.m4a",
+    "drills": [
+      {
+        "fr": "Ne touche pas !",
+        "en": [
+          "Don't touch!",
+          "Don't touch it!"
+        ]
+      },
+      {
+        "fr": "Ne t'inquiète pas.",
+        "en": [
+          "Don't worry."
+        ]
+      },
+      {
+        "fr": "Ne parle pas si fort.",
+        "en": [
+          "Don't speak so loudly.",
+          "Don't talk so loud."
+        ]
+      },
+      {
+        "fr": "Ne sois pas triste.",
+        "en": [
+          "Don't be sad."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0029",
+    "level": "A1",
+    "type": "builder",
+    "fr": "J'habite…",
+    "en": [
+      "I live in…",
+      "I live…"
+    ],
+    "note": "in + ville / pays ; on + étage ou rue ; at + adresse précise.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0029.m4a",
+    "drills": [
+      {
+        "fr": "J'habite à Paris.",
+        "en": [
+          "I live in Paris."
+        ]
+      },
+      {
+        "fr": "J'habite avec ma copine.",
+        "en": [
+          "I live with my girlfriend."
+        ]
+      },
+      {
+        "fr": "Elle habite au deuxième étage.",
+        "en": [
+          "She lives on the second floor."
+        ]
+      },
+      {
+        "fr": "Où habites-tu ?",
+        "en": [
+          "Where do you live?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_a1_0030",
+    "level": "A1",
+    "type": "builder",
+    "fr": "Je préfère…",
+    "en": [
+      "I prefer…"
+    ],
+    "note": "prefer A to B. Préférence ponctuelle : I'd rather (B1).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_a1_0030.m4a",
+    "drills": [
+      {
+        "fr": "Je préfère le thé.",
+        "en": [
+          "I prefer tea."
+        ]
+      },
+      {
+        "fr": "Je préfère rester à la maison.",
+        "en": [
+          "I prefer to stay at home.",
+          "I prefer staying at home."
+        ]
+      },
+      {
+        "fr": "Elle préfère les chats aux chiens.",
+        "en": [
+          "She prefers cats to dogs."
+        ]
+      },
+      {
+        "fr": "Tu préfères la mer ou la montagne ?",
+        "en": [
+          "Do you prefer the sea or the mountains?"
+        ]
+      }
+    ]
+  }
+]

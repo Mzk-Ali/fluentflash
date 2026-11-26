@@ -1,0 +1,93 @@
+# A2 — lot 6 : adverbes, prépositions, liaison, quantificateurs, compléments
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+already | adv | déjà | | | al-READ-y | /ɑːlˈredi/ | temps | I've already eaten. | J'ai déjà mangé. | | |
+still | adv | encore / toujours | | | | /stɪl/ | temps | Are you still at work? | Tu es encore au travail ? | | |
+yet | adv | déjà / encore | question, négation | | | /jet/ | temps | Have you finished yet? | Tu as déjà fini ? | | |
+just | adv | juste / venir de | | | | /dʒʌst/ | temps | I've just arrived. | Je viens d'arriver. | | |
+ever | adv | déjà | dans une question | | EV-er | /ˈevɚ/ | temps | Have you ever been to Japan? | Tu es déjà allé au Japon ? | | |
+almost | adv | presque | | nearly | AL-most | /ˈɑːlmoʊst/ | grammaire | It's almost midnight. | Il est presque minuit. | | |
+enough | adv | assez (de) | suffisamment | | e-NOUGH | /ɪˈnʌf/ | grammaire | I don't have enough money. | Je n'ai pas assez d'argent. | | |
+quite | adv | plutôt / assez | | fairly | | /kwaɪt/ | grammaire | The film was quite good. | Le film était plutôt bien. | | |
+really | adv | vraiment | | | REAL-ly | /ˈrɪli/ | grammaire | I really like this song. | J'aime vraiment cette chanson. | | |
+especially | adv | surtout / en particulier | | | es-PE-cial-ly | /ɪˈspeʃəli/ | grammaire | I love fruit, especially apples. | J'adore les fruits, surtout les pommes. | | |
+usually | adv | d'habitude / généralement | | | U-su-al-ly | /ˈjuːʒuəli/ | temps | I usually get up at seven. | D'habitude, je me lève à sept heures. | | |
+normally | adv | normalement | | | NOR-mal-ly | /ˈnɔːrməli/ | temps | Normally I walk to work. | Normalement, je vais au travail à pied. | | |
+suddenly | adv | soudain / tout à coup | | | SUD-den-ly | /ˈsʌdənli/ | temps | Suddenly, the lights went out. | Soudain, les lumières se sont éteintes. | | |
+finally | adv | enfin / finalement | | at last | FI-nal-ly | /ˈfaɪnəli/ | temps | We finally arrived at midnight. | Nous sommes enfin arrivés à minuit. | | |
+quickly | adv | vite / rapidement | | fast | QUICK-ly | /ˈkwɪkli/ | description | Come quickly! | Viens vite ! | | |
+slowly | adv | lentement | | | SLOW-ly | /ˈsloʊli/ | description | Speak slowly, please. | Parle lentement, s'il te plaît. | | |
+carefully | adv | prudemment / soigneusement | | | CARE-ful-ly | /ˈkerfəli/ | description | Drive carefully. | Conduis prudemment. | | |
+easily | adv | facilement | | | EAS-i-ly | /ˈiːzəli/ | description | You can easily walk there. | Tu peux facilement y aller à pied. | | |
+probably | adv | probablement | | | PROB-a-bly | /ˈprɑːbəbli/ | communication | It will probably rain tomorrow. | Il va probablement pleuvoir demain. | | |
+maybe | adv | peut-être | | perhaps | MAY-be | /ˈmeɪbi/ | communication | Maybe I'll come tomorrow. | Je viendrai peut-être demain. | | |
+once | adv | une fois | | | | /wʌns/ | temps | I go to the gym once a week. | Je vais à la salle une fois par semaine. | | |
+twice | adv | deux fois | | | | /twaɪs/ | temps | I've been there twice. | J'y suis allé deux fois. | | |
+ago | adv | il y a | dans le passé | | a-GO | /əˈɡoʊ/ | temps | I met him two years ago. | Je l'ai rencontré il y a deux ans. | | |
+recently | adv | récemment | | lately | RE-cent-ly | /ˈriːsəntli/ | temps | Have you seen her recently? | Tu l'as vue récemment ? | | |
+immediately | adv | immédiatement / tout de suite | | right away | im-ME-di-ate-ly | /ɪˈmiːdiətli/ | temps | Call me immediately. | Appelle-moi tout de suite. | | |
+everywhere | adv | partout | | | EV-ery-where | /ˈevriwer/ | grammaire | I looked everywhere for my keys. | J'ai cherché mes clés partout. | | |
+somewhere | adv | quelque part | | | SOME-where | /ˈsʌmwer/ | grammaire | My phone is somewhere in this room. | Mon téléphone est quelque part dans cette pièce. | | |
+upstairs | adv | en haut / à l'étage | | | up-STAIRS | /ˌʌpˈsterz/ | maison | The bedrooms are upstairs. | Les chambres sont à l'étage. | | |
+downstairs | adv | en bas / au rez-de-chaussée | | | down-STAIRS | /ˌdaʊnˈsterz/ | maison | Breakfast is downstairs. | Le petit-déjeuner est en bas. | | |
+back | adv | de retour / en arrière | | | | /bæk/ | mouvement | I'll be back in five minutes. | Je reviens dans cinq minutes. | | |
+away | adv | absent / au loin | | | a-WAY | /əˈweɪ/ | mouvement | She's away this week. | Elle est absente cette semaine. | | |
+even | adv | même | renforcement | | E-ven | /ˈiːvən/ | grammaire | Even my dad likes this song. | Même mon père aime cette chanson. | | |
+instead | adv | à la place | | | in-STEAD | /ɪnˈsted/ | grammaire | Let's have tea instead. | Prenons plutôt du thé. | | |
+actually | adv | en fait | | | AC-tu-al-ly | /ˈæktʃuəli/ | communication | Actually, I don't like coffee. | En fait, je n'aime pas le café. | | ≠ actuellement (= currently) |
+anyway | adv | de toute façon / bref | | | AN-y-way | /ˈeniweɪ/ | communication | Anyway, let's go. | Bref, allons-y. | | |
+around | prep | autour (de) | | | a-ROUND | /əˈraʊnd/ | grammaire | We walked around the lake. | Nous avons fait le tour du lac. | | |
+above | prep | au-dessus (de) | | | a-BOVE | /əˈbʌv/ | grammaire | There's a light above the table. | Il y a une lampe au-dessus de la table. | | |
+below | prep | en dessous (de) | | | be-LOW | /bɪˈloʊ/ | grammaire | It's ten degrees below zero. | Il fait moins dix degrés. | | |
+opposite | prep | en face (de) | | | OP-po-site | /ˈɑːpəzɪt/ | ville | The bank is opposite the station. | La banque est en face de la gare. | | |
+through | prep | à travers / par | | | | /θruː/ | mouvement | We drove through the forest. | Nous avons traversé la forêt en voiture. | | |
+across | prep | de l'autre côté de | | | a-CROSS | /əˈkrɑːs/ | mouvement | The shop is across the road. | Le magasin est de l'autre côté de la rue. | | |
+along | prep | le long de | | | a-LONG | /əˈlɑːŋ/ | mouvement | We walked along the river. | Nous avons marché le long de la rivière. | | |
+towards | prep | vers | une direction | toward | | /tɔːrdz/ | mouvement | He walked towards the door. | Il a marché vers la porte. | | |
+since | prep | depuis | un point de départ | | | /sɪns/ | temps | I've lived here since 2015. | J'habite ici depuis 2015. | | |
+until | prep | jusqu'à | | till | un-TIL | /ənˈtɪl/ | temps | The shop is open until eight. | Le magasin est ouvert jusqu'à huit heures. | | |
+during | prep | pendant | + nom | | DUR-ing | /ˈdʊrɪŋ/ | temps | Don't talk during the film. | Ne parle pas pendant le film. | | |
+against | prep | contre | | | a-GAINST | /əˈɡenst/ | grammaire | Put the bike against the wall. | Mets le vélo contre le mur. | | |
+except | prep | sauf | | | ex-CEPT | /ɪkˈsept/ | grammaire | Everyone came except Tom. | Tout le monde est venu sauf Tom. | | |
+like | prep | comme | | | | /laɪk/ | grammaire | She looks like her mother. | Elle ressemble à sa mère. | | |
+into | prep | dans | avec mouvement | | IN-to | /ˈɪntuː/ | mouvement | He jumped into the pool. | Il a sauté dans la piscine. | | |
+so | conj | donc / alors | | | | /soʊ/ | grammaire | It was late, so I went home. | Il était tard, donc je suis rentré. | | |
+than | conj | que | comparaison | | | /ðæn/ | grammaire | She's taller than me. | Elle est plus grande que moi. | | |
+while | conj | pendant que | | | | /waɪl/ | grammaire | I read while I wait. | Je lis pendant que j'attends. | | |
+although | conj | bien que | | though | al-THOUGH | /ɑːlˈðoʊ/ | grammaire | Although it was cold, we went out. | Bien qu'il fasse froid, nous sommes sortis. | | |
+then | adv | ensuite / puis | | | | /ðen/ | temps | First eat, then go to bed. | D'abord mange, ensuite va au lit. | | |
+everything | pron | tout | toutes les choses | | EV-ery-thing | /ˈevriθɪŋ/ | grammaire | Everything is ready. | Tout est prêt. | | |
+something | pron | quelque chose | | | SOME-thing | /ˈsʌmθɪŋ/ | grammaire | I want to tell you something. | Je veux te dire quelque chose. | | |
+nothing | pron | rien | | | NOTH-ing | /ˈnʌθɪŋ/ | grammaire | There's nothing in the fridge. | Il n'y a rien dans le frigo. | | |
+anything | pron | quelque chose / rien | question, négation | | AN-y-thing | /ˈeniθɪŋ/ | grammaire | Do you need anything? | Tu as besoin de quelque chose ? | | |
+everyone | pron | tout le monde | | everybody | EV-ery-one | /ˈevriwʌn/ | grammaire | Everyone is here. | Tout le monde est là. | | |
+someone | pron | quelqu'un | | somebody | SOME-one | /ˈsʌmwʌn/ | grammaire | Someone is at the door. | Il y a quelqu'un à la porte. | | |
+nobody | pron | personne | aucune personne | no one | NO-bod-y | /ˈnoʊbɑːdi/ | grammaire | Nobody knows. | Personne ne sait. | | |
+few | det | peu de | + nom pluriel | | | /fjuː/ | grammaire | Few people came. | Peu de gens sont venus. | | |
+little | det | peu de | + nom indénombrable | | LIT-tle | /ˈlɪtl̩/ | grammaire | There's little time left. | Il reste peu de temps. | | |
+both | det | les deux | | | | /boʊθ/ | grammaire | Both my parents are teachers. | Mes deux parents sont professeurs. | | |
+each | det | chaque | individuellement | | | /iːtʃ/ | grammaire | Each room has a bathroom. | Chaque chambre a une salle de bains. | | |
+another | det | un autre / une autre | | | an-OTH-er | /əˈnʌðɚ/ | grammaire | Can I have another coffee? | Je peux avoir un autre café ? | | |
+any | det | du / des / aucun | question, négation | | AN-y | /ˈeni/ | grammaire | Do you have any brothers? | Tu as des frères ? | | |
+most | det | la plupart (de) | | | | /moʊst/ | grammaire | Most people like music. | La plupart des gens aiment la musique. | | |
+less | adv | moins | | | | /les/ | grammaire | I want to work less. | Je veux travailler moins. | | |
+several | det | plusieurs | | | SEV-er-al | /ˈsevərəl/ | grammaire | I've read it several times. | Je l'ai lu plusieurs fois. | | |
+which | pron | quel / lequel | | | | /wɪtʃ/ | grammaire | Which bag is yours? | Quel sac est le tien ? | | |
+whose | pron | à qui | | | | /huːz/ | grammaire | Whose phone is this? | À qui est ce téléphone ? | | |
+how much | adv | combien | + nom indénombrable | | | /haʊ ˈmʌtʃ/ | argent; grammaire | How much is it? | C'est combien ? | | |
+how many | adv | combien de | + nom pluriel | | | /haʊ ˈmeni/ | nombres; grammaire | How many brothers do you have? | Combien de frères as-tu ? | | |
+explore | verb | explorer | | | ex-PLORE | /ɪkˈsplɔːr/ | voyage | Let's explore the old town. | Explorons la vieille ville. | | |
+pour | verb | verser | | | | /pɔːr/ | nourriture | Pour the milk into the bowl. | Verse le lait dans le bol. | i | |
+fry | verb | faire frire | | | | /fraɪ/ | nourriture | Fry the onions for five minutes. | Fais frire les oignons cinq minutes. | i | |
+dress | verb | s'habiller | | get dressed | | /dres/ | vêtements | I dressed quickly and left. | Je me suis habillé vite et je suis parti. | | |
+breathe | verb | respirer | | | | /briːð/ | santé | Breathe slowly. | Respire lentement. | | |
+sneeze | verb | éternuer | | | | /sniːz/ | santé | I can't stop sneezing. | Je n'arrête pas d'éternuer. | i | |
+cough | verb | tousser | | | | /kɑːf/ | santé | He coughed all night. | Il a toussé toute la nuit. | i | |
+nephew | noun | neveu | | | NEPH-ew | /ˈnefjuː/ | famille | My nephew is five. | Mon neveu a cinq ans. | | |
+niece | noun | nièce | | | | /niːs/ | famille | My niece lives in Spain. | Ma nièce habite en Espagne. | | |
+grandson | noun | petit-fils | | | GRAND-son | /ˈɡrænsʌn/ | famille | Her grandson is a doctor. | Son petit-fils est médecin. | | |
+granddaughter | noun | petite-fille | | | GRAND-daugh-ter | /ˈɡrændɑːtɚ/ | famille | His granddaughter is at university. | Sa petite-fille est à l'université. | | |
+twin | noun | jumeau / jumelle | | | | /twɪn/ | famille | I have a twin brother. | J'ai un frère jumeau. | i | |
+forecast | noun | prévisions | météo | | FORE-cast | /ˈfɔːrkæst/ | météo | What's the weather forecast? | Quelle est la météo ? | | |
+rainbow | noun | arc-en-ciel | | | RAIN-bow | /ˈreɪnboʊ/ | météo | Look, a rainbow! | Regarde, un arc-en-ciel ! | i | |
+thunder | noun | tonnerre | | | THUN-der | /ˈθʌndɚ/ | météo | The dog is afraid of thunder. | Le chien a peur du tonnerre. | | |
+lightning | noun | éclair / foudre | | | LIGHT-ning | /ˈlaɪtnɪŋ/ | météo | The tree was hit by lightning. | L'arbre a été frappé par la foudre. | i | |

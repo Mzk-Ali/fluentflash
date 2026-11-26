@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "g_a2_0001",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Le prétérit des verbes réguliers",
+    "rule": "Pour une action terminée à un moment précis du passé : verbe + -ed (worked, played). Verbe en -e : + d (lived). Consonne + y : -ied (study → studied). Même forme à toutes les personnes.",
+    "frTrap": "Le passé composé français (« j'ai travaillé hier ») se traduit par le prétérit : I worked yesterday.",
+    "examples": [
+      {
+        "en": "I worked late yesterday.",
+        "fr": "J'ai travaillé tard hier."
+      },
+      {
+        "en": "We visited Rome last year.",
+        "fr": "Nous avons visité Rome l'année dernière."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "J'ai regardé un film hier soir.",
+        "en": [
+          "I watched a film last night.",
+          "I watched a movie last night."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle a habité à Londres.",
+        "en": [
+          "She lived in London."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ils ont étudié ensemble.",
+        "en": [
+          "They studied together."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "We ___ football yesterday.",
+        "options": [
+          "play",
+          "played",
+          "have played"
+        ],
+        "answer": "played"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Yesterday I have worked a lot.",
+        "answer": "Yesterday I worked a lot."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She studyed English.",
+        "answer": "She studied English."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0021"
+    ]
+  },
+  {
+    "id": "g_a2_0002",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Le prétérit des verbes irréguliers",
+    "rule": "Beaucoup de verbes fréquents sont irréguliers : go → went, see → saw, have → had, make → made, take → took, buy → bought, eat → ate, come → came, get → got, say → said, know → knew, think → thought.",
+    "frTrap": "Ces formes s'apprennent par cœur : les exercices reviennent jusqu'à ce qu'elles deviennent automatiques.",
+    "examples": [
+      {
+        "en": "I went to the cinema.",
+        "fr": "Je suis allé au cinéma."
+      },
+      {
+        "en": "She bought a new phone.",
+        "fr": "Elle a acheté un nouveau téléphone."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Nous avons mangé une pizza.",
+        "en": [
+          "We ate a pizza.",
+          "We had a pizza."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai vu Tom hier.",
+        "en": [
+          "I saw Tom yesterday."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il a pris le train.",
+        "en": [
+          "He took the train."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai pensé à toi.",
+        "en": [
+          "I thought about you.",
+          "I thought of you."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "They ___ home at midnight.",
+        "options": [
+          "come",
+          "came",
+          "comed"
+        ],
+        "answer": "came"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ a strange dream.",
+        "options": [
+          "had",
+          "haved",
+          "have"
+        ],
+        "answer": "had"
+      },
+      {
+        "kind": "fix",
+        "prompt": "He goed to school.",
+        "answer": "He went to school."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I buyed a coat.",
+        "answer": "I bought a coat."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0021"
+    ]
+  },
+  {
+    "id": "g_a2_0003",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Le prétérit : questions et négations (did)",
+    "rule": "Question : Did + sujet + verbe (forme de base) ? Négation : didn't + verbe (forme de base). Après did, le verbe ne se met pas au passé.",
+    "frTrap": "Did you went…? est faux : did porte déjà le passé.",
+    "examples": [
+      {
+        "en": "Did you see the match?",
+        "fr": "Tu as vu le match ?"
+      },
+      {
+        "en": "I didn't sleep well.",
+        "fr": "Je n'ai pas bien dormi."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Tu as aimé le film ?",
+        "en": [
+          "Did you like the film?",
+          "Did you like the movie?"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle n'est pas venue.",
+        "en": [
+          "She didn't come."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Où es-tu allé ?",
+        "en": [
+          "Where did you go?"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Did you ___ your keys?",
+        "options": [
+          "find",
+          "found",
+          "finding"
+        ],
+        "answer": "find"
+      },
+      {
+        "kind": "choose",
+        "prompt": "We ___ go out last night.",
+        "options": [
+          "don't",
+          "didn't",
+          "weren't"
+        ],
+        "answer": "didn't"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Did you went to the party?",
+        "answer": "Did you go to the party?"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I didn't saw him.",
+        "answer": "I didn't see him."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0031"
+    ]
+  },
+  {
+    "id": "g_a2_0004",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Présent simple ou présent continu ?",
+    "rule": "Présent simple : habitudes, vérités générales (I work in Paris). Présent continu : action en cours maintenant ou temporaire (I'm working at home this week).",
+    "frTrap": "Les verbes d'état (like, love, know, want, need, understand, believe) restent au présent simple.",
+    "examples": [
+      {
+        "en": "I usually drink tea, but today I'm drinking coffee.",
+        "fr": "D'habitude je bois du thé, mais aujourd'hui je bois du café."
+      },
+      {
+        "en": "She works in a bank.",
+        "fr": "Elle travaille dans une banque."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "Water ___ at 100 degrees.",
+        "options": [
+          "boils",
+          "is boiling"
+        ],
+        "answer": "boils"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Shh! I ___ to the radio.",
+        "options": [
+          "listen",
+          "'m listening"
+        ],
+        "answer": "'m listening"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ what you mean.",
+        "options": [
+          "know",
+          "'m knowing"
+        ],
+        "answer": "know"
+      },
+      {
+        "kind": "choose",
+        "prompt": "He usually ___ to work by bike.",
+        "options": [
+          "goes",
+          "is going"
+        ],
+        "answer": "goes"
+      },
+      {
+        "kind": "translate",
+        "fr": "Qu'est-ce que tu lis en ce moment ?",
+        "en": [
+          "What are you reading at the moment?",
+          "What are you reading now?"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il pleut souvent ici.",
+        "en": [
+          "It often rains here."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "I'm wanting a coffee.",
+        "answer": "I want a coffee."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0012"
+    ]
+  },
+  {
+    "id": "g_a2_0005",
+    "level": "A2",
+    "type": "grammar",
+    "title": "going to : projets et prédictions",
+    "rule": "be going to + verbe : projet déjà décidé (I'm going to buy a car) ou prédiction évidente d'après ce qu'on voit (Look at the clouds, it's going to rain).",
+    "frTrap": "À l'oral, going to devient souvent gonna : I'm gonna call you.",
+    "examples": [
+      {
+        "en": "We're going to visit my aunt on Sunday.",
+        "fr": "Nous allons rendre visite à ma tante dimanche."
+      },
+      {
+        "en": "Be careful, you're going to fall!",
+        "fr": "Attention, tu vas tomber !"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Je vais apprendre à conduire.",
+        "en": [
+          "I'm going to learn to drive."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il va neiger.",
+        "en": [
+          "It's going to snow."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Qu'est-ce que vous allez faire cet été ?",
+        "en": [
+          "What are you going to do this summer?"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "They ___ going to move to Spain.",
+        "options": [
+          "is",
+          "are",
+          "will"
+        ],
+        "answer": "are"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I going to call him.",
+        "answer": "I'm going to call him."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She's going to buys a dress.",
+        "answer": "She's going to buy a dress."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0007"
+    ]
+  },
+  {
+    "id": "g_a2_0006",
+    "level": "A2",
+    "type": "grammar",
+    "title": "will : décisions, promesses, prédictions",
+    "rule": "will + verbe (I'll, you'll…) : décision prise sur le moment (I'll take the red one), promesse, offre, prédiction ou opinion sur l'avenir. Négation : won't.",
+    "frTrap": "Pas de will après when ou if pour parler du futur : When I arrive, I'll call you (pas when I will arrive).",
+    "examples": [
+      {
+        "en": "I'll help you with your bags.",
+        "fr": "Je vais t'aider avec tes sacs."
+      },
+      {
+        "en": "I think it will be sunny tomorrow.",
+        "fr": "Je pense qu'il fera beau demain."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Je t'appellerai demain.",
+        "en": [
+          "I'll call you tomorrow.",
+          "I will call you tomorrow."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Je ne dirai rien.",
+        "en": [
+          "I won't say anything.",
+          "I won't say a thing."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Le téléphone sonne. — J'y vais !",
+        "en": [
+          "The phone's ringing. — I'll get it!",
+          "The phone is ringing. — I'll answer it!"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Don't worry, I ___ tell anyone.",
+        "options": [
+          "won't",
+          "don't",
+          "not will"
+        ],
+        "answer": "won't"
+      },
+      {
+        "kind": "choose",
+        "prompt": "When I ___ home, I'll call you.",
+        "options": [
+          "get",
+          "will get",
+          "got"
+        ],
+        "answer": "get"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I will to help you.",
+        "answer": "I'll help you."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0007"
+    ]
+  },
+  {
+    "id": "g_a2_0007",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Les comparatifs",
+    "rule": "Adjectif court (1 syllabe, ou 2 syllabes en -y) : + -er than (tall → taller, easy → easier). Adjectif long : more + adjectif + than (more expensive). Irréguliers : good → better, bad → worse, far → further.",
+    "frTrap": "Jamais more + -er (more bigger est faux). « que » = than (pas that).",
+    "examples": [
+      {
+        "en": "London is bigger than Paris.",
+        "fr": "Londres est plus grand que Paris."
+      },
+      {
+        "en": "This book is more interesting than the film.",
+        "fr": "Ce livre est plus intéressant que le film."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Mon frère est plus âgé que moi.",
+        "en": [
+          "My brother is older than me.",
+          "My brother is older than I am."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Le train est plus cher que le bus.",
+        "en": [
+          "The train is more expensive than the bus."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est mieux comme ça.",
+        "en": [
+          "It's better like this.",
+          "It's better this way."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Today is ___ than yesterday.",
+        "options": [
+          "hotter",
+          "more hot",
+          "hoter"
+        ],
+        "answer": "hotter"
+      },
+      {
+        "kind": "choose",
+        "prompt": "My English is ___ than last year.",
+        "options": [
+          "gooder",
+          "better",
+          "more good"
+        ],
+        "answer": "better"
+      },
+      {
+        "kind": "fix",
+        "prompt": "She's more taller than her sister.",
+        "answer": "She's taller than her sister."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It's cheaper that the other one.",
+        "answer": "It's cheaper than the other one."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0011",
+      "s_a2_0013"
+    ]
+  },
+  {
+    "id": "g_a2_0008",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Les superlatifs",
+    "rule": "Adjectif court : the + -est (the tallest). Adjectif long : the most + adjectif (the most beautiful). Irréguliers : the best, the worst. Après un superlatif : in + lieu ou groupe (the best in the world).",
+    "frTrap": "« le plus grand du monde » = the biggest in the world (pas of the world).",
+    "examples": [
+      {
+        "en": "It's the biggest city in the country.",
+        "fr": "C'est la plus grande ville du pays."
+      },
+      {
+        "en": "She's the most intelligent person I know.",
+        "fr": "C'est la personne la plus intelligente que je connaisse."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "C'est le meilleur jour de ma vie.",
+        "en": [
+          "It's the best day of my life."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est la chambre la plus chère de l'hôtel.",
+        "en": [
+          "It's the most expensive room in the hotel."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Everest is ___ mountain in the world.",
+        "options": [
+          "the highest",
+          "the most high",
+          "the higher"
+        ],
+        "answer": "the highest"
+      },
+      {
+        "kind": "choose",
+        "prompt": "It was ___ film of the year.",
+        "options": [
+          "the worse",
+          "the worst",
+          "the baddest"
+        ],
+        "answer": "the worst"
+      },
+      {
+        "kind": "fix",
+        "prompt": "He's the most tall in the class.",
+        "answer": "He's the tallest in the class."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It's the best restaurant of the city.",
+        "answer": "It's the best restaurant in the city."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0012"
+    ]
+  },
+  {
+    "id": "g_a2_0009",
+    "level": "A2",
+    "type": "grammar",
+    "title": "some ou any ?",
+    "rule": "some dans les phrases affirmatives (I have some money) et pour offrir ou demander quelque chose (Would you like some tea?). any dans les questions et les négations (Do you have any brothers? I don't have any money).",
+    "frTrap": "« du, de la, des » se traduit souvent par some / any, ou par rien du tout pour une généralité : I like cheese.",
+    "examples": [
+      {
+        "en": "There's some milk in the fridge.",
+        "fr": "Il y a du lait dans le frigo."
+      },
+      {
+        "en": "Are there any questions?",
+        "fr": "Il y a des questions ?"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "I don't have ___ time.",
+        "options": [
+          "some",
+          "any"
+        ],
+        "answer": "any"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Would you like ___ coffee?",
+        "options": [
+          "some",
+          "any"
+        ],
+        "answer": "some"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Is there ___ bread left?",
+        "options": [
+          "some",
+          "any"
+        ],
+        "answer": "any"
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai acheté des pommes.",
+        "en": [
+          "I bought some apples."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il n'y a pas de bus le dimanche.",
+        "en": [
+          "There aren't any buses on Sundays.",
+          "There are no buses on Sundays."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "I haven't got some money.",
+        "answer": "I haven't got any money."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0006"
+    ]
+  },
+  {
+    "id": "g_a2_0010",
+    "level": "A2",
+    "type": "grammar",
+    "title": "much, many, a lot of",
+    "rule": "many + nom pluriel (many friends) ; much + nom indénombrable (much time), surtout dans les questions et les négations. a lot of marche avec les deux, surtout dans les phrases affirmatives. Questions : How much…? / How many…?",
+    "frTrap": "« beaucoup de » ne se traduit pas toujours par much : I have a lot of work (bien plus naturel que I have much work).",
+    "examples": [
+      {
+        "en": "I don't have much money.",
+        "fr": "Je n'ai pas beaucoup d'argent."
+      },
+      {
+        "en": "She has a lot of friends.",
+        "fr": "Elle a beaucoup d'amis."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "How ___ sisters do you have?",
+        "options": [
+          "much",
+          "many"
+        ],
+        "answer": "many"
+      },
+      {
+        "kind": "choose",
+        "prompt": "There isn't ___ milk left.",
+        "options": [
+          "much",
+          "many"
+        ],
+        "answer": "much"
+      },
+      {
+        "kind": "choose",
+        "prompt": "How ___ does it cost?",
+        "options": [
+          "much",
+          "many"
+        ],
+        "answer": "much"
+      },
+      {
+        "kind": "translate",
+        "fr": "Il y a beaucoup de voitures.",
+        "en": [
+          "There are a lot of cars.",
+          "There are many cars.",
+          "There are lots of cars."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Je n'ai pas beaucoup de temps.",
+        "en": [
+          "I don't have much time.",
+          "I haven't got much time."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "I have much friends.",
+        "answer": "I have a lot of friends."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0014"
+    ]
+  },
+  {
+    "id": "g_a2_0011",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Dénombrables et indénombrables",
+    "rule": "Certains noms sont indénombrables en anglais : pas de pluriel, pas de a / an. Par exemple advice, information, news, furniture, luggage, homework, bread, money. Pour compter : a piece of advice, a piece of information.",
+    "frTrap": "« des conseils » = some advice (pas advices) ; « une information » = a piece of information.",
+    "examples": [
+      {
+        "en": "Can you give me some advice?",
+        "fr": "Tu peux me donner des conseils ?"
+      },
+      {
+        "en": "The news is good.",
+        "fr": "Les nouvelles sont bonnes."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "I need some ___.",
+        "options": [
+          "information",
+          "informations",
+          "an information"
+        ],
+        "answer": "information"
+      },
+      {
+        "kind": "choose",
+        "prompt": "My luggage ___ very heavy.",
+        "options": [
+          "is",
+          "are"
+        ],
+        "answer": "is"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She gave me ___ good advice.",
+        "options": [
+          "a",
+          "some",
+          "an"
+        ],
+        "answer": "some"
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai beaucoup de devoirs.",
+        "en": [
+          "I have a lot of homework.",
+          "I've got a lot of homework."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nous avons acheté des meubles.",
+        "en": [
+          "We bought some furniture.",
+          "We bought furniture."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "He gave me a good advice.",
+        "answer": "He gave me some good advice."
+      },
+      {
+        "kind": "fix",
+        "prompt": "The news are bad.",
+        "answer": "The news is bad."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0025"
+    ]
+  },
+  {
+    "id": "g_a2_0012",
+    "level": "A2",
+    "type": "grammar",
+    "title": "La place des adverbes de fréquence",
+    "rule": "always, usually, often, sometimes, rarely, never se placent avant le verbe principal (I often go) mais après be (She is always late).",
+    "frTrap": "Jamais entre le verbe et son complément : I often drink coffee (pas I drink often coffee).",
+    "examples": [
+      {
+        "en": "I usually get up at seven.",
+        "fr": "Je me lève généralement à sept heures."
+      },
+      {
+        "en": "He's never at home.",
+        "fr": "Il n'est jamais à la maison."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Je bois souvent du thé.",
+        "en": [
+          "I often drink tea."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle est toujours en retard.",
+        "en": [
+          "She's always late.",
+          "She is always late."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nous allons parfois à la plage.",
+        "en": [
+          "We sometimes go to the beach.",
+          "Sometimes we go to the beach."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ on Sundays.",
+        "options": [
+          "never work",
+          "work never"
+        ],
+        "answer": "never work"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I go always to work by bike.",
+        "answer": "I always go to work by bike."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She always is happy.",
+        "answer": "She's always happy."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a1_0023"
+    ]
+  },
+  {
+    "id": "g_a2_0013",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Le present perfect : l'expérience",
+    "rule": "have / has + participe passé pour une expérience de vie, sans moment précis : I've been to Japan. Avec ever (déjà, dans une question) et never (jamais).",
+    "frTrap": "Dès qu'il y a un moment précis (yesterday, in 2019, last week), on passe au prétérit : I went to Japan in 2019.",
+    "examples": [
+      {
+        "en": "Have you ever eaten snails?",
+        "fr": "Tu as déjà mangé des escargots ?"
+      },
+      {
+        "en": "I've never been to London.",
+        "fr": "Je ne suis jamais allé à Londres."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Tu as déjà vu ce film ?",
+        "en": [
+          "Have you ever seen this film?",
+          "Have you seen this film?"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle n'a jamais conduit.",
+        "en": [
+          "She's never driven.",
+          "She has never driven."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ to Spain three times.",
+        "options": [
+          "have been",
+          "went",
+          "was"
+        ],
+        "answer": "have been"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ to Spain in 2018.",
+        "options": [
+          "have been",
+          "went"
+        ],
+        "answer": "went"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I have seen him yesterday.",
+        "answer": "I saw him yesterday."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I have never went to Paris.",
+        "answer": "I have never been to Paris."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0001",
+      "s_a2_0002"
+    ]
+  },
+  {
+    "id": "g_a2_0014",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Le passé continu",
+    "rule": "was / were + verbe-ing : action en cours à un moment du passé. Souvent interrompue par une action courte au prétérit : I was cooking when the phone rang.",
+    "frTrap": "L'imparfait français se traduit soit par le passé continu (action en cours), soit par le prétérit ou used to (habitude).",
+    "examples": [
+      {
+        "en": "I was sleeping when you called.",
+        "fr": "Je dormais quand tu as appelé."
+      },
+      {
+        "en": "What were you doing at 8 pm?",
+        "fr": "Que faisais-tu à 20 heures ?"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il pleuvait quand nous sommes sortis.",
+        "en": [
+          "It was raining when we went out."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nous regardions la télé quand il est arrivé.",
+        "en": [
+          "We were watching TV when he arrived."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "She ___ when I saw her.",
+        "options": [
+          "ran",
+          "was running"
+        ],
+        "answer": "was running"
+      },
+      {
+        "kind": "choose",
+        "prompt": "They ___ dinner when the lights went out.",
+        "options": [
+          "were having",
+          "was having",
+          "had having"
+        ],
+        "answer": "were having"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I was watch TV.",
+        "answer": "I was watching TV."
+      },
+      {
+        "kind": "fix",
+        "prompt": "While I cooked, the phone was ringing.",
+        "answer": "While I was cooking, the phone rang."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0015"
+    ]
+  },
+  {
+    "id": "g_a2_0015",
+    "level": "A2",
+    "type": "grammar",
+    "title": "have to, must, should",
+    "rule": "have to : obligation extérieure (règle, horaire). must : obligation ressentie ou règle écrite. should : conseil. don't have to = pas obligé ; mustn't = interdit.",
+    "frTrap": "You mustn't = tu n'as pas le droit (et non « tu n'es pas obligé »).",
+    "examples": [
+      {
+        "en": "I have to work on Saturday.",
+        "fr": "Je dois travailler samedi."
+      },
+      {
+        "en": "You should see a doctor.",
+        "fr": "Tu devrais voir un médecin."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "You ___ smoke in the hospital.",
+        "options": [
+          "mustn't",
+          "don't have to"
+        ],
+        "answer": "mustn't"
+      },
+      {
+        "kind": "choose",
+        "prompt": "It's Sunday, I ___ get up early.",
+        "options": [
+          "mustn't",
+          "don't have to"
+        ],
+        "answer": "don't have to"
+      },
+      {
+        "kind": "choose",
+        "prompt": "You look tired. You ___ go to bed.",
+        "options": [
+          "should",
+          "mustn't",
+          "have"
+        ],
+        "answer": "should"
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle doit porter un uniforme.",
+        "en": [
+          "She has to wear a uniform."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Tu ne devrais pas manger autant.",
+        "en": [
+          "You shouldn't eat so much."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "He musts go now.",
+        "answer": "He must go now."
+      },
+      {
+        "kind": "fix",
+        "prompt": "You should to rest.",
+        "answer": "You should rest."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0006",
+      "s_a2_0004",
+      "s_a2_0005"
+    ]
+  },
+  {
+    "id": "g_a2_0016",
+    "level": "A2",
+    "type": "grammar",
+    "title": "make ou do ?",
+    "rule": "make = fabriquer, créer, produire (make a cake, make a mistake, make a decision, make money, make friends). do = activités, tâches, travail (do homework, do the shopping, do the dishes, do sport, do your best).",
+    "frTrap": "Les deux se traduisent par « faire » : il faut apprendre les associations.",
+    "examples": [
+      {
+        "en": "I made a mistake.",
+        "fr": "J'ai fait une erreur."
+      },
+      {
+        "en": "She does yoga every morning.",
+        "fr": "Elle fait du yoga tous les matins."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "Can you ___ the dishes?",
+        "options": [
+          "make",
+          "do"
+        ],
+        "answer": "do"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Don't ___ so much noise!",
+        "options": [
+          "make",
+          "do"
+        ],
+        "answer": "make"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I have to ___ a decision.",
+        "options": [
+          "make",
+          "do"
+        ],
+        "answer": "make"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Did you ___ your homework?",
+        "options": [
+          "make",
+          "do"
+        ],
+        "answer": "do"
+      },
+      {
+        "kind": "translate",
+        "fr": "Je fais mon lit.",
+        "en": [
+          "I'm making my bed.",
+          "I make my bed."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "I did a cake for your birthday.",
+        "answer": "I made a cake for your birthday."
+      },
+      {
+        "kind": "fix",
+        "prompt": "He makes a lot of sport.",
+        "answer": "He does a lot of sport."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_a2_0017",
+    "level": "A2",
+    "type": "grammar",
+    "title": "say ou tell ?",
+    "rule": "say + paroles (say hello, say something), say something to someone. tell + personne (tell me, tell him) ; tell a story, tell the truth, tell a lie, tell a joke.",
+    "frTrap": "Les deux se traduisent par « dire » : on ne dit pas say me, mais tell me.",
+    "examples": [
+      {
+        "en": "He said he was tired.",
+        "fr": "Il a dit qu'il était fatigué."
+      },
+      {
+        "en": "Tell me the truth.",
+        "fr": "Dis-moi la vérité."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "Can you ___ me the time?",
+        "options": [
+          "say",
+          "tell"
+        ],
+        "answer": "tell"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She ___ goodbye and left.",
+        "options": [
+          "said",
+          "told"
+        ],
+        "answer": "said"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Don't ___ lies!",
+        "options": [
+          "say",
+          "tell"
+        ],
+        "answer": "tell"
+      },
+      {
+        "kind": "translate",
+        "fr": "Qu'est-ce qu'il t'a dit ?",
+        "en": [
+          "What did he tell you?",
+          "What did he say to you?"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Dis-lui de m'appeler.",
+        "en": [
+          "Tell him to call me.",
+          "Tell her to call me."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "She said me the answer.",
+        "answer": "She told me the answer."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_a2_0018",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Le génitif : 's",
+    "rule": "Pour la possession avec une personne : nom + 's (Tom's car = la voiture de Tom). Nom au pluriel en -s : seulement l'apostrophe (my parents' house). Pour les choses, on préfère of : the end of the film.",
+    "frTrap": "Ne pas traduire « la voiture de Tom » par the car of Tom.",
+    "examples": [
+      {
+        "en": "This is Anna's bag.",
+        "fr": "C'est le sac d'Anna."
+      },
+      {
+        "en": "My parents' house is big.",
+        "fr": "La maison de mes parents est grande."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Le frère de Paul est médecin.",
+        "en": [
+          "Paul's brother is a doctor."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est la chambre des enfants.",
+        "en": [
+          "It's the children's room.",
+          "This is the children's room."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Où est le chien de ta sœur ?",
+        "en": [
+          "Where is your sister's dog?",
+          "Where's your sister's dog?"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "That's ___ car.",
+        "options": [
+          "my father's",
+          "the car of my father",
+          "my fathers"
+        ],
+        "answer": "my father's"
+      },
+      {
+        "kind": "fix",
+        "prompt": "The bike of my brother is red.",
+        "answer": "My brother's bike is red."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I'm going to the house of my friend.",
+        "answer": "I'm going to my friend's house."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_a2_0019",
+    "level": "A2",
+    "type": "grammar",
+    "title": "Adjectif ou adverbe ?",
+    "rule": "L'adjectif décrit un nom (a slow car). L'adverbe décrit un verbe (drive slowly) : adjectif + -ly. Irréguliers : good → well, fast → fast, hard → hard.",
+    "frTrap": "Après les verbes de sensation (look, feel, smell, taste, sound), on garde l'adjectif : You look tired.",
+    "examples": [
+      {
+        "en": "She speaks English very well.",
+        "fr": "Elle parle très bien anglais."
+      },
+      {
+        "en": "Drive carefully!",
+        "fr": "Conduis prudemment !"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "He plays the piano very ___.",
+        "options": [
+          "good",
+          "well"
+        ],
+        "answer": "well"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She is a ___ driver.",
+        "options": [
+          "careful",
+          "carefully"
+        ],
+        "answer": "careful"
+      },
+      {
+        "kind": "choose",
+        "prompt": "This soup smells ___.",
+        "options": [
+          "good",
+          "well"
+        ],
+        "answer": "good"
+      },
+      {
+        "kind": "translate",
+        "fr": "Parle lentement, s'il te plaît.",
+        "en": [
+          "Speak slowly, please.",
+          "Please speak slowly."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il travaille dur.",
+        "en": [
+          "He works hard."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "You speak English very good.",
+        "answer": "You speak English very well."
+      },
+      {
+        "kind": "fix",
+        "prompt": "He runs very fastly.",
+        "answer": "He runs very fast."
+      }
+    ],
+    "relatedBuilders": [
+      "s_a2_0024"
+    ]
+  },
+  {
+    "id": "g_a2_0020",
+    "level": "A2",
+    "type": "grammar",
+    "title": "people, police, news : singulier ou pluriel ?",
+    "rule": "people (les gens) et police (la police) sont pluriels : people are, the police are. news (les informations) et money sont singuliers : the news is, money is.",
+    "frTrap": "C'est l'inverse du français pour news (pluriel en français). Et « une personne » = a person, « des personnes » = people.",
+    "examples": [
+      {
+        "en": "People are very friendly here.",
+        "fr": "Les gens sont très sympas ici."
+      },
+      {
+        "en": "The news is on at eight.",
+        "fr": "Les informations sont à vingt heures."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "choose",
+        "prompt": "The police ___ looking for him.",
+        "options": [
+          "is",
+          "are"
+        ],
+        "answer": "are"
+      },
+      {
+        "kind": "choose",
+        "prompt": "The news ___ not good.",
+        "options": [
+          "is",
+          "are"
+        ],
+        "answer": "is"
+      },
+      {
+        "kind": "choose",
+        "prompt": "How many people ___ there?",
+        "options": [
+          "was",
+          "were"
+        ],
+        "answer": "were"
+      },
+      {
+        "kind": "translate",
+        "fr": "Les gens sont fatigués.",
+        "en": [
+          "People are tired."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "L'argent ne fait pas le bonheur.",
+        "en": [
+          "Money doesn't buy happiness.",
+          "Money can't buy happiness."
+        ]
+      },
+      {
+        "kind": "fix",
+        "prompt": "The people is angry.",
+        "answer": "The people are angry."
+      }
+    ],
+    "relatedBuilders": []
+  }
+]

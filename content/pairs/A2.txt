@@ -1,0 +1,36 @@
+# A2 — paires minimales
+# motA | ipaA | motB | ipaB | contraste
+still | /stɪl/ | steal | /stiːl/ | /ɪ/ vs /iː/
+slip | /slɪp/ | sleep | /sliːp/ | /ɪ/ vs /iː/
+rich | /rɪtʃ/ | reach | /riːtʃ/ | /ɪ/ vs /iː/
+fit | /fɪt/ | feet | /fiːt/ | /ɪ/ vs /iː/
+not | /nɑːt/ | nut | /nʌt/ | /ɑː/ vs /ʌ/
+shot | /ʃɑːt/ | shut | /ʃʌt/ | /ɑː/ vs /ʌ/
+lock | /lɑːk/ | luck | /lʌk/ | /ɑː/ vs /ʌ/
+boss | /bɑːs/ | bus | /bʌs/ | /ɑː/ vs /ʌ/
+boat | /boʊt/ | bought | /bɑːt/ | /oʊ/ vs /ɑː/
+note | /noʊt/ | not | /nɑːt/ | /oʊ/ vs /ɑː/
+low | /loʊ/ | law | /lɑː/ | /oʊ/ vs /ɑː/
+late | /leɪt/ | let | /let/ | /eɪ/ vs /e/
+pain | /peɪn/ | pen | /pen/ | /eɪ/ vs /e/
+sale | /seɪl/ | sell | /sel/ | /eɪ/ vs /e/
+taste | /teɪst/ | test | /test/ | /eɪ/ vs /e/
+price | /praɪs/ | prize | /praɪz/ | /s/ vs /z/
+rice | /raɪs/ | rise | /raɪz/ | /s/ vs /z/
+bus | /bʌs/ | buzz | /bʌz/ | /s/ vs /z/
+three | /θriː/ | free | /friː/ | /θ/ vs /f/
+thin | /θɪn/ | fin | /fɪn/ | /θ/ vs /f/
+thought | /θɑːt/ | fought | /fɑːt/ | /θ/ vs /f/
+breathe | /briːð/ | breeze | /briːz/ | /ð/ vs /z/
+clothe | /kloʊð/ | close | /kloʊz/ | /ð/ vs /z/
+right | /raɪt/ | light | /laɪt/ | /r/ vs /l/
+road | /roʊd/ | load | /loʊd/ | /r/ vs /l/
+shoes | /ʃuːz/ | choose | /tʃuːz/ | /ʃ/ vs /tʃ/
+share | /ʃer/ | chair | /tʃer/ | /ʃ/ vs /tʃ/
+wash | /wɑːʃ/ | watch | /wɑːtʃ/ | /ʃ/ vs /tʃ/
+thin | /θɪn/ | thing | /θɪŋ/ | /n/ vs /ŋ/
+ran | /ræn/ | rang | /ræŋ/ | /n/ vs /ŋ/
+write | /raɪt/ | ride | /raɪd/ | /t/ vs /d/ final
+white | /waɪt/ | wide | /waɪd/ | /t/ vs /d/ final
+very | /ˈveri/ | berry | /ˈberi/ | /v/ vs /b/
+vote | /voʊt/ | boat | /boʊt/ | /v/ vs /b/

@@ -1,0 +1,147 @@
+# A1 — lot 4 : adjectifs, adverbes, verbes, noms concrets
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+good | adj | bon / bien | | | | /ɡʊd/ | description | This cake is very good. | Ce gâteau est très bon. | | |
+bad | adj | mauvais | | | | /bæd/ | description | The weather is bad today. | Il fait mauvais aujourd'hui. | | |
+big | adj | grand / gros | | large | | /bɪɡ/ | description | They have a big dog. | Ils ont un gros chien. | i | |
+small | adj | petit | | little | | /smɑːl/ | description | I live in a small flat. | J'habite dans un petit appartement. | i | |
+new | adj | nouveau / neuf | | | | /nuː/ | description | I have a new car. | J'ai une nouvelle voiture. | | |
+old | adj | vieux / âgé | | | | /oʊld/ | description | This is a very old church. | C'est une très vieille église. | i | |
+young | adj | jeune | | | | /jʌŋ/ | description; personnes | My mother looks young. | Ma mère fait jeune. | | |
+long | adj | long | | | | /lɑːŋ/ | description | She has long hair. | Elle a les cheveux longs. | | |
+short | adj | court | | | | /ʃɔːrt/ | description | The film is very short. | Le film est très court. | | |
+tall | adj | grand | de taille | | | /tɑːl/ | description; personnes | My brother is very tall. | Mon frère est très grand. | i | |
+happy | adj | heureux / content | | | HAP-py | /ˈhæpi/ | émotions | I'm so happy to see you! | Je suis si content de te voir ! | i | |
+sad | adj | triste | | | | /sæd/ | émotions | Why are you sad? | Pourquoi es-tu triste ? | i | |
+tired | adj | fatigué | | | | /taɪrd/ | émotions; santé | I'm very tired tonight. | Je suis très fatigué ce soir. | i | |
+hungry | adj | (avoir) faim | | | HUN-gry | /ˈhʌŋɡri/ | nourriture | I'm hungry. Let's eat! | J'ai faim. Mangeons ! | | |
+thirsty | adj | (avoir) soif | | | THIRS-ty | /ˈθɝːsti/ | nourriture | I'm thirsty. Is there any water? | J'ai soif. Il y a de l'eau ? | | |
+beautiful | adj | beau / belle | | lovely | BEAU-ti-ful | /ˈbjuːtəfəl/ | description | What a beautiful garden! | Quel beau jardin ! | | |
+nice | adj | gentil / sympa | | kind | | /naɪs/ | caractère | Your sister is very nice. | Ta sœur est très gentille. | | |
+easy | adj | facile | | | EAS-y | /ˈiːzi/ | description | This exercise is easy. | Cet exercice est facile. | | |
+difficult | adj | difficile | | hard | DIF-fi-cult | /ˈdɪfɪkəlt/ | description | English is not difficult. | L'anglais n'est pas difficile. | | |
+cheap | adj | pas cher / bon marché | | | | /tʃiːp/ | argent; shopping | This shop is cheap. | Ce magasin n'est pas cher. | | |
+expensive | adj | cher | qui coûte beaucoup | | ex-PEN-sive | /ɪkˈspensɪv/ | argent; shopping | London is very expensive. | Londres est très cher. | | |
+fast | adj | rapide | | quick | | /fæst/ | description | This car is very fast. | Cette voiture est très rapide. | i | |
+slow | adj | lent | | | | /sloʊ/ | description | The bus is slow. | Le bus est lent. | i | |
+open | adj | ouvert | | | O-pen | /ˈoʊpən/ | description | The shop is open on Sunday. | Le magasin est ouvert le dimanche. | | |
+closed | adj | fermé | | shut | | /kloʊzd/ | description | The bank is closed today. | La banque est fermée aujourd'hui. | | |
+full | adj | plein | | | | /fʊl/ | description | The bus is full. | Le bus est plein. | i | |
+empty | adj | vide | | | EMP-ty | /ˈempti/ | description | The fridge is empty. | Le frigo est vide. | i | |
+right [correct] | adj | juste / correct | | correct | | /raɪt/ | description | That's the right answer. | C'est la bonne réponse. | | |
+wrong | adj | faux / incorrect | | | | /rɑːŋ/ | description | Sorry, wrong number. | Désolé, mauvais numéro. | | |
+rich | adj | riche | | | | /rɪtʃ/ | argent | He is very rich. | Il est très riche. | | |
+poor | adj | pauvre | | | | /pʊr/ | argent | They are poor but happy. | Ils sont pauvres mais heureux. | | |
+dirty | adj | sale | | | DIR-ty | /ˈdɝːti/ | maison; description | Your shoes are dirty. | Tes chaussures sont sales. | i | |
+clean | adj | propre | | | | /kliːn/ | maison; description | The kitchen is clean now. | La cuisine est propre maintenant. | | |
+early | adv | tôt / en avance | | | EAR-ly | /ˈɝːli/ | temps | I get up early. | Je me lève tôt. | | |
+late | adj | en retard / tard | | | | /leɪt/ | temps | Sorry, I'm late. | Désolé, je suis en retard. | | |
+same | adj | même | identique | | | /seɪm/ | description | We have the same bag! | On a le même sac ! | | |
+different | adj | différent | | | DIF-fer-ent | /ˈdɪfɚənt/ | description | My sister and I are very different. | Ma sœur et moi sommes très différentes. | | |
+important | adj | important | | | im-POR-tant | /ɪmˈpɔːrtənt/ | description | This is very important. | C'est très important. | | |
+favourite | adj | préféré | | favorite | FA-vour-ite | /ˈfeɪvərɪt/ | description | Blue is my favourite colour. | Le bleu est ma couleur préférée. | | |
+ready | adj | prêt | | | READ-y | /ˈredi/ | quotidien | Are you ready? Let's go! | Tu es prêt ? On y va ! | | |
+busy | adj | occupé | | | BUS-y | /ˈbɪzi/ | travail | I'm busy this morning. | Je suis occupé ce matin. | | |
+free | adj | libre / gratuit | | | | /friː/ | argent; quotidien | Are you free tonight? | Tu es libre ce soir ? | | |
+sick | adj | malade | | ill | | /sɪk/ | santé | I'm sick, I can't come. | Je suis malade, je ne peux pas venir. | i | |
+fine | adj | bien | en forme, ça va | | | /faɪn/ | santé | I'm fine, thanks. | Je vais bien, merci. | | |
+great | adj | génial / super | | | | /ɡreɪt/ | émotions | That's a great idea! | C'est une super idée ! | | |
+funny | adj | drôle | | | FUN-ny | /ˈfʌni/ | caractère | My dad is very funny. | Mon père est très drôle. | | |
+interesting | adj | intéressant | | | IN-ter-est-ing | /ˈɪntərəstɪŋ/ | description | It's an interesting book. | C'est un livre intéressant. | | |
+boring | adj | ennuyeux | | | BOR-ing | /ˈbɔːrɪŋ/ | description | This film is boring. | Ce film est ennuyeux. | | |
+heavy | adj | lourd | | | HEAV-y | /ˈhevi/ | description | This box is very heavy. | Cette boîte est très lourde. | i | |
+strong | adj | fort | | | | /strɑːŋ/ | description | He is very strong. | Il est très fort. | i | |
+quiet | adj | calme / silencieux | | | QUI-et | /ˈkwaɪət/ | description | It's a quiet street. | C'est une rue calme. | | |
+delicious | adj | délicieux | | | de-LI-cious | /dɪˈlɪʃəs/ | nourriture | This soup is delicious! | Cette soupe est délicieuse ! | | |
+married | adj | marié | | | MAR-ried | /ˈmerid/ | famille | Are you married? | Tu es marié ? | i | |
+angry | adj | en colère | | | AN-gry | /ˈæŋɡri/ | émotions | Why is he angry? | Pourquoi est-il en colère ? | i | |
+sorry | adj | désolé | | | SOR-ry | /ˈsɑːri/ | communication; émotions | I'm sorry, I forgot. | Je suis désolé, j'ai oublié. | | |
+much | det | beaucoup (de) | + nom indénombrable | | | /mʌtʃ/ | grammaire | I don't have much time. | Je n'ai pas beaucoup de temps. | | |
+many | det | beaucoup de | + nom pluriel | | MAN-y | /ˈmeni/ | grammaire | There are many people here. | Il y a beaucoup de monde ici. | | |
+some | det | quelques / du, de la | | | | /sʌm/ | grammaire | I'd like some water. | Je voudrais de l'eau. | | |
+every | det | chaque / tous les | | | EV-ery | /ˈevri/ | grammaire | I run every day. | Je cours tous les jours. | | |
+other | adj | autre | | | OTH-er | /ˈʌðɚ/ | grammaire | Where is the other shoe? | Où est l'autre chaussure ? | | |
+this | det | ce / cette / ceci | | | | /ðɪs/ | grammaire | I like this song. | J'aime cette chanson. | | |
+too | adv | trop | | | | /tuː/ | grammaire | This coffee is too hot. | Ce café est trop chaud. | | |
+well | adv | bien | de bonne manière | | | /wel/ | description | She speaks English very well. | Elle parle très bien anglais. | | |
+soon | adv | bientôt | | | | /suːn/ | temps | See you soon! | À bientôt ! | | |
+later | adv | plus tard | | | LAT-er | /ˈleɪtɚ/ | temps | I'll call you later. | Je t'appellerai plus tard. | | |
+together | adv | ensemble | | | to-GETH-er | /təˈɡeðɚ/ | quotidien | Let's eat together. | Mangeons ensemble. | | |
+near | prep | près de | | close to | | /nɪr/ | ville | I live near the station. | J'habite près de la gare. | | |
+far | adv | loin | | | | /fɑːr/ | ville | Is it far from here? | C'est loin d'ici ? | | |
+behind | prep | derrière | | | be-HIND | /bɪˈhaɪnd/ | grammaire | The garden is behind the house. | Le jardin est derrière la maison. | | |
+between | prep | entre | | | be-TWEEN | /bɪˈtwiːn/ | grammaire | The bank is between the café and the hotel. | La banque est entre le café et l'hôtel. | | |
+outside | adv | dehors | | | out-SIDE | /ˌaʊtˈsaɪd/ | maison | The children are playing outside. | Les enfants jouent dehors. | | |
+inside | adv | dedans / à l'intérieur | | | in-SIDE | /ˌɪnˈsaɪd/ | maison | It's raining, let's go inside. | Il pleut, rentrons. | | |
+right [≠ left] | adv | à droite | | | | /raɪt/ | ville; mouvement | Turn right at the church. | Tourne à droite à l'église. | | |
+left | adv | à gauche | | | | /left/ | ville; mouvement | The bank is on the left. | La banque est à gauche. | | |
+hello | interj | bonjour / salut | | hi | hel-LO | /həˈloʊ/ | communication | Hello! How are you? | Bonjour ! Comment ça va ? | | |
+goodbye | interj | au revoir | | bye | good-BYE | /ɡʊdˈbaɪ/ | communication | Goodbye, see you tomorrow! | Au revoir, à demain ! | | |
+please | adv | s'il te plaît / s'il vous plaît | | | | /pliːz/ | communication | A coffee, please. | Un café, s'il vous plaît. | | |
+thanks | interj | merci | | thank you | | /θæŋks/ | communication | Thanks for your help! | Merci pour ton aide ! | | |
+draw | verb | dessiner | | | | /drɑː/ | loisirs | My son loves to draw animals. | Mon fils adore dessiner des animaux. | i | |
+paint | verb | peindre | | | | /peɪnt/ | loisirs; maison | We are painting the kitchen. | Nous peignons la cuisine. | i | |
+jump | verb | sauter | | | | /dʒʌmp/ | sport; mouvement | The cat jumped on the table. | Le chat a sauté sur la table. | i | |
+fall | verb | tomber | | | | /fɑːl/ | mouvement | Be careful, don't fall! | Fais attention, ne tombe pas ! | i | |
+kiss | verb | embrasser | | | | /kɪs/ | émotions | She kissed her son. | Elle a embrassé son fils. | i | |
+hate | verb | détester | | | | /heɪt/ | émotions | I hate rainy days. | Je déteste les jours de pluie. | | |
+cost | verb | coûter | | | | /kɑːst/ | argent; shopping | How much does it cost? | Combien ça coûte ? | | |
+count | verb | compter | | | | /kaʊnt/ | nombres | Can you count to ten in English? | Tu sais compter jusqu'à dix en anglais ? | | |
+spell | verb | épeler | | | | /spel/ | communication | Can you spell your name, please? | Pouvez-vous épeler votre nom, s'il vous plaît ? | | |
+repeat | verb | répéter | | | re-PEAT | /rɪˈpiːt/ | communication | Can you repeat, please? | Vous pouvez répéter, s'il vous plaît ? | | |
+teach | verb | enseigner / apprendre à | | | | /tiːtʃ/ | école | She teaches English. | Elle enseigne l'anglais. | | |
+brush | verb | brosser | | | | /brʌʃ/ | quotidien | Brush your hair. | Brosse-toi les cheveux. | i | |
+hurt | verb | faire mal | | | | /hɝːt/ | santé | My leg hurts. | J'ai mal à la jambe. | | |
+rain | verb | pleuvoir | | | | /reɪn/ | météo | It's raining again. | Il pleut encore. | i | |
+umbrella | noun | parapluie | | | um-BREL-la | /ʌmˈbrelə/ | météo | Take your umbrella, it's raining. | Prends ton parapluie, il pleut. | i | |
+box | noun | boîte / carton | | | | /bɑːks/ | maison | Put the toys in the box. | Mets les jouets dans la boîte. | i | |
+gift | noun | cadeau | | present | | /ɡɪft/ | loisirs | This gift is for you. | Ce cadeau est pour toi. | i | |
+camera | noun | appareil photo | | | CAM-er-a | /ˈkæmərə/ | loisirs; tech | I have a new camera. | J'ai un nouvel appareil photo. | i | ≠ caméra (= video camera) |
+wallet | noun | portefeuille | | | WAL-let | /ˈwɑːlɪt/ | argent | My wallet is empty. | Mon portefeuille est vide. | i | |
+card | noun | carte | bancaire, de vœux | | | /kɑːrd/ | argent | Can I pay by card? | Je peux payer par carte ? | i | |
+mirror | noun | miroir | | | MIR-ror | /ˈmɪrɚ/ | maison | Look in the mirror. | Regarde-toi dans le miroir. | i | |
+towel | noun | serviette | de bain | | TOW-el | /ˈtaʊəl/ | maison | Take a towel for the beach. | Prends une serviette pour la plage. | i | |
+soap | noun | savon | | | | /soʊp/ | maison | Wash your hands with soap. | Lave-toi les mains avec du savon. | i | |
+fridge | noun | frigo / réfrigérateur | | refrigerator | | /frɪdʒ/ | maison | The milk is in the fridge. | Le lait est dans le frigo. | i | |
+oven | noun | four | | | OV-en | /ˈʌvən/ | maison | The cake is in the oven. | Le gâteau est au four. | i | |
+grass | noun | herbe | | | | /ɡræs/ | nature | Don't walk on the grass. | Ne marchez pas sur l'herbe. | i | |
+leaf | noun | feuille | d'arbre | | | /liːf/ | nature | The leaves are yellow. | Les feuilles sont jaunes. | i | |
+star | noun | étoile | | | | /stɑːr/ | nature | Look at the stars! | Regarde les étoiles ! | i | |
+moon | noun | lune | | | | /muːn/ | nature | The moon is full tonight. | C'est la pleine lune ce soir. | i | |
+lake | noun | lac | | | | /leɪk/ | nature | We swim in the lake in summer. | Nous nageons dans le lac en été. | i | |
+island | noun | île | | | IS-land | /ˈaɪlənd/ | nature; voyage | They live on a small island. | Ils habitent sur une petite île. | i | |
+forest | noun | forêt | | woods | FOR-est | /ˈfɔːrɪst/ | nature | We walk in the forest on Sundays. | Nous nous promenons en forêt le dimanche. | i | |
+field | noun | champ / pré | | | | /fiːld/ | nature | The horses are in the field. | Les chevaux sont dans le champ. | i | |
+farm | noun | ferme | exploitation agricole | | | /fɑːrm/ | nature; animaux | My uncle has a farm. | Mon oncle a une ferme. | i | |
+village | noun | village | | | VIL-lage | /ˈvɪlɪdʒ/ | ville | I grew up in a small village. | J'ai grandi dans un petit village. | i | |
+bridge | noun | pont | | | | /brɪdʒ/ | ville | There is a bridge over the river. | Il y a un pont sur la rivière. | i | |
+building | noun | bâtiment / immeuble | | | BUILD-ing | /ˈbɪldɪŋ/ | ville | I work in a tall building. | Je travaille dans un grand immeuble. | i | |
+police | noun | police | | | po-LICE | /pəˈliːs/ | ville | Call the police! | Appelle la police ! | i | |
+nurse | noun | infirmier / infirmière | | | | /nɝːs/ | santé; travail | The nurse is very kind. | L'infirmière est très gentille. | i | |
+waiter | noun | serveur / serveuse | | waitress | WAIT-er | /ˈweɪtɚ/ | travail; nourriture | The waiter brings the menu. | Le serveur apporte la carte. | i | |
+driver | noun | conducteur / chauffeur | | | DRIV-er | /ˈdraɪvɚ/ | travail; transports | The bus driver is very nice. | Le chauffeur de bus est très sympa. | i | |
+farmer | noun | agriculteur / fermier | | | FARM-er | /ˈfɑːrmɚ/ | travail; nature | The farmer has many cows. | L'agriculteur a beaucoup de vaches. | i | |
+elephant | noun | éléphant | | | EL-e-phant | /ˈeləfənt/ | animaux | Elephants are very big. | Les éléphants sont très gros. | i | |
+lion | noun | lion | | | LI-on | /ˈlaɪən/ | animaux | The lion is sleeping. | Le lion dort. | i | |
+monkey | noun | singe | | | MON-key | /ˈmʌŋki/ | animaux | The monkey is eating a banana. | Le singe mange une banane. | i | |
+bear | noun | ours | | | | /ber/ | animaux | There are bears in the mountains. | Il y a des ours dans les montagnes. | i | |
+snake | noun | serpent | | | | /sneɪk/ | animaux | I'm afraid of snakes. | J'ai peur des serpents. | i | |
+carrot | noun | carotte | | | CAR-rot | /ˈkerət/ | nourriture | Rabbits love carrots. | Les lapins adorent les carottes. | i | |
+onion | noun | oignon | | | ON-ion | /ˈʌnjən/ | nourriture | Cut the onions. | Coupe les oignons. | i | |
+lemon | noun | citron | | | LEM-on | /ˈlemən/ | nourriture | Tea with lemon, please. | Un thé au citron, s'il vous plaît. | i | |
+strawberry | noun | fraise | | | STRAW-ber-ry | /ˈstrɑːberi/ | nourriture | I love strawberries. | J'adore les fraises. | i | |
+biscuit | noun | biscuit / gâteau sec | | cookie | BIS-cuit | /ˈbɪskɪt/ | nourriture | Would you like a biscuit? | Tu veux un biscuit ? | i | |
+ham | noun | jambon | | | | /hæm/ | nourriture | A ham sandwich, please. | Un sandwich au jambon, s'il vous plaît. | i | |
+burger | noun | hamburger | | hamburger | BUR-ger | /ˈbɝːɡɚ/ | nourriture | I'd like a burger and chips. | Je voudrais un hamburger et des frites. | i | |
+honey | noun | miel | | | HON-ey | /ˈhʌni/ | nourriture | I put honey in my tea. | Je mets du miel dans mon thé. | i | |
+bowl | noun | bol | | | | /boʊl/ | nourriture; maison | A bowl of soup, please. | Un bol de soupe, s'il vous plaît. | i | |
+toy | noun | jouet | | | | /tɔɪ/ | loisirs | The children have too many toys. | Les enfants ont trop de jouets. | i | |
+boot | noun | botte | | | | /buːt/ | vêtements | Put your boots on, it's snowing. | Mets tes bottes, il neige. | i | |
+scarf | noun | écharpe | | | | /skɑːrf/ | vêtements | It's cold, take a scarf. | Il fait froid, prends une écharpe. | i | |
+glove | noun | gant | | | | /ɡlʌv/ | vêtements | I lost my gloves. | J'ai perdu mes gants. | i | |
+neck | noun | cou | | | | /nek/ | corps | Giraffes have long necks. | Les girafes ont un long cou. | i | |
+knee | noun | genou | | | | /niː/ | corps | I hurt my knee. | Je me suis fait mal au genou. | i | |
+lip | noun | lèvre | | | | /lɪp/ | corps | My lips are dry. | J'ai les lèvres sèches. | i | |
+tennis | noun | tennis | | | TEN-nis | /ˈtenɪs/ | sport | Do you play tennis? | Tu joues au tennis ? | i | |
+swimming pool | noun | piscine | | pool | | /ˈswɪmɪŋ puːl/ | sport; loisirs | The hotel has a swimming pool. | L'hôtel a une piscine. | i | |
+team | noun | équipe | | | | /tiːm/ | sport; travail | Our team is the best. | Notre équipe est la meilleure. | i | |
+piano | noun | piano | | | pi-AN-o | /piˈænoʊ/ | loisirs | She plays the piano very well. | Elle joue très bien du piano. | i | |

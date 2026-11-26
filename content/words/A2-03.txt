@@ -1,0 +1,128 @@
+# A2 — lot 3 : voyage, ville, achats, argent, tech, nature, loisirs, objets
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+trip | noun | voyage / excursion | | | | /trɪp/ | voyage | We went on a trip to Scotland. | Nous avons fait un voyage en Écosse. | | |
+journey | noun | trajet | | | JOUR-ney | /ˈdʒɝːni/ | voyage; transports | The journey takes three hours. | Le trajet dure trois heures. | | ≠ journée (= day) |
+flight | noun | vol | en avion | | | /flaɪt/ | voyage | Our flight is at seven. | Notre vol est à sept heures. | i | |
+passport | noun | passeport | | | PASS-port | /ˈpæspɔːrt/ | voyage | Don't forget your passport. | N'oublie pas ton passeport. | i | |
+suitcase | noun | valise | | | SUIT-case | /ˈsuːtkeɪs/ | voyage | My suitcase is too heavy. | Ma valise est trop lourde. | i | |
+luggage | noun | bagages | | baggage | LUG-gage | /ˈlʌɡɪdʒ/ | voyage | Where can I leave my luggage? | Où puis-je laisser mes bagages ? | i | |
+tent | noun | tente | | | | /tent/ | voyage; loisirs | We slept in a tent. | Nous avons dormi sous une tente. | i | |
+guide | noun | guide | | | | /ɡaɪd/ | voyage | Our guide speaks five languages. | Notre guide parle cinq langues. | i | |
+abroad | adv | à l'étranger | | | a-BROAD | /əˈbrɑːd/ | voyage | I want to study abroad. | Je veux étudier à l'étranger. | | |
+border | noun | frontière | | | BOR-der | /ˈbɔːrdɚ/ | voyage | We crossed the border at night. | Nous avons passé la frontière de nuit. | | |
+coast | noun | côte | le bord de mer | | | /koʊst/ | nature; voyage | We drove along the coast. | Nous avons longé la côte en voiture. | i | |
+desert | noun | désert | | | DES-ert | /ˈdezɚt/ | nature | It's very hot in the desert. | Il fait très chaud dans le désert. | i | |
+hill | noun | colline | | | | /hɪl/ | nature | Our house is on a hill. | Notre maison est sur une colline. | i | |
+valley | noun | vallée | | | VAL-ley | /ˈvæli/ | nature | The village is in a green valley. | Le village est dans une vallée verte. | i | |
+ocean | noun | océan | | | O-cean | /ˈoʊʃən/ | nature | The Pacific is the biggest ocean. | Le Pacifique est le plus grand océan. | i | |
+wave | noun | vague | | | | /weɪv/ | nature | The waves are big today. | Les vagues sont grosses aujourd'hui. | i | |
+sand | noun | sable | | | | /sænd/ | nature | The sand is hot. | Le sable est chaud. | i | |
+rock | noun | rocher / roche | | | | /rɑːk/ | nature | We sat on a big rock. | Nous nous sommes assis sur un gros rocher. | i | |
+stone | noun | pierre | | | | /stoʊn/ | nature | It's an old stone house. | C'est une vieille maison en pierre. | i | |
+sunglasses | noun | lunettes de soleil | | | SUN-glass-es | /ˈsʌnɡlæsɪz/ | vêtements; voyage | Where are my sunglasses? | Où sont mes lunettes de soleil ? | i | |
+postcard | noun | carte postale | | | POST-card | /ˈpoʊstkɑːrd/ | voyage | Send me a postcard! | Envoie-moi une carte postale ! | i | |
+souvenir | noun | souvenir | un objet | | sou-ve-NIR | /ˌsuːvəˈnɪr/ | voyage; shopping | I bought a souvenir for my mum. | J'ai acheté un souvenir pour ma mère. | i | ≠ un souvenir dans la tête (= a memory) |
+view | noun | vue | | | | /vjuː/ | voyage | What a beautiful view! | Quelle belle vue ! | i | |
+centre | noun | centre | | center | CEN-tre | /ˈsentɚ/ | ville | The hotel is in the city centre. | L'hôtel est au centre-ville. | | |
+square | noun | place | en ville | | | /skwer/ | ville | Let's meet in the main square. | Retrouvons-nous sur la place principale. | i | |
+corner | noun | coin | de rue, de pièce | | COR-ner | /ˈkɔːrnɚ/ | ville | The bank is on the corner. | La banque est au coin de la rue. | | |
+traffic | noun | circulation | | | TRAF-fic | /ˈtræfɪk/ | transports; ville | There's a lot of traffic today. | Il y a beaucoup de circulation aujourd'hui. | i | |
+traffic lights | noun | feux de circulation | | | | /ˈtræfɪk laɪts/ | transports; ville | Turn left at the traffic lights. | Tourne à gauche au feu. | i | |
+car park | noun | parking | | parking lot | | /ˈkɑːr pɑːrk/ | transports; ville | The car park is full. | Le parking est plein. | i | ≠ parking (en anglais = l'action de se garer) |
+bakery | noun | boulangerie | | | BAK-er-y | /ˈbeɪkəri/ | shopping; ville | I buy bread at the bakery. | J'achète du pain à la boulangerie. | i | |
+post office | noun | poste / bureau de poste | | | | /ˈpoʊst ɑːfɪs/ | ville | Where is the post office? | Où est la poste ? | i | |
+town hall | noun | mairie | | city hall | | /ˌtaʊn ˈhɑːl/ | ville | They got married at the town hall. | Ils se sont mariés à la mairie. | i | |
+factory | noun | usine | | | FAC-to-ry | /ˈfæktəri/ | travail | My father works in a factory. | Mon père travaille dans une usine. | i | |
+prison | noun | prison | | jail | PRIS-on | /ˈprɪzən/ | ville | He spent five years in prison. | Il a passé cinq ans en prison. | i | |
+theatre | noun | théâtre | | theater | THE-a-tre | /ˈθiːətɚ/ | loisirs; ville | We're going to the theatre tonight. | Nous allons au théâtre ce soir. | i | |
+stadium | noun | stade | | | STA-di-um | /ˈsteɪdiəm/ | sport; ville | The stadium was full. | Le stade était plein. | i | |
+zoo | noun | zoo | | | | /zuː/ | loisirs; animaux | The children love the zoo. | Les enfants adorent le zoo. | i | |
+castle | noun | château | fort | | CAS-tle | /ˈkæsəl/ | voyage | We visited an old castle. | Nous avons visité un vieux château. | i | |
+palace | noun | palais | | | PAL-ace | /ˈpæləs/ | voyage | The palace is open to visitors. | Le palais est ouvert aux visiteurs. | i | |
+tower | noun | tour | un bâtiment | | TOW-er | /ˈtaʊɚ/ | ville | You can see the tower from my window. | On voit la tour de ma fenêtre. | i | |
+university | noun | université | | college | u-ni-VER-si-ty | /ˌjuːnəˈvɝːsəti/ | école | My son is at university. | Mon fils est à l'université. | i | |
+subway | noun | métro | | underground; metro | SUB-way | /ˈsʌbweɪ/ | transports; ville | Let's take the subway. | Prenons le métro. | i | |
+shopping | noun | courses / shopping | | | SHOP-ping | /ˈʃɑːpɪŋ/ | shopping | I do the shopping on Saturdays. | Je fais les courses le samedi. | i | |
+receipt | noun | reçu / ticket de caisse | | | re-CEIPT | /rɪˈsiːt/ | shopping; argent | Can I have the receipt, please? | Je peux avoir le ticket, s'il vous plaît ? | i | ≠ recette (= recipe) |
+cash | noun | espèces / liquide | | | | /kæʃ/ | argent | Do you pay in cash? | Vous payez en espèces ? | i | |
+coin | noun | pièce | de monnaie | | | /kɔɪn/ | argent | I need coins for the machine. | J'ai besoin de pièces pour la machine. | i | |
+banknote | noun | billet de banque | | note; bill | BANK-note | /ˈbæŋknoʊt/ | argent | He gave me a fifty-euro banknote. | Il m'a donné un billet de cinquante euros. | i | |
+change | noun | monnaie | rendue | | | /tʃeɪndʒ/ | argent; shopping | Here's your change. | Voici votre monnaie. | | |
+size | noun | taille | d'un vêtement | | | /saɪz/ | vêtements; shopping | What size are you? | Quelle taille faites-vous ? | | |
+sale | noun | soldes / vente | | | | /seɪl/ | shopping | These shoes were on sale. | Ces chaussures étaient en soldes. | | ≠ sale (= dirty) |
+discount | noun | réduction | | | DIS-count | /ˈdɪskaʊnt/ | shopping; argent | Students get a ten percent discount. | Les étudiants ont dix pour cent de réduction. | | |
+queue | noun | file d'attente | | line | | /kjuː/ | shopping; ville | There's a long queue at the bakery. | Il y a une longue file à la boulangerie. | i | ≠ queue d'animal (= tail) |
+bill | noun | addition / facture | | check | | /bɪl/ | argent; nourriture | Can we have the bill, please? | L'addition, s'il vous plaît. | i | |
+salary | noun | salaire | | | SAL-a-ry | /ˈsæləri/ | argent; travail | She has a good salary. | Elle a un bon salaire. | | |
+internet | noun | internet | | | IN-ter-net | /ˈɪntɚnet/ | tech | Is there internet in the hotel? | Il y a internet à l'hôtel ? | | |
+website | noun | site web | | | WEB-site | /ˈwebsaɪt/ | tech | Check the museum's website. | Regarde le site du musée. | | |
+email | noun | e-mail / courriel | | | E-mail | /ˈiːmeɪl/ | tech; communication | I'll send you an email. | Je t'enverrai un e-mail. | | |
+password | noun | mot de passe | | | PASS-word | /ˈpæswɝːd/ | tech | I forgot my password. | J'ai oublié mon mot de passe. | | |
+screen | noun | écran | | | | /skriːn/ | tech | My phone screen is broken. | L'écran de mon téléphone est cassé. | i | |
+keyboard | noun | clavier | | | KEY-board | /ˈkiːbɔːrd/ | tech | This keyboard is in English. | Ce clavier est en anglais. | i | |
+laptop | noun | ordinateur portable | | | LAP-top | /ˈlæptɑːp/ | tech | I work on my laptop. | Je travaille sur mon ordinateur portable. | i | |
+app | noun | appli / application | | application | | /æp/ | tech | Download the app on your phone. | Télécharge l'appli sur ton téléphone. | | |
+video | noun | vidéo | | | VID-e-o | /ˈvɪdioʊ/ | tech; loisirs | Watch this funny video! | Regarde cette vidéo drôle ! | | |
+battery | noun | batterie / pile | électrique | | BAT-ter-y | /ˈbætəri/ | tech | My battery is empty. | Ma batterie est vide. | i | |
+charger | noun | chargeur | | | CHAR-ger | /ˈtʃɑːrdʒɚ/ | tech | Can I borrow your charger? | Je peux emprunter ton chargeur ? | i | |
+printer | noun | imprimante | | | PRINT-er | /ˈprɪntɚ/ | tech; travail | The printer is out of paper. | L'imprimante n'a plus de papier. | i | |
+mouse [computer] | noun | souris | d'ordinateur | | | /maʊs/ | tech | My mouse doesn't work. | Ma souris ne marche pas. | i | |
+link | noun | lien | | | | /lɪŋk/ | tech | Send me the link. | Envoie-moi le lien. | | |
+file | noun | fichier / dossier | | | | /faɪl/ | tech; travail | Save the file on your computer. | Enregistre le fichier sur ton ordinateur. | | |
+online | adj | en ligne | | | on-LINE | /ˌɑːnˈlaɪn/ | tech | I buy my clothes online. | J'achète mes vêtements en ligne. | | |
+headphones | noun | casque / écouteurs | | earphones | HEAD-phones | /ˈhedfoʊnz/ | tech; loisirs | I listen to music with headphones. | J'écoute de la musique avec un casque. | i | |
+radio | noun | radio | | | RA-di-o | /ˈreɪdioʊ/ | loisirs | I listen to the radio in the car. | J'écoute la radio dans la voiture. | i | |
+newspaper | noun | journal | | paper | NEWS-pa-per | /ˈnuːzpeɪpɚ/ | communication | My father reads the newspaper every day. | Mon père lit le journal tous les jours. | i | |
+magazine | noun | magazine | | | MAG-a-zine | /ˈmæɡəziːn/ | loisirs | I bought a magazine at the station. | J'ai acheté un magazine à la gare. | i | |
+news | noun | informations / nouvelles | | | | /nuːz/ | communication | Did you watch the news? | Tu as regardé les informations ? | | |
+storm | noun | orage / tempête | | | | /stɔːrm/ | météo | There was a big storm last night. | Il y a eu un gros orage cette nuit. | i | |
+fog | noun | brouillard | | | | /fɑːɡ/ | météo | Drive slowly, there's fog. | Roule doucement, il y a du brouillard. | i | |
+ice | noun | glace | eau gelée | | | /aɪs/ | météo | Be careful, there's ice on the road. | Attention, il y a du verglas sur la route. | i | |
+temperature | noun | température | | | TEM-per-a-ture | /ˈtempɚətʃɚ/ | météo; santé | The temperature is twenty degrees. | La température est de vingt degrés. | | |
+degree | noun | degré | | | de-GREE | /dɪˈɡriː/ | météo | It's thirty degrees today! | Il fait trente degrés aujourd'hui ! | | |
+air | noun | air | | | | /er/ | nature | I need some fresh air. | J'ai besoin d'air frais. | | |
+plant | noun | plante | | | | /plænt/ | nature; maison | Water the plants, please. | Arrose les plantes, s'il te plaît. | i | |
+earth | noun | terre | la planète | | | /ɝːθ/ | nature | The Earth goes around the sun. | La Terre tourne autour du soleil. | i | |
+ground | noun | sol / terre | dehors | | | /ɡraʊnd/ | nature | The ground is wet. | Le sol est mouillé. | | |
+planet | noun | planète | | | PLAN-et | /ˈplænɪt/ | nature | Mars is a red planet. | Mars est une planète rouge. | i | |
+space | noun | espace | | | | /speɪs/ | nature | I want to travel to space. | Je veux voyager dans l'espace. | i | |
+countryside | noun | campagne | | country | COUN-try-side | /ˈkʌntrisaɪd/ | nature | I prefer the countryside to the city. | Je préfère la campagne à la ville. | i | |
+nature | noun | nature | | | NA-ture | /ˈneɪtʃɚ/ | nature | I love walking in nature. | J'adore me promener dans la nature. | | |
+wood | noun | bois | la matière | | | /wʊd/ | maison; nature | The table is made of wood. | La table est en bois. | i | |
+match | noun | match | | game | | /mætʃ/ | sport | Did you watch the match? | Tu as regardé le match ? | | |
+player | noun | joueur / joueuse | | | PLAY-er | /ˈpleɪɚ/ | sport | He is the best player in the team. | C'est le meilleur joueur de l'équipe. | i | |
+race | noun | course | une compétition | | | /reɪs/ | sport | She won the race. | Elle a gagné la course. | i | |
+goal | noun | but | | | | /ɡoʊl/ | sport | What a goal! | Quel but ! | i | |
+hobby | noun | passe-temps | | | HOB-by | /ˈhɑːbi/ | loisirs | What are your hobbies? | Quels sont tes passe-temps ? | | |
+concert | noun | concert | | | CON-cert | /ˈkɑːnsɚt/ | loisirs | We went to a rock concert. | Nous sommes allés à un concert de rock. | i | |
+exhibition | noun | exposition | | | ex-hi-BI-tion | /ˌeksəˈbɪʃən/ | loisirs | There's a new exhibition at the museum. | Il y a une nouvelle exposition au musée. | | |
+show | noun | spectacle / émission | | | | /ʃoʊ/ | loisirs | The show starts at eight. | Le spectacle commence à huit heures. | | |
+picnic | noun | pique-nique | | | PIC-nic | /ˈpɪknɪk/ | loisirs | Let's have a picnic in the park. | Faisons un pique-nique au parc. | i | |
+camping | noun | camping | l'activité | | CAMP-ing | /ˈkæmpɪŋ/ | loisirs; voyage | We go camping every summer. | Nous faisons du camping chaque été. | i | ≠ un camping (= a campsite) |
+fishing | noun | pêche | l'activité | | FISH-ing | /ˈfɪʃɪŋ/ | loisirs; sport | My grandfather loves fishing. | Mon grand-père adore la pêche. | i | |
+gym | noun | salle de sport | | | | /dʒɪm/ | sport | I go to the gym after work. | Je vais à la salle de sport après le travail. | i | ≠ gym (fr) = exercise |
+chess | noun | échecs | | | | /tʃes/ | loisirs | Do you play chess? | Tu joues aux échecs ? | i | |
+drum | noun | tambour | | drums | | /drʌm/ | loisirs | My son plays the drums. | Mon fils joue de la batterie. | i | |
+violin | noun | violon | | | vi-o-LIN | /ˌvaɪəˈlɪn/ | loisirs | She plays the violin. | Elle joue du violon. | i | |
+painting | noun | tableau / peinture | | | PAINT-ing | /ˈpeɪntɪŋ/ | loisirs | This painting is very famous. | Ce tableau est très célèbre. | i | |
+yoga | noun | yoga | | | YO-ga | /ˈjoʊɡə/ | sport | I do yoga every morning. | Je fais du yoga tous les matins. | i | |
+prize | noun | prix | une récompense | | | /praɪz/ | loisirs | She won first prize. | Elle a gagné le premier prix. | i | |
+competition | noun | concours / compétition | | contest | com-pe-TI-tion | /ˌkɑːmpəˈtɪʃən/ | loisirs; sport | He won a cooking competition. | Il a gagné un concours de cuisine. | | |
+bin | noun | poubelle | | trash can | | /bɪn/ | maison | Put it in the bin. | Mets-le à la poubelle. | i | |
+envelope | noun | enveloppe | | | EN-ve-lope | /ˈenvəloʊp/ | communication | Write the address on the envelope. | Écris l'adresse sur l'enveloppe. | i | |
+stamp | noun | timbre | | | | /stæmp/ | communication | I need a stamp for this letter. | J'ai besoin d'un timbre pour cette lettre. | i | |
+scissors | noun | ciseaux | | | SCIS-sors | /ˈsɪzɚz/ | école; maison | Can I borrow your scissors? | Je peux emprunter tes ciseaux ? | i | |
+toothbrush | noun | brosse à dents | | | TOOTH-brush | /ˈtuːθbrʌʃ/ | maison; santé | I forgot my toothbrush. | J'ai oublié ma brosse à dents. | i | |
+toothpaste | noun | dentifrice | | | TOOTH-paste | /ˈtuːθpeɪst/ | maison; santé | We need toothpaste. | Il nous faut du dentifrice. | i | |
+ring | noun | bague | | | | /rɪŋ/ | vêtements | What a beautiful ring! | Quelle belle bague ! | i | |
+necklace | noun | collier | | | NECK-lace | /ˈnekləs/ | vêtements | She wears a gold necklace. | Elle porte un collier en or. | i | |
+belt | noun | ceinture | | | | /belt/ | vêtements | These trousers need a belt. | Ce pantalon a besoin d'une ceinture. | i | |
+pocket | noun | poche | | | POCK-et | /ˈpɑːkɪt/ | vêtements | My keys are in my pocket. | Mes clés sont dans ma poche. | i | |
+button | noun | bouton | | | BUT-ton | /ˈbʌtən/ | vêtements; tech | Press the red button. | Appuie sur le bouton rouge. | i | |
+uniform | noun | uniforme | | | U-ni-form | /ˈjuːnəfɔːrm/ | vêtements; école | Students wear a uniform. | Les élèves portent un uniforme. | i | |
+tie | noun | cravate | | | | /taɪ/ | vêtements | He wears a tie to work. | Il porte une cravate au travail. | i | |
+pyjamas | noun | pyjama | | pajamas | py-JA-mas | /pəˈdʒɑːməz/ | vêtements | Put your pyjamas on. | Mets ton pyjama. | i | |
+swimsuit | noun | maillot de bain | | swimming costume | SWIM-suit | /ˈswɪmsuːt/ | vêtements; sport | Don't forget your swimsuit. | N'oublie pas ton maillot de bain. | i | |
+cap | noun | casquette | | | | /kæp/ | vêtements | He always wears a cap. | Il porte toujours une casquette. | i | |
+backpack | noun | sac à dos | | rucksack | BACK-pack | /ˈbækpæk/ | voyage; école | My backpack is very heavy. | Mon sac à dos est très lourd. | i | |
+flag | noun | drapeau | | | | /flæɡ/ | voyage | The French flag is blue, white and red. | Le drapeau français est bleu, blanc et rouge. | i | |

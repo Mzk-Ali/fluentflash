@@ -1,0 +1,119 @@
+# A2 — lot 5 : adjectifs
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+last | adj | dernier | | | | /læst/ | temps | This is my last day here. | C'est mon dernier jour ici. | | |
+next | adj | prochain / suivant | | | | /nekst/ | temps | See you next week. | À la semaine prochaine. | | |
+second | num | deuxième / second | | | SEC-ond | /ˈsekənd/ | nombres | It's my second visit. | C'est ma deuxième visite. | | |
+third | num | troisième | | | | /θɝːd/ | nombres | We live on the third floor. | Nous habitons au troisième étage. | | |
+main | adj | principal | | | | /meɪn/ | description | This is the main street. | C'est la rue principale. | | |
+own | adj | propre | à soi | | | /oʊn/ | grammaire | I have my own room. | J'ai ma propre chambre. | | |
+high | adj | haut / élevé | | | | /haɪ/ | description | The mountains are very high. | Les montagnes sont très hautes. | | |
+low | adj | bas | | | | /loʊ/ | description | The prices are low. | Les prix sont bas. | | |
+real | adj | réel / véritable | | | | /riːl/ | description | Is it a real diamond? | C'est un vrai diamant ? | | |
+true | adj | vrai | | | | /truː/ | communication | Is it true? | C'est vrai ? | | |
+sure | adj | sûr / certain | | certain | | /ʃʊr/ | communication | Are you sure? | Tu es sûr ? | | |
+safe | adj | en sécurité / sans danger | | | | /seɪf/ | quotidien | Is this area safe at night? | Ce quartier est sûr la nuit ? | | |
+afraid | adj | qui a peur | | scared | a-FRAID | /əˈfreɪd/ | émotions | I'm afraid of dogs. | J'ai peur des chiens. | i | |
+alone | adj | seul | | | a-LONE | /əˈloʊn/ | émotions | I live alone. | J'habite seul. | | |
+lonely | adj | qui se sent seul / isolé | | | LONE-ly | /ˈloʊnli/ | émotions | She feels lonely in the city. | Elle se sent seule en ville. | i | |
+amazing | adj | incroyable / génial | | | a-MAZ-ing | /əˈmeɪzɪŋ/ | émotions | The view is amazing! | La vue est incroyable ! | | |
+awful | adj | affreux / horrible | | | AW-ful | /ˈɑːfəl/ | description | The weather is awful. | Il fait un temps affreux. | | |
+bored | adj | qui s'ennuie | | | | /bɔːrd/ | émotions | I'm bored. | Je m'ennuie. | i | |
+brave | adj | courageux | | | | /breɪv/ | caractère | The firefighters were very brave. | Les pompiers ont été très courageux. | | ≠ brave (fr) = nice, good |
+bright | adj | lumineux / vif | | | | /braɪt/ | description | The room is very bright. | La pièce est très lumineuse. | | |
+broken | adj | cassé / en panne | | | BRO-ken | /ˈbroʊkən/ | quotidien | My phone is broken. | Mon téléphone est cassé. | i | |
+calm | adj | calme / serein | | | | /kɑːm/ | émotions | Stay calm. | Reste calme. | | |
+careful | adj | prudent / attentif | | | CARE-ful | /ˈkerfəl/ | quotidien | Be careful! | Fais attention ! | | |
+clever | adj | malin / astucieux | | smart | CLEV-er | /ˈklevɚ/ | caractère | What a clever idea! | Quelle idée astucieuse ! | | |
+intelligent | adj | intelligent | | | in-TEL-li-gent | /ɪnˈtelɪdʒənt/ | caractère | Dolphins are intelligent animals. | Les dauphins sont des animaux intelligents. | | |
+comfortable | adj | confortable / à l'aise | | | COM-fort-a-ble | /ˈkʌmfɚtəbl̩/ | maison | This sofa is very comfortable. | Ce canapé est très confortable. | | |
+common | adj | courant / commun | | | COM-mon | /ˈkɑːmən/ | description | It's a very common name. | C'est un nom très courant. | | |
+cool | adj | frais / cool | | | | /kuːl/ | météo | It's cool in the evening. | Il fait frais le soir. | | |
+crazy | adj | fou / dingue | | mad | CRA-zy | /ˈkreɪzi/ | caractère | You're crazy! | Tu es fou ! | | |
+curly | adj | bouclé / frisé | | | CUR-ly | /ˈkɝːli/ | description; corps | She has curly hair. | Elle a les cheveux bouclés. | i | |
+dangerous | adj | dangereux | | | DAN-ger-ous | /ˈdeɪndʒərəs/ | description | This road is dangerous. | Cette route est dangereuse. | | |
+dark | adj | sombre / foncé | | | | /dɑːrk/ | description; couleurs | It's dark outside. | Il fait nuit dehors. | i | |
+dead | adj | mort | | | | /ded/ | santé | The plant is dead. | La plante est morte. | | |
+deep | adj | profond | | | | /diːp/ | nature | The lake is very deep. | Le lac est très profond. | | |
+dry | adj | sec | | | | /draɪ/ | météo | My skin is very dry. | J'ai la peau très sèche. | | |
+excellent | adj | excellent | | | EX-cel-lent | /ˈeksələnt/ | description | Your English is excellent. | Ton anglais est excellent. | | |
+excited | adj | impatient / excité | | | ex-CIT-ed | /ɪkˈsaɪtɪd/ | émotions | The kids are excited about Christmas. | Les enfants ont hâte d'être à Noël. | i | |
+exciting | adj | passionnant / palpitant | | | ex-CIT-ing | /ɪkˈsaɪtɪŋ/ | loisirs | It was an exciting match. | C'était un match passionnant. | | |
+famous | adj | célèbre | | well-known | FA-mous | /ˈfeɪməs/ | personnes | He's a famous singer. | C'est un chanteur célèbre. | | ≠ fameux (= great) |
+fat | adj | gros / gras | | | | /fæt/ | corps | The cat is getting fat. | Le chat devient gros. | | |
+fit | adj | en forme | physiquement | | | /fɪt/ | santé; sport | She runs to keep fit. | Elle court pour garder la forme. | | |
+foreign | adj | étranger | | | FOR-eign | /ˈfɔːrən/ | voyage | Do you speak a foreign language? | Tu parles une langue étrangère ? | | |
+fresh | adj | frais | aliment, air | | | /freʃ/ | nourriture | I buy fresh fish at the market. | J'achète du poisson frais au marché. | | |
+friendly | adj | aimable / sympathique | | | FRIEND-ly | /ˈfrendli/ | caractère | The people here are very friendly. | Les gens ici sont très sympathiques. | | |
+glad | adj | content / ravi | de quelque chose | | | /ɡlæd/ | émotions | I'm glad you came. | Je suis content que tu sois venu. | | |
+healthy | adj | en bonne santé / sain | | | HEALTH-y | /ˈhelθi/ | santé | Eat healthy food. | Mange sainement. | | |
+helpful | adj | serviable / utile | | | HELP-ful | /ˈhelpfəl/ | caractère | The staff are very helpful. | Le personnel est très serviable. | | |
+honest | adj | honnête | | | HON-est | /ˈɑːnɪst/ | caractère | Be honest with me. | Sois honnête avec moi. | | |
+huge | adj | énorme | | | | /hjuːdʒ/ | description | Their house is huge. | Leur maison est énorme. | | |
+kind | adj | gentil / bienveillant | | | | /kaɪnd/ | caractère | It's very kind of you. | C'est très gentil de ta part. | | |
+lazy | adj | paresseux | | | LA-zy | /ˈleɪzi/ | caractère | Don't be lazy! | Ne sois pas paresseux ! | i | |
+light | adj | léger | | | | /laɪt/ | description | This bag is very light. | Ce sac est très léger. | | |
+loud | adj | fort | un son | | | /laʊd/ | description | The music is too loud. | La musique est trop forte. | | |
+noisy | adj | bruyant | | | NOI-sy | /ˈnɔɪzi/ | ville | Our neighbours are very noisy. | Nos voisins sont très bruyants. | | |
+lovely | adj | charmant / adorable | | | LOVE-ly | /ˈlʌvli/ | description | What a lovely house! | Quelle maison charmante ! | | |
+modern | adj | moderne | | | MOD-ern | /ˈmɑːdɚn/ | description | I like modern art. | J'aime l'art moderne. | | |
+narrow | adj | étroit | | | NAR-row | /ˈneroʊ/ | ville | The streets are very narrow. | Les rues sont très étroites. | | |
+wide | adj | large | | | | /waɪd/ | description | The river is very wide here. | La rivière est très large ici. | | |
+natural | adj | naturel | | | NAT-u-ral | /ˈnætʃɚəl/ | nature | It's a natural product. | C'est un produit naturel. | | |
+nervous | adj | nerveux / anxieux | | | NER-vous | /ˈnɝːvəs/ | émotions | I'm nervous before exams. | Je suis anxieux avant les examens. | | |
+normal | adj | normal | | | NOR-mal | /ˈnɔːrməl/ | description | It's normal to be tired. | C'est normal d'être fatigué. | | |
+perfect | adj | parfait | | | PER-fect | /ˈpɝːfɪkt/ | description | Your English is perfect! | Ton anglais est parfait ! | | |
+polite | adj | poli | | | po-LITE | /pəˈlaɪt/ | caractère | Be polite to the guests. | Sois poli avec les invités. | | |
+popular | adj | populaire / apprécié | | | POP-u-lar | /ˈpɑːpjəlɚ/ | description | This restaurant is very popular. | Ce restaurant est très fréquenté. | | |
+possible | adj | possible | | | POS-si-ble | /ˈpɑːsəbəl/ | description | Is it possible? | C'est possible ? | | |
+impossible | adj | impossible | | | im-POS-si-ble | /ɪmˈpɑːsəbəl/ | description | Nothing is impossible. | Rien n'est impossible. | | |
+pretty | adj | joli | | | PRET-ty | /ˈprɪti/ | description | What a pretty dress! | Quelle jolie robe ! | | |
+proud | adj | fier | | | | /praʊd/ | émotions | I'm proud of you. | Je suis fier de toi. | | |
+public | adj | public | | | PUB-lic | /ˈpʌblɪk/ | ville | Take public transport. | Prends les transports en commun. | | |
+relaxed | adj | détendu | | | re-LAXED | /rɪˈlækst/ | émotions | I feel relaxed on holiday. | Je me sens détendu en vacances. | | |
+round | adj | rond | | | | /raʊnd/ | description | We have a round table. | Nous avons une table ronde. | i | |
+salty | adj | salé | | | SALT-y | /ˈsɑːlti/ | nourriture | The soup is too salty. | La soupe est trop salée. | | |
+serious | adj | sérieux / grave | | | SE-ri-ous | /ˈsɪriəs/ | description | Is it serious, doctor? | C'est grave, docteur ? | | |
+sharp | adj | tranchant / pointu | | | | /ʃɑːrp/ | description | Be careful, the knife is sharp. | Attention, le couteau est tranchant. | | |
+shy | adj | timide | | | | /ʃaɪ/ | caractère | My son is very shy. | Mon fils est très timide. | i | |
+silly | adj | bête / idiot | | | SIL-ly | /ˈsɪli/ | caractère | Don't be silly. | Ne sois pas bête. | | |
+simple | adj | simple | | | SIM-ple | /ˈsɪmpəl/ | description | The rules are simple. | Les règles sont simples. | | |
+soft | adj | doux / mou | | | | /sɔːft/ | description | This pillow is very soft. | Cet oreiller est très doux. | | |
+sour | adj | acide / aigre | | | | /saʊr/ | nourriture | Lemons are sour. | Les citrons sont acides. | | |
+special | adj | spécial | | | SPE-cial | /ˈspeʃəl/ | description | Today is a special day. | Aujourd'hui est un jour spécial. | | |
+spicy | adj | épicé | | hot | SPI-cy | /ˈspaɪsi/ | nourriture | I love spicy food. | J'adore la nourriture épicée. | | |
+straight | adj | droit / raide | | | | /streɪt/ | description | She has long straight hair. | Elle a de longs cheveux raides. | | |
+strange | adj | étrange / bizarre | | weird | | /streɪndʒ/ | description | That's strange. | C'est bizarre. | | |
+stressed | adj | stressé | | | | /strest/ | émotions | I'm stressed at work. | Je suis stressé au travail. | | |
+stupid | adj | stupide / idiot | | | STU-pid | /ˈstuːpɪd/ | caractère | It was a stupid mistake. | C'était une erreur stupide. | | |
+successful | adj | qui réussit / à succès | | | suc-CESS-ful | /səkˈsesfəl/ | travail | She's a successful writer. | C'est une écrivaine à succès. | | |
+sunny | adj | ensoleillé | | | SUN-ny | /ˈsʌni/ | météo | It's sunny today. | Il fait beau aujourd'hui. | i | |
+cloudy | adj | nuageux | | | CLOUD-y | /ˈklaʊdi/ | météo | It's cloudy this morning. | C'est nuageux ce matin. | i | |
+rainy | adj | pluvieux | | | RAIN-y | /ˈreɪni/ | météo | It was a rainy day. | C'était une journée pluvieuse. | | |
+windy | adj | venteux | | | WIN-dy | /ˈwɪndi/ | météo | It's very windy at the beach. | Il y a beaucoup de vent à la plage. | | |
+sweet | adj | sucré / mignon | | | | /swiːt/ | nourriture | This cake is too sweet. | Ce gâteau est trop sucré. | | |
+cute | adj | mignon | | | | /kjuːt/ | description | What a cute puppy! | Quel chiot mignon ! | i | |
+terrible | adj | terrible / affreux | | | TER-ri-ble | /ˈterəbəl/ | description | The food was terrible. | La nourriture était affreuse. | | |
+thick | adj | épais | | | | /θɪk/ | description | This book is very thick. | Ce livre est très épais. | | |
+thin | adj | fin / maigre | | | | /θɪn/ | description | He's very thin. | Il est très maigre. | | |
+slim | adj | mince | | | | /slɪm/ | corps | She is tall and slim. | Elle est grande et mince. | | |
+handsome | adj | beau | un homme | | HAND-some | /ˈhænsəm/ | description | Her husband is very handsome. | Son mari est très beau. | | |
+ugly | adj | laid / moche | | | UG-ly | /ˈʌɡli/ | description | What an ugly building! | Quel bâtiment moche ! | | |
+blond | adj | blond | | blonde | | /blɑːnd/ | description; corps | She has blond hair. | Elle a les cheveux blonds. | i | |
+unhappy | adj | malheureux | | | un-HAP-py | /ʌnˈhæpi/ | émotions | He's unhappy at work. | Il est malheureux au travail. | | |
+upset | adj | contrarié / bouleversé | | | up-SET | /ʌpˈset/ | émotions | She's upset because she lost her bag. | Elle est contrariée parce qu'elle a perdu son sac. | | |
+worried | adj | inquiet | | | WOR-ried | /ˈwɝːid/ | émotions | I'm worried about my exam. | Je suis inquiet pour mon examen. | i | |
+surprised | adj | surpris | | | sur-PRISED | /sɚˈpraɪzd/ | émotions | I was surprised to see him. | J'ai été surpris de le voir. | i | |
+useful | adj | utile | | | USE-ful | /ˈjuːsfəl/ | description | This app is very useful. | Cette appli est très utile. | | |
+weak | adj | faible | | | | /wiːk/ | santé | I feel weak today. | Je me sens faible aujourd'hui. | | |
+wet | adj | mouillé | | | | /wet/ | météo | My shoes are wet. | Mes chaussures sont mouillées. | i | |
+whole | adj | entier / tout le | | | | /hoʊl/ | grammaire | I ate the whole pizza. | J'ai mangé la pizza entière. | | |
+wild | adj | sauvage | | | | /waɪld/ | nature; animaux | There are wild horses here. | Il y a des chevaux sauvages ici. | | |
+wonderful | adj | merveilleux | | | WON-der-ful | /ˈwʌndɚfəl/ | émotions | We had a wonderful time. | Nous avons passé un moment merveilleux. | | |
+tasty | adj | savoureux / bon | | | TAS-ty | /ˈteɪsti/ | nourriture | This soup is very tasty. | Cette soupe est très bonne. | | |
+asleep | adj | endormi | | | a-SLEEP | /əˈsliːp/ | quotidien | The baby is asleep. | Le bébé dort. | i | |
+awake | adj | réveillé | | | a-WAKE | /əˈweɪk/ | quotidien | Are you still awake? | Tu es encore réveillé ? | | |
+fair | adj | équitable / juste | | | | /fer/ | caractère | It's not fair! | Ce n'est pas juste ! | | |
+local | adj | local | | | LO-cal | /ˈloʊkəl/ | ville | We buy local products. | Nous achetons des produits locaux. | | |
+national | adj | national | | | NA-tion-al | /ˈnæʃənəl/ | voyage | It's a national holiday. | C'est un jour férié national. | | |
+international | adj | international | | | in-ter-NA-tion-al | /ˌɪntɚˈnæʃənəl/ | voyage | It's an international school. | C'est une école internationale. | | |
+extra | adj | supplémentaire | | | EX-tra | /ˈekstrə/ | quotidien | Can I have an extra blanket? | Je peux avoir une couverture en plus ? | | |

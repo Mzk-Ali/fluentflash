@@ -1,0 +1,267 @@
+# A2 — grammaire
+# ## titre / rule: / trap: / ex: en | fr / t: fr | en / c: prompt | options | réponse / f: faux | correct / rel: builders
+
+## Le prétérit des verbes réguliers
+rule: Pour une action terminée à un moment précis du passé : verbe + -ed (worked, played). Verbe en -e : + d (lived). Consonne + y : -ied (study → studied). Même forme à toutes les personnes.
+trap: Le passé composé français (« j'ai travaillé hier ») se traduit par le prétérit : I worked yesterday.
+ex: I worked late yesterday. | J'ai travaillé tard hier.
+ex: We visited Rome last year. | Nous avons visité Rome l'année dernière.
+t: J'ai regardé un film hier soir. | I watched a film last night.;I watched a movie last night.
+t: Elle a habité à Londres. | She lived in London.
+t: Ils ont étudié ensemble. | They studied together.
+c: We ___ football yesterday. | play;played;have played | played
+f: Yesterday I have worked a lot. | Yesterday I worked a lot.
+f: She studyed English. | She studied English.
+rel: Yesterday I…
+
+## Le prétérit des verbes irréguliers
+rule: Beaucoup de verbes fréquents sont irréguliers : go → went, see → saw, have → had, make → made, take → took, buy → bought, eat → ate, come → came, get → got, say → said, know → knew, think → thought.
+trap: Ces formes s'apprennent par cœur : les exercices reviennent jusqu'à ce qu'elles deviennent automatiques.
+ex: I went to the cinema. | Je suis allé au cinéma.
+ex: She bought a new phone. | Elle a acheté un nouveau téléphone.
+t: Nous avons mangé une pizza. | We ate a pizza.;We had a pizza.
+t: J'ai vu Tom hier. | I saw Tom yesterday.
+t: Il a pris le train. | He took the train.
+t: J'ai pensé à toi. | I thought about you.;I thought of you.
+c: They ___ home at midnight. | come;came;comed | came
+c: I ___ a strange dream. | had;haved;have | had
+f: He goed to school. | He went to school.
+f: I buyed a coat. | I bought a coat.
+rel: Yesterday I…
+
+## Le prétérit : questions et négations (did)
+rule: Question : Did + sujet + verbe (forme de base) ? Négation : didn't + verbe (forme de base). Après did, le verbe ne se met pas au passé.
+trap: Did you went…? est faux : did porte déjà le passé.
+ex: Did you see the match? | Tu as vu le match ?
+ex: I didn't sleep well. | Je n'ai pas bien dormi.
+t: Tu as aimé le film ? | Did you like the film?;Did you like the movie?
+t: Elle n'est pas venue. | She didn't come.
+t: Où es-tu allé ? | Where did you go?
+c: Did you ___ your keys? | find;found;finding | find
+c: We ___ go out last night. | don't;didn't;weren't | didn't
+f: Did you went to the party? | Did you go to the party?
+f: I didn't saw him. | I didn't see him.
+rel: Did you have a good…?
+
+## Présent simple ou présent continu ?
+rule: Présent simple : habitudes, vérités générales (I work in Paris). Présent continu : action en cours maintenant ou temporaire (I'm working at home this week).
+trap: Les verbes d'état (like, love, know, want, need, understand, believe) restent au présent simple.
+ex: I usually drink tea, but today I'm drinking coffee. | D'habitude je bois du thé, mais aujourd'hui je bois du café.
+ex: She works in a bank. | Elle travaille dans une banque.
+c: Water ___ at 100 degrees. | boils;is boiling | boils
+c: Shh! I ___ to the radio. | listen;'m listening | 'm listening
+c: I ___ what you mean. | know;'m knowing | know
+c: He usually ___ to work by bike. | goes;is going | goes
+t: Qu'est-ce que tu lis en ce moment ? | What are you reading at the moment?;What are you reading now?
+t: Il pleut souvent ici. | It often rains here.
+f: I'm wanting a coffee. | I want a coffee.
+rel: I'm doing…
+
+## going to : projets et prédictions
+rule: be going to + verbe : projet déjà décidé (I'm going to buy a car) ou prédiction évidente d'après ce qu'on voit (Look at the clouds, it's going to rain).
+trap: À l'oral, going to devient souvent gonna : I'm gonna call you.
+ex: We're going to visit my aunt on Sunday. | Nous allons rendre visite à ma tante dimanche.
+ex: Be careful, you're going to fall! | Attention, tu vas tomber !
+t: Je vais apprendre à conduire. | I'm going to learn to drive.
+t: Il va neiger. | It's going to snow.
+t: Qu'est-ce que vous allez faire cet été ? | What are you going to do this summer?
+c: They ___ going to move to Spain. | is;are;will | are
+f: I going to call him. | I'm going to call him.
+f: She's going to buys a dress. | She's going to buy a dress.
+rel: I'm going to…
+
+## will : décisions, promesses, prédictions
+rule: will + verbe (I'll, you'll…) : décision prise sur le moment (I'll take the red one), promesse, offre, prédiction ou opinion sur l'avenir. Négation : won't.
+trap: Pas de will après when ou if pour parler du futur : When I arrive, I'll call you (pas when I will arrive).
+ex: I'll help you with your bags. | Je vais t'aider avec tes sacs.
+ex: I think it will be sunny tomorrow. | Je pense qu'il fera beau demain.
+t: Je t'appellerai demain. | I'll call you tomorrow.;I will call you tomorrow.
+t: Je ne dirai rien. | I won't say anything.;I won't say a thing.
+t: Le téléphone sonne. — J'y vais ! | The phone's ringing. — I'll get it!;The phone is ringing. — I'll answer it!
+c: Don't worry, I ___ tell anyone. | won't;don't;not will | won't
+c: When I ___ home, I'll call you. | get;will get;got | get
+f: I will to help you. | I'll help you.
+rel: I'll…
+
+## Les comparatifs
+rule: Adjectif court (1 syllabe, ou 2 syllabes en -y) : + -er than (tall → taller, easy → easier). Adjectif long : more + adjectif + than (more expensive). Irréguliers : good → better, bad → worse, far → further.
+trap: Jamais more + -er (more bigger est faux). « que » = than (pas that).
+ex: London is bigger than Paris. | Londres est plus grand que Paris.
+ex: This book is more interesting than the film. | Ce livre est plus intéressant que le film.
+t: Mon frère est plus âgé que moi. | My brother is older than me.;My brother is older than I am.
+t: Le train est plus cher que le bus. | The train is more expensive than the bus.
+t: C'est mieux comme ça. | It's better like this.;It's better this way.
+c: Today is ___ than yesterday. | hotter;more hot;hoter | hotter
+c: My English is ___ than last year. | gooder;better;more good | better
+f: She's more taller than her sister. | She's taller than her sister.
+f: It's cheaper that the other one. | It's cheaper than the other one.
+rel: …-er than ; as… as
+
+## Les superlatifs
+rule: Adjectif court : the + -est (the tallest). Adjectif long : the most + adjectif (the most beautiful). Irréguliers : the best, the worst. Après un superlatif : in + lieu ou groupe (the best in the world).
+trap: « le plus grand du monde » = the biggest in the world (pas of the world).
+ex: It's the biggest city in the country. | C'est la plus grande ville du pays.
+ex: She's the most intelligent person I know. | C'est la personne la plus intelligente que je connaisse.
+t: C'est le meilleur jour de ma vie. | It's the best day of my life.
+t: C'est la chambre la plus chère de l'hôtel. | It's the most expensive room in the hotel.
+c: Everest is ___ mountain in the world. | the highest;the most high;the higher | the highest
+c: It was ___ film of the year. | the worse;the worst;the baddest | the worst
+f: He's the most tall in the class. | He's the tallest in the class.
+f: It's the best restaurant of the city. | It's the best restaurant in the city.
+rel: the -est…
+
+## some ou any ?
+rule: some dans les phrases affirmatives (I have some money) et pour offrir ou demander quelque chose (Would you like some tea?). any dans les questions et les négations (Do you have any brothers? I don't have any money).
+trap: « du, de la, des » se traduit souvent par some / any, ou par rien du tout pour une généralité : I like cheese.
+ex: There's some milk in the fridge. | Il y a du lait dans le frigo.
+ex: Are there any questions? | Il y a des questions ?
+c: I don't have ___ time. | some;any | any
+c: Would you like ___ coffee? | some;any | some
+c: Is there ___ bread left? | some;any | any
+t: J'ai acheté des pommes. | I bought some apples.
+t: Il n'y a pas de bus le dimanche. | There aren't any buses on Sundays.;There are no buses on Sundays.
+f: I haven't got some money. | I haven't got any money.
+rel: There is…
+
+## much, many, a lot of
+rule: many + nom pluriel (many friends) ; much + nom indénombrable (much time), surtout dans les questions et les négations. a lot of marche avec les deux, surtout dans les phrases affirmatives. Questions : How much…? / How many…?
+trap: « beaucoup de » ne se traduit pas toujours par much : I have a lot of work (bien plus naturel que I have much work).
+ex: I don't have much money. | Je n'ai pas beaucoup d'argent.
+ex: She has a lot of friends. | Elle a beaucoup d'amis.
+c: How ___ sisters do you have? | much;many | many
+c: There isn't ___ milk left. | much;many | much
+c: How ___ does it cost? | much;many | much
+t: Il y a beaucoup de voitures. | There are a lot of cars.;There are many cars.;There are lots of cars.
+t: Je n'ai pas beaucoup de temps. | I don't have much time.;I haven't got much time.
+f: I have much friends. | I have a lot of friends.
+rel: How much…?
+
+## Dénombrables et indénombrables
+rule: Certains noms sont indénombrables en anglais : pas de pluriel, pas de a / an. Par exemple advice, information, news, furniture, luggage, homework, bread, money. Pour compter : a piece of advice, a piece of information.
+trap: « des conseils » = some advice (pas advices) ; « une information » = a piece of information.
+ex: Can you give me some advice? | Tu peux me donner des conseils ?
+ex: The news is good. | Les nouvelles sont bonnes.
+c: I need some ___. | information;informations;an information | information
+c: My luggage ___ very heavy. | is;are | is
+c: She gave me ___ good advice. | a;some;an | some
+t: J'ai beaucoup de devoirs. | I have a lot of homework.;I've got a lot of homework.
+t: Nous avons acheté des meubles. | We bought some furniture.;We bought furniture.
+f: He gave me a good advice. | He gave me some good advice.
+f: The news are bad. | The news is bad.
+rel: I need…
+
+## La place des adverbes de fréquence
+rule: always, usually, often, sometimes, rarely, never se placent avant le verbe principal (I often go) mais après be (She is always late).
+trap: Jamais entre le verbe et son complément : I often drink coffee (pas I drink often coffee).
+ex: I usually get up at seven. | Je me lève généralement à sept heures.
+ex: He's never at home. | Il n'est jamais à la maison.
+t: Je bois souvent du thé. | I often drink tea.
+t: Elle est toujours en retard. | She's always late.;She is always late.
+t: Nous allons parfois à la plage. | We sometimes go to the beach.;Sometimes we go to the beach.
+c: I ___ on Sundays. | never work;work never | never work
+f: I go always to work by bike. | I always go to work by bike.
+f: She always is happy. | She's always happy.
+rel: What do you…?
+
+## Le present perfect : l'expérience
+rule: have / has + participe passé pour une expérience de vie, sans moment précis : I've been to Japan. Avec ever (déjà, dans une question) et never (jamais).
+trap: Dès qu'il y a un moment précis (yesterday, in 2019, last week), on passe au prétérit : I went to Japan in 2019.
+ex: Have you ever eaten snails? | Tu as déjà mangé des escargots ?
+ex: I've never been to London. | Je ne suis jamais allé à Londres.
+t: Tu as déjà vu ce film ? | Have you ever seen this film?;Have you seen this film?
+t: Elle n'a jamais conduit. | She's never driven.;She has never driven.
+c: I ___ to Spain three times. | have been;went;was | have been
+c: I ___ to Spain in 2018. | have been;went | went
+f: I have seen him yesterday. | I saw him yesterday.
+f: I have never went to Paris. | I have never been to Paris.
+rel: Have you ever…? ; I've just…
+
+## Le passé continu
+rule: was / were + verbe-ing : action en cours à un moment du passé. Souvent interrompue par une action courte au prétérit : I was cooking when the phone rang.
+trap: L'imparfait français se traduit soit par le passé continu (action en cours), soit par le prétérit ou used to (habitude).
+ex: I was sleeping when you called. | Je dormais quand tu as appelé.
+ex: What were you doing at 8 pm? | Que faisais-tu à 20 heures ?
+t: Il pleuvait quand nous sommes sortis. | It was raining when we went out.
+t: Nous regardions la télé quand il est arrivé. | We were watching TV when he arrived.
+c: She ___ when I saw her. | ran;was running | was running
+c: They ___ dinner when the lights went out. | were having;was having;had having | were having
+f: I was watch TV. | I was watching TV.
+f: While I cooked, the phone was ringing. | While I was cooking, the phone rang.
+rel: I was + -ing
+
+## have to, must, should
+rule: have to : obligation extérieure (règle, horaire). must : obligation ressentie ou règle écrite. should : conseil. don't have to = pas obligé ; mustn't = interdit.
+trap: You mustn't = tu n'as pas le droit (et non « tu n'es pas obligé »).
+ex: I have to work on Saturday. | Je dois travailler samedi.
+ex: You should see a doctor. | Tu devrais voir un médecin.
+c: You ___ smoke in the hospital. | mustn't;don't have to | mustn't
+c: It's Sunday, I ___ get up early. | mustn't;don't have to | don't have to
+c: You look tired. You ___ go to bed. | should;mustn't;have | should
+t: Elle doit porter un uniforme. | She has to wear a uniform.
+t: Tu ne devrais pas manger autant. | You shouldn't eat so much.
+f: He musts go now. | He must go now.
+f: You should to rest. | You should rest.
+rel: You should… ; You don't have to… ; You mustn't…
+
+## make ou do ?
+rule: make = fabriquer, créer, produire (make a cake, make a mistake, make a decision, make money, make friends). do = activités, tâches, travail (do homework, do the shopping, do the dishes, do sport, do your best).
+trap: Les deux se traduisent par « faire » : il faut apprendre les associations.
+ex: I made a mistake. | J'ai fait une erreur.
+ex: She does yoga every morning. | Elle fait du yoga tous les matins.
+c: Can you ___ the dishes? | make;do | do
+c: Don't ___ so much noise! | make;do | make
+c: I have to ___ a decision. | make;do | make
+c: Did you ___ your homework? | make;do | do
+t: Je fais mon lit. | I'm making my bed.;I make my bed.
+f: I did a cake for your birthday. | I made a cake for your birthday.
+f: He makes a lot of sport. | He does a lot of sport.
+
+## say ou tell ?
+rule: say + paroles (say hello, say something), say something to someone. tell + personne (tell me, tell him) ; tell a story, tell the truth, tell a lie, tell a joke.
+trap: Les deux se traduisent par « dire » : on ne dit pas say me, mais tell me.
+ex: He said he was tired. | Il a dit qu'il était fatigué.
+ex: Tell me the truth. | Dis-moi la vérité.
+c: Can you ___ me the time? | say;tell | tell
+c: She ___ goodbye and left. | said;told | said
+c: Don't ___ lies! | say;tell | tell
+t: Qu'est-ce qu'il t'a dit ? | What did he tell you?;What did he say to you?
+t: Dis-lui de m'appeler. | Tell him to call me.;Tell her to call me.
+f: She said me the answer. | She told me the answer.
+
+## Le génitif : 's
+rule: Pour la possession avec une personne : nom + 's (Tom's car = la voiture de Tom). Nom au pluriel en -s : seulement l'apostrophe (my parents' house). Pour les choses, on préfère of : the end of the film.
+trap: Ne pas traduire « la voiture de Tom » par the car of Tom.
+ex: This is Anna's bag. | C'est le sac d'Anna.
+ex: My parents' house is big. | La maison de mes parents est grande.
+t: Le frère de Paul est médecin. | Paul's brother is a doctor.
+t: C'est la chambre des enfants. | It's the children's room.;This is the children's room.
+t: Où est le chien de ta sœur ? | Where is your sister's dog?;Where's your sister's dog?
+c: That's ___ car. | my father's;the car of my father;my fathers | my father's
+f: The bike of my brother is red. | My brother's bike is red.
+f: I'm going to the house of my friend. | I'm going to my friend's house.
+
+## Adjectif ou adverbe ?
+rule: L'adjectif décrit un nom (a slow car). L'adverbe décrit un verbe (drive slowly) : adjectif + -ly. Irréguliers : good → well, fast → fast, hard → hard.
+trap: Après les verbes de sensation (look, feel, smell, taste, sound), on garde l'adjectif : You look tired.
+ex: She speaks English very well. | Elle parle très bien anglais.
+ex: Drive carefully! | Conduis prudemment !
+c: He plays the piano very ___. | good;well | well
+c: She is a ___ driver. | careful;carefully | careful
+c: This soup smells ___. | good;well | good
+t: Parle lentement, s'il te plaît. | Speak slowly, please.;Please speak slowly.
+t: Il travaille dur. | He works hard.
+f: You speak English very good. | You speak English very well.
+f: He runs very fastly. | He runs very fast.
+rel: You look…
+
+## people, police, news : singulier ou pluriel ?
+rule: people (les gens) et police (la police) sont pluriels : people are, the police are. news (les informations) et money sont singuliers : the news is, money is.
+trap: C'est l'inverse du français pour news (pluriel en français). Et « une personne » = a person, « des personnes » = people.
+ex: People are very friendly here. | Les gens sont très sympas ici.
+ex: The news is on at eight. | Les informations sont à vingt heures.
+c: The police ___ looking for him. | is;are | are
+c: The news ___ not good. | is;are | is
+c: How many people ___ there? | was;were | were
+t: Les gens sont fatigués. | People are tired.
+t: L'argent ne fait pas le bonheur. | Money doesn't buy happiness.;Money can't buy happiness.
+f: The people is angry. | The people are angry.

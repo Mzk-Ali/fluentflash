@@ -1,0 +1,138 @@
+# A1 — lot 2 : personnes, famille, corps, maison, nourriture, nombres, couleurs
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+man | noun | homme | | | | /mæn/ | personnes | That man is my teacher. | Cet homme est mon professeur. | i | |
+woman | noun | femme | une adulte | | WOM-an | /ˈwʊmən/ | personnes | The woman in the red coat is my aunt. | La femme au manteau rouge est ma tante. | i | |
+child | noun | enfant | | kid | | /tʃaɪld/ | personnes; famille | They have one child. | Ils ont un enfant. | i | |
+boy | noun | garçon | | | | /bɔɪ/ | personnes | The boy is playing football. | Le garçon joue au foot. | i | |
+girl | noun | fille | une jeune fille | | | /ɡɝːl/ | personnes | The girl has long hair. | La fille a les cheveux longs. | i | |
+baby | noun | bébé | | | BA-by | /ˈbeɪbi/ | personnes; famille | The baby is sleeping. | Le bébé dort. | i | |
+friend | noun | ami / amie | | | | /frend/ | personnes | She is my best friend. | C'est ma meilleure amie. | i | |
+mother | noun | mère | | mum; mom | MOTH-er | /ˈmʌðɚ/ | famille | My mother is a nurse. | Ma mère est infirmière. | i | |
+father | noun | père | | dad | FA-ther | /ˈfɑːðɚ/ | famille | My father likes cooking. | Mon père aime cuisiner. | i | |
+parents | noun | parents | père et mère | | PAR-ents | /ˈperənts/ | famille | My parents live in the country. | Mes parents habitent à la campagne. | i | ≠ la famille au sens large (= relatives) |
+brother | noun | frère | | | BROTH-er | /ˈbrʌðɚ/ | famille | My brother is older than me. | Mon frère est plus âgé que moi. | i | |
+sister | noun | sœur | | | SIS-ter | /ˈsɪstɚ/ | famille | I have two sisters. | J'ai deux sœurs. | i | |
+son | noun | fils | | | | /sʌn/ | famille | Their son is ten. | Leur fils a dix ans. | i | |
+daughter | noun | fille | l'enfant de quelqu'un | | DAUGH-ter | /ˈdɑːtɚ/ | famille | Our daughter goes to school. | Notre fille va à l'école. | i | |
+husband | noun | mari | | | HUS-band | /ˈhʌzbənd/ | famille | Her husband is from Italy. | Son mari est italien. | i | |
+wife | noun | femme | épouse | | | /waɪf/ | famille | His wife is a doctor. | Sa femme est médecin. | i | |
+family | noun | famille | | | FAM-i-ly | /ˈfæməli/ | famille | I have a big family. | J'ai une grande famille. | i | |
+grandmother | noun | grand-mère | | grandma | GRAND-moth-er | /ˈɡrænmʌðɚ/ | famille | My grandmother makes great cakes. | Ma grand-mère fait de super gâteaux. | i | |
+grandfather | noun | grand-père | | grandpa | GRAND-fa-ther | /ˈɡrænfɑːðɚ/ | famille | My grandfather is eighty. | Mon grand-père a quatre-vingts ans. | i | |
+people | noun | gens / personnes | | | PEO-ple | /ˈpiːpl̩/ | personnes | Many people live in this city. | Beaucoup de gens habitent dans cette ville. | i | |
+person | noun | personne | un individu | | PER-son | /ˈpɝːsən/ | personnes | She is a nice person. | C'est une personne gentille. | | |
+name | noun | nom / prénom | | first name | | /neɪm/ | personnes | My name is Paul. | Je m'appelle Paul. | | |
+teacher | noun | professeur | | | TEACH-er | /ˈtiːtʃɚ/ | école; travail | Our teacher is very nice. | Notre professeur est très gentil. | i | |
+student | noun | étudiant / élève | | pupil | STU-dent | /ˈstuːdənt/ | école | There are twenty students in the class. | Il y a vingt élèves dans la classe. | i | |
+doctor | noun | médecin | | | DOC-tor | /ˈdɑːktɚ/ | santé; travail | I need to see a doctor. | Je dois voir un médecin. | i | |
+head | noun | tête | | | | /hed/ | corps | My head hurts. | J'ai mal à la tête. | i | |
+hand | noun | main | | | | /hænd/ | corps | Give me your hand. | Donne-moi la main. | i | |
+eye | noun | œil | | | | /aɪ/ | corps | She has blue eyes. | Elle a les yeux bleus. | i | |
+face | noun | visage | | | | /feɪs/ | corps | Wash your face. | Lave-toi le visage. | i | |
+hair | noun | cheveux | | | | /her/ | corps | He has short hair. | Il a les cheveux courts. | i | |
+mouth | noun | bouche | | | | /maʊθ/ | corps | Open your mouth. | Ouvre la bouche. | i | |
+nose | noun | nez | | | | /noʊz/ | corps | The dog has a black nose. | Le chien a le nez noir. | i | |
+ear | noun | oreille | | | | /ɪr/ | corps | My ear hurts. | J'ai mal à l'oreille. | i | |
+arm | noun | bras | | | | /ɑːrm/ | corps | He broke his arm. | Il s'est cassé le bras. | i | |
+leg | noun | jambe | | | | /leɡ/ | corps | My legs are tired. | J'ai les jambes fatiguées. | i | |
+foot | noun | pied | | | | /fʊt/ | corps | My feet are cold. | J'ai froid aux pieds. | i | |
+body | noun | corps | | | BOD-y | /ˈbɑːdi/ | corps | Sport is good for the body. | Le sport est bon pour le corps. | | |
+back | noun | dos | | | | /bæk/ | corps | My back hurts. | J'ai mal au dos. | i | |
+heart | noun | cœur | | | | /hɑːrt/ | corps | Her heart is beating fast. | Son cœur bat vite. | i | |
+tooth | noun | dent | | | | /tuːθ/ | corps; santé | Brush your teeth. | Brosse-toi les dents. | i | |
+finger | noun | doigt | | | FIN-ger | /ˈfɪŋɡɚ/ | corps | I cut my finger. | Je me suis coupé le doigt. | i | |
+house | noun | maison | le bâtiment | | | /haʊs/ | maison | They live in a big house. | Ils habitent dans une grande maison. | i | |
+home | noun | maison | chez soi | | | /hoʊm/ | maison | I'm at home. | Je suis à la maison. | | |
+room | noun | pièce | d'un logement | | | /ruːm/ | maison | The flat has three rooms. | L'appartement a trois pièces. | | |
+bedroom | noun | chambre | | | BED-room | /ˈbedruːm/ | maison | My bedroom is small. | Ma chambre est petite. | i | |
+kitchen | noun | cuisine | la pièce | | KITCH-en | /ˈkɪtʃən/ | maison | We eat in the kitchen. | Nous mangeons dans la cuisine. | i | |
+bathroom | noun | salle de bains | | | BATH-room | /ˈbæθruːm/ | maison | Where is the bathroom? | Où est la salle de bains ? | i | |
+living room | noun | salon | | | | /ˈlɪvɪŋ ruːm/ | maison | We watch TV in the living room. | Nous regardons la télé dans le salon. | i | |
+door | noun | porte | | | | /dɔːr/ | maison | Close the door, please. | Ferme la porte, s'il te plaît. | i | |
+window | noun | fenêtre | | | WIN-dow | /ˈwɪndoʊ/ | maison | Open the window. | Ouvre la fenêtre. | i | |
+table | noun | table | | | TA-ble | /ˈteɪbl̩/ | maison | The keys are on the table. | Les clés sont sur la table. | i | |
+chair | noun | chaise | | | | /tʃer/ | maison | Sit on this chair. | Assieds-toi sur cette chaise. | i | |
+bed | noun | lit | | | | /bed/ | maison | It's late, go to bed. | Il est tard, va au lit. | i | |
+wall | noun | mur | | | | /wɑːl/ | maison | There is a clock on the wall. | Il y a une horloge au mur. | i | |
+floor | noun | sol / étage | | | | /flɔːr/ | maison | My bag is on the floor. | Mon sac est par terre. | i | |
+garden | noun | jardin | | yard | GAR-den | /ˈɡɑːrdən/ | maison; nature | The children play in the garden. | Les enfants jouent dans le jardin. | i | |
+key | noun | clé | | | | /kiː/ | maison | I lost my key. | J'ai perdu ma clé. | i | |
+apartment | noun | appartement | | flat | a-PART-ment | /əˈpɑːrtmənt/ | maison | We live in a small apartment. | Nous habitons dans un petit appartement. | i | |
+sofa | noun | canapé | | couch | SO-fa | /ˈsoʊfə/ | maison | The cat sleeps on the sofa. | Le chat dort sur le canapé. | i | |
+lamp | noun | lampe | | | | /læmp/ | maison | Turn on the lamp. | Allume la lampe. | i | |
+shower | noun | douche | | | SHOW-er | /ˈʃaʊɚ/ | maison | I take a shower every morning. | Je prends une douche tous les matins. | i | |
+television | noun | télévision | | TV | TEL-e-vi-sion | /ˈteləvɪʒən/ | maison; loisirs | The television is in the living room. | La télévision est dans le salon. | i | |
+food | noun | nourriture | | | | /fuːd/ | nourriture | The food here is very good. | La nourriture ici est très bonne. | | |
+water | noun | eau | | | WA-ter | /ˈwɑːtɚ/ | nourriture | Can I have some water? | Je peux avoir de l'eau ? | i | |
+bread | noun | pain | | | | /bred/ | nourriture | I buy bread every morning. | J'achète du pain tous les matins. | i | |
+milk | noun | lait | | | | /mɪlk/ | nourriture | Do you want milk in your tea? | Tu veux du lait dans ton thé ? | i | |
+coffee | noun | café | la boisson | | COF-fee | /ˈkɑːfi/ | nourriture | A coffee, please. | Un café, s'il vous plaît. | i | |
+tea | noun | thé | | | | /tiː/ | nourriture | I drink tea in the afternoon. | Je bois du thé l'après-midi. | i | |
+egg | noun | œuf | | | | /eɡ/ | nourriture | I eat two eggs for breakfast. | Je mange deux œufs au petit-déjeuner. | i | |
+apple | noun | pomme | | | AP-ple | /ˈæpl̩/ | nourriture | An apple a day is good for you. | Une pomme par jour, c'est bon pour la santé. | i | |
+meat | noun | viande | | | | /miːt/ | nourriture | I don't eat meat. | Je ne mange pas de viande. | i | |
+fish | noun | poisson | | | | /fɪʃ/ | nourriture; animaux | We eat fish on Fridays. | Nous mangeons du poisson le vendredi. | i | |
+chicken | noun | poulet | | | CHICK-en | /ˈtʃɪkɪn/ | nourriture | Chicken with rice, please. | Du poulet avec du riz, s'il vous plaît. | i | |
+rice | noun | riz | | | | /raɪs/ | nourriture | The rice is ready. | Le riz est prêt. | i | |
+cheese | noun | fromage | | | | /tʃiːz/ | nourriture | France has many cheeses. | La France a beaucoup de fromages. | i | |
+fruit | noun | fruit / fruits | | | | /fruːt/ | nourriture | I eat a lot of fruit. | Je mange beaucoup de fruits. | i | |
+vegetable | noun | légume | | | VEG-e-ta-ble | /ˈvedʒətəbl̩/ | nourriture | Eat your vegetables! | Mange tes légumes ! | i | |
+potato | noun | pomme de terre | | | po-TA-to | /pəˈteɪtoʊ/ | nourriture | I'd like potatoes with my fish. | Je voudrais des pommes de terre avec mon poisson. | i | |
+tomato | noun | tomate | | | to-MA-to | /təˈmeɪtoʊ/ | nourriture | Cut the tomatoes. | Coupe les tomates. | i | |
+orange | noun | orange | le fruit | | OR-ange | /ˈɔːrɪndʒ/ | nourriture | Do you want an orange? | Tu veux une orange ? | i | |
+banana | noun | banane | | | ba-NAN-a | /bəˈnænə/ | nourriture | Monkeys love bananas. | Les singes adorent les bananes. | i | |
+sugar | noun | sucre | | | SUG-ar | /ˈʃʊɡɚ/ | nourriture | No sugar, thanks. | Pas de sucre, merci. | i | |
+salt | noun | sel | | | | /sɑːlt/ | nourriture | Pass me the salt, please. | Passe-moi le sel, s'il te plaît. | i | |
+juice | noun | jus | | | | /dʒuːs/ | nourriture | A glass of orange juice, please. | Un verre de jus d'orange, s'il vous plaît. | i | |
+wine | noun | vin | | | | /waɪn/ | nourriture | Red or white wine? | Du vin rouge ou blanc ? | i | |
+beer | noun | bière | | | | /bɪr/ | nourriture | Two beers, please. | Deux bières, s'il vous plaît. | i | |
+soup | noun | soupe | | | | /suːp/ | nourriture | The soup is too hot. | La soupe est trop chaude. | i | |
+cake | noun | gâteau | | | | /keɪk/ | nourriture | She made a chocolate cake. | Elle a fait un gâteau au chocolat. | i | |
+chocolate | noun | chocolat | | | CHOC-o-late | /ˈtʃɑːkələt/ | nourriture | I love dark chocolate. | J'adore le chocolat noir. | i | |
+breakfast | noun | petit-déjeuner | | | BREAK-fast | /ˈbrekfəst/ | nourriture | What do you eat for breakfast? | Qu'est-ce que tu manges au petit-déjeuner ? | i | |
+lunch | noun | déjeuner | | | | /lʌntʃ/ | nourriture | Let's have lunch together. | Déjeunons ensemble. | | |
+dinner | noun | dîner | | | DIN-ner | /ˈdɪnɚ/ | nourriture | Dinner is ready! | Le dîner est prêt ! | | |
+restaurant | noun | restaurant | | | RES-tau-rant | /ˈrestərɑːnt/ | nourriture; ville | We go to a restaurant on Saturday. | Nous allons au restaurant samedi. | i | |
+sandwich | noun | sandwich | | | SAND-wich | /ˈsænwɪtʃ/ | nourriture | I have a sandwich for lunch. | Je mange un sandwich le midi. | i | |
+pizza | noun | pizza | | | PIZ-za | /ˈpiːtsə/ | nourriture | Let's order a pizza. | Commandons une pizza. | i | |
+butter | noun | beurre | | | BUT-ter | /ˈbʌtɚ/ | nourriture | Bread and butter, please. | Du pain et du beurre, s'il vous plaît. | i | |
+pasta | noun | pâtes | | | PAS-ta | /ˈpɑːstə/ | nourriture | The children love pasta. | Les enfants adorent les pâtes. | i | |
+salad | noun | salade | un plat | | SAL-ad | /ˈsæləd/ | nourriture | I'd like a green salad. | Je voudrais une salade verte. | i | |
+ice cream | noun | glace | le dessert | | | /ˈaɪs kriːm/ | nourriture | A chocolate ice cream, please. | Une glace au chocolat, s'il vous plaît. | i | |
+glass | noun | verre | | | | /ɡlæs/ | nourriture; maison | A glass of water, please. | Un verre d'eau, s'il vous plaît. | i | |
+cup | noun | tasse | | | | /kʌp/ | nourriture; maison | Would you like a cup of tea? | Tu veux une tasse de thé ? | i | |
+plate | noun | assiette | | | | /pleɪt/ | nourriture; maison | Put the plates on the table. | Mets les assiettes sur la table. | i | |
+bottle | noun | bouteille | | | BOT-tle | /ˈbɑːtl̩/ | nourriture | A bottle of water, please. | Une bouteille d'eau, s'il vous plaît. | i | |
+knife | noun | couteau | | | | /naɪf/ | nourriture; maison | This knife is sharp. | Ce couteau est tranchant. | i | |
+fork | noun | fourchette | | | | /fɔːrk/ | nourriture; maison | I need a fork. | J'ai besoin d'une fourchette. | i | |
+spoon | noun | cuillère | | | | /spuːn/ | nourriture; maison | Eat your soup with a spoon. | Mange ta soupe avec une cuillère. | i | |
+menu | noun | carte / menu | au restaurant | | MEN-u | /ˈmenjuː/ | nourriture | Can I see the menu, please? | Je peux voir la carte, s'il vous plaît ? | i | |
+zero | num | zéro | | | ZE-ro | /ˈzɪroʊ/ | nombres | It's zero degrees outside. | Il fait zéro degré dehors. | | |
+one | num | un | | | | /wʌn/ | nombres | I have one sister. | J'ai une sœur. | | |
+two | num | deux | | | | /tuː/ | nombres | Two coffees, please. | Deux cafés, s'il vous plaît. | | |
+three | num | trois | | | | /θriː/ | nombres | We have three cats. | Nous avons trois chats. | | |
+four | num | quatre | | | | /fɔːr/ | nombres | The table has four legs. | La table a quatre pieds. | | |
+five | num | cinq | | | | /faɪv/ | nombres | I finish at five. | Je finis à cinq heures. | | |
+six | num | six | | | | /sɪks/ | nombres | She is six years old. | Elle a six ans. | | |
+seven | num | sept | | | SEV-en | /ˈsevən/ | nombres | There are seven days in a week. | Il y a sept jours dans une semaine. | | |
+eight | num | huit | | | | /eɪt/ | nombres | I get up at eight. | Je me lève à huit heures. | | |
+nine | num | neuf | le nombre | | | /naɪn/ | nombres | The shop opens at nine. | Le magasin ouvre à neuf heures. | | |
+ten | num | dix | | | | /ten/ | nombres | It costs ten euros. | Ça coûte dix euros. | | |
+eleven | num | onze | | | e-LEV-en | /ɪˈlevən/ | nombres | A football team has eleven players. | Une équipe de foot a onze joueurs. | | |
+twelve | num | douze | | | | /twelv/ | nombres | We have lunch at twelve. | Nous déjeunons à midi. | | |
+twenty | num | vingt | | | TWEN-ty | /ˈtwenti/ | nombres | I'm twenty years old. | J'ai vingt ans. | | |
+thirty | num | trente | | | THIR-ty | /ˈθɝːti/ | nombres | It takes thirty minutes. | Ça prend trente minutes. | | |
+hundred | num | cent | | | HUN-dred | /ˈhʌndrəd/ | nombres | There are a hundred people here. | Il y a cent personnes ici. | | |
+thousand | num | mille | | | THOU-sand | /ˈθaʊzənd/ | nombres | The bike costs a thousand euros. | Le vélo coûte mille euros. | | |
+first | adj | premier / première | | | | /fɝːst/ | nombres | It's my first day at work. | C'est mon premier jour au travail. | | |
+red | adj | rouge | | | | /red/ | couleurs | I have a red car. | J'ai une voiture rouge. | i | |
+blue | adj | bleu | | | | /bluː/ | couleurs | The sky is blue. | Le ciel est bleu. | i | |
+green | adj | vert | | | | /ɡriːn/ | couleurs | The grass is green. | L'herbe est verte. | i | |
+yellow | adj | jaune | | | YEL-low | /ˈjeloʊ/ | couleurs | Bananas are yellow. | Les bananes sont jaunes. | i | |
+black | adj | noir | | | | /blæk/ | couleurs | He wears black shoes. | Il porte des chaussures noires. | i | |
+white | adj | blanc | | | | /waɪt/ | couleurs | Snow is white. | La neige est blanche. | i | |
+brown | adj | marron / brun | | | | /braʊn/ | couleurs | She has brown eyes. | Elle a les yeux marron. | i | |
+grey | adj | gris | | gray | | /ɡreɪ/ | couleurs | The sky is grey today. | Le ciel est gris aujourd'hui. | i | |
+pink | adj | rose | la couleur | | | /pɪŋk/ | couleurs | Her bag is pink. | Son sac est rose. | i | |
+orange | adj | orange | la couleur | | OR-ange | /ˈɔːrɪndʒ/ | couleurs | The sun is orange tonight. | Le soleil est orange ce soir. | i | |
+purple | adj | violet | | | PUR-ple | /ˈpɝːpl̩/ | couleurs | I love purple flowers. | J'adore les fleurs violettes. | i | |
