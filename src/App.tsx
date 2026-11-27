@@ -5,6 +5,7 @@ import { useOverview } from './hooks/useOverview';
 import { requestPersistentStorage } from './lib/storage';
 import { applyTheme } from './lib/theme';
 import { Home } from './screens/Home';
+import { ImageReview } from './screens/ImageReview';
 import { Modules } from './screens/Modules';
 import { SessionScreen } from './screens/SessionScreen';
 import { SessionSheet } from './screens/SessionSheet';
@@ -15,6 +16,7 @@ import { createFsrs, type Fsrs } from './srs/fsrs';
 
 type Route =
   | { name: 'home' }
+  | { name: 'image-review' }
   | { name: 'modules' }
   | { name: 'session'; module: SessionModule; onlyKeys?: string[]; id: number }
   | { name: 'summary'; module: SessionModule; summary: SessionSummary };
@@ -22,7 +24,12 @@ type Route =
 export default function App() {
   const [settings, setSettings] = useState<Settings | null>(null);
   const [fsrs, setFsrs] = useState<Fsrs | null>(null);
-  const [route, setRoute] = useState<Route>({ name: 'home' });
+  // Écran développeur : ?dev=images
+  const [route, setRoute] = useState<Route>(() =>
+    new URLSearchParams(window.location.search).get('dev') === 'images'
+      ? { name: 'image-review' }
+      : { name: 'home' },
+  );
   const [sheet, setSheet] = useState<SessionModule | null>(null);
   const [version, setVersion] = useState(0);
   const overview = useOverview(settings, version);
@@ -61,6 +68,8 @@ export default function App() {
   }
 
   switch (route.name) {
+    case 'image-review':
+      return <ImageReview onBack={() => setRoute({ name: 'home' })} />;
     case 'session':
       return (
         <SessionScreen

@@ -13,7 +13,7 @@ interface ModuleTile {
 
 const MODULES: ModuleTile[] = [
   { id: 'word', name: 'Mots', icon: '🔤' },
-  { id: 'image', name: 'Images', icon: '🖼️', soon: 'phase 5' },
+  { id: 'image', name: 'Images', icon: '🖼️' },
   { id: 'expression', name: 'Expressions', icon: '💬' },
   { id: 'builder', name: 'Sentence builders', icon: '🧱' },
   { id: 'listening', name: 'Écoute', icon: '🎧', soon: 'phase 5.1' },

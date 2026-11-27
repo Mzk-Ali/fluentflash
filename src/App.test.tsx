@@ -65,6 +65,19 @@ describe('App — parcours', () => {
     expect((await db.settings.get('me'))!.direction).toBe('en-fr');
   });
 
+  it('Images : une image, puis le mot anglais', async () => {
+    const { container } = render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Choisir un module/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Images/ }));
+    expect(screen.queryByRole('button', { name: 'EN → FR' })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
+    expect(await screen.findByText(/Image → anglais/)).toBeInTheDocument();
+    const img = container.querySelector('img[src*="images/w_"]');
+    expect(img).not.toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: /Je l'ai/ }));
+    expect(await screen.findByRole('button', { name: /Trouvé/ })).toBeInTheDocument();
+  });
+
   it('Sentence builders : fiche découverte puis mini-phrase', async () => {
     await db.discovered.clear();
     render(<App />);

@@ -62,7 +62,13 @@ export function SessionSheet({ settings, module, onClose, onStart }: Props) {
           </p>
         )}
 
-        {module !== 'builder' && (
+        {module === 'image' && (
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            Une image, trouve le mot anglais. Illustrations OpenMoji (CC BY-SA 4.0).
+          </p>
+        )}
+
+        {module !== 'builder' && module !== 'image' && (
           <Section title="Sens">
             <div className="flex flex-wrap gap-2">
               {DIRECTIONS.map((d) => (
@@ -79,7 +85,7 @@ export function SessionSheet({ settings, module, onClose, onStart }: Props) {
         )}
 
         <Section
-          title={`Chrono : ${timerS} s${module === 'word' ? '' : ' (+3 s pour expressions et phrases)'}`}
+          title={`Chrono : ${timerS} s${module === 'word' || module === 'image' ? '' : ' (+3 s pour expressions et phrases)'}`}
         >
           <div className="flex flex-wrap gap-2">
             {TIMERS.map((t) => (

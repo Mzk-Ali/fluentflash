@@ -27,7 +27,7 @@ export interface Overview {
   modules: Record<SessionModule, ModuleStats>;
 }
 
-const MODULES: SessionModule[] = ['word', 'expression', 'builder', 'mix'];
+const MODULES: SessionModule[] = ['word', 'image', 'expression', 'builder', 'mix'];
 
 /**
  * Chiffres de l'accueil et du choix de module. `version` force le recalcul

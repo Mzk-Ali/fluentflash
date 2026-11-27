@@ -11,7 +11,13 @@ import {
 } from '../../src/content/schemas.ts';
 import type { ContentFile } from './load.ts';
 
-export type Counts = Record<Level, Record<ContentKind | 'images', number>>;
+/** `images` : mots avec une image ; `imageable` : mots marqués illustrables. */
+export type Counts = Record<Level, Record<ContentKind | 'images' | 'imageable', number>>;
+
+export interface CheckOptions {
+  /** Vérifie qu'un fichier image (chemin relatif à public/) existe. */
+  imageExists?: (relPath: string) => boolean;
+}
 export type Report = { errors: string[]; warnings: string[]; counts: Counts };
 
 /** Nombre approximatif de noyaux vocaliques dans une transcription IPA. */
@@ -23,13 +29,13 @@ export function ipaSyllableCount(ipa: string): number {
 
 const sentenceOk = (s: string) => /^(?:[“"'¿¡(]|« )?[\p{Lu}\d]/u.test(s) && /[.!?…»"”)]$/.test(s);
 
-export function checkContent(files: ContentFile[]): Report {
+export function checkContent(files: ContentFile[], options: CheckOptions = {}): Report {
   const errors: string[] = [];
   const warnings: string[] = [];
   const counts = Object.fromEntries(
     LEVELS.map((l) => [
       l,
-      { words: 0, expressions: 0, builders: 0, grammar: 0, pairs: 0, images: 0 },
+      { words: 0, expressions: 0, builders: 0, grammar: 0, pairs: 0, images: 0, imageable: 0 },
     ]),
   ) as Counts;
 
@@ -65,7 +71,15 @@ export function checkContent(files: ContentFile[]): Report {
       ids.set(e.id, file);
       valid[kind].push({ file, e });
       counts[level][kind]++;
-      if (kind === 'words' && (e as Word).imageable) counts[level].images++;
+      if (kind === 'words') {
+        const w = e as Word;
+        if (w.imageable) counts[level].imageable++;
+        if (w.image) {
+          counts[level].images++;
+          if (options.imageExists && !options.imageExists(w.image))
+            errors.push(`${label} : image ${w.image} introuvable dans public/`);
+        }
+      }
     });
   }
 

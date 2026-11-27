@@ -1,0 +1,3242 @@
+[
+  {
+    "id": "w_a1_0053",
+    "word": "run/verb",
+    "emoji": "🏃",
+    "hexcode": "1F3C3",
+    "annotation": "person running",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0054",
+    "word": "walk/verb",
+    "emoji": "🚶",
+    "hexcode": "1F6B6",
+    "annotation": "person walking",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0062",
+    "word": "write/verb",
+    "emoji": "✍️",
+    "hexcode": "270D",
+    "annotation": "writing hand",
+    "author": "Daniel Utz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0065",
+    "word": "stand/verb",
+    "emoji": "🧍",
+    "hexcode": "1F9CD",
+    "annotation": "person standing",
+    "author": "Laura Dworatschek",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0084",
+    "word": "sleep/verb",
+    "emoji": "😴",
+    "hexcode": "1F634",
+    "annotation": "sleeping face",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0085",
+    "word": "cook/verb",
+    "emoji": "🍳",
+    "hexcode": "1F373",
+    "annotation": "cooking",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0092",
+    "word": "swim/verb",
+    "emoji": "🏊️",
+    "hexcode": "1F3CA",
+    "annotation": "person swimming",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0093",
+    "word": "dance/verb",
+    "emoji": "💃",
+    "hexcode": "1F483",
+    "annotation": "woman dancing",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0094",
+    "word": "sing/verb",
+    "emoji": "🎤",
+    "hexcode": "1F3A4",
+    "annotation": "microphone",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0104",
+    "word": "laugh/verb",
+    "emoji": "😂",
+    "hexcode": "1F602",
+    "annotation": "face with tears of joy",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0105",
+    "word": "cry/verb",
+    "emoji": "😢",
+    "hexcode": "1F622",
+    "annotation": "crying face",
+    "author": "Mariella Steeb",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0106",
+    "word": "smile/verb",
+    "emoji": "😊",
+    "hexcode": "1F60A",
+    "annotation": "smiling face with smiling eyes",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0508",
+    "word": "kiss/verb",
+    "emoji": "💋",
+    "hexcode": "1F48B",
+    "annotation": "kiss mark",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0505",
+    "word": "paint/verb",
+    "emoji": "🖌️",
+    "hexcode": "1F58C",
+    "annotation": "paintbrush",
+    "author": "Rana Cakir",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0436",
+    "word": "happy/adj",
+    "emoji": "😀",
+    "hexcode": "1F600",
+    "annotation": "grinning face",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0437",
+    "word": "sad/adj",
+    "emoji": "😔",
+    "hexcode": "1F614",
+    "annotation": "pensive face",
+    "author": "Mariella Steeb",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0438",
+    "word": "tired/adj",
+    "emoji": "😫",
+    "hexcode": "1F62B",
+    "annotation": "tired face",
+    "author": "Mariella Steeb",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0468",
+    "word": "sick/adj",
+    "emoji": "🤒",
+    "hexcode": "1F912",
+    "annotation": "face with thermometer",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0479",
+    "word": "angry/adj",
+    "emoji": "😠",
+    "hexcode": "1F620",
+    "annotation": "angry face",
+    "author": "Mariella Steeb",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0329",
+    "word": "hot/adj",
+    "emoji": "🥵",
+    "hexcode": "1F975",
+    "annotation": "hot face",
+    "author": "Antonia Wagner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0331",
+    "word": "cold/adj",
+    "emoji": "🥶",
+    "hexcode": "1F976",
+    "annotation": "cold face",
+    "author": "Antonia Wagner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0148",
+    "word": "man/noun",
+    "emoji": "👨",
+    "hexcode": "1F468",
+    "annotation": "man",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0149",
+    "word": "woman/noun",
+    "emoji": "👩",
+    "hexcode": "1F469",
+    "annotation": "woman",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0150",
+    "word": "child/noun",
+    "emoji": "🧒",
+    "hexcode": "1F9D2",
+    "annotation": "child",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0151",
+    "word": "boy/noun",
+    "emoji": "👦",
+    "hexcode": "1F466",
+    "annotation": "boy",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0152",
+    "word": "girl/noun",
+    "emoji": "👧",
+    "hexcode": "1F467",
+    "annotation": "girl",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0153",
+    "word": "baby/noun",
+    "emoji": "👶",
+    "hexcode": "1F476",
+    "annotation": "baby",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0164",
+    "word": "family/noun",
+    "emoji": "👪️",
+    "hexcode": "1F46A",
+    "annotation": "family",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0165",
+    "word": "grandmother/noun",
+    "emoji": "👵",
+    "hexcode": "1F475",
+    "annotation": "old woman",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0166",
+    "word": "grandfather/noun",
+    "emoji": "👴",
+    "hexcode": "1F474",
+    "annotation": "old man",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0167",
+    "word": "people/noun",
+    "emoji": "👥",
+    "hexcode": "1F465",
+    "annotation": "busts in silhouette",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0170",
+    "word": "teacher/noun",
+    "emoji": "🧑‍🏫",
+    "hexcode": "1F9D1-200D-1F3EB",
+    "annotation": "teacher",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0171",
+    "word": "student/noun",
+    "emoji": "🧑‍🎓",
+    "hexcode": "1F9D1-200D-1F393",
+    "annotation": "student",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0172",
+    "word": "doctor/noun",
+    "emoji": "🧑‍⚕️",
+    "hexcode": "1F9D1-200D-2695-FE0F",
+    "annotation": "health worker",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0541",
+    "word": "police/noun",
+    "emoji": "👮",
+    "hexcode": "1F46E",
+    "annotation": "police officer",
+    "author": "Lisa Thiel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0545",
+    "word": "farmer/noun",
+    "emoji": "🧑‍🌾",
+    "hexcode": "1F9D1-200D-1F33E",
+    "annotation": "farmer",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0174",
+    "word": "hand/noun",
+    "emoji": "✋️",
+    "hexcode": "270B",
+    "annotation": "raised hand",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0175",
+    "word": "eye/noun",
+    "emoji": "👁️",
+    "hexcode": "1F441",
+    "annotation": "eye",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0178",
+    "word": "mouth/noun",
+    "emoji": "👄",
+    "hexcode": "1F444",
+    "annotation": "mouth",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0179",
+    "word": "nose/noun",
+    "emoji": "👃",
+    "hexcode": "1F443",
+    "annotation": "nose",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0180",
+    "word": "ear/noun",
+    "emoji": "👂️",
+    "hexcode": "1F442",
+    "annotation": "ear",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0181",
+    "word": "arm/noun",
+    "emoji": "💪",
+    "hexcode": "1F4AA",
+    "annotation": "flexed biceps",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0182",
+    "word": "leg/noun",
+    "emoji": "🦵",
+    "hexcode": "1F9B5",
+    "annotation": "leg",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0183",
+    "word": "foot/noun",
+    "emoji": "🦶",
+    "hexcode": "1F9B6",
+    "annotation": "foot",
+    "author": "Daniel Utz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0186",
+    "word": "heart/noun",
+    "emoji": "❤️",
+    "hexcode": "2764",
+    "annotation": "red heart",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0187",
+    "word": "tooth/noun",
+    "emoji": "🦷",
+    "hexcode": "1F9B7",
+    "annotation": "tooth",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0188",
+    "word": "finger/noun",
+    "emoji": "👆️",
+    "hexcode": "1F446",
+    "annotation": "backhand index pointing up",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0189",
+    "word": "house/noun",
+    "emoji": "🏠️",
+    "hexcode": "1F3E0",
+    "annotation": "house",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0200",
+    "word": "bed/noun",
+    "emoji": "🛏️",
+    "hexcode": "1F6CF",
+    "annotation": "bed",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0196",
+    "word": "door/noun",
+    "emoji": "🚪",
+    "hexcode": "1F6AA",
+    "annotation": "door",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0197",
+    "word": "window/noun",
+    "emoji": "🪟",
+    "hexcode": "1FA9F",
+    "annotation": "window",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0199",
+    "word": "chair/noun",
+    "emoji": "🪑",
+    "hexcode": "1FA91",
+    "annotation": "chair",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0201",
+    "word": "wall/noun",
+    "emoji": "🧱",
+    "hexcode": "1F9F1",
+    "annotation": "brick",
+    "author": "Jonas Dunkel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0204",
+    "word": "key/noun",
+    "emoji": "🔑",
+    "hexcode": "1F511",
+    "annotation": "key",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0206",
+    "word": "sofa/noun",
+    "emoji": "🛋️",
+    "hexcode": "1F6CB",
+    "annotation": "couch and lamp",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0208",
+    "word": "shower/noun",
+    "emoji": "🚿",
+    "hexcode": "1F6BF",
+    "annotation": "shower",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0209",
+    "word": "television/noun",
+    "emoji": "📺️",
+    "hexcode": "1F4FA",
+    "annotation": "television",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0518",
+    "word": "umbrella/noun",
+    "emoji": "☂️",
+    "hexcode": "2602",
+    "annotation": "umbrella",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0519",
+    "word": "box/noun",
+    "emoji": "📦️",
+    "hexcode": "1F4E6",
+    "annotation": "package",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0520",
+    "word": "gift/noun",
+    "emoji": "🎁",
+    "hexcode": "1F381",
+    "annotation": "wrapped gift",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0521",
+    "word": "camera/noun",
+    "emoji": "📷️",
+    "hexcode": "1F4F7",
+    "annotation": "camera",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0523",
+    "word": "card/noun",
+    "emoji": "💳️",
+    "hexcode": "1F4B3",
+    "annotation": "credit card",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0524",
+    "word": "mirror/noun",
+    "emoji": "🪞",
+    "hexcode": "1FA9E",
+    "annotation": "mirror",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0526",
+    "word": "soap/noun",
+    "emoji": "🧼",
+    "hexcode": "1F9FC",
+    "annotation": "soap",
+    "author": "Tonia Reinhardt",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0560",
+    "word": "toy/noun",
+    "emoji": "🧸",
+    "hexcode": "1F9F8",
+    "annotation": "teddy bear",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0297",
+    "word": "clock/noun",
+    "emoji": "🕰️",
+    "hexcode": "1F570",
+    "annotation": "mantelpiece clock",
+    "author": "Lois Proksch",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0298",
+    "word": "watch/noun",
+    "emoji": "⌚️",
+    "hexcode": "231A",
+    "annotation": "watch",
+    "author": "Rana Cakir",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0389",
+    "word": "book/noun",
+    "emoji": "📕",
+    "hexcode": "1F4D5",
+    "annotation": "closed book",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0390",
+    "word": "pen/noun",
+    "emoji": "🖊️",
+    "hexcode": "1F58A",
+    "annotation": "pen",
+    "author": "Rana Cakir",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0391",
+    "word": "pencil/noun",
+    "emoji": "✏️",
+    "hexcode": "270F",
+    "annotation": "pencil",
+    "author": "Rana Cakir",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0392",
+    "word": "paper/noun",
+    "emoji": "📄",
+    "hexcode": "1F4C4",
+    "annotation": "page facing up",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0393",
+    "word": "computer/noun",
+    "emoji": "🖥️",
+    "hexcode": "1F5A5",
+    "annotation": "desktop computer",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0394",
+    "word": "phone/noun",
+    "emoji": "📱",
+    "hexcode": "1F4F1",
+    "annotation": "mobile phone",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0403",
+    "word": "money/noun",
+    "emoji": "💰️",
+    "hexcode": "1F4B0",
+    "annotation": "money bag",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0405",
+    "word": "letter/noun",
+    "emoji": "✉️",
+    "hexcode": "2709",
+    "annotation": "envelope",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0357",
+    "word": "ticket/noun",
+    "emoji": "🎫",
+    "hexcode": "1F3AB",
+    "annotation": "ticket",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0358",
+    "word": "map/noun",
+    "emoji": "🗺️",
+    "hexcode": "1F5FA",
+    "annotation": "world map",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0425",
+    "word": "guitar/noun",
+    "emoji": "🎸",
+    "hexcode": "1F3B8",
+    "annotation": "guitar",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0570",
+    "word": "piano/noun",
+    "emoji": "🎹",
+    "hexcode": "1F3B9",
+    "annotation": "musical keyboard",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0211",
+    "word": "water/noun",
+    "emoji": "💧",
+    "hexcode": "1F4A7",
+    "annotation": "droplet",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0212",
+    "word": "bread/noun",
+    "emoji": "🍞",
+    "hexcode": "1F35E",
+    "annotation": "bread",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0213",
+    "word": "milk/noun",
+    "emoji": "🥛",
+    "hexcode": "1F95B",
+    "annotation": "glass of milk",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0214",
+    "word": "coffee/noun",
+    "emoji": "☕️",
+    "hexcode": "2615",
+    "annotation": "hot beverage",
+    "author": "Alexander Müller",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0215",
+    "word": "tea/noun",
+    "emoji": "🍵",
+    "hexcode": "1F375",
+    "annotation": "teacup without handle",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0216",
+    "word": "egg/noun",
+    "emoji": "🥚",
+    "hexcode": "1F95A",
+    "annotation": "egg",
+    "author": "Niklas Kuntz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0217",
+    "word": "apple/noun",
+    "emoji": "🍎",
+    "hexcode": "1F34E",
+    "annotation": "red apple",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0218",
+    "word": "meat/noun",
+    "emoji": "🥩",
+    "hexcode": "1F969",
+    "annotation": "cut of meat",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0219",
+    "word": "fish/noun",
+    "emoji": "🐟️",
+    "hexcode": "1F41F",
+    "annotation": "fish",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0220",
+    "word": "chicken/noun",
+    "emoji": "🍗",
+    "hexcode": "1F357",
+    "annotation": "poultry leg",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0221",
+    "word": "rice/noun",
+    "emoji": "🍚",
+    "hexcode": "1F35A",
+    "annotation": "cooked rice",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0222",
+    "word": "cheese/noun",
+    "emoji": "🧀",
+    "hexcode": "1F9C0",
+    "annotation": "cheese wedge",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0225",
+    "word": "potato/noun",
+    "emoji": "🥔",
+    "hexcode": "1F954",
+    "annotation": "potato",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0226",
+    "word": "tomato/noun",
+    "emoji": "🍅",
+    "hexcode": "1F345",
+    "annotation": "tomato",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0227",
+    "word": "orange/noun",
+    "emoji": "🍊",
+    "hexcode": "1F34A",
+    "annotation": "tangerine",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0228",
+    "word": "banana/noun",
+    "emoji": "🍌",
+    "hexcode": "1F34C",
+    "annotation": "banana",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0230",
+    "word": "salt/noun",
+    "emoji": "🧂",
+    "hexcode": "1F9C2",
+    "annotation": "salt",
+    "author": "Ricarda Krejci",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0231",
+    "word": "juice/noun",
+    "emoji": "🧃",
+    "hexcode": "1F9C3",
+    "annotation": "beverage box",
+    "author": "Evelyn Soos",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0232",
+    "word": "wine/noun",
+    "emoji": "🍷",
+    "hexcode": "1F377",
+    "annotation": "wine glass",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0233",
+    "word": "beer/noun",
+    "emoji": "🍺",
+    "hexcode": "1F37A",
+    "annotation": "beer mug",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0234",
+    "word": "soup/noun",
+    "emoji": "🍲",
+    "hexcode": "1F372",
+    "annotation": "pot of food",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0235",
+    "word": "cake/noun",
+    "emoji": "🍰",
+    "hexcode": "1F370",
+    "annotation": "shortcake",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0236",
+    "word": "chocolate/noun",
+    "emoji": "🍫",
+    "hexcode": "1F36B",
+    "annotation": "chocolate bar",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0241",
+    "word": "sandwich/noun",
+    "emoji": "🥪",
+    "hexcode": "1F96A",
+    "annotation": "sandwich",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0242",
+    "word": "pizza/noun",
+    "emoji": "🍕",
+    "hexcode": "1F355",
+    "annotation": "pizza",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0243",
+    "word": "butter/noun",
+    "emoji": "🧈",
+    "hexcode": "1F9C8",
+    "annotation": "butter",
+    "author": "Evelyn Soos",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0244",
+    "word": "pasta/noun",
+    "emoji": "🍝",
+    "hexcode": "1F35D",
+    "annotation": "spaghetti",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0245",
+    "word": "salad/noun",
+    "emoji": "🥗",
+    "hexcode": "1F957",
+    "annotation": "green salad",
+    "author": "Ricarda Krejci",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0246",
+    "word": "ice cream/noun",
+    "emoji": "🍦",
+    "hexcode": "1F366",
+    "annotation": "soft ice cream",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0251",
+    "word": "knife/noun",
+    "emoji": "🔪",
+    "hexcode": "1F52A",
+    "annotation": "kitchen knife",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0253",
+    "word": "spoon/noun",
+    "emoji": "🥄",
+    "hexcode": "1F944",
+    "annotation": "spoon",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0559",
+    "word": "bowl/noun",
+    "emoji": "🥣",
+    "hexcode": "1F963",
+    "annotation": "bowl with spoon",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0551",
+    "word": "carrot/noun",
+    "emoji": "🥕",
+    "hexcode": "1F955",
+    "annotation": "carrot",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0552",
+    "word": "onion/noun",
+    "emoji": "🧅",
+    "hexcode": "1F9C5",
+    "annotation": "onion",
+    "author": "Yasmin Abdullahi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0553",
+    "word": "lemon/noun",
+    "emoji": "🍋",
+    "hexcode": "1F34B",
+    "annotation": "lemon",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0554",
+    "word": "strawberry/noun",
+    "emoji": "🍓",
+    "hexcode": "1F353",
+    "annotation": "strawberry",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0555",
+    "word": "biscuit/noun",
+    "emoji": "🍪",
+    "hexcode": "1F36A",
+    "annotation": "cookie",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0557",
+    "word": "burger/noun",
+    "emoji": "🍔",
+    "hexcode": "1F354",
+    "annotation": "hamburger",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0558",
+    "word": "honey/noun",
+    "emoji": "🍯",
+    "hexcode": "1F36F",
+    "annotation": "honey pot",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0273",
+    "word": "red/adj",
+    "emoji": "🟥",
+    "hexcode": "1F7E5",
+    "annotation": "red square",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0274",
+    "word": "blue/adj",
+    "emoji": "🟦",
+    "hexcode": "1F7E6",
+    "annotation": "blue square",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0275",
+    "word": "green/adj",
+    "emoji": "🟩",
+    "hexcode": "1F7E9",
+    "annotation": "green square",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0276",
+    "word": "yellow/adj",
+    "emoji": "🟨",
+    "hexcode": "1F7E8",
+    "annotation": "yellow square",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0277",
+    "word": "black/adj",
+    "emoji": "⬛️",
+    "hexcode": "2B1B",
+    "annotation": "black large square",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0278",
+    "word": "white/adj",
+    "emoji": "⬜️",
+    "hexcode": "2B1C",
+    "annotation": "white large square",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0279",
+    "word": "brown/adj",
+    "emoji": "🟫",
+    "hexcode": "1F7EB",
+    "annotation": "brown square",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0282",
+    "word": "orange/adj",
+    "emoji": "🟧",
+    "hexcode": "1F7E7",
+    "annotation": "orange square",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0283",
+    "word": "purple/adj",
+    "emoji": "🟪",
+    "hexcode": "1F7EA",
+    "annotation": "purple square",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0294",
+    "word": "night/noun",
+    "emoji": "🌃",
+    "hexcode": "1F303",
+    "annotation": "night with stars",
+    "author": "Louisa Mantsch",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0296",
+    "word": "birthday/noun",
+    "emoji": "🎂",
+    "hexcode": "1F382",
+    "annotation": "birthday cake",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0318",
+    "word": "spring/noun",
+    "emoji": "🌸",
+    "hexcode": "1F338",
+    "annotation": "cherry blossom",
+    "author": "Hilda Kalyoncu",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0320",
+    "word": "autumn/noun",
+    "emoji": "🍂",
+    "hexcode": "1F342",
+    "annotation": "fallen leaf",
+    "author": "Ricarda Krejci",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0321",
+    "word": "winter/noun",
+    "emoji": "☃️",
+    "hexcode": "2603",
+    "annotation": "snowman",
+    "author": "Lois Proksch",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0323",
+    "word": "sun/noun",
+    "emoji": "☀️",
+    "hexcode": "2600",
+    "annotation": "sun",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0324",
+    "word": "rain/noun",
+    "emoji": "🌧️",
+    "hexcode": "1F327",
+    "annotation": "cloud with rain",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0325",
+    "word": "snow/noun",
+    "emoji": "❄️",
+    "hexcode": "2744",
+    "annotation": "snowflake",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0326",
+    "word": "wind/noun",
+    "emoji": "🌬️",
+    "hexcode": "1F32C",
+    "annotation": "wind face",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0327",
+    "word": "cloud/noun",
+    "emoji": "☁️",
+    "hexcode": "2601",
+    "annotation": "cloud",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0415",
+    "word": "beach/noun",
+    "emoji": "🏖️",
+    "hexcode": "1F3D6",
+    "annotation": "beach with umbrella",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0416",
+    "word": "sea/noun",
+    "emoji": "🌊",
+    "hexcode": "1F30A",
+    "annotation": "water wave",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0417",
+    "word": "mountain/noun",
+    "emoji": "⛰️",
+    "hexcode": "26F0",
+    "annotation": "mountain",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0419",
+    "word": "tree/noun",
+    "emoji": "🌳",
+    "hexcode": "1F333",
+    "annotation": "deciduous tree",
+    "author": "Hilda Kalyoncu",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0420",
+    "word": "flower/noun",
+    "emoji": "🌷",
+    "hexcode": "1F337",
+    "annotation": "tulip",
+    "author": "Hilda Kalyoncu",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0530",
+    "word": "leaf/noun",
+    "emoji": "🍃",
+    "hexcode": "1F343",
+    "annotation": "leaf fluttering in wind",
+    "author": "Ricarda Krejci",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0531",
+    "word": "star/noun",
+    "emoji": "⭐️",
+    "hexcode": "2B50",
+    "annotation": "star",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0532",
+    "word": "moon/noun",
+    "emoji": "🌙",
+    "hexcode": "1F319",
+    "annotation": "crescent moon",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0534",
+    "word": "island/noun",
+    "emoji": "🏝️",
+    "hexcode": "1F3DD",
+    "annotation": "desert island",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0535",
+    "word": "forest/noun",
+    "emoji": "🌲",
+    "hexcode": "1F332",
+    "annotation": "evergreen tree",
+    "author": "Hilda Kalyoncu",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0539",
+    "word": "bridge/noun",
+    "emoji": "🌉",
+    "hexcode": "1F309",
+    "annotation": "bridge at night",
+    "author": "Jonas Dunkel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0332",
+    "word": "city/noun",
+    "emoji": "🏙️",
+    "hexcode": "1F3D9",
+    "annotation": "cityscape",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0335",
+    "word": "shop/noun",
+    "emoji": "🏪",
+    "hexcode": "1F3EA",
+    "annotation": "convenience store",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0336",
+    "word": "school/noun",
+    "emoji": "🏫",
+    "hexcode": "1F3EB",
+    "annotation": "school",
+    "author": "Niklas Kuntz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0337",
+    "word": "hospital/noun",
+    "emoji": "🏥",
+    "hexcode": "1F3E5",
+    "annotation": "hospital",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0338",
+    "word": "station/noun",
+    "emoji": "🚉",
+    "hexcode": "1F689",
+    "annotation": "station",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0340",
+    "word": "bank/noun",
+    "emoji": "🏦",
+    "hexcode": "1F3E6",
+    "annotation": "bank",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0341",
+    "word": "hotel/noun",
+    "emoji": "🏨",
+    "hexcode": "1F3E8",
+    "annotation": "hotel",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0342",
+    "word": "park/noun",
+    "emoji": "🏞️",
+    "hexcode": "1F3DE",
+    "annotation": "national park",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0343",
+    "word": "museum/noun",
+    "emoji": "🏛️",
+    "hexcode": "1F3DB",
+    "annotation": "classical building",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0347",
+    "word": "church/noun",
+    "emoji": "⛪️",
+    "hexcode": "26EA",
+    "annotation": "church",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0348",
+    "word": "cinema/noun",
+    "emoji": "🎬️",
+    "hexcode": "1F3AC",
+    "annotation": "clapper board",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0387",
+    "word": "office/noun",
+    "emoji": "🏢",
+    "hexcode": "1F3E2",
+    "annotation": "office building",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0349",
+    "word": "car/noun",
+    "emoji": "🚗",
+    "hexcode": "1F697",
+    "annotation": "automobile",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0350",
+    "word": "bus/noun",
+    "emoji": "🚌",
+    "hexcode": "1F68C",
+    "annotation": "bus",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0351",
+    "word": "train/noun",
+    "emoji": "🚆",
+    "hexcode": "1F686",
+    "annotation": "train",
+    "author": "Nadja Grün",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0352",
+    "word": "plane/noun",
+    "emoji": "✈️",
+    "hexcode": "2708",
+    "annotation": "airplane",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0353",
+    "word": "bike/noun",
+    "emoji": "🚲️",
+    "hexcode": "1F6B2",
+    "annotation": "bicycle",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0354",
+    "word": "taxi/noun",
+    "emoji": "🚕",
+    "hexcode": "1F695",
+    "annotation": "taxi",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0355",
+    "word": "boat/noun",
+    "emoji": "⛵️",
+    "hexcode": "26F5",
+    "annotation": "sailboat",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0356",
+    "word": "road/noun",
+    "emoji": "🛣️",
+    "hexcode": "1F6E3",
+    "annotation": "motorway",
+    "author": "Nadja Grün",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0361",
+    "word": "T-shirt/noun",
+    "emoji": "👕",
+    "hexcode": "1F455",
+    "annotation": "t-shirt",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0362",
+    "word": "dress/noun",
+    "emoji": "👗",
+    "hexcode": "1F457",
+    "annotation": "dress",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0363",
+    "word": "shoe/noun",
+    "emoji": "👞",
+    "hexcode": "1F45E",
+    "annotation": "man’s shoe",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0365",
+    "word": "jeans/noun",
+    "emoji": "👖",
+    "hexcode": "1F456",
+    "annotation": "jeans",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0367",
+    "word": "coat/noun",
+    "emoji": "🧥",
+    "hexcode": "1F9E5",
+    "annotation": "coat",
+    "author": "Daniel Quiros",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0368",
+    "word": "hat/noun",
+    "emoji": "🎩",
+    "hexcode": "1F3A9",
+    "annotation": "top hat",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0370",
+    "word": "sock/noun",
+    "emoji": "🧦",
+    "hexcode": "1F9E6",
+    "annotation": "socks",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0372",
+    "word": "bag/noun",
+    "emoji": "👜",
+    "hexcode": "1F45C",
+    "annotation": "handbag",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0373",
+    "word": "glasses/noun",
+    "emoji": "👓️",
+    "hexcode": "1F453",
+    "annotation": "glasses",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0561",
+    "word": "boot/noun",
+    "emoji": "🥾",
+    "hexcode": "1F97E",
+    "annotation": "hiking boot",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0562",
+    "word": "scarf/noun",
+    "emoji": "🧣",
+    "hexcode": "1F9E3",
+    "annotation": "scarf",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0563",
+    "word": "glove/noun",
+    "emoji": "🧤",
+    "hexcode": "1F9E4",
+    "annotation": "gloves",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0375",
+    "word": "dog/noun",
+    "emoji": "🐕️",
+    "hexcode": "1F415",
+    "annotation": "dog",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0376",
+    "word": "cat/noun",
+    "emoji": "🐈️",
+    "hexcode": "1F408",
+    "annotation": "cat",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0377",
+    "word": "bird/noun",
+    "emoji": "🐦️",
+    "hexcode": "1F426",
+    "annotation": "bird",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0378",
+    "word": "horse/noun",
+    "emoji": "🐎",
+    "hexcode": "1F40E",
+    "annotation": "horse",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0379",
+    "word": "cow/noun",
+    "emoji": "🐄",
+    "hexcode": "1F404",
+    "annotation": "cow",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0380",
+    "word": "pig/noun",
+    "emoji": "🐖",
+    "hexcode": "1F416",
+    "annotation": "pig",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0381",
+    "word": "sheep/noun",
+    "emoji": "🐑",
+    "hexcode": "1F411",
+    "annotation": "ewe",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0382",
+    "word": "mouse/noun",
+    "emoji": "🐁",
+    "hexcode": "1F401",
+    "annotation": "mouse",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0383",
+    "word": "rabbit/noun",
+    "emoji": "🐇",
+    "hexcode": "1F407",
+    "annotation": "rabbit",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0384",
+    "word": "duck/noun",
+    "emoji": "🦆",
+    "hexcode": "1F986",
+    "annotation": "duck",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0546",
+    "word": "elephant/noun",
+    "emoji": "🐘",
+    "hexcode": "1F418",
+    "annotation": "elephant",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0547",
+    "word": "lion/noun",
+    "emoji": "🦁",
+    "hexcode": "1F981",
+    "annotation": "lion",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0548",
+    "word": "monkey/noun",
+    "emoji": "🐒",
+    "hexcode": "1F412",
+    "annotation": "monkey",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0549",
+    "word": "bear/noun",
+    "emoji": "🐻",
+    "hexcode": "1F43B",
+    "annotation": "bear",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0550",
+    "word": "snake/noun",
+    "emoji": "🐍",
+    "hexcode": "1F40D",
+    "annotation": "snake",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0407",
+    "word": "music/noun",
+    "emoji": "🎵",
+    "hexcode": "1F3B5",
+    "annotation": "musical note",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0411",
+    "word": "football/noun",
+    "emoji": "⚽️",
+    "hexcode": "26BD",
+    "annotation": "soccer ball",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0413",
+    "word": "party/noun",
+    "emoji": "🎉",
+    "hexcode": "1F389",
+    "annotation": "party popper",
+    "author": "Laura Humpfer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a1_0567",
+    "word": "tennis/noun",
+    "emoji": "🎾",
+    "hexcode": "1F3BE",
+    "annotation": "tennis",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0009",
+    "word": "grow/verb",
+    "emoji": "🌱",
+    "hexcode": "1F331",
+    "annotation": "seedling",
+    "author": "Hilda Kalyoncu",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0011",
+    "word": "build/verb",
+    "emoji": "🏗️",
+    "hexcode": "1F3D7",
+    "annotation": "building construction",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0015",
+    "word": "climb/verb",
+    "emoji": "🧗",
+    "hexcode": "1F9D7",
+    "annotation": "person climbing",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0031",
+    "word": "fix/verb",
+    "emoji": "🔧",
+    "hexcode": "1F527",
+    "annotation": "wrench",
+    "author": "Hilda Kalyoncu",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0043",
+    "word": "land/verb",
+    "emoji": "🛬",
+    "hexcode": "1F6EC",
+    "annotation": "airplane arrival",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0070",
+    "word": "shout/verb",
+    "emoji": "📢",
+    "hexcode": "1F4E2",
+    "annotation": "loudspeaker",
+    "author": "Rana Cakir",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0073",
+    "word": "smoke/verb",
+    "emoji": "🚬",
+    "hexcode": "1F6AC",
+    "annotation": "cigarette",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0096",
+    "word": "celebrate/verb",
+    "emoji": "🥳",
+    "hexcode": "1F973",
+    "annotation": "partying face",
+    "author": "Antonia Wagner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0109",
+    "word": "ski/verb",
+    "emoji": "⛷️",
+    "hexcode": "26F7",
+    "annotation": "skier",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0126",
+    "word": "hug/verb",
+    "emoji": "🫂",
+    "hexcode": "1FAC2",
+    "annotation": "people hugging",
+    "author": "Kai Wanschura",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0506",
+    "word": "afraid/adj",
+    "emoji": "😨",
+    "hexcode": "1F628",
+    "annotation": "fearful face",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0511",
+    "word": "bored/adj",
+    "emoji": "🥱",
+    "hexcode": "1F971",
+    "annotation": "yawning face",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0530",
+    "word": "excited/adj",
+    "emoji": "🤩",
+    "hexcode": "1F929",
+    "annotation": "star-struck",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0595",
+    "word": "worried/adj",
+    "emoji": "😟",
+    "hexcode": "1F61F",
+    "annotation": "worried face",
+    "author": "Mariella Steeb",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0596",
+    "word": "surprised/adj",
+    "emoji": "😮",
+    "hexcode": "1F62E",
+    "annotation": "face with open mouth",
+    "author": "Mariella Steeb",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0592",
+    "word": "blond/adj",
+    "emoji": "👱",
+    "hexcode": "1F471",
+    "annotation": "person: blond hair",
+    "author": "Anne Frauendorf",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0139",
+    "word": "couple/noun",
+    "emoji": "💑",
+    "hexcode": "1F491",
+    "annotation": "couple with heart",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0151",
+    "word": "artist/noun",
+    "emoji": "🧑‍🎨",
+    "hexcode": "1F9D1-200D-1F3A8",
+    "annotation": "artist",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0152",
+    "word": "singer/noun",
+    "emoji": "🧑‍🎤",
+    "hexcode": "1F9D1-200D-1F3A4",
+    "annotation": "singer",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0154",
+    "word": "chef/noun",
+    "emoji": "🧑‍🍳",
+    "hexcode": "1F9D1-200D-1F373",
+    "annotation": "cook",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0155",
+    "word": "pilot/noun",
+    "emoji": "🧑‍✈️",
+    "hexcode": "1F9D1-200D-2708-FE0F",
+    "annotation": "pilot",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0158",
+    "word": "scientist/noun",
+    "emoji": "🧑‍🔬",
+    "hexcode": "1F9D1-200D-1F52C",
+    "annotation": "scientist",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0160",
+    "word": "mechanic/noun",
+    "emoji": "🧑‍🔧",
+    "hexcode": "1F9D1-200D-1F527",
+    "annotation": "mechanic",
+    "author": "Benedikt Groß",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0161",
+    "word": "hairdresser/noun",
+    "emoji": "💇",
+    "hexcode": "1F487",
+    "annotation": "person getting haircut",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0168",
+    "word": "headache/noun",
+    "emoji": "🤕",
+    "hexcode": "1F915",
+    "annotation": "face with head-bandage",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0169",
+    "word": "cold[illness]/noun",
+    "emoji": "🤧",
+    "hexcode": "1F927",
+    "annotation": "sneezing face",
+    "author": "Emily Jäger",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0170",
+    "word": "fever/noun",
+    "emoji": "🌡️",
+    "hexcode": "1F321",
+    "annotation": "thermometer",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0172",
+    "word": "medicine/noun",
+    "emoji": "💊",
+    "hexcode": "1F48A",
+    "annotation": "pill",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0175",
+    "word": "bone/noun",
+    "emoji": "🦴",
+    "hexcode": "1F9B4",
+    "annotation": "bone",
+    "author": "Laura Schießer",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0179",
+    "word": "tongue/noun",
+    "emoji": "👅",
+    "hexcode": "1F445",
+    "annotation": "tongue",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0181",
+    "word": "brain/noun",
+    "emoji": "🧠",
+    "hexcode": "1F9E0",
+    "annotation": "brain",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0183",
+    "word": "ambulance/noun",
+    "emoji": "🚑️",
+    "hexcode": "1F691",
+    "annotation": "ambulance",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0195",
+    "word": "toilet/noun",
+    "emoji": "🚽",
+    "hexcode": "1F6BD",
+    "annotation": "toilet",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0196",
+    "word": "bath/noun",
+    "emoji": "🛁",
+    "hexcode": "1F6C1",
+    "annotation": "bathtub",
+    "author": "Lisa Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0201",
+    "word": "light/noun",
+    "emoji": "💡",
+    "hexcode": "1F4A1",
+    "annotation": "light bulb",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0202",
+    "word": "candle/noun",
+    "emoji": "🕯️",
+    "hexcode": "1F56F",
+    "annotation": "candle",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0258",
+    "word": "suitcase/noun",
+    "emoji": "🧳",
+    "hexcode": "1F9F3",
+    "annotation": "luggage",
+    "author": "Jonas Dunkel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0260",
+    "word": "tent/noun",
+    "emoji": "⛺️",
+    "hexcode": "26FA",
+    "annotation": "tent",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0273",
+    "word": "sunglasses/noun",
+    "emoji": "🕶️",
+    "hexcode": "1F576",
+    "annotation": "sunglasses",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0297",
+    "word": "receipt/noun",
+    "emoji": "🧾",
+    "hexcode": "1F9FE",
+    "annotation": "receipt",
+    "author": "Tonia Reinhardt",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0298",
+    "word": "cash/noun",
+    "emoji": "💵",
+    "hexcode": "1F4B5",
+    "annotation": "dollar banknote",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0299",
+    "word": "coin/noun",
+    "emoji": "🪙",
+    "hexcode": "1FA99",
+    "annotation": "coin",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0313",
+    "word": "keyboard/noun",
+    "emoji": "⌨️",
+    "hexcode": "2328",
+    "annotation": "keyboard",
+    "author": "Carlin MacKenzie",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0314",
+    "word": "laptop/noun",
+    "emoji": "💻️",
+    "hexcode": "1F4BB",
+    "annotation": "laptop",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0317",
+    "word": "battery/noun",
+    "emoji": "🔋",
+    "hexcode": "1F50B",
+    "annotation": "battery",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0318",
+    "word": "charger/noun",
+    "emoji": "🔌",
+    "hexcode": "1F50C",
+    "annotation": "electric plug",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0319",
+    "word": "printer/noun",
+    "emoji": "🖨️",
+    "hexcode": "1F5A8",
+    "annotation": "printer",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0320",
+    "word": "mouse[computer]/noun",
+    "emoji": "🖱️",
+    "hexcode": "1F5B1",
+    "annotation": "computer mouse",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0324",
+    "word": "headphones/noun",
+    "emoji": "🎧️",
+    "hexcode": "1F3A7",
+    "annotation": "headphone",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0325",
+    "word": "radio/noun",
+    "emoji": "📻️",
+    "hexcode": "1F4FB",
+    "annotation": "radio",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0326",
+    "word": "newspaper/noun",
+    "emoji": "📰",
+    "hexcode": "1F4F0",
+    "annotation": "newspaper",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0362",
+    "word": "bin/noun",
+    "emoji": "🗑️",
+    "hexcode": "1F5D1",
+    "annotation": "wastebasket",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0365",
+    "word": "scissors/noun",
+    "emoji": "✂️",
+    "hexcode": "2702",
+    "annotation": "scissors",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0366",
+    "word": "toothbrush/noun",
+    "emoji": "🪥",
+    "hexcode": "1FAA5",
+    "annotation": "toothbrush",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0368",
+    "word": "ring/noun",
+    "emoji": "💍",
+    "hexcode": "1F48D",
+    "annotation": "ring",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0374",
+    "word": "tie/noun",
+    "emoji": "👔",
+    "hexcode": "1F454",
+    "annotation": "necktie",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0376",
+    "word": "swimsuit/noun",
+    "emoji": "🩱",
+    "hexcode": "1FA71",
+    "annotation": "one-piece swimsuit",
+    "author": "Sam Eckert",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0377",
+    "word": "cap/noun",
+    "emoji": "🧢",
+    "hexcode": "1F9E2",
+    "annotation": "billed cap",
+    "author": "Jennifer Pätzold",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0378",
+    "word": "backpack/noun",
+    "emoji": "🎒",
+    "hexcode": "1F392",
+    "annotation": "backpack",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0379",
+    "word": "flag/noun",
+    "emoji": "🚩",
+    "hexcode": "1F6A9",
+    "annotation": "triangular flag",
+    "author": "Aileen Gedrat",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0463",
+    "word": "calendar/noun",
+    "emoji": "📅",
+    "hexcode": "1F4C5",
+    "annotation": "calendar",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0210",
+    "word": "pepper/noun",
+    "emoji": "🫑",
+    "hexcode": "1FAD1",
+    "annotation": "bell pepper",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0219",
+    "word": "grape/noun",
+    "emoji": "🍇",
+    "hexcode": "1F347",
+    "annotation": "grapes",
+    "author": "Hend Hourani",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0220",
+    "word": "pear/noun",
+    "emoji": "🍐",
+    "hexcode": "1F350",
+    "annotation": "pear",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0221",
+    "word": "peach/noun",
+    "emoji": "🍑",
+    "hexcode": "1F351",
+    "annotation": "peach",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0222",
+    "word": "cherry/noun",
+    "emoji": "🍒",
+    "hexcode": "1F352",
+    "annotation": "cherries",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0223",
+    "word": "pineapple/noun",
+    "emoji": "🍍",
+    "hexcode": "1F34D",
+    "annotation": "pineapple",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0224",
+    "word": "mushroom/noun",
+    "emoji": "🍄",
+    "hexcode": "1F344",
+    "annotation": "mushroom",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0225",
+    "word": "garlic/noun",
+    "emoji": "🧄",
+    "hexcode": "1F9C4",
+    "annotation": "garlic",
+    "author": "Yasmin Abdullahi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0226",
+    "word": "bean/noun",
+    "emoji": "🫘",
+    "hexcode": "1FAD8",
+    "annotation": "beans",
+    "author": "Jana Junk",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0228",
+    "word": "lettuce/noun",
+    "emoji": "🥬",
+    "hexcode": "1F96C",
+    "annotation": "leafy green",
+    "author": "Ricarda Krejci",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0229",
+    "word": "cucumber/noun",
+    "emoji": "🥒",
+    "hexcode": "1F952",
+    "annotation": "cucumber",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0230",
+    "word": "nut/noun",
+    "emoji": "🥜",
+    "hexcode": "1F95C",
+    "annotation": "peanuts",
+    "author": "Marius Schnabel",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0231",
+    "word": "fries/noun",
+    "emoji": "🍟",
+    "hexcode": "1F35F",
+    "annotation": "french fries",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0233",
+    "word": "candy/noun",
+    "emoji": "🍬",
+    "hexcode": "1F36C",
+    "annotation": "candy",
+    "author": "Miriam Vollmeier",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0235",
+    "word": "fly[insect]/noun",
+    "emoji": "🪰",
+    "hexcode": "1FAB0",
+    "annotation": "fly",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0236",
+    "word": "bee/noun",
+    "emoji": "🐝",
+    "hexcode": "1F41D",
+    "annotation": "honeybee",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0237",
+    "word": "spider/noun",
+    "emoji": "🕷️",
+    "hexcode": "1F577",
+    "annotation": "spider",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0238",
+    "word": "butterfly/noun",
+    "emoji": "🦋",
+    "hexcode": "1F98B",
+    "annotation": "butterfly",
+    "author": "Robert Winslow",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0239",
+    "word": "frog/noun",
+    "emoji": "🐸",
+    "hexcode": "1F438",
+    "annotation": "frog",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0240",
+    "word": "tiger/noun",
+    "emoji": "🐅",
+    "hexcode": "1F405",
+    "annotation": "tiger",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0241",
+    "word": "wolf/noun",
+    "emoji": "🐺",
+    "hexcode": "1F43A",
+    "annotation": "wolf",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0242",
+    "word": "fox/noun",
+    "emoji": "🦊",
+    "hexcode": "1F98A",
+    "annotation": "fox",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0243",
+    "word": "goat/noun",
+    "emoji": "🐐",
+    "hexcode": "1F410",
+    "annotation": "goat",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0244",
+    "word": "hen/noun",
+    "emoji": "🐔",
+    "hexcode": "1F414",
+    "annotation": "chicken",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0245",
+    "word": "whale/noun",
+    "emoji": "🐋",
+    "hexcode": "1F40B",
+    "annotation": "whale",
+    "author": "Kris Kowal",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0246",
+    "word": "shark/noun",
+    "emoji": "🦈",
+    "hexcode": "1F988",
+    "annotation": "shark",
+    "author": "Selina Bauder",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0247",
+    "word": "dolphin/noun",
+    "emoji": "🐬",
+    "hexcode": "1F42C",
+    "annotation": "dolphin",
+    "author": "Kris Kowal",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0248",
+    "word": "giraffe/noun",
+    "emoji": "🦒",
+    "hexcode": "1F992",
+    "annotation": "giraffe",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0249",
+    "word": "zebra/noun",
+    "emoji": "🦓",
+    "hexcode": "1F993",
+    "annotation": "zebra",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0250",
+    "word": "camel/noun",
+    "emoji": "🐫",
+    "hexcode": "1F42B",
+    "annotation": "two-hump camel",
+    "author": "Sofie Ascherl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0256",
+    "word": "flight/noun",
+    "emoji": "🛫",
+    "hexcode": "1F6EB",
+    "annotation": "airplane departure",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0265",
+    "word": "desert/noun",
+    "emoji": "🏜️",
+    "hexcode": "1F3DC",
+    "annotation": "desert",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0271",
+    "word": "rock/noun",
+    "emoji": "🪨",
+    "hexcode": "1FAA8",
+    "annotation": "rock",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0281",
+    "word": "traffic lights/noun",
+    "emoji": "🚦",
+    "hexcode": "1F6A6",
+    "annotation": "vertical traffic light",
+    "author": "Ronja Bäurlen",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0282",
+    "word": "car park/noun",
+    "emoji": "🅿️",
+    "hexcode": "1F17F",
+    "annotation": "P button",
+    "author": "Crystal Moon",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0284",
+    "word": "post office/noun",
+    "emoji": "🏤",
+    "hexcode": "1F3E4",
+    "annotation": "post office",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0286",
+    "word": "factory/noun",
+    "emoji": "🏭️",
+    "hexcode": "1F3ED",
+    "annotation": "factory",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0288",
+    "word": "theatre/noun",
+    "emoji": "🎭️",
+    "hexcode": "1F3AD",
+    "annotation": "performing arts",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0289",
+    "word": "stadium/noun",
+    "emoji": "🏟️",
+    "hexcode": "1F3DF",
+    "annotation": "stadium",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0291",
+    "word": "castle/noun",
+    "emoji": "🏰",
+    "hexcode": "1F3F0",
+    "annotation": "castle",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0293",
+    "word": "tower/noun",
+    "emoji": "🗼",
+    "hexcode": "1F5FC",
+    "annotation": "Tokyo tower",
+    "author": "Louisa Mantsch",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0295",
+    "word": "subway/noun",
+    "emoji": "🚇️",
+    "hexcode": "1F687",
+    "annotation": "metro",
+    "author": "Nadja Grün",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0296",
+    "word": "shopping/noun",
+    "emoji": "🛍️",
+    "hexcode": "1F6CD",
+    "annotation": "shopping bags",
+    "author": "Jonas Roßner",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0329",
+    "word": "storm/noun",
+    "emoji": "⛈️",
+    "hexcode": "26C8",
+    "annotation": "cloud with lightning and rain",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0330",
+    "word": "fog/noun",
+    "emoji": "🌫️",
+    "hexcode": "1F32B",
+    "annotation": "fog",
+    "author": "Nelly Nieter",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0331",
+    "word": "ice/noun",
+    "emoji": "🧊",
+    "hexcode": "1F9CA",
+    "annotation": "ice",
+    "author": "Evelyn Soos",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0335",
+    "word": "plant/noun",
+    "emoji": "🪴",
+    "hexcode": "1FAB4",
+    "annotation": "potted plant",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0336",
+    "word": "earth/noun",
+    "emoji": "🌍️",
+    "hexcode": "1F30D",
+    "annotation": "globe showing Europe-Africa",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0338",
+    "word": "planet/noun",
+    "emoji": "🪐",
+    "hexcode": "1FA90",
+    "annotation": "ringed planet",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0342",
+    "word": "wood/noun",
+    "emoji": "🪵",
+    "hexcode": "1FAB5",
+    "annotation": "wood",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0346",
+    "word": "goal/noun",
+    "emoji": "🥅",
+    "hexcode": "1F945",
+    "annotation": "goal net",
+    "author": "Nicole Kornhaas",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0353",
+    "word": "fishing/noun",
+    "emoji": "🎣",
+    "hexcode": "1F3A3",
+    "annotation": "fishing pole",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0354",
+    "word": "gym/noun",
+    "emoji": "🏋️",
+    "hexcode": "1F3CB",
+    "annotation": "person lifting weights",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0355",
+    "word": "chess/noun",
+    "emoji": "♟️",
+    "hexcode": "265F",
+    "annotation": "chess pawn",
+    "author": "Nicole Kornhaas",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0356",
+    "word": "drum/noun",
+    "emoji": "🥁",
+    "hexcode": "1F941",
+    "annotation": "drum",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0357",
+    "word": "violin/noun",
+    "emoji": "🎻",
+    "hexcode": "1F3BB",
+    "annotation": "violin",
+    "author": "Sina Schulz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0358",
+    "word": "painting/noun",
+    "emoji": "🖼️",
+    "hexcode": "1F5BC",
+    "annotation": "framed picture",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0359",
+    "word": "yoga/noun",
+    "emoji": "🧘",
+    "hexcode": "1F9D8",
+    "annotation": "person in lotus position",
+    "author": "Johanna Wellnitz",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0360",
+    "word": "prize/noun",
+    "emoji": "🏆️",
+    "hexcode": "1F3C6",
+    "annotation": "trophy",
+    "author": "Julian Grüneberg",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0456",
+    "word": "Christmas/noun",
+    "emoji": "🎄",
+    "hexcode": "1F384",
+    "annotation": "Christmas tree",
+    "author": "Liz Bravo",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0458",
+    "word": "wedding/noun",
+    "emoji": "💒",
+    "hexcode": "1F492",
+    "annotation": "wedding",
+    "author": "Martin Wehl",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0481",
+    "word": "fire/noun",
+    "emoji": "🔥",
+    "hexcode": "1F525",
+    "annotation": "fire",
+    "author": "Guemil Project",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0699",
+    "word": "rainbow/noun",
+    "emoji": "🌈",
+    "hexcode": "1F308",
+    "annotation": "rainbow",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "w_a2_0701",
+    "word": "lightning/noun",
+    "emoji": "⚡️",
+    "hexcode": "26A1",
+    "annotation": "high voltage",
+    "author": "Vanessa Boutzikoudi",
+    "source": "OpenMoji",
+    "license": "CC BY-SA 4.0"
+  }
+]

@@ -52,12 +52,12 @@ export function Speaker({ text, label = 'Écouter' }: { text: string; label?: st
 
 function Tag({ view }: { view: CardView }) {
   const { def } = view;
-  const label =
-    def.kind === 'drill'
-      ? 'Sentence builder'
-      : def.direction === 'fr-en'
-        ? 'Français → anglais'
-        : 'Anglais → français';
+  const LABELS: Record<string, string> = {
+    'fr-en': 'Français → anglais',
+    'en-fr': 'Anglais → français',
+    'img-en': 'Image → anglais',
+  };
+  const label = def.kind === 'drill' ? 'Sentence builder' : (LABELS[def.direction] ?? '');
   return (
     <span className="flex flex-wrap items-center justify-center gap-2 px-3 pt-4 text-xs font-semibold tracking-wide text-slate-400 uppercase">
       {label}
@@ -83,7 +83,26 @@ function Big({ children, lang }: { children: React.ReactNode; lang: 'fr' | 'en' 
 
 // ------------------------------------------------------------------ questions
 
-function promptOf(def: CardDef): {
+/** Image d'un mot (servie depuis public/images, pré-cachée hors ligne). */
+export function WordImage({ src, size }: { src: string; size: 'large' | 'small' }) {
+  return (
+    // Fond clair : les contours OpenMoji sont noirs (illisibles sur le thème sombre).
+    <span
+      className={`inline-flex items-center justify-center rounded-3xl bg-slate-100 dark:bg-slate-200 ${
+        size === 'large' ? 'p-4' : 'p-2'
+      }`}
+    >
+      <img
+        src={`${import.meta.env.BASE_URL}${src}`}
+        alt=""
+        draggable={false}
+        className={size === 'large' ? 'h-48 w-48 select-none' : 'h-20 w-20 select-none'}
+      />
+    </span>
+  );
+}
+
+function promptOf(def: Exclude<CardDef, { kind: 'image' }>): {
   text: string;
   hint: string | null;
   lang: 'fr' | 'en';
@@ -116,6 +135,16 @@ function promptOf(def: CardDef): {
 }
 
 export function Question({ view }: { view: CardView }) {
+  if (view.def.kind === 'image') {
+    return (
+      <span className="flex flex-1 flex-col">
+        <Tag view={view} />
+        <span className="flex flex-1 items-center justify-center px-5">
+          <WordImage src={view.def.word.image} size="large" />
+        </span>
+      </span>
+    );
+  }
   const p = promptOf(view.def);
   return (
     <span className="flex flex-1 flex-col">
@@ -301,6 +330,13 @@ export function Answer({ view, latency }: { view: CardView; latency: number | nu
       <Tag view={view} />
       <div className="flex flex-1 flex-col items-center justify-center gap-3 overflow-y-auto px-5 py-3 text-center">
         {def.kind === 'word' && <WordAnswer word={def.word} frToEn={frToEn} />}
+        {def.kind === 'image' && (
+          <>
+            <WordImage src={def.word.image} size="small" />
+            {/* Mot anglais en grand, traduction française en petit. */}
+            <WordAnswer word={def.word} frToEn />
+          </>
+        )}
         {def.kind === 'expression' && <ExpressionAnswer x={def.expression} frToEn={frToEn} />}
         {def.kind === 'drill' && <DrillAnswer builder={def.builder} index={def.index} />}
       </div>

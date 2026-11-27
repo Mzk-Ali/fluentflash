@@ -126,7 +126,10 @@ async function main() {
               themes: e.themes,
               freqRank: ++freqRank,
               imageable: e.imageable,
-              image: null,
+              // Image copiée par build-images.ts (OpenMoji), si elle existe.
+              image: existsSync(path.join(ROOT, 'public', 'images', `${id}.svg`))
+                ? `images/${id}.svg`
+                : null,
               ipa: e.ipa,
               syllables: e.syllables,
               stress: e.stress,

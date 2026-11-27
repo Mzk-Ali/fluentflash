@@ -240,10 +240,38 @@ describe('SessionEngine — Expressions et Sentence builders', () => {
         await e.grade('found', 2000);
       }
     })();
-    expect([...kinds].sort()).toEqual(['drill', 'expression', 'word']);
+    expect([...kinds].sort()).toEqual(['drill', 'expression', 'image', 'word']);
     const summary = await e.finish();
     expect(summary.answered).toBeGreaterThan(0);
     expect((await db.sessions.toArray())[0]!.module).toBe('mix');
+  });
+});
+
+describe('SessionEngine — Images', () => {
+  it('ne propose que les mots qui ont une image, dans le sens image → anglais', async () => {
+    const defs = buildDefs('image', content, { direction: 'mixed', themeFilter: [] });
+    const withImage = content.words.filter((w) => w.image);
+    expect(withImage.length).toBeGreaterThan(150);
+    expect(defs).toHaveLength(withImage.length);
+    expect(defs.every((d) => d.direction === 'img-en' && d.key.endsWith('|img-en'))).toBe(true);
+
+    const e = await start({}, undefined, 'image');
+    const v = e.view!;
+    expect(v.def.kind).toBe('image');
+    expect(v.timerMs).toBe(5000);
+    await e.grade('found', 1000);
+    const card = (await db.cards.toArray())[0]!;
+    expect(card.module).toBe('image');
+    expect(card.direction).toBe('img-en');
+  });
+
+  it('la Séance du jour inclut des images', () => {
+    const defs = buildDefs('mix', content, { direction: 'fr-en', themeFilter: [] });
+    const first100 = defs.slice(0, 100).map((d) => d.kind);
+    expect(first100).toContain('image');
+    expect(first100.filter((k) => k === 'word').length).toBeGreaterThan(
+      first100.filter((k) => k === 'image').length,
+    );
   });
 });
 

@@ -8,10 +8,11 @@ import type { DirectionSetting } from '../db/db';
 import type { Direction, Module } from '../srs/types';
 import { cardKey } from '../srs/types';
 
-export type SessionModule = 'word' | 'expression' | 'builder' | 'mix';
+export type SessionModule = 'word' | 'image' | 'expression' | 'builder' | 'mix';
 
 export const MODULE_NAMES: Record<SessionModule, string> = {
   word: 'Mots',
+  image: 'Images',
   expression: 'Expressions',
   builder: 'Sentence builders',
   mix: 'Séance du jour',
@@ -35,6 +36,7 @@ interface DefBase {
 
 export type CardDef =
   | (DefBase & { kind: 'word'; word: Word })
+  | (DefBase & { kind: 'image'; word: Word & { image: string } })
   | (DefBase & { kind: 'expression'; expression: Expression })
   | (DefBase & { kind: 'drill'; builder: Builder; index: number });
 
@@ -74,6 +76,27 @@ export function wordDefs(words: readonly Word[], dirs: Direction[]): CardDef[] {
         dirs,
       ),
     );
+}
+
+/**
+ * Cartes Image → anglais (sens unique), pour les mots qui ont une image.
+ * Même groupe que le mot : la carte image ne suit jamais la carte du mot.
+ */
+export function imageDefs(words: readonly Word[]): CardDef[] {
+  return [...words]
+    .filter((w): w is Word & { image: string } => w.image !== null)
+    .sort((a, b) => a.freqRank - b.freqRank)
+    .map((word) => ({
+      kind: 'image' as const,
+      key: cardKey(word.id, 'img-en'),
+      entryId: word.id,
+      group: word.id,
+      direction: 'img-en' as const,
+      level: word.level,
+      module: 'image' as const,
+      timerBonusMs: 0,
+      word,
+    }));
 }
 
 export function expressionDefs(expressions: readonly Expression[], dirs: Direction[]): CardDef[] {
@@ -171,16 +194,21 @@ export function buildDefs(
   const expressions = () => expressionDefs(content.expressions.filter(inTheme), dirs);
   // Les builders n'ont pas de thème : le filtre ne s'applique pas.
   const drills = () => drillDefs(content.builders);
+  const images = () => imageDefs(content.words.filter(inTheme));
   switch (module) {
     case 'word':
       return words();
+    case 'image':
+      return images();
     case 'expression':
       return expressions();
     case 'builder':
       return drills();
     case 'mix':
+      // Environ 40 % mots et images, le reste en expressions et mini-phrases.
       return interleave([
-        { items: words(), weight: 2 },
+        { items: words(), weight: 1.5 },
+        { items: images(), weight: 0.5 },
         { items: expressions(), weight: 1 },
         { items: drills(), weight: 1 },
       ]);
@@ -190,7 +218,7 @@ export function buildDefs(
 export async function loadDefs(module: SessionModule, opts: CatalogOptions): Promise<CardDef[]> {
   const need = (m: SessionModule) => module === m || module === 'mix';
   const [words, expressions, builders] = await Promise.all([
-    need('word') ? loadWordsFor(opts.levels) : [],
+    need('word') || need('image') ? loadWordsFor(opts.levels) : [],
     need('expression') ? loadExpressionsFor(opts.levels) : [],
     need('builder') ? loadBuildersFor(opts.levels) : [],
   ]);
@@ -201,6 +229,7 @@ export async function loadDefs(module: SessionModule, opts: CatalogOptions): Pro
 export function defText(def: CardDef): { fr: string; en: string } {
   switch (def.kind) {
     case 'word':
+    case 'image':
       return { fr: def.word.fr, en: def.word.en[0]! };
     case 'expression':
       return { fr: def.expression.fr, en: def.expression.en[0]! };

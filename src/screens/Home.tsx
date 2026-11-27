@@ -118,6 +118,13 @@ export function Home({ settings, overview, onSettings, onDailySession, onModules
           <p className="text-center text-sm text-slate-500">Tout est à jour pour ce niveau.</p>
         )}
       </div>
+      <footer className="pt-4 text-center text-xs text-slate-400">
+        Illustrations{' '}
+        <a href="https://openmoji.org" className="underline" target="_blank" rel="noreferrer">
+          OpenMoji
+        </a>{' '}
+        – licence CC BY-SA 4.0
+      </footer>
     </Screen>
   );
 }

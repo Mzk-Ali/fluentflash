@@ -1,0 +1,358 @@
+# Images OpenMoji (CC BY-SA 4.0) des mots « illustrables ».
+# mot/nature | emoji     — indice anglais entre crochets si besoin : cold[illness]/noun
+# Règle : une icône = un seul mot, et seulement si l'image est sans ambiguïté.
+# Pour retirer une image ambiguë : supprimer la ligne, puis `npm run images`.
+
+# --- A1 : verbes et états
+run/verb | 🏃
+walk/verb | 🚶
+write/verb | ✍️
+stand/verb | 🧍
+sleep/verb | 😴
+cook/verb | 🍳
+swim/verb | 🏊
+dance/verb | 💃
+sing/verb | 🎤
+laugh/verb | 😂
+cry/verb | 😢
+smile/verb | 😊
+kiss/verb | 💋
+paint/verb | 🖌️
+happy/adj | 😀
+sad/adj | 😔
+tired/adj | 😫
+sick/adj | 🤒
+angry/adj | 😠
+hot/adj | 🥵
+cold/adj | 🥶
+
+# --- A1 : personnes et corps
+man/noun | 👨
+woman/noun | 👩
+child/noun | 🧒
+boy/noun | 👦
+girl/noun | 👧
+baby/noun | 👶
+family/noun | 👪
+grandmother/noun | 👵
+grandfather/noun | 👴
+people/noun | 👥
+teacher/noun | 🧑‍🏫
+student/noun | 🧑‍🎓
+doctor/noun | 🧑‍⚕️
+police/noun | 👮
+farmer/noun | 🧑‍🌾
+hand/noun | ✋
+eye/noun | 👁️
+mouth/noun | 👄
+nose/noun | 👃
+ear/noun | 👂
+arm/noun | 💪
+leg/noun | 🦵
+foot/noun | 🦶
+heart/noun | ❤️
+tooth/noun | 🦷
+finger/noun | 👆
+
+# --- A1 : maison et objets
+house/noun | 🏠
+bed/noun | 🛏️
+door/noun | 🚪
+window/noun | 🪟
+chair/noun | 🪑
+wall/noun | 🧱
+key/noun | 🔑
+sofa/noun | 🛋️
+shower/noun | 🚿
+television/noun | 📺
+umbrella/noun | ☂️
+box/noun | 📦
+gift/noun | 🎁
+camera/noun | 📷
+card/noun | 💳
+mirror/noun | 🪞
+soap/noun | 🧼
+toy/noun | 🧸
+clock/noun | 🕰️
+watch/noun | ⌚
+book/noun | 📕
+pen/noun | 🖊️
+pencil/noun | ✏️
+paper/noun | 📄
+computer/noun | 🖥️
+phone/noun | 📱
+money/noun | 💰
+letter/noun | ✉️
+ticket/noun | 🎫
+map/noun | 🗺️
+guitar/noun | 🎸
+piano/noun | 🎹
+
+# --- A1 : nourriture
+water/noun | 💧
+bread/noun | 🍞
+milk/noun | 🥛
+coffee/noun | ☕
+tea/noun | 🍵
+egg/noun | 🥚
+apple/noun | 🍎
+meat/noun | 🥩
+fish/noun | 🐟
+chicken/noun | 🍗
+rice/noun | 🍚
+cheese/noun | 🧀
+potato/noun | 🥔
+tomato/noun | 🍅
+orange/noun | 🍊
+banana/noun | 🍌
+salt/noun | 🧂
+juice/noun | 🧃
+wine/noun | 🍷
+beer/noun | 🍺
+soup/noun | 🍲
+cake/noun | 🍰
+chocolate/noun | 🍫
+sandwich/noun | 🥪
+pizza/noun | 🍕
+butter/noun | 🧈
+pasta/noun | 🍝
+salad/noun | 🥗
+ice cream/noun | 🍦
+knife/noun | 🔪
+spoon/noun | 🥄
+bowl/noun | 🥣
+carrot/noun | 🥕
+onion/noun | 🧅
+lemon/noun | 🍋
+strawberry/noun | 🍓
+biscuit/noun | 🍪
+burger/noun | 🍔
+honey/noun | 🍯
+
+# --- A1 : couleurs
+red/adj | 🟥
+blue/adj | 🟦
+green/adj | 🟩
+yellow/adj | 🟨
+black/adj | ⬛
+white/adj | ⬜
+brown/adj | 🟫
+orange/adj | 🟧
+purple/adj | 🟪
+
+# --- A1 : temps, météo, nature
+night/noun | 🌃
+birthday/noun | 🎂
+spring/noun | 🌸
+autumn/noun | 🍂
+winter/noun | ☃️
+sun/noun | ☀️
+rain/noun | 🌧️
+snow/noun | ❄️
+wind/noun | 🌬️
+cloud/noun | ☁️
+beach/noun | 🏖️
+sea/noun | 🌊
+mountain/noun | ⛰️
+tree/noun | 🌳
+flower/noun | 🌷
+leaf/noun | 🍃
+star/noun | ⭐
+moon/noun | 🌙
+island/noun | 🏝️
+forest/noun | 🌲
+bridge/noun | 🌉
+
+# --- A1 : ville et transports
+city/noun | 🏙️
+shop/noun | 🏪
+school/noun | 🏫
+hospital/noun | 🏥
+station/noun | 🚉
+bank/noun | 🏦
+hotel/noun | 🏨
+park/noun | 🏞️
+museum/noun | 🏛️
+church/noun | ⛪
+cinema/noun | 🎬
+office/noun | 🏢
+car/noun | 🚗
+bus/noun | 🚌
+train/noun | 🚆
+plane/noun | ✈️
+bike/noun | 🚲
+taxi/noun | 🚕
+boat/noun | ⛵
+road/noun | 🛣️
+
+# --- A1 : vêtements
+T-shirt/noun | 👕
+dress/noun | 👗
+shoe/noun | 👞
+jeans/noun | 👖
+coat/noun | 🧥
+hat/noun | 🎩
+sock/noun | 🧦
+bag/noun | 👜
+glasses/noun | 👓
+boot/noun | 🥾
+scarf/noun | 🧣
+glove/noun | 🧤
+
+# --- A1 : animaux, loisirs
+dog/noun | 🐕
+cat/noun | 🐈
+bird/noun | 🐦
+horse/noun | 🐎
+cow/noun | 🐄
+pig/noun | 🐖
+sheep/noun | 🐑
+mouse/noun | 🐁
+rabbit/noun | 🐇
+duck/noun | 🦆
+elephant/noun | 🐘
+lion/noun | 🦁
+monkey/noun | 🐒
+bear/noun | 🐻
+snake/noun | 🐍
+music/noun | 🎵
+football/noun | ⚽
+party/noun | 🎉
+tennis/noun | 🎾
+
+# --- A2 : verbes et états
+grow/verb | 🌱
+build/verb | 🏗️
+climb/verb | 🧗
+fix/verb | 🔧
+land/verb | 🛬
+shout/verb | 📢
+smoke/verb | 🚬
+celebrate/verb | 🥳
+ski/verb | ⛷️
+hug/verb | 🫂
+afraid/adj | 😨
+bored/adj | 🥱
+excited/adj | 🤩
+worried/adj | 😟
+surprised/adj | 😮
+blond/adj | 👱
+
+# --- A2 : personnes, santé
+couple/noun | 💑
+artist/noun | 🧑‍🎨
+singer/noun | 🧑‍🎤
+chef/noun | 🧑‍🍳
+pilot/noun | 🧑‍✈️
+scientist/noun | 🧑‍🔬
+mechanic/noun | 🧑‍🔧
+hairdresser/noun | 💇
+headache/noun | 🤕
+cold[illness]/noun | 🤧
+fever/noun | 🌡️
+medicine/noun | 💊
+bone/noun | 🦴
+tongue/noun | 👅
+brain/noun | 🧠
+ambulance/noun | 🚑
+
+# --- A2 : maison, objets
+toilet/noun | 🚽
+bath/noun | 🛁
+light/noun | 💡
+candle/noun | 🕯️
+suitcase/noun | 🧳
+tent/noun | ⛺
+sunglasses/noun | 🕶️
+receipt/noun | 🧾
+cash/noun | 💵
+coin/noun | 🪙
+keyboard/noun | ⌨️
+laptop/noun | 💻
+battery/noun | 🔋
+charger/noun | 🔌
+printer/noun | 🖨️
+mouse[computer]/noun | 🖱️
+headphones/noun | 🎧
+radio/noun | 📻
+newspaper/noun | 📰
+bin/noun | 🗑️
+scissors/noun | ✂️
+toothbrush/noun | 🪥
+ring/noun | 💍
+tie/noun | 👔
+swimsuit/noun | 🩱
+cap/noun | 🧢
+backpack/noun | 🎒
+flag/noun | 🚩
+calendar/noun | 📅
+
+# --- A2 : nourriture
+pepper/noun | 🫑
+grape/noun | 🍇
+pear/noun | 🍐
+peach/noun | 🍑
+cherry/noun | 🍒
+pineapple/noun | 🍍
+mushroom/noun | 🍄
+garlic/noun | 🧄
+bean/noun | 🫘
+lettuce/noun | 🥬
+cucumber/noun | 🥒
+nut/noun | 🥜
+fries/noun | 🍟
+candy/noun | 🍬
+
+# --- A2 : animaux
+fly[insect]/noun | 🪰
+bee/noun | 🐝
+spider/noun | 🕷️
+butterfly/noun | 🦋
+frog/noun | 🐸
+tiger/noun | 🐅
+wolf/noun | 🐺
+fox/noun | 🦊
+goat/noun | 🐐
+hen/noun | 🐔
+whale/noun | 🐋
+shark/noun | 🦈
+dolphin/noun | 🐬
+giraffe/noun | 🦒
+zebra/noun | 🦓
+camel/noun | 🐫
+
+# --- A2 : voyage, ville, nature, loisirs
+flight/noun | 🛫
+desert/noun | 🏜️
+rock/noun | 🪨
+traffic lights/noun | 🚦
+car park/noun | 🅿️
+post office/noun | 🏤
+factory/noun | 🏭
+theatre/noun | 🎭
+stadium/noun | 🏟️
+castle/noun | 🏰
+tower/noun | 🗼
+subway/noun | 🚇
+shopping/noun | 🛍️
+storm/noun | ⛈️
+fog/noun | 🌫️
+ice/noun | 🧊
+plant/noun | 🪴
+earth/noun | 🌍
+planet/noun | 🪐
+wood/noun | 🪵
+goal/noun | 🥅
+fishing/noun | 🎣
+gym/noun | 🏋️
+chess/noun | ♟️
+drum/noun | 🥁
+violin/noun | 🎻
+painting/noun | 🖼️
+yoga/noun | 🧘
+prize/noun | 🏆
+Christmas/noun | 🎄
+wedding/noun | 💒
+fire/noun | 🔥
+rainbow/noun | 🌈
+lightning/noun | ⚡
