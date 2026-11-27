@@ -1,0 +1,114 @@
+# B1 — lot 6 : vie quotidienne, voyage, médias, ville
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+accommodation | noun | logement / hébergement | | | ac-com-mo-DA-tion | /əˌkɑːməˈdeɪʃən/ | voyage; maison | The price includes accommodation. | Le prix comprend l'hébergement. | | |
+advertisement | noun | publicité / annonce | | ad; advert | ad-ver-TISE-ment | /ˌædvɚˈtaɪzmənt/ | communication | I saw an advertisement for a flat. | J'ai vu une annonce pour un appartement. | | ≠ avertissement (= warning) |
+alarm | noun | alarme | | | a-LARM | /əˈlɑːrm/ | maison | The fire alarm went off. | L'alarme incendie s'est déclenchée. | i | |
+area | noun | zone / quartier | | | AR-e-a | /ˈeriə/ | ville | It's a quiet area. | C'est un quartier calme. | | |
+arrival | noun | arrivée | | | ar-RI-val | /əˈraɪvəl/ | voyage | Call me on arrival. | Appelle-moi à ton arrivée. | | |
+departure | noun | départ | | | de-PAR-ture | /dɪˈpɑːrtʃɚ/ | voyage | Departure is at nine. | Le départ est à neuf heures. | | |
+atmosphere | noun | ambiance / atmosphère | | | AT-mos-phere | /ˈætməsfɪr/ | loisirs | The restaurant has a nice atmosphere. | Le restaurant a une bonne ambiance. | | |
+attention | noun | attention | | | at-TEN-tion | /əˈtenʃən/ | école | Can I have your attention, please? | Votre attention, s'il vous plaît. | | |
+booking | noun | réservation | | reservation | BOOK-ing | /ˈbʊkɪŋ/ | voyage | I made a booking for two nights. | J'ai fait une réservation pour deux nuits. | | |
+brand | noun | marque | commerciale | | | /brænd/ | shopping | What brand is your phone? | De quelle marque est ton téléphone ? | | |
+cable | noun | câble | | | CA-ble | /ˈkeɪbəl/ | tech | I need a longer cable. | J'ai besoin d'un câble plus long. | | |
+ceiling | noun | plafond | | | CEIL-ing | /ˈsiːlɪŋ/ | maison | The ceiling is very high. | Le plafond est très haut. | | |
+chapter | noun | chapitre | | | CHAP-ter | /ˈtʃæptɚ/ | loisirs | I read one chapter every night. | Je lis un chapitre chaque soir. | | |
+coach [bus] | noun | autocar | | | | /koʊtʃ/ | transports | We went to London by coach. | Nous sommes allés à Londres en car. | i | |
+comedy | noun | comédie | | | COM-e-dy | /ˈkɑːmədi/ | loisirs | I prefer comedies to horror films. | Je préfère les comédies aux films d'horreur. | | |
+comfort | noun | confort / réconfort | | | COM-fort | /ˈkʌmfɚt/ | maison | They live in comfort. | Ils vivent dans le confort. | | |
+corridor | noun | couloir | | hallway | COR-ri-dor | /ˈkɔːrɪdɚ/ | maison; école | His office is at the end of the corridor. | Son bureau est au bout du couloir. | | |
+crew | noun | équipage | | | | /kruː/ | transports | The crew welcomed us on board. | L'équipage nous a accueillis à bord. | | |
+crowd | noun | foule | | | | /kraʊd/ | ville | There was a huge crowd at the concert. | Il y avait une foule énorme au concert. | | |
+currency | noun | monnaie / devise | d'un pays | | CUR-ren-cy | /ˈkɝːənsi/ | argent; voyage | What's the currency in Japan? | Quelle est la monnaie au Japon ? | i | |
+cushion | noun | coussin | | | CUSH-ion | /ˈkʊʃən/ | maison | Put a cushion behind your back. | Mets un coussin derrière ton dos. | | |
+customs | noun | douane | | | CUS-toms | /ˈkʌstəmz/ | voyage | We went through customs quickly. | Nous avons passé la douane rapidement. | i | |
+damage | noun | dégâts / dommages | | | DAM-age | /ˈdæmɪdʒ/ | maison | The storm caused a lot of damage. | La tempête a fait beaucoup de dégâts. | | |
+destination | noun | destination | | | des-ti-NA-tion | /ˌdestɪˈneɪʃən/ | voyage | Rome is a popular destination. | Rome est une destination prisée. | i | |
+diary | noun | agenda / journal intime | | | DI-a-ry | /ˈdaɪəri/ | quotidien | I write in my diary every night. | J'écris dans mon journal tous les soirs. | i | |
+dish | noun | plat | un mets | | | /dɪʃ/ | nourriture | What's your favourite dish? | Quel est ton plat préféré ? | i | |
+documentary | noun | documentaire | | | doc-u-MEN-ta-ry | /ˌdɑːkjəˈmentəri/ | loisirs | We watched a documentary about whales. | Nous avons regardé un documentaire sur les baleines. | | |
+drama | noun | drame / théâtre | | | DRA-ma | /ˈdrɑːmə/ | loisirs; école | She studies drama. | Elle étudie le théâtre. | | |
+drawing | noun | dessin | | | DRAW-ing | /ˈdrɑːɪŋ/ | loisirs | What a beautiful drawing! | Quel beau dessin ! | i | |
+duty | noun | devoir / obligation | | | DU-ty | /ˈduːti/ | travail | It's my duty to help. | C'est mon devoir d'aider. | | |
+earthquake | noun | tremblement de terre | | | EARTH-quake | /ˈɝːθkweɪk/ | nature | There was an earthquake in Japan. | Il y a eu un tremblement de terre au Japon. | | |
+edge | noun | bord | | | | /edʒ/ | quotidien | Don't stand near the edge. | Ne reste pas près du bord. | | |
+entrance | noun | entrée | d'un bâtiment | | EN-trance | /ˈentrəns/ | ville | Meet me at the main entrance. | Retrouve-moi à l'entrée principale. | | |
+exit | noun | sortie | | way out | EX-it | /ˈeɡzɪt/ | ville | Where's the exit? | Où est la sortie ? | | |
+fare | noun | prix du billet / tarif | transports | | | /fer/ | transports | The bus fare is two euros. | Le ticket de bus coûte deux euros. | | |
+flu | noun | grippe | | influenza | | /fluː/ | santé | I've got the flu. | J'ai la grippe. | | |
+frame | noun | cadre / monture | | | | /freɪm/ | maison | I bought a frame for the photo. | J'ai acheté un cadre pour la photo. | | |
+fuel | noun | carburant | | | FU-el | /ˈfjuːəl/ | transports | Fuel is expensive. | Le carburant coûte cher. | | |
+goods | noun | marchandises | | | | /ɡʊdz/ | shopping | They sell electrical goods. | Ils vendent des appareils électriques. | | |
+guidebook | noun | guide | le livre | | GUIDE-book | /ˈɡaɪdbʊk/ | voyage | Did you bring the guidebook? | Tu as pris le guide ? | i | |
+hall | noun | salle / entrée | | | | /hɑːl/ | maison; ville | Leave your shoes in the hall. | Laisse tes chaussures dans l'entrée. | | |
+harbour | noun | port | | harbor; port | HAR-bour | /ˈhɑːrbɚ/ | voyage; transports | The boats are in the harbour. | Les bateaux sont au port. | | |
+heating | noun | chauffage | | | HEAT-ing | /ˈhiːtɪŋ/ | maison | Turn on the heating, it's cold. | Allume le chauffage, il fait froid. | | |
+hole | noun | trou | | | | /hoʊl/ | quotidien | There's a hole in my sock. | Il y a un trou dans ma chaussette. | i | |
+hostel | noun | auberge de jeunesse | | | HOS-tel | /ˈhɑːstəl/ | voyage | We stayed in a cheap hostel. | Nous avons dormi dans une auberge bon marché. | | |
+ink | noun | encre | | | | /ɪŋk/ | école | The printer is out of ink. | L'imprimante n'a plus d'encre. | | |
+item | noun | article / objet | | | I-tem | /ˈaɪtəm/ | shopping | How many items do you have? | Combien d'articles avez-vous ? | | |
+kettle | noun | bouilloire | | | KET-tle | /ˈketl̩/ | maison | Put the kettle on, please. | Mets la bouilloire en route, s'il te plaît. | | |
+landscape | noun | paysage | | | LAND-scape | /ˈlændskeɪp/ | nature | The landscape is beautiful here. | Le paysage est magnifique ici. | | |
+laundry | noun | linge / lessive | | washing | LAUN-dry | /ˈlɑːndri/ | maison | I have a lot of laundry to do. | J'ai beaucoup de linge à laver. | | |
+lecture | noun | cours magistral / conférence | | | LEC-ture | /ˈlektʃɚ/ | école | The lecture starts at ten. | Le cours commence à dix heures. | | ≠ lecture (= reading) |
+leisure | noun | loisirs | | | LEI-sure | /ˈliːʒɚ/ | loisirs | What do you do in your leisure time? | Que fais-tu pendant tes loisirs ? | | |
+lid | noun | couvercle | | | | /lɪd/ | maison | Put the lid on the pot. | Mets le couvercle sur la casserole. | | |
+lift [elevator] | noun | ascenseur | | elevator | | /lɪft/ | maison; ville | Take the lift to the fifth floor. | Prends l'ascenseur jusqu'au cinquième étage. | i | |
+lock | noun | serrure | | | | /lɑːk/ | maison | The key is stuck in the lock. | La clé est coincée dans la serrure. | | |
+luxury | noun | luxe | | | LUX-u-ry | /ˈlʌkʃəri/ | argent | They live in luxury. | Ils vivent dans le luxe. | | |
+mall | noun | centre commercial | | shopping centre | | /mɑːl/ | shopping; ville | Let's meet at the mall. | Retrouvons-nous au centre commercial. | i | |
+mess | noun | désordre / pagaille | | | | /mes/ | maison | Your room is a mess! | Ta chambre est en désordre ! | | |
+motorway | noun | autoroute | | highway | MO-tor-way | /ˈmoʊtɚweɪ/ | transports | Take the motorway to Lyon. | Prends l'autoroute jusqu'à Lyon. | | |
+mud | noun | boue | | | | /mʌd/ | nature | My shoes are covered in mud. | Mes chaussures sont pleines de boue. | | |
+novel | noun | roman | | | NOV-el | /ˈnɑːvəl/ | loisirs | I'm reading a great novel. | Je lis un super roman. | i | ≠ nouvelle (= short story) |
+pan | noun | poêle / casserole | | | | /pæn/ | maison; nourriture | Heat oil in a pan. | Fais chauffer de l'huile dans une poêle. | | |
+pot | noun | pot / marmite | | | | /pɑːt/ | maison; nourriture | A pot of tea for two, please. | Une théière pour deux, s'il vous plaît. | | |
+parcel | noun | colis | | package | PAR-cel | /ˈpɑːrsəl/ | communication | A parcel arrived for you. | Un colis est arrivé pour toi. | | |
+path | noun | chemin / sentier | | | | /pæθ/ | nature | Follow the path to the lake. | Suis le sentier jusqu'au lac. | | |
+pavement | noun | trottoir | | sidewalk | PAVE-ment | /ˈpeɪvmənt/ | ville | Walk on the pavement. | Marche sur le trottoir. | | |
+pill | noun | comprimé / pilule | | tablet | | /pɪl/ | santé | Take one pill a day. | Prends un comprimé par jour. | | |
+platform | noun | quai / plateforme | | | PLAT-form | /ˈplætfɔːrm/ | transports | The train leaves from platform 3. | Le train part du quai 3. | | |
+poem | noun | poème | | | PO-em | /ˈpoʊəm/ | loisirs; école | He wrote a poem for her. | Il a écrit un poème pour elle. | i | |
+poet | noun | poète | | | PO-et | /ˈpoʊɪt/ | loisirs | Shakespeare was a great poet. | Shakespeare était un grand poète. | | |
+prescription | noun | ordonnance | | | pre-SCRIP-tion | /prɪˈskrɪpʃən/ | santé | You need a prescription for this. | Il faut une ordonnance pour ça. | i | |
+programme | noun | émission / programme | | program; show | PRO-gramme | /ˈproʊɡræm/ | loisirs | It's my favourite TV programme. | C'est mon émission préférée. | | |
+recipe | noun | recette | de cuisine | | REC-i-pe | /ˈresəpi/ | nourriture | Can I have the recipe? | Je peux avoir la recette ? | | |
+reception | noun | réception / accueil | | front desk | re-CEP-tion | /rɪˈsepʃən/ | voyage | Leave your key at reception. | Laisse ta clé à la réception. | i | |
+refund | noun | remboursement | | | RE-fund | /ˈriːfʌnd/ | shopping; argent | I'd like a refund. | Je voudrais un remboursement. | | |
+remote control | noun | télécommande | | remote | | /rɪˌmoʊt kənˈtroʊl/ | maison; tech | Where's the remote control? | Où est la télécommande ? | | |
+rent | noun | loyer | | | | /rent/ | maison; argent | The rent is very high in Paris. | Le loyer est très cher à Paris. | | |
+review | noun | critique / avis | | | re-VIEW | /rɪˈvjuː/ | loisirs | The film got good reviews. | Le film a eu de bonnes critiques. | | |
+rubbish | noun | ordures / déchets | | trash; garbage | RUB-bish | /ˈrʌbɪʃ/ | maison | Take out the rubbish, please. | Sors les poubelles, s'il te plaît. | | |
+sauce | noun | sauce | | | | /sɑːs/ | nourriture | Pasta with tomato sauce. | Des pâtes à la sauce tomate. | | |
+scene | noun | scène | | | | /siːn/ | loisirs | It's my favourite scene in the film. | C'est ma scène préférée du film. | | |
+seat | noun | siège / place | | | | /siːt/ | transports | Is this seat free? | Cette place est libre ? | i | |
+shampoo | noun | shampoing | | | sham-POO | /ʃæmˈpuː/ | maison | I need to buy shampoo. | Je dois acheter du shampoing. | | |
+sheet | noun | drap / feuille | | | | /ʃiːt/ | maison | Change the sheets on the bed. | Change les draps du lit. | | |
+sight | noun | vue / spectacle | | | | /saɪt/ | voyage | What a beautiful sight! | Quel beau spectacle ! | | |
+sightseeing | noun | tourisme / visites | | | SIGHT-see-ing | /ˈsaɪtsiːɪŋ/ | voyage | We did some sightseeing in Rome. | Nous avons visité Rome. | | |
+skyscraper | noun | gratte-ciel | | | SKY-scrap-er | /ˈskaɪskreɪpɚ/ | ville | New York is full of skyscrapers. | New York est plein de gratte-ciel. | | |
+slice | noun | tranche / part | | | | /slaɪs/ | nourriture | A slice of cake, please. | Une part de gâteau, s'il vous plaît. | | |
+socket | noun | prise | électrique | outlet | SOCK-et | /ˈsɑːkɪt/ | maison; tech | Is there a socket near the bed? | Il y a une prise près du lit ? | | |
+stage | noun | scène / étape | | | | /steɪdʒ/ | loisirs | The singer came on stage. | Le chanteur est monté sur scène. | | |
+step | noun | pas / marche / étape | | | | /step/ | mouvement | Watch the step! | Attention à la marche ! | i | |
+suburb | noun | banlieue | | | SUB-urb | /ˈsʌbɝːb/ | ville | They live in the suburbs. | Ils habitent en banlieue. | i | |
+suit | noun | costume / tailleur | | | | /suːt/ | vêtements | He wore a suit to the interview. | Il portait un costume à l'entretien. | | |
+switch | noun | interrupteur | | | | /swɪtʃ/ | maison | The light switch is by the door. | L'interrupteur est près de la porte. | | |
+tap | noun | robinet | | faucet | | /tæp/ | maison | Turn off the tap. | Ferme le robinet. | i | |
+terminal | noun | terminal / aérogare | | | TER-mi-nal | /ˈtɝːmɪnəl/ | voyage | Our flight leaves from terminal 2. | Notre vol part du terminal 2. | | |
+tin | noun | boîte de conserve | | can | | /tɪn/ | nourriture | Open a tin of tomatoes. | Ouvre une boîte de tomates. | i | |
+tip | noun | pourboire / astuce | | | | /tɪp/ | argent | Leave a tip for the waiter. | Laisse un pourboire au serveur. | | |
+title | noun | titre | | | TI-tle | /ˈtaɪtl̩/ | loisirs | What's the title of the book? | Quel est le titre du livre ? | | |
+toast | noun | pain grillé | | | | /toʊst/ | nourriture | I have toast for breakfast. | Je mange du pain grillé au petit-déjeuner. | | |
+tour | noun | visite guidée / tournée | | | | /tʊr/ | voyage | We took a tour of the castle. | Nous avons fait une visite guidée du château. | | |
+traffic jam | noun | embouteillage | | | | /ˈtræfɪk dʒæm/ | transports | We were stuck in a traffic jam. | Nous étions coincés dans un embouteillage. | | |
+trolley | noun | chariot / caddie | | cart | TROL-ley | /ˈtrɑːli/ | shopping | Get a trolley for the shopping. | Prends un chariot pour les courses. | i | |
+tyre | noun | pneu | | tire | | /taɪr/ | transports | I have a flat tyre. | J'ai un pneu crevé. | | |
+vacuum cleaner | noun | aspirateur | | vacuum | | /ˈvækjuːm kliːnɚ/ | maison | The vacuum cleaner is broken. | L'aspirateur est en panne. | | |
+visa | noun | visa | | | VI-sa | /ˈviːzə/ | voyage | Do I need a visa for the USA? | Ai-je besoin d'un visa pour les États-Unis ? | | |
+wardrobe | noun | armoire / garde-robe | | closet | WARD-robe | /ˈwɔːrdroʊb/ | maison; vêtements | Hang your clothes in the wardrobe. | Range tes vêtements dans l'armoire. | | |
+wire | noun | fil / câble | métallique | | | /waɪr/ | tech | Don't touch that wire. | Ne touche pas à ce fil. | | |
+jewellery | noun | bijoux | | jewelry | JEW-el-lery | /ˈdʒuːəlri/ | vêtements | She doesn't wear much jewellery. | Elle ne porte pas beaucoup de bijoux. | | |
+perfume | noun | parfum | | | per-FUME | /pɚˈfjuːm/ | vêtements | What perfume are you wearing? | Quel parfum portes-tu ? | | |
+tissue | noun | mouchoir en papier | | | TIS-sue | /ˈtɪʃuː/ | santé | Do you have a tissue? | Tu as un mouchoir ? | | |
+sunscreen | noun | crème solaire | | sun cream | SUN-screen | /ˈsʌnskriːn/ | voyage; santé | Don't forget the sunscreen. | N'oublie pas la crème solaire. | i | |

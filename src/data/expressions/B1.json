@@ -1,0 +1,3572 @@
+[
+  {
+    "id": "x_b1_0001",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "élever",
+    "frHint": "un enfant",
+    "en": [
+      "bring up"
+    ],
+    "register": "neutral",
+    "exampleEn": "She was brought up in Spain.",
+    "exampleFr": "Elle a été élevée en Espagne.",
+    "themes": [
+      "famille"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0001.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0002",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "aborder / soulever",
+    "frHint": "un sujet",
+    "en": [
+      "raise a subject",
+      "bring up a subject"
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't bring up politics at dinner.",
+    "exampleFr": "Ne parle pas de politique au dîner.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0002.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0003",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "tomber sur",
+    "frHint": "par hasard",
+    "en": [
+      "come across",
+      "run into"
+    ],
+    "register": "neutral",
+    "exampleEn": "I came across an old photo.",
+    "exampleFr": "Je suis tombé sur une vieille photo.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0003.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0004",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "comprendre / trouver",
+    "frHint": "une solution",
+    "en": [
+      "figure out"
+    ],
+    "register": "informal",
+    "exampleEn": "I can't figure out how it works.",
+    "exampleFr": "Je n'arrive pas à comprendre comment ça marche.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0004.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0005",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "reporter / repousser",
+    "frHint": null,
+    "en": [
+      "put off",
+      "postpone"
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't put off your homework.",
+    "exampleFr": "Ne repousse pas tes devoirs.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0005.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0006",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "créer / installer",
+    "frHint": "une entreprise, un appareil",
+    "en": [
+      "set up"
+    ],
+    "register": "neutral",
+    "exampleEn": "He set up his own company.",
+    "exampleFr": "Il a créé sa propre entreprise.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0006.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0007",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'avérer",
+    "frHint": null,
+    "en": [
+      "turn out"
+    ],
+    "register": "neutral",
+    "exampleEn": "It turned out to be a great idea.",
+    "exampleFr": "Ça s'est avéré être une super idée.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0007.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0008",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se mettre à",
+    "frHint": "un loisir",
+    "en": [
+      "take up"
+    ],
+    "register": "neutral",
+    "exampleEn": "I've taken up yoga.",
+    "exampleFr": "Je me suis mis au yoga.",
+    "themes": [
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0008.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0009",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "examiner / se pencher sur",
+    "frHint": null,
+    "en": [
+      "look into"
+    ],
+    "register": "neutral",
+    "exampleEn": "We'll look into the problem.",
+    "exampleFr": "Nous allons examiner le problème.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0009.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0010",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'occuper de / gérer",
+    "frHint": "un problème",
+    "en": [
+      "deal with"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'll deal with it tomorrow.",
+    "exampleFr": "Je m'en occuperai demain.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0010.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0011",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "supporter / tolérer",
+    "frHint": null,
+    "en": [
+      "put up with"
+    ],
+    "register": "neutral",
+    "exampleEn": "I can't put up with the noise.",
+    "exampleFr": "Je ne supporte plus le bruit.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0011.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0012",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "trouver / avoir l'idée de",
+    "frHint": "une idée",
+    "en": [
+      "come up with"
+    ],
+    "register": "neutral",
+    "exampleEn": "She came up with a brilliant plan.",
+    "exampleFr": "Elle a eu l'idée d'un plan génial.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0012.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0013",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "finir par",
+    "frHint": null,
+    "en": [
+      "end up"
+    ],
+    "register": "neutral",
+    "exampleEn": "We ended up staying at home.",
+    "exampleFr": "Nous avons fini par rester à la maison.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0013.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0014",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "céder",
+    "frHint": null,
+    "en": [
+      "give in"
+    ],
+    "register": "neutral",
+    "exampleEn": "He finally gave in and said yes.",
+    "exampleFr": "Il a fini par céder et dire oui.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0014.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0015",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "patienter / ne pas quitter",
+    "frHint": "au téléphone",
+    "en": [
+      "hold on"
+    ],
+    "register": "neutral",
+    "exampleEn": "Hold on, I'll get him.",
+    "exampleFr": "Ne quittez pas, je vous le passe.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0015.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0016",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "suivre le rythme",
+    "frHint": null,
+    "en": [
+      "keep up",
+      "keep up with"
+    ],
+    "register": "neutral",
+    "exampleEn": "Slow down, I can't keep up!",
+    "exampleFr": "Ralentis, je n'arrive pas à suivre !",
+    "themes": [
+      "mouvement",
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0016.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0017",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "décevoir / laisser tomber",
+    "frHint": "quelqu'un",
+    "en": [
+      "let down"
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't let me down.",
+    "exampleFr": "Ne me laisse pas tomber.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0017.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0018",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "inventer",
+    "frHint": "une histoire",
+    "en": [
+      "make up"
+    ],
+    "register": "neutral",
+    "exampleEn": "He made up an excuse.",
+    "exampleFr": "Il a inventé une excuse.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0018.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0019",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se réconcilier",
+    "frHint": "après une dispute",
+    "en": [
+      "make it up",
+      "make up with"
+    ],
+    "register": "informal",
+    "exampleEn": "They argued but they made up.",
+    "exampleFr": "Ils se sont disputés mais se sont réconciliés.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0019.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0020",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "faire remarquer / signaler",
+    "frHint": null,
+    "en": [
+      "point out"
+    ],
+    "register": "neutral",
+    "exampleEn": "She pointed out a mistake.",
+    "exampleFr": "Elle a signalé une erreur.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0020.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0021",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se pointer / débarquer",
+    "frHint": "arriver",
+    "en": [
+      "show up",
+      "turn up"
+    ],
+    "register": "informal",
+    "exampleEn": "He showed up two hours late.",
+    "exampleFr": "Il s'est pointé avec deux heures de retard.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0021.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0022",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "régler / ranger",
+    "frHint": "un problème",
+    "en": [
+      "sort out"
+    ],
+    "register": "neutral",
+    "exampleEn": "Let's sort out this problem.",
+    "exampleFr": "Réglons ce problème.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0022.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0023",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "reprendre / prendre le contrôle",
+    "frHint": null,
+    "en": [
+      "take over"
+    ],
+    "register": "neutral",
+    "exampleEn": "A big group took over the company.",
+    "exampleFr": "Un grand groupe a repris l'entreprise.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0023.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0024",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se transformer en",
+    "frHint": null,
+    "en": [
+      "turn into"
+    ],
+    "register": "neutral",
+    "exampleEn": "The rain turned into snow.",
+    "exampleFr": "La pluie s'est transformée en neige.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0024.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0025",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "réduire / diminuer",
+    "frHint": "une consommation",
+    "en": [
+      "cut down on"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm trying to cut down on sugar.",
+    "exampleFr": "J'essaie de réduire le sucre.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0025.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0026",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "déposer",
+    "frHint": "quelqu'un en voiture",
+    "en": [
+      "drop off"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'll drop you off at school.",
+    "exampleFr": "Je te dépose à l'école.",
+    "themes": [
+      "transports"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0026.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0027",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se brouiller",
+    "frHint": null,
+    "en": [
+      "fall out",
+      "fall out with"
+    ],
+    "register": "informal",
+    "exampleEn": "She fell out with her best friend.",
+    "exampleFr": "Elle s'est brouillée avec sa meilleure amie.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0027.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0028",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'intégrer",
+    "frHint": null,
+    "en": [
+      "fit in"
+    ],
+    "register": "neutral",
+    "exampleEn": "It's hard to fit in at a new school.",
+    "exampleFr": "C'est dur de s'intégrer dans une nouvelle école.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0028.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0029",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se remettre de",
+    "frHint": null,
+    "en": [
+      "get over"
+    ],
+    "register": "neutral",
+    "exampleEn": "He never got over the break-up.",
+    "exampleFr": "Il ne s'est jamais remis de la rupture.",
+    "themes": [
+      "émotions",
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0029.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0030",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se débarrasser de",
+    "frHint": null,
+    "en": [
+      "get rid of"
+    ],
+    "register": "neutral",
+    "exampleEn": "I need to get rid of these old clothes.",
+    "exampleFr": "Je dois me débarrasser de ces vieux vêtements.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0030.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0031",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "sonner / se déclencher",
+    "frHint": "une alarme",
+    "en": [
+      "go off"
+    ],
+    "register": "neutral",
+    "exampleEn": "My alarm went off at six.",
+    "exampleFr": "Mon réveil a sonné à six heures.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0031.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0032",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "rendre / remettre",
+    "frHint": "un devoir",
+    "en": [
+      "hand in"
+    ],
+    "register": "neutral",
+    "exampleEn": "Hand in your essays on Monday.",
+    "exampleFr": "Rendez vos dissertations lundi.",
+    "themes": [
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0032.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0033",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "mépriser / regarder de haut",
+    "frHint": null,
+    "en": [
+      "look down on"
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't look down on people.",
+    "exampleFr": "Ne regarde pas les gens de haut.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0033.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0034",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "admirer / respecter",
+    "frHint": null,
+    "en": [
+      "look up to"
+    ],
+    "register": "neutral",
+    "exampleEn": "I've always looked up to my father.",
+    "exampleFr": "J'ai toujours admiré mon père.",
+    "themes": [
+      "famille",
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0034.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0035",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "décéder",
+    "frHint": "euphémisme",
+    "en": [
+      "pass away"
+    ],
+    "register": "formal",
+    "exampleEn": "His grandmother passed away last year.",
+    "exampleFr": "Sa grand-mère est décédée l'année dernière.",
+    "themes": [
+      "famille"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0035.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0036",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "ranger",
+    "frHint": "à sa place",
+    "en": [
+      "put away"
+    ],
+    "register": "neutral",
+    "exampleEn": "Put away your toys.",
+    "exampleFr": "Range tes jouets.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0036.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0037",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "partir / se mettre en route",
+    "frHint": null,
+    "en": [
+      "set off",
+      "set out"
+    ],
+    "register": "neutral",
+    "exampleEn": "We set off at dawn.",
+    "exampleFr": "Nous sommes partis à l'aube.",
+    "themes": [
+      "voyage"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0037.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0038",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se démarquer / ressortir",
+    "frHint": null,
+    "en": [
+      "stand out"
+    ],
+    "register": "neutral",
+    "exampleEn": "Her red dress really stood out.",
+    "exampleFr": "Sa robe rouge ressortait vraiment.",
+    "themes": [
+      "description"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0038.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0039",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "ressembler à",
+    "frHint": "un parent",
+    "en": [
+      "take after"
+    ],
+    "register": "neutral",
+    "exampleEn": "She takes after her mother.",
+    "exampleFr": "Elle tient de sa mère.",
+    "themes": [
+      "famille"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0039.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0040",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "gronder / passer un savon",
+    "frHint": null,
+    "en": [
+      "tell off"
+    ],
+    "register": "informal",
+    "exampleEn": "The teacher told him off.",
+    "exampleFr": "Le prof lui a passé un savon.",
+    "themes": [
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0040.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0041",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "travailler sur",
+    "frHint": null,
+    "en": [
+      "work on"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm working on a new project.",
+    "exampleFr": "Je travaille sur un nouveau projet.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0041.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0042",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "éteindre",
+    "frHint": "un feu",
+    "en": [
+      "put out"
+    ],
+    "register": "neutral",
+    "exampleEn": "Firefighters put out the fire.",
+    "exampleFr": "Les pompiers ont éteint l'incendie.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0042.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0043",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "rompre / se séparer",
+    "frHint": "un couple",
+    "en": [
+      "break up",
+      "split up"
+    ],
+    "register": "neutral",
+    "exampleEn": "They broke up last month.",
+    "exampleFr": "Ils se sont séparés le mois dernier.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0043.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0044",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "rattraper / se retrouver",
+    "frHint": null,
+    "en": [
+      "catch up"
+    ],
+    "register": "informal",
+    "exampleEn": "Let's meet and catch up.",
+    "exampleFr": "Voyons-nous pour prendre des nouvelles.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0044.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0045",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "remonter le moral",
+    "frHint": null,
+    "en": [
+      "cheer up"
+    ],
+    "register": "neutral",
+    "exampleEn": "Cheer up! It's not that bad.",
+    "exampleFr": "Courage ! Ce n'est pas si grave.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0045.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0046",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "compter sur",
+    "frHint": null,
+    "en": [
+      "count on",
+      "rely on"
+    ],
+    "register": "neutral",
+    "exampleEn": "You can count on me.",
+    "exampleFr": "Tu peux compter sur moi.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0046.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0047",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se passer de",
+    "frHint": null,
+    "en": [
+      "do without"
+    ],
+    "register": "neutral",
+    "exampleEn": "I can't do without coffee.",
+    "exampleFr": "Je ne peux pas me passer de café.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0047.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0048",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "abandonner ses études",
+    "frHint": null,
+    "en": [
+      "drop out"
+    ],
+    "register": "neutral",
+    "exampleEn": "He dropped out of university.",
+    "exampleFr": "Il a abandonné la fac.",
+    "themes": [
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0048.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0049",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "manger au restaurant",
+    "frHint": null,
+    "en": [
+      "eat out"
+    ],
+    "register": "neutral",
+    "exampleEn": "We eat out once a week.",
+    "exampleFr": "Nous mangeons au restaurant une fois par semaine.",
+    "themes": [
+      "nourriture",
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0049.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0050",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "tomber en morceaux",
+    "frHint": null,
+    "en": [
+      "fall apart"
+    ],
+    "register": "neutral",
+    "exampleEn": "My old shoes are falling apart.",
+    "exampleFr": "Mes vieilles chaussures tombent en morceaux.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0050.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0051",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'en tirer",
+    "frHint": null,
+    "en": [
+      "get away with"
+    ],
+    "register": "informal",
+    "exampleEn": "He cheated and got away with it.",
+    "exampleFr": "Il a triché et s'en est tiré.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0051.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0052",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "traverser / surmonter",
+    "frHint": "une épreuve",
+    "en": [
+      "get through",
+      "go through"
+    ],
+    "register": "neutral",
+    "exampleEn": "We got through a difficult year.",
+    "exampleFr": "Nous avons traversé une année difficile.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0052.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0053",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "retarder / bloquer",
+    "frHint": null,
+    "en": [
+      "hold up"
+    ],
+    "register": "neutral",
+    "exampleEn": "Sorry, I was held up in traffic.",
+    "exampleFr": "Désolé, j'ai été retardé dans les bouchons.",
+    "themes": [
+      "transports"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0053.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0054",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se joindre à / participer",
+    "frHint": null,
+    "en": [
+      "join in"
+    ],
+    "register": "neutral",
+    "exampleEn": "Everyone joined in the song.",
+    "exampleFr": "Tout le monde s'est mis à chanter.",
+    "themes": [
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0054.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0055",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "continuer à",
+    "frHint": null,
+    "en": [
+      "keep on"
+    ],
+    "register": "neutral",
+    "exampleEn": "He kept on talking.",
+    "exampleFr": "Il a continué à parler.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0055.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0056",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "omettre / exclure",
+    "frHint": null,
+    "en": [
+      "leave out"
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't leave out any details.",
+    "exampleFr": "N'oublie aucun détail.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0056.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0057",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "compenser / se rattraper",
+    "frHint": null,
+    "en": [
+      "make up for"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'll make up for lost time.",
+    "exampleFr": "Je vais rattraper le temps perdu.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0057.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0058",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "confondre",
+    "frHint": null,
+    "en": [
+      "mix up"
+    ],
+    "register": "neutral",
+    "exampleEn": "I always mix up their names.",
+    "exampleFr": "Je confonds toujours leurs prénoms.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0058.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0059",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "emménager",
+    "frHint": null,
+    "en": [
+      "move in"
+    ],
+    "register": "neutral",
+    "exampleEn": "We moved in last week.",
+    "exampleFr": "Nous avons emménagé la semaine dernière.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0059.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0060",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "déménager",
+    "frHint": "quitter un logement",
+    "en": [
+      "move out"
+    ],
+    "register": "neutral",
+    "exampleEn": "My son moved out last year.",
+    "exampleFr": "Mon fils a quitté la maison l'an dernier.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0060.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0061",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "rembourser",
+    "frHint": "quelqu'un",
+    "en": [
+      "pay back"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'll pay you back tomorrow.",
+    "exampleFr": "Je te rembourse demain.",
+    "themes": [
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0061.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0062",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'enfuir",
+    "frHint": null,
+    "en": [
+      "run away"
+    ],
+    "register": "neutral",
+    "exampleEn": "The dog ran away.",
+    "exampleFr": "Le chien s'est enfui.",
+    "themes": [
+      "mouvement"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0062.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0063",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se poser / s'installer",
+    "frHint": "se ranger",
+    "en": [
+      "settle down"
+    ],
+    "register": "neutral",
+    "exampleEn": "They settled down in the country.",
+    "exampleFr": "Ils se sont installés à la campagne.",
+    "themes": [
+      "maison",
+      "famille"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0063.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0064",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "frimer",
+    "frHint": null,
+    "en": [
+      "show off"
+    ],
+    "register": "informal",
+    "exampleEn": "Stop showing off!",
+    "exampleFr": "Arrête de frimer !",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0064.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0065",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "veiller / rester debout",
+    "frHint": "tard le soir",
+    "en": [
+      "stay up"
+    ],
+    "register": "neutral",
+    "exampleEn": "We stayed up all night.",
+    "exampleFr": "Nous avons veillé toute la nuit.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0065.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0066",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "retirer",
+    "frHint": "ses paroles",
+    "en": [
+      "take back"
+    ],
+    "register": "neutral",
+    "exampleEn": "I take back what I said.",
+    "exampleFr": "Je retire ce que j'ai dit.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0066.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0067",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "réfléchir à",
+    "frHint": null,
+    "en": [
+      "think over",
+      "think about"
+    ],
+    "register": "neutral",
+    "exampleEn": "Think it over and call me.",
+    "exampleFr": "Réfléchis-y et rappelle-moi.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0067.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0068",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "tester / essayer",
+    "frHint": "un produit",
+    "en": [
+      "try out"
+    ],
+    "register": "neutral",
+    "exampleEn": "I want to try out the new app.",
+    "exampleFr": "Je veux tester la nouvelle appli.",
+    "themes": [
+      "tech"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0068.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0069",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "user / épuiser",
+    "frHint": null,
+    "en": [
+      "wear out"
+    ],
+    "register": "neutral",
+    "exampleEn": "The kids wore me out.",
+    "exampleFr": "Les enfants m'ont épuisé.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0069.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0070",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'échauffer",
+    "frHint": null,
+    "en": [
+      "warm up"
+    ],
+    "register": "neutral",
+    "exampleEn": "Warm up before you run.",
+    "exampleFr": "Échauffe-toi avant de courir.",
+    "themes": [
+      "sport"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0070.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0071",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se calmer / s'apaiser",
+    "frHint": null,
+    "en": [
+      "die down"
+    ],
+    "register": "neutral",
+    "exampleEn": "The wind died down.",
+    "exampleFr": "Le vent s'est calmé.",
+    "themes": [
+      "météo"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0071.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0170",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'assoupir / piquer du nez",
+    "frHint": null,
+    "en": [
+      "nod off",
+      "doze off"
+    ],
+    "register": "informal",
+    "exampleEn": "I nodded off in front of the TV.",
+    "exampleFr": "Je me suis assoupi devant la télé.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0170.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0073",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "faire des progrès",
+    "frHint": null,
+    "en": [
+      "make progress"
+    ],
+    "register": "neutral",
+    "exampleEn": "You're making real progress.",
+    "exampleFr": "Tu fais de vrais progrès.",
+    "themes": [
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0073.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0074",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "faire un effort",
+    "frHint": null,
+    "en": [
+      "make an effort"
+    ],
+    "register": "neutral",
+    "exampleEn": "Please make an effort.",
+    "exampleFr": "Fais un effort, s'il te plaît.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0074.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0075",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "avoir du sens",
+    "frHint": null,
+    "en": [
+      "make sense"
+    ],
+    "register": "neutral",
+    "exampleEn": "That doesn't make sense.",
+    "exampleFr": "Ça n'a pas de sens.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0075.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0076",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "faire une différence",
+    "frHint": null,
+    "en": [
+      "make a difference"
+    ],
+    "register": "neutral",
+    "exampleEn": "Every little gesture makes a difference.",
+    "exampleFr": "Chaque petit geste compte.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0076.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0077",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "porter plainte / se plaindre",
+    "frHint": null,
+    "en": [
+      "make a complaint"
+    ],
+    "register": "formal",
+    "exampleEn": "I'd like to make a complaint.",
+    "exampleFr": "J'aimerais faire une réclamation.",
+    "themes": [
+      "shopping"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0077.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0078",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "prendre rendez-vous",
+    "frHint": null,
+    "en": [
+      "make an appointment",
+      "book an appointment"
+    ],
+    "register": "neutral",
+    "exampleEn": "I need to make an appointment with the dentist.",
+    "exampleFr": "Je dois prendre rendez-vous chez le dentiste.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0078.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0079",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "rendre service",
+    "frHint": null,
+    "en": [
+      "do someone a favour",
+      "do a favour"
+    ],
+    "register": "neutral",
+    "exampleEn": "Can you do me a favour?",
+    "exampleFr": "Tu peux me rendre un service ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0079.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0080",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "prendre un risque",
+    "frHint": null,
+    "en": [
+      "take a risk"
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't take any risks.",
+    "exampleFr": "Ne prends aucun risque.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0080.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0081",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "participer à",
+    "frHint": null,
+    "en": [
+      "take part in"
+    ],
+    "register": "neutral",
+    "exampleEn": "I took part in a marathon.",
+    "exampleFr": "J'ai participé à un marathon.",
+    "themes": [
+      "sport",
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0081.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0082",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "avoir lieu",
+    "frHint": null,
+    "en": [
+      "take place"
+    ],
+    "register": "neutral",
+    "exampleEn": "The wedding will take place in June.",
+    "exampleFr": "Le mariage aura lieu en juin.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0082.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0083",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "profiter de",
+    "frHint": null,
+    "en": [
+      "take advantage of"
+    ],
+    "register": "neutral",
+    "exampleEn": "Take advantage of the sun!",
+    "exampleFr": "Profite du soleil !",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0083.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0084",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "jeter un coup d'œil",
+    "frHint": null,
+    "en": [
+      "have a look",
+      "take a look"
+    ],
+    "register": "neutral",
+    "exampleEn": "Can I have a look?",
+    "exampleFr": "Je peux jeter un coup d'œil ?",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0084.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0085",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "essayer / tenter le coup",
+    "frHint": null,
+    "en": [
+      "have a go",
+      "give it a try"
+    ],
+    "register": "informal",
+    "exampleEn": "Let me have a go!",
+    "exampleFr": "Laisse-moi essayer !",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0085.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0086",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "garder un secret",
+    "frHint": null,
+    "en": [
+      "keep a secret"
+    ],
+    "register": "neutral",
+    "exampleEn": "Can you keep a secret?",
+    "exampleFr": "Tu sais garder un secret ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0086.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0087",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "garder son calme",
+    "frHint": null,
+    "en": [
+      "keep calm",
+      "stay calm"
+    ],
+    "register": "neutral",
+    "exampleEn": "Keep calm and wait.",
+    "exampleFr": "Garde ton calme et attends.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0087.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0088",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "perdre du poids",
+    "frHint": null,
+    "en": [
+      "lose weight"
+    ],
+    "register": "neutral",
+    "exampleEn": "I want to lose weight.",
+    "exampleFr": "Je veux perdre du poids.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0088.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0089",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "prendre du poids",
+    "frHint": null,
+    "en": [
+      "put on weight",
+      "gain weight"
+    ],
+    "register": "neutral",
+    "exampleEn": "I've put on weight.",
+    "exampleFr": "J'ai pris du poids.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0089.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0090",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "tenir une promesse",
+    "frHint": null,
+    "en": [
+      "keep a promise",
+      "keep your word"
+    ],
+    "register": "neutral",
+    "exampleEn": "He always keeps his promises.",
+    "exampleFr": "Il tient toujours ses promesses.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0090.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0091",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "rompre une promesse",
+    "frHint": null,
+    "en": [
+      "break a promise"
+    ],
+    "register": "neutral",
+    "exampleEn": "You broke your promise!",
+    "exampleFr": "Tu n'as pas tenu ta promesse !",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0091.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0092",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "changer d'avis",
+    "frHint": null,
+    "en": [
+      "change your mind"
+    ],
+    "register": "neutral",
+    "exampleEn": "I've changed my mind.",
+    "exampleFr": "J'ai changé d'avis.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0092.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0093",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "se réaliser",
+    "frHint": "un rêve",
+    "en": [
+      "come true"
+    ],
+    "register": "neutral",
+    "exampleEn": "My dream came true.",
+    "exampleFr": "Mon rêve s'est réalisé.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0093.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0094",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "s'endormir",
+    "frHint": null,
+    "en": [
+      "fall asleep"
+    ],
+    "register": "neutral",
+    "exampleEn": "I fell asleep on the sofa.",
+    "exampleFr": "Je me suis endormi sur le canapé.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0094.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0095",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "tomber amoureux",
+    "frHint": null,
+    "en": [
+      "fall in love"
+    ],
+    "register": "neutral",
+    "exampleEn": "They fell in love in Paris.",
+    "exampleFr": "Ils sont tombés amoureux à Paris.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0095.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0096",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "économiser de l'argent",
+    "frHint": null,
+    "en": [
+      "save money",
+      "save up"
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm saving money for a car.",
+    "exampleFr": "J'économise pour une voiture.",
+    "themes": [
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0096.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0097",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "rater le bus",
+    "frHint": null,
+    "en": [
+      "miss the bus"
+    ],
+    "register": "neutral",
+    "exampleEn": "Hurry up or we'll miss the bus!",
+    "exampleFr": "Dépêche-toi ou on va rater le bus !",
+    "themes": [
+      "transports"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0097.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0098",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "faire un discours",
+    "frHint": null,
+    "en": [
+      "give a speech",
+      "make a speech"
+    ],
+    "register": "neutral",
+    "exampleEn": "He gave a speech at the wedding.",
+    "exampleFr": "Il a fait un discours au mariage.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0098.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0099",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "poser une question",
+    "frHint": null,
+    "en": [
+      "ask a question"
+    ],
+    "register": "neutral",
+    "exampleEn": "Can I ask a question?",
+    "exampleFr": "Je peux poser une question ?",
+    "themes": [
+      "école",
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0099.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0100",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "faire attention à / surveiller",
+    "frHint": null,
+    "en": [
+      "keep an eye on"
+    ],
+    "register": "informal",
+    "exampleEn": "Can you keep an eye on my bag?",
+    "exampleFr": "Tu peux surveiller mon sac ?",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0100.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0171",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "se décider",
+    "frHint": null,
+    "en": [
+      "make up your mind"
+    ],
+    "register": "neutral",
+    "exampleEn": "Make up your mind!",
+    "exampleFr": "Décide-toi !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0171.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0172",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "bien faire / agir correctement",
+    "frHint": null,
+    "en": [
+      "do the right thing"
+    ],
+    "register": "neutral",
+    "exampleEn": "You did the right thing.",
+    "exampleFr": "Tu as bien fait.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0172.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0103",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "battre un record",
+    "frHint": null,
+    "en": [
+      "break a record"
+    ],
+    "register": "neutral",
+    "exampleEn": "She broke the world record.",
+    "exampleFr": "Elle a battu le record du monde.",
+    "themes": [
+      "sport"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0103.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0173",
+    "level": "B1",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "porter ses fruits / payer",
+    "frHint": null,
+    "en": [
+      "pay off"
+    ],
+    "register": "neutral",
+    "exampleEn": "All your hard work paid off.",
+    "exampleFr": "Tout ton travail a porté ses fruits.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0173.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0105",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "C'est à toi de voir.",
+    "frHint": null,
+    "en": [
+      "It's up to you."
+    ],
+    "register": "neutral",
+    "exampleEn": "Pizza or pasta? It's up to you.",
+    "exampleFr": "Pizza ou pâtes ? C'est toi qui vois.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0105.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0106",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'en ai marre.",
+    "frHint": null,
+    "en": [
+      "I'm fed up.",
+      "I've had enough."
+    ],
+    "register": "informal",
+    "exampleEn": "I'm fed up with this weather.",
+    "exampleFr": "J'en ai marre de ce temps.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0106.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0107",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Ça n'en vaut pas la peine.",
+    "frHint": null,
+    "en": [
+      "It's not worth it."
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't argue, it's not worth it.",
+    "exampleFr": "Ne te dispute pas, ça n'en vaut pas la peine.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0107.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0108",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Ça vaut le coup d'essayer.",
+    "frHint": null,
+    "en": [
+      "It's worth a try."
+    ],
+    "register": "neutral",
+    "exampleEn": "It might not work, but it's worth a try.",
+    "exampleFr": "Ça ne marchera peut-être pas, mais ça vaut le coup d'essayer.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0108.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0109",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "À quoi bon ?",
+    "frHint": null,
+    "en": [
+      "What's the point?"
+    ],
+    "register": "informal",
+    "exampleEn": "What's the point of waiting?",
+    "exampleFr": "À quoi bon attendre ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0109.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0110",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Ce n'est pas grave. / Peu importe.",
+    "frHint": null,
+    "en": [
+      "It doesn't matter."
+    ],
+    "register": "neutral",
+    "exampleEn": "You forgot? It doesn't matter.",
+    "exampleFr": "Tu as oublié ? Ce n'est pas grave.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0110.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0111",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Ça se tient. / D'accord.",
+    "frHint": null,
+    "en": [
+      "Fair enough."
+    ],
+    "register": "informal",
+    "exampleEn": "You're tired? Fair enough.",
+    "exampleFr": "Tu es fatigué ? Ça se comprend.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0111.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0112",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Vas-y. / Je t'en prie.",
+    "frHint": null,
+    "en": [
+      "Go ahead."
+    ],
+    "register": "neutral",
+    "exampleEn": "Can I sit here? — Go ahead.",
+    "exampleFr": "Je peux m'asseoir ici ? — Je t'en prie.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0112.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0113",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Mieux vaut tard que jamais.",
+    "frHint": null,
+    "en": [
+      "Better late than never."
+    ],
+    "register": "neutral",
+    "exampleEn": "You finally came! Better late than never.",
+    "exampleFr": "Tu es enfin venu ! Mieux vaut tard que jamais.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0113.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0114",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Plus facile à dire qu'à faire.",
+    "frHint": null,
+    "en": [
+      "Easier said than done."
+    ],
+    "register": "neutral",
+    "exampleEn": "Stop worrying? Easier said than done.",
+    "exampleFr": "Arrêter de s'inquiéter ? Plus facile à dire qu'à faire.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0114.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0115",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je te tiens au courant.",
+    "frHint": null,
+    "en": [
+      "I'll let you know.",
+      "I'll keep you posted."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'll let you know tomorrow.",
+    "exampleFr": "Je te dis ça demain.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0115.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0116",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Hors service. / En panne.",
+    "frHint": null,
+    "en": [
+      "Out of order."
+    ],
+    "register": "neutral",
+    "exampleEn": "The lift is out of order.",
+    "exampleFr": "L'ascenseur est en panne.",
+    "themes": [
+      "ville"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0116.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0117",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Mêle-toi de tes affaires.",
+    "frHint": null,
+    "en": [
+      "Mind your own business."
+    ],
+    "register": "informal",
+    "exampleEn": "It's my life, mind your own business!",
+    "exampleFr": "C'est ma vie, mêle-toi de tes affaires !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0117.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0118",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Doucement. / Détends-toi.",
+    "frHint": null,
+    "en": [
+      "Take it easy."
+    ],
+    "register": "informal",
+    "exampleEn": "Take it easy, we have time.",
+    "exampleFr": "Doucement, on a le temps.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0118.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0119",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je ne supporte pas ça.",
+    "frHint": null,
+    "en": [
+      "I can't stand it."
+    ],
+    "register": "neutral",
+    "exampleEn": "Stop that noise, I can't stand it!",
+    "exampleFr": "Arrête ce bruit, je ne le supporte pas !",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0119.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0120",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Fais comme chez toi.",
+    "frHint": null,
+    "en": [
+      "Make yourself at home."
+    ],
+    "register": "neutral",
+    "exampleEn": "Come in, make yourself at home.",
+    "exampleFr": "Entre, fais comme chez toi.",
+    "themes": [
+      "maison"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0120.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0121",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "C'est moi qui invite.",
+    "frHint": null,
+    "en": [
+      "It's on me.",
+      "My treat."
+    ],
+    "register": "informal",
+    "exampleEn": "Put your wallet away, it's on me.",
+    "exampleFr": "Range ton portefeuille, c'est moi qui invite.",
+    "themes": [
+      "argent",
+      "nourriture"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0121.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0122",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "On partage l'addition ?",
+    "frHint": null,
+    "en": [
+      "Shall we split the bill?"
+    ],
+    "register": "neutral",
+    "exampleEn": "Shall we split the bill?",
+    "exampleFr": "On partage l'addition ?",
+    "themes": [
+      "argent",
+      "nourriture"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0122.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0123",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je suis fauché.",
+    "frHint": null,
+    "en": [
+      "I'm broke."
+    ],
+    "register": "informal",
+    "exampleEn": "I can't come, I'm broke.",
+    "exampleFr": "Je ne peux pas venir, je suis fauché.",
+    "themes": [
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0123.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0124",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Au moins.",
+    "frHint": null,
+    "en": [
+      "At least."
+    ],
+    "register": "neutral",
+    "exampleEn": "At least it's not raining.",
+    "exampleFr": "Au moins, il ne pleut pas.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0124.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0125",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Finalement. / Au bout du compte.",
+    "frHint": null,
+    "en": [
+      "In the end."
+    ],
+    "register": "neutral",
+    "exampleEn": "In the end, we stayed home.",
+    "exampleFr": "Finalement, on est restés à la maison.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0125.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0126",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "En fait.",
+    "frHint": null,
+    "en": [
+      "In fact.",
+      "Actually."
+    ],
+    "register": "neutral",
+    "exampleEn": "Actually, I don't like coffee.",
+    "exampleFr": "En fait, je n'aime pas le café.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0126.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0127",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Exprès.",
+    "frHint": null,
+    "en": [
+      "On purpose."
+    ],
+    "register": "neutral",
+    "exampleEn": "Sorry, I didn't do it on purpose.",
+    "exampleFr": "Désolé, je ne l'ai pas fait exprès.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0127.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0128",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Par accident. / Sans le faire exprès.",
+    "frHint": null,
+    "en": [
+      "By accident.",
+      "By mistake."
+    ],
+    "register": "neutral",
+    "exampleEn": "I deleted the file by accident.",
+    "exampleFr": "J'ai supprimé le fichier sans le faire exprès.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0128.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0129",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Dès que possible.",
+    "frHint": null,
+    "en": [
+      "As soon as possible.",
+      "ASAP."
+    ],
+    "register": "neutral",
+    "exampleEn": "Call me back as soon as possible.",
+    "exampleFr": "Rappelle-moi dès que possible.",
+    "themes": [
+      "travail",
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0129.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0130",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "À ma connaissance.",
+    "frHint": null,
+    "en": [
+      "As far as I know."
+    ],
+    "register": "neutral",
+    "exampleEn": "As far as I know, he's still in London.",
+    "exampleFr": "À ma connaissance, il est toujours à Londres.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0130.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0131",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "C'est justement le problème.",
+    "frHint": null,
+    "en": [
+      "That's the point."
+    ],
+    "register": "neutral",
+    "exampleEn": "It's expensive? That's the point!",
+    "exampleFr": "C'est cher ? C'est bien ça le problème !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0131.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0132",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Ça ne me dit rien.",
+    "frHint": null,
+    "en": [
+      "It doesn't ring a bell."
+    ],
+    "register": "neutral",
+    "exampleEn": "His name doesn't ring a bell.",
+    "exampleFr": "Son nom ne me dit rien.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0132.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0133",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Il était temps !",
+    "frHint": null,
+    "en": [
+      "About time!"
+    ],
+    "register": "informal",
+    "exampleEn": "You're here! About time!",
+    "exampleFr": "Tu es là ! Il était temps !",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0133.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0134",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Rien de spécial.",
+    "frHint": null,
+    "en": [
+      "Nothing much.",
+      "Not much."
+    ],
+    "register": "informal",
+    "exampleEn": "What's up? — Nothing much.",
+    "exampleFr": "Quoi de neuf ? — Rien de spécial.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0134.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0135",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Tant pis pour lui.",
+    "frHint": null,
+    "en": [
+      "Too bad for him."
+    ],
+    "register": "informal",
+    "exampleEn": "He missed the train? Too bad for him.",
+    "exampleFr": "Il a raté le train ? Tant pis pour lui.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0135.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0136",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "J'ai hâte d'y être.",
+    "frHint": null,
+    "en": [
+      "I can't wait to get there."
+    ],
+    "register": "informal",
+    "exampleEn": "Holidays in Spain? I can't wait to get there.",
+    "exampleFr": "Des vacances en Espagne ? J'ai hâte d'y être.",
+    "themes": [
+      "voyage"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0136.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0137",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Quel soulagement !",
+    "frHint": null,
+    "en": [
+      "What a relief!"
+    ],
+    "register": "neutral",
+    "exampleEn": "You found your keys? What a relief!",
+    "exampleFr": "Tu as retrouvé tes clés ? Quel soulagement !",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0137.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0169",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Peu m'importe.",
+    "frHint": null,
+    "en": [
+      "It's all the same to me."
+    ],
+    "register": "neutral",
+    "exampleEn": "Tea or coffee? It's all the same to me.",
+    "exampleFr": "Thé ou café ? Ça m'est égal.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0169.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0139",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Pas question !",
+    "frHint": "refus",
+    "en": [
+      "No way!",
+      "Not a chance!"
+    ],
+    "register": "informal",
+    "exampleEn": "Lend you my car? No way!",
+    "exampleFr": "Te prêter ma voiture ? Pas question !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0139.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0140",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Ça ne fait rien. / Ne t'en fais pas.",
+    "frHint": null,
+    "en": [
+      "Don't worry about it."
+    ],
+    "register": "neutral",
+    "exampleEn": "You broke a glass? Don't worry about it.",
+    "exampleFr": "Tu as cassé un verre ? Ne t'en fais pas.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0140.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0141",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je suis d'accord avec toi.",
+    "frHint": null,
+    "en": [
+      "I agree with you."
+    ],
+    "register": "neutral",
+    "exampleEn": "I agree with you, it's too expensive.",
+    "exampleFr": "Je suis d'accord avec toi, c'est trop cher.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0141.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0142",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Je n'en suis pas sûr.",
+    "frHint": null,
+    "en": [
+      "I'm not sure about that."
+    ],
+    "register": "neutral",
+    "exampleEn": "Is it open on Sundays? I'm not sure about that.",
+    "exampleFr": "C'est ouvert le dimanche ? Je n'en suis pas sûr.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0142.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0143",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Si j'étais toi…",
+    "frHint": null,
+    "en": [
+      "If I were you…"
+    ],
+    "register": "neutral",
+    "exampleEn": "If I were you, I'd take the job.",
+    "exampleFr": "Si j'étais toi, j'accepterais le poste.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0143.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0144",
+    "level": "B1",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "C'est pas mes oignons.",
+    "frHint": null,
+    "en": [
+      "It's none of my business."
+    ],
+    "register": "informal",
+    "exampleEn": "I won't say anything, it's none of my business.",
+    "exampleFr": "Je ne dirai rien, ce ne sont pas mes affaires.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0144.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0145",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "C'est du gâteau.",
+    "frHint": null,
+    "en": [
+      "It's a piece of cake."
+    ],
+    "register": "informal",
+    "exampleEn": "The test was a piece of cake.",
+    "exampleFr": "Le test, c'était du gâteau.",
+    "themes": [
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0145.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0146",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Merde ! / Bonne chance !",
+    "frHint": "avant un spectacle",
+    "en": [
+      "Break a leg!"
+    ],
+    "register": "informal",
+    "exampleEn": "Your first show tonight? Break a leg!",
+    "exampleFr": "Ta première ce soir ? Merde !",
+    "themes": [
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0146.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0147",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Être aux anges.",
+    "frHint": null,
+    "en": [
+      "Be over the moon."
+    ],
+    "register": "informal",
+    "exampleEn": "She was over the moon with her results.",
+    "exampleFr": "Elle était aux anges avec ses résultats.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0147.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0148",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Être patraque.",
+    "frHint": null,
+    "en": [
+      "Be under the weather."
+    ],
+    "register": "informal",
+    "exampleEn": "I'm a bit under the weather today.",
+    "exampleFr": "Je suis un peu patraque aujourd'hui.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0148.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0149",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Coûter les yeux de la tête.",
+    "frHint": null,
+    "en": [
+      "Cost an arm and a leg."
+    ],
+    "register": "informal",
+    "exampleEn": "That car cost an arm and a leg.",
+    "exampleFr": "Cette voiture a coûté les yeux de la tête.",
+    "themes": [
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0149.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0150",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Tous les trente-six du mois.",
+    "frHint": null,
+    "en": [
+      "Once in a blue moon."
+    ],
+    "register": "informal",
+    "exampleEn": "I go to the cinema once in a blue moon.",
+    "exampleFr": "Je vais au cinéma tous les trente-six du mois.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0150.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0151",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Prendre la route.",
+    "frHint": null,
+    "en": [
+      "Hit the road."
+    ],
+    "register": "informal",
+    "exampleEn": "It's late, let's hit the road.",
+    "exampleFr": "Il est tard, prenons la route.",
+    "themes": [
+      "voyage"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0151.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0152",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Arrêter pour aujourd'hui.",
+    "frHint": null,
+    "en": [
+      "Call it a day."
+    ],
+    "register": "informal",
+    "exampleEn": "I'm tired, let's call it a day.",
+    "exampleFr": "Je suis fatigué, arrêtons-nous là pour aujourd'hui.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0152.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0153",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Prendre le coup de main.",
+    "frHint": null,
+    "en": [
+      "Get the hang of it."
+    ],
+    "register": "informal",
+    "exampleEn": "Skiing is hard, but you'll get the hang of it.",
+    "exampleFr": "Le ski c'est dur, mais tu vas prendre le coup.",
+    "themes": [
+      "loisirs"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0153.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0154",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Être dans le même bateau.",
+    "frHint": null,
+    "en": [
+      "Be in the same boat."
+    ],
+    "register": "informal",
+    "exampleEn": "Don't worry, we're all in the same boat.",
+    "exampleFr": "Ne t'inquiète pas, on est tous dans le même bateau.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0154.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0155",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Avoir sur le bout de la langue.",
+    "frHint": null,
+    "en": [
+      "Be on the tip of my tongue."
+    ],
+    "register": "neutral",
+    "exampleEn": "His name is on the tip of my tongue.",
+    "exampleFr": "J'ai son nom sur le bout de la langue.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0155.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0156",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Vendre la mèche.",
+    "frHint": null,
+    "en": [
+      "Spill the beans."
+    ],
+    "register": "informal",
+    "exampleEn": "Come on, spill the beans!",
+    "exampleFr": "Allez, vends la mèche !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0156.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0157",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Ne pas fermer l'œil.",
+    "frHint": null,
+    "en": [
+      "Not sleep a wink."
+    ],
+    "register": "informal",
+    "exampleEn": "I didn't sleep a wink last night.",
+    "exampleFr": "Je n'ai pas fermé l'œil de la nuit.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0157.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0158",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Il pleut des cordes.",
+    "frHint": null,
+    "en": [
+      "It's pouring.",
+      "It's raining cats and dogs."
+    ],
+    "register": "informal",
+    "exampleEn": "Take an umbrella, it's pouring.",
+    "exampleFr": "Prends un parapluie, il pleut des cordes.",
+    "themes": [
+      "météo"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0158.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0159",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Faire la grasse matinée.",
+    "frHint": null,
+    "en": [
+      "Have a lie-in",
+      "Sleep in."
+    ],
+    "register": "informal",
+    "exampleEn": "On Sundays I have a lie-in.",
+    "exampleFr": "Le dimanche, je fais la grasse matinée.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0159.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0160",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Avoir le trac.",
+    "frHint": null,
+    "en": [
+      "Have butterflies in your stomach."
+    ],
+    "register": "informal",
+    "exampleEn": "I have butterflies in my stomach before exams.",
+    "exampleFr": "J'ai le trac avant les examens.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0160.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0161",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Briser la glace.",
+    "frHint": null,
+    "en": [
+      "Break the ice."
+    ],
+    "register": "neutral",
+    "exampleEn": "A joke can help break the ice.",
+    "exampleFr": "Une blague peut aider à briser la glace.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0161.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0162",
+    "level": "B1",
+    "type": "expression",
+    "kind": "collocation",
+    "fr": "Être une perte de temps.",
+    "frHint": null,
+    "en": [
+      "Be a waste of time."
+    ],
+    "register": "neutral",
+    "exampleEn": "That meeting was a waste of time.",
+    "exampleFr": "Cette réunion était une perte de temps.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0162.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0163",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Faire d'une pierre deux coups.",
+    "frHint": null,
+    "en": [
+      "Kill two birds with one stone."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'll visit my aunt and see the museum: two birds with one stone.",
+    "exampleFr": "Je visite ma tante et le musée : d'une pierre deux coups.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0163.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0164",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Garder la tête froide.",
+    "frHint": null,
+    "en": [
+      "Keep a cool head."
+    ],
+    "register": "neutral",
+    "exampleEn": "In a crisis, keep a cool head.",
+    "exampleFr": "En cas de crise, garde la tête froide.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0164.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0165",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Avoir un poil dans la main.",
+    "frHint": null,
+    "en": [
+      "Be bone idle."
+    ],
+    "register": "informal",
+    "exampleEn": "He never helps, he's bone idle.",
+    "exampleFr": "Il n'aide jamais, il a un poil dans la main.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0165.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0166",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Être sur la même longueur d'onde.",
+    "frHint": null,
+    "en": [
+      "Be on the same wavelength."
+    ],
+    "register": "informal",
+    "exampleEn": "We're on the same wavelength.",
+    "exampleFr": "Nous sommes sur la même longueur d'onde.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0166.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0167",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Mettre son grain de sel.",
+    "frHint": null,
+    "en": [
+      "Put your two cents in."
+    ],
+    "register": "informal",
+    "exampleEn": "Everyone wants to put their two cents in.",
+    "exampleFr": "Tout le monde veut mettre son grain de sel.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0167.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_b1_0168",
+    "level": "B1",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Se serrer la ceinture.",
+    "frHint": null,
+    "en": [
+      "Tighten your belt."
+    ],
+    "register": "neutral",
+    "exampleEn": "We'll have to tighten our belts this year.",
+    "exampleFr": "On va devoir se serrer la ceinture cette année.",
+    "themes": [
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_b1_0168.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  }
+]

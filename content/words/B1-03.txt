@@ -1,0 +1,157 @@
+# B1 — lot 3 : noms concrets illustrables
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+eagle | noun | aigle | | | EA-gle | /ˈiːɡl̩/ | animaux | An eagle flew over the mountain. | Un aigle a survolé la montagne. | i | |
+owl | noun | hibou / chouette | | | | /aʊl/ | animaux | Owls hunt at night. | Les hiboux chassent la nuit. | i | |
+parrot | noun | perroquet | | | PAR-rot | /ˈperət/ | animaux | Our parrot can say hello. | Notre perroquet sait dire bonjour. | i | |
+penguin | noun | manchot / pingouin | | | PEN-guin | /ˈpeŋɡwɪn/ | animaux | Penguins can't fly. | Les manchots ne savent pas voler. | i | |
+swan | noun | cygne | | | | /swɑːn/ | animaux | There are two swans on the lake. | Il y a deux cygnes sur le lac. | i | |
+peacock | noun | paon | | | PEA-cock | /ˈpiːkɑːk/ | animaux | The peacock opened its tail. | Le paon a fait la roue. | i | |
+bat [animal] | noun | chauve-souris | | | | /bæt/ | animaux | Bats sleep during the day. | Les chauves-souris dorment le jour. | i | |
+deer | noun | cerf / biche | | | | /dɪr/ | animaux | We saw a deer in the forest. | Nous avons vu un cerf dans la forêt. | i | |
+squirrel | noun | écureuil | | | SQUIR-rel | /ˈskwɝːəl/ | animaux | A squirrel ran up the tree. | Un écureuil a grimpé dans l'arbre. | i | |
+hedgehog | noun | hérisson | | | HEDGE-hog | /ˈhedʒhɑːɡ/ | animaux | There's a hedgehog in the garden. | Il y a un hérisson dans le jardin. | i | |
+kangaroo | noun | kangourou | | | kan-ga-ROO | /ˌkæŋɡəˈruː/ | animaux | Kangaroos live in Australia. | Les kangourous vivent en Australie. | i | |
+koala | noun | koala | | | ko-A-la | /koʊˈɑːlə/ | animaux | The koala is sleeping in the tree. | Le koala dort dans l'arbre. | i | |
+panda | noun | panda | | | PAN-da | /ˈpændə/ | animaux | Pandas eat bamboo. | Les pandas mangent du bambou. | i | |
+gorilla | noun | gorille | | | go-RIL-la | /ɡəˈrɪlə/ | animaux | Gorillas are very strong. | Les gorilles sont très forts. | i | |
+hippo | noun | hippopotame | | hippopotamus | HIP-po | /ˈhɪpoʊ/ | animaux | The hippo is in the river. | L'hippopotame est dans la rivière. | i | |
+rhino | noun | rhinocéros | | rhinoceros | RHI-no | /ˈraɪnoʊ/ | animaux | The rhino has a big horn. | Le rhinocéros a une grande corne. | i | |
+crocodile | noun | crocodile | | | CROC-o-dile | /ˈkrɑːkədaɪl/ | animaux | Don't swim here, there are crocodiles. | Ne nage pas ici, il y a des crocodiles. | i | |
+turtle | noun | tortue | | tortoise | TUR-tle | /ˈtɝːtl̩/ | animaux | The turtle swims slowly. | La tortue nage lentement. | i | |
+lizard | noun | lézard | | | LIZ-ard | /ˈlɪzɚd/ | animaux | A lizard is sleeping in the sun. | Un lézard dort au soleil. | i | |
+snail | noun | escargot | | | | /sneɪl/ | animaux | The snail is very slow. | L'escargot est très lent. | i | |
+ant | noun | fourmi | | | | /ænt/ | animaux | There are ants in the kitchen. | Il y a des fourmis dans la cuisine. | i | |
+mosquito | noun | moustique | | | mos-QUI-to | /məˈskiːtoʊ/ | animaux | I was bitten by a mosquito. | Je me suis fait piquer par un moustique. | i | |
+ladybird | noun | coccinelle | | ladybug | LA-dy-bird | /ˈleɪdibɝːd/ | animaux | A ladybird landed on my hand. | Une coccinelle s'est posée sur ma main. | i | |
+worm | noun | ver | | | | /wɝːm/ | animaux | Birds eat worms. | Les oiseaux mangent des vers. | i | |
+octopus | noun | pieuvre | | | OC-to-pus | /ˈɑːktəpəs/ | animaux | An octopus has eight arms. | Une pieuvre a huit bras. | i | |
+crab | noun | crabe | | | | /kræb/ | animaux | We caught a crab on the beach. | Nous avons attrapé un crabe sur la plage. | i | |
+lobster | noun | homard | | | LOB-ster | /ˈlɑːbstɚ/ | nourriture; animaux | Lobster is very expensive. | Le homard est très cher. | i | |
+prawn | noun | crevette | | shrimp | | /prɔːn/ | nourriture; animaux | I'd like a prawn salad. | Je voudrais une salade de crevettes. | i | |
+oyster | noun | huître | | | OYS-ter | /ˈɔɪstɚ/ | nourriture | We ate oysters by the sea. | Nous avons mangé des huîtres au bord de la mer. | i | |
+squid | noun | calamar | | | | /skwɪd/ | nourriture; animaux | Fried squid is delicious. | Les calamars frits sont délicieux. | i | |
+donkey | noun | âne | | | DON-key | /ˈdɑːŋki/ | animaux | The donkey is carrying bags. | L'âne porte des sacs. | i | |
+otter | noun | loutre | | | OT-ter | /ˈɑːtɚ/ | animaux | Otters live near rivers. | Les loutres vivent près des rivières. | i | |
+beaver | noun | castor | | | BEA-ver | /ˈbiːvɚ/ | animaux | Beavers build dams. | Les castors construisent des barrages. | i | |
+avocado | noun | avocat | le fruit | | av-o-CA-do | /ˌævəˈkɑːdoʊ/ | nourriture | I eat avocado on toast. | Je mange de l'avocat sur du pain grillé. | i | |
+aubergine | noun | aubergine | | eggplant | AU-ber-gine | /ˈoʊbɚʒiːn/ | nourriture | Cut the aubergine into slices. | Coupe l'aubergine en tranches. | i | |
+broccoli | noun | brocoli | | | BROC-co-li | /ˈbrɑːkəli/ | nourriture | The kids don't like broccoli. | Les enfants n'aiment pas le brocoli. | i | |
+corn | noun | maïs | | | | /kɔːrn/ | nourriture | We grow corn on the farm. | Nous cultivons du maïs à la ferme. | i | |
+coconut | noun | noix de coco | | | CO-co-nut | /ˈkoʊkənʌt/ | nourriture | Coconut water is refreshing. | L'eau de coco est rafraîchissante. | i | |
+kiwi | noun | kiwi | le fruit | | KI-wi | /ˈkiːwiː/ | nourriture | Kiwis are full of vitamin C. | Les kiwis sont pleins de vitamine C. | i | |
+mango | noun | mangue | | | MAN-go | /ˈmæŋɡoʊ/ | nourriture | This mango is very sweet. | Cette mangue est très sucrée. | i | |
+melon | noun | melon | | | MEL-on | /ˈmelən/ | nourriture | Melon is perfect in summer. | Le melon est parfait en été. | i | |
+watermelon | noun | pastèque | | | WA-ter-mel-on | /ˈwɑːtɚmelən/ | nourriture | We shared a big watermelon. | Nous avons partagé une grosse pastèque. | i | |
+blueberry | noun | myrtille | | | BLUE-ber-ry | /ˈbluːberi/ | nourriture | I put blueberries in my yogurt. | Je mets des myrtilles dans mon yaourt. | i | |
+olive | noun | olive | | | OL-ive | /ˈɑːlɪv/ | nourriture | Do you like green olives? | Tu aimes les olives vertes ? | i | |
+chilli | noun | piment | | chili | CHIL-li | /ˈtʃɪli/ | nourriture | Be careful, the chilli is very hot. | Attention, le piment est très fort. | i | |
+ginger | noun | gingembre | | | GIN-ger | /ˈdʒɪndʒɚ/ | nourriture | Ginger tea is good for colds. | Le thé au gingembre est bon contre le rhume. | i | |
+bacon | noun | bacon / lard | | | BA-con | /ˈbeɪkən/ | nourriture | Eggs and bacon for breakfast. | Des œufs au bacon au petit-déjeuner. | i | |
+pancake | noun | crêpe / pancake | | | PAN-cake | /ˈpænkeɪk/ | nourriture | We make pancakes on Sundays. | Nous faisons des crêpes le dimanche. | i | |
+waffle | noun | gaufre | | | WAF-fle | /ˈwɑːfl̩/ | nourriture | A waffle with chocolate, please. | Une gaufre au chocolat, s'il vous plaît. | i | |
+croissant | noun | croissant | | | crois-SANT | /krəˈsɑːnt/ | nourriture | I buy croissants at the bakery. | J'achète des croissants à la boulangerie. | i | |
+noodles | noun | nouilles | | | NOO-dles | /ˈnuːdl̩z/ | nourriture | I love Chinese noodles. | J'adore les nouilles chinoises. | i | |
+popcorn | noun | pop-corn | | | POP-corn | /ˈpɑːpkɔːrn/ | nourriture; loisirs | We eat popcorn at the cinema. | Nous mangeons du pop-corn au cinéma. | i | |
+doughnut | noun | beignet | | donut | DOUGH-nut | /ˈdoʊnʌt/ | nourriture | This doughnut is full of jam. | Ce beignet est plein de confiture. | i | |
+pie | noun | tarte / tourte | | | | /paɪ/ | nourriture | My grandmother makes an apple pie. | Ma grand-mère fait une tarte aux pommes. | i | |
+lollipop | noun | sucette | | | LOL-li-pop | /ˈlɑːlipɑːp/ | nourriture | The child is eating a lollipop. | L'enfant mange une sucette. | i | |
+sushi | noun | sushi | | | SU-shi | /ˈsuːʃi/ | nourriture | Let's order sushi tonight. | Commandons des sushis ce soir. | i | |
+hammer | noun | marteau | | | HAM-mer | /ˈhæmɚ/ | maison | Pass me the hammer. | Passe-moi le marteau. | i | |
+screwdriver | noun | tournevis | | | SCREW-driv-er | /ˈskruːdraɪvɚ/ | maison | I need a small screwdriver. | J'ai besoin d'un petit tournevis. | i | |
+saw | noun | scie | | | | /sɑː/ | maison | He cut the wood with a saw. | Il a coupé le bois avec une scie. | i | |
+ladder | noun | échelle | | | LAD-der | /ˈlædɚ/ | maison | Hold the ladder, please. | Tiens l'échelle, s'il te plaît. | i | |
+magnet | noun | aimant | | | MAG-net | /ˈmæɡnɪt/ | maison | There's a magnet on the fridge. | Il y a un aimant sur le frigo. | i | |
+padlock | noun | cadenas | | | PAD-lock | /ˈpædlɑːk/ | maison | Lock your bike with a padlock. | Attache ton vélo avec un cadenas. | i | |
+bell | noun | cloche / sonnette | | | | /bel/ | maison | The church bells are ringing. | Les cloches de l'église sonnent. | i | |
+broom | noun | balai | | | | /bruːm/ | maison | Use the broom to clean the floor. | Utilise le balai pour nettoyer le sol. | i | |
+bucket | noun | seau | | | BUCK-et | /ˈbʌkɪt/ | maison | Fill the bucket with water. | Remplis le seau d'eau. | i | |
+basket | noun | panier | | | BAS-ket | /ˈbæskɪt/ | maison; shopping | Put the apples in the basket. | Mets les pommes dans le panier. | i | |
+sponge | noun | éponge | | | | /spʌndʒ/ | maison | Clean the table with a sponge. | Nettoie la table avec une éponge. | i | |
+needle | noun | aiguille | | | NEE-dle | /ˈniːdl̩/ | maison | I need a needle and thread. | J'ai besoin d'une aiguille et de fil. | i | |
+thread | noun | fil | à coudre | | | /θred/ | maison | Do you have black thread? | Tu as du fil noir ? | i | |
+wheel | noun | roue | | | | /wiːl/ | transports | The car has a flat wheel. | La voiture a une roue crevée. | i | |
+axe | noun | hache | | ax | | /æks/ | maison | He chops wood with an axe. | Il coupe du bois avec une hache. | i | |
+compass | noun | boussole | | | COM-pass | /ˈkʌmpəs/ | voyage | Take a compass for the walk. | Prends une boussole pour la randonnée. | i | |
+telescope | noun | télescope | | | TEL-e-scope | /ˈteləskoʊp/ | nature | Look at the moon with the telescope. | Regarde la lune avec le télescope. | i | |
+microscope | noun | microscope | | | MI-cro-scope | /ˈmaɪkrəskoʊp/ | école | We used a microscope in class. | Nous avons utilisé un microscope en classe. | i | |
+magnifying glass | noun | loupe | | | | /ˈmæɡnɪfaɪɪŋ ɡlæs/ | école | Read it with a magnifying glass. | Lis-le avec une loupe. | i | |
+briefcase | noun | mallette / porte-documents | | | BRIEF-case | /ˈbriːfkeɪs/ | travail | He carries a leather briefcase. | Il porte une mallette en cuir. | i | |
+paperclip | noun | trombone | | | PA-per-clip | /ˈpeɪpɚklɪp/ | travail | Put a paperclip on the pages. | Mets un trombone sur les pages. | i | |
+ruler | noun | règle | pour tracer | | RUL-er | /ˈruːlɚ/ | école | Draw a line with a ruler. | Trace une ligne avec une règle. | i | |
+alarm clock | noun | réveil | l'objet | | | /əˈlɑːrm klɑːk/ | maison | My alarm clock rings at six. | Mon réveil sonne à six heures. | i | |
+hourglass | noun | sablier | | | HOUR-glass | /ˈaʊrɡlæs/ | temps | Turn the hourglass over. | Retourne le sablier. | i | |
+label | noun | étiquette | | tag | LA-bel | /ˈleɪbəl/ | shopping | Read the label before buying. | Lis l'étiquette avant d'acheter. | i | |
+ribbon | noun | ruban | | | RIB-bon | /ˈrɪbən/ | loisirs | She tied a ribbon around the gift. | Elle a noué un ruban autour du cadeau. | i | |
+shield | noun | bouclier | | | | /ʃiːld/ | quotidien | The knight carried a shield. | Le chevalier portait un bouclier. | i | |
+chain | noun | chaîne | | | | /tʃeɪn/ | quotidien | The bike chain is broken. | La chaîne du vélo est cassée. | i | |
+crown | noun | couronne | | | | /kraʊn/ | personnes | The queen wore a gold crown. | La reine portait une couronne en or. | i | |
+diamond | noun | diamant | | | DI-a-mond | /ˈdaɪəmənd/ | argent | Diamonds are very expensive. | Les diamants sont très chers. | i | |
+mask | noun | masque | | | | /mæsk/ | santé | Wear a mask in the hospital. | Porte un masque à l'hôpital. | i | |
+helmet | noun | casque | de protection | | HEL-met | /ˈhelmɪt/ | transports; sport | Always wear a helmet on a bike. | Porte toujours un casque à vélo. | i | |
+lipstick | noun | rouge à lèvres | | | LIP-stick | /ˈlɪpstɪk/ | vêtements | She wears red lipstick. | Elle porte du rouge à lèvres. | i | |
+purse | noun | porte-monnaie | | | | /pɝːs/ | argent | My purse is in my bag. | Mon porte-monnaie est dans mon sac. | i | |
+toilet paper | noun | papier toilette | | | | /ˈtɔɪlət peɪpɚ/ | maison | We need toilet paper. | Il nous faut du papier toilette. | i | |
+razor | noun | rasoir | | | RA-zor | /ˈreɪzɚ/ | maison | He shaves with a razor. | Il se rase avec un rasoir. | i | |
+safety pin | noun | épingle à nourrice | | | | /ˈseɪfti pɪn/ | maison | Close it with a safety pin. | Ferme-le avec une épingle à nourrice. | i | |
+mailbox | noun | boîte aux lettres | | letterbox | MAIL-box | /ˈmeɪlbɑːks/ | maison | There's a letter in the mailbox. | Il y a une lettre dans la boîte aux lettres. | i | |
+motorbike | noun | moto | | motorcycle | MO-tor-bike | /ˈmoʊtɚbaɪk/ | transports | He rides a motorbike. | Il conduit une moto. | i | |
+scooter | noun | scooter / trottinette | | | SCOO-ter | /ˈskuːtɚ/ | transports | I go to work by scooter. | Je vais au travail en scooter. | i | |
+tractor | noun | tracteur | | | TRAC-tor | /ˈtræktɚ/ | transports; nature | The farmer drives a tractor. | L'agriculteur conduit un tracteur. | i | |
+lorry | noun | camion | | truck | LOR-ry | /ˈlɔːri/ | transports | A lorry blocked the road. | Un camion bloquait la route. | i | |
+helicopter | noun | hélicoptère | | | HEL-i-cop-ter | /ˈhelɪkɑːptɚ/ | transports | A helicopter landed on the roof. | Un hélicoptère s'est posé sur le toit. | i | |
+rocket | noun | fusée | | | ROCK-et | /ˈrɑːkɪt/ | tech | The rocket is going to the moon. | La fusée part vers la lune. | i | |
+ship | noun | navire / paquebot | | | | /ʃɪp/ | transports; voyage | The ship arrived in the port. | Le navire est arrivé au port. | i | |
+canoe | noun | canoë | | | ca-NOE | /kəˈnuː/ | sport | We went down the river by canoe. | Nous avons descendu la rivière en canoë. | i | |
+anchor | noun | ancre | | | AN-chor | /ˈæŋkɚ/ | transports | Drop the anchor here. | Jette l'ancre ici. | i | |
+fire engine | noun | camion de pompiers | | fire truck | | /ˈfaɪr endʒɪn/ | transports; ville | The fire engine arrived quickly. | Le camion de pompiers est arrivé vite. | i | |
+tram | noun | tramway | | streetcar | | /træm/ | transports; ville | Take the tram to the centre. | Prends le tram jusqu'au centre. | i | |
+sledge | noun | luge | | sled | | /sledʒ/ | sport; loisirs | The children love the sledge. | Les enfants adorent la luge. | i | |
+skateboard | noun | skateboard / planche à roulettes | | | SKATE-board | /ˈskeɪtbɔːrd/ | sport | He goes to school on a skateboard. | Il va à l'école en skateboard. | i | |
+parachute | noun | parachute | | | PAR-a-chute | /ˈperəʃuːt/ | sport | He jumped with a parachute. | Il a sauté en parachute. | i | |
+petrol station | noun | station-service | | gas station | | /ˈpetrəl steɪʃən/ | transports | Stop at the next petrol station. | Arrête-toi à la prochaine station-service. | i | |
+medal | noun | médaille | | | MED-al | /ˈmedəl/ | sport | She won a gold medal. | Elle a gagné une médaille d'or. | i | |
+basketball | noun | basket | le sport | | BAS-ket-ball | /ˈbæskɪtbɑːl/ | sport | We play basketball at school. | Nous jouons au basket à l'école. | i | |
+volleyball | noun | volley | | | VOL-ley-ball | /ˈvɑːlibɑːl/ | sport | Let's play volleyball on the beach. | Jouons au volley sur la plage. | i | |
+rugby | noun | rugby | | | RUG-by | /ˈrʌɡbi/ | sport | Rugby is popular in the south. | Le rugby est populaire dans le sud. | i | |
+baseball | noun | baseball | | | BASE-ball | /ˈbeɪsbɑːl/ | sport | Baseball is big in the USA. | Le baseball est très populaire aux États-Unis. | i | |
+golf | noun | golf | | | | /ɡɑːlf/ | sport | My father plays golf. | Mon père joue au golf. | i | |
+boxing | noun | boxe | | | BOX-ing | /ˈbɑːksɪŋ/ | sport | He does boxing twice a week. | Il fait de la boxe deux fois par semaine. | i | |
+archery | noun | tir à l'arc | | | ARCH-er-y | /ˈɑːrtʃəri/ | sport | Archery needs a lot of concentration. | Le tir à l'arc demande beaucoup de concentration. | i | |
+surfing | noun | surf | | | SURF-ing | /ˈsɝːfɪŋ/ | sport | We go surfing in Biarritz. | Nous faisons du surf à Biarritz. | i | |
+skating | noun | patinage | | ice skating | SKAT-ing | /ˈskeɪtɪŋ/ | sport | Skating is fun in winter. | Le patinage, c'est amusant en hiver. | i | |
+bowling | noun | bowling | | | BOWL-ing | /ˈboʊlɪŋ/ | loisirs | Let's go bowling on Friday. | Allons au bowling vendredi. | i | |
+dice | noun | dé / dés | | die | | /daɪs/ | loisirs | Roll the dice! | Lance les dés ! | i | |
+puzzle | noun | puzzle / casse-tête | | | PUZ-zle | /ˈpʌzl̩/ | loisirs | We did a 1,000-piece puzzle. | Nous avons fait un puzzle de 1 000 pièces. | i | |
+balloon | noun | ballon de baudruche | | | bal-LOON | /bəˈluːn/ | loisirs | The children are playing with balloons. | Les enfants jouent avec des ballons. | i | |
+kite | noun | cerf-volant | | | | /kaɪt/ | loisirs | Let's fly a kite on the beach. | Faisons voler un cerf-volant sur la plage. | i | |
+trumpet | noun | trompette | | | TRUM-pet | /ˈtrʌmpɪt/ | loisirs | He plays the trumpet in a band. | Il joue de la trompette dans un groupe. | i | |
+saxophone | noun | saxophone | | sax | SAX-o-phone | /ˈsæksəfoʊn/ | loisirs | She plays the saxophone. | Elle joue du saxophone. | i | |
+accordion | noun | accordéon | | | ac-COR-di-on | /əˈkɔːrdiən/ | loisirs | My grandfather plays the accordion. | Mon grand-père joue de l'accordéon. | i | |
+video game | noun | jeu vidéo | | | | /ˈvɪdioʊ ɡeɪm/ | loisirs; tech | He plays video games all day. | Il joue aux jeux vidéo toute la journée. | i | |
+magic wand | noun | baguette magique | | | | /ˈmædʒɪk wɑːnd/ | loisirs | The fairy has a magic wand. | La fée a une baguette magique. | i | |
+hut | noun | cabane / hutte | | | | /hʌt/ | nature | We slept in a mountain hut. | Nous avons dormi dans une cabane de montagne. | i | |
+mosque | noun | mosquée | | | | /mɑːsk/ | ville | There's a beautiful mosque in the old town. | Il y a une belle mosquée dans la vieille ville. | i | |
+temple | noun | temple | | | TEM-ple | /ˈtempəl/ | ville; voyage | We visited an old temple in Japan. | Nous avons visité un vieux temple au Japon. | i | |
+fountain | noun | fontaine | | | FOUN-tain | /ˈfaʊntən/ | ville | Throw a coin in the fountain. | Jette une pièce dans la fontaine. | i | |
+circus | noun | cirque | | | CIR-cus | /ˈsɝːkəs/ | loisirs | The circus is in town. | Le cirque est en ville. | i | |
+statue | noun | statue | | | STAT-ue | /ˈstætʃuː/ | ville | There's a statue in the square. | Il y a une statue sur la place. | i | |
+ferris wheel | noun | grande roue | | | | /ˈferɪs wiːl/ | loisirs | Let's go on the ferris wheel. | Allons faire un tour de grande roue. | i | |
+roller coaster | noun | montagnes russes | | | | /ˈroʊlɚ koʊstɚ/ | loisirs | I'm afraid of roller coasters. | J'ai peur des montagnes russes. | i | |
+volcano | noun | volcan | | | vol-CA-no | /vɑːlˈkeɪnoʊ/ | nature | Etna is an active volcano. | L'Etna est un volcan actif. | i | |
+cactus | noun | cactus | | | CAC-tus | /ˈkæktəs/ | nature | Cactuses need little water. | Les cactus ont besoin de peu d'eau. | i | |
+palm tree | noun | palmier | | | | /ˈpɑːm triː/ | nature; voyage | We relaxed under a palm tree. | Nous nous sommes détendus sous un palmier. | i | |
+sunflower | noun | tournesol | | | SUN-flow-er | /ˈsʌnflaʊɚ/ | nature | The field is full of sunflowers. | Le champ est plein de tournesols. | i | |
+rose | noun | rose | la fleur | | | /roʊz/ | nature | He gave her a red rose. | Il lui a offert une rose rouge. | i | |
+bouquet | noun | bouquet | de fleurs | | bou-QUET | /buːˈkeɪ/ | nature; loisirs | What a beautiful bouquet! | Quel beau bouquet ! | i | |
+shell | noun | coquillage | | seashell | | /ʃel/ | nature | The children collect shells. | Les enfants ramassent des coquillages. | i | |
+feather | noun | plume | | | FEATH-er | /ˈfeðɚ/ | animaux | The bird lost a feather. | L'oiseau a perdu une plume. | i | |
+nest | noun | nid | | | | /nest/ | animaux; nature | There's a nest in the tree. | Il y a un nid dans l'arbre. | i | |
+tornado | noun | tornade | | | tor-NA-do | /tɔːrˈneɪdoʊ/ | météo | The tornado destroyed many houses. | La tornade a détruit beaucoup de maisons. | i | |
+comet | noun | comète | | | COM-et | /ˈkɑːmɪt/ | nature | We saw a comet in the sky. | Nous avons vu une comète dans le ciel. | i | |
+lungs | noun | poumons | | | | /lʌŋz/ | corps; santé | Smoking damages your lungs. | Fumer abîme les poumons. | i | |
+skull | noun | crâne | | | | /skʌl/ | corps | The skull protects the brain. | Le crâne protège le cerveau. | i | |
+bandage | noun | pansement / bandage | | plaster | BAN-dage | /ˈbændɪdʒ/ | santé | Put a bandage on the cut. | Mets un pansement sur la coupure. | i | |
+injection | noun | piqûre / injection | | shot | in-JEC-tion | /ɪnˈdʒekʃən/ | santé | The nurse gave me an injection. | L'infirmière m'a fait une piqûre. | i | |
+crutches | noun | béquilles | | | CRUTCH-es | /ˈkrʌtʃɪz/ | santé | He walks with crutches. | Il marche avec des béquilles. | i | |
+wheelchair | noun | fauteuil roulant | | | WHEEL-chair | /ˈwiːltʃer/ | santé | The building has wheelchair access. | Le bâtiment est accessible en fauteuil roulant. | i | |
+X-ray | noun | radio / radiographie | | | | /ˈeks reɪ/ | santé | The X-ray shows a broken bone. | La radio montre un os cassé. | i | |

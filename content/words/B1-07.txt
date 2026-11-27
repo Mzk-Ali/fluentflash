@@ -1,0 +1,132 @@
+# B1 — lot 7 : société, médias, culture, santé + verbes et adjectifs complémentaires
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+ambition | noun | ambition | | | am-BI-tion | /æmˈbɪʃən/ | travail; caractère | Her ambition is to become a doctor. | Son ambition est de devenir médecin. | | |
+appearance | noun | apparence / apparition | | | ap-PEAR-ance | /əˈpɪrəns/ | description | Don't judge people by their appearance. | Ne juge pas les gens sur leur apparence. | | |
+author | noun | auteur | | writer | AU-thor | /ˈɑːθɚ/ | loisirs | Who is the author of this book? | Qui est l'auteur de ce livre ? | | |
+campaign | noun | campagne | électorale, publicitaire | | cam-PAIGN | /kæmˈpeɪn/ | communication | They launched a new campaign. | Ils ont lancé une nouvelle campagne. | | ≠ campagne (= countryside) |
+ceremony | noun | cérémonie | | | CER-e-mo-ny | /ˈserəmoʊni/ | loisirs | The ceremony starts at noon. | La cérémonie commence à midi. | | |
+champion | noun | champion | | | CHAM-pi-on | /ˈtʃæmpiən/ | sport | She's the world champion. | C'est la championne du monde. | | |
+channel | noun | chaîne | de télévision | | CHAN-nel | /ˈtʃænəl/ | loisirs; tech | What's on the other channel? | Qu'est-ce qu'il y a sur l'autre chaîne ? | | |
+client | noun | client | d'un professionnel | customer | CLI-ent | /ˈklaɪənt/ | travail | I have a meeting with a client. | J'ai un rendez-vous avec un client. | | |
+competitor | noun | concurrent | | rival | com-PET-i-tor | /kəmˈpetɪtɚ/ | travail; sport | They're our main competitor. | C'est notre principal concurrent. | | |
+connection | noun | connexion / lien | | | con-NEC-tion | /kəˈnekʃən/ | tech | The internet connection is slow. | La connexion internet est lente. | | |
+consequence | noun | conséquence | | | CON-se-quence | /ˈkɑːnsəkwens/ | grammaire | You must accept the consequences. | Tu dois accepter les conséquences. | | |
+contest | noun | concours | | competition | CON-test | /ˈkɑːntest/ | loisirs | She won a singing contest. | Elle a gagné un concours de chant. | | |
+courage | noun | courage | | bravery | COUR-age | /ˈkɝːɪdʒ/ | caractère | It takes courage to say no. | Il faut du courage pour dire non. | | |
+court | noun | tribunal / terrain | | | | /kɔːrt/ | ville; sport | He has to go to court. | Il doit aller au tribunal. | | |
+creature | noun | créature | | | CREA-ture | /ˈkriːtʃɚ/ | animaux | Strange creatures live in the sea. | D'étranges créatures vivent dans la mer. | | |
+custom | noun | coutume | | tradition | CUS-tom | /ˈkʌstəm/ | voyage | It's an old local custom. | C'est une vieille coutume locale. | | |
+decade | noun | décennie | | | DEC-ade | /ˈdekeɪd/ | temps | Prices have doubled in a decade. | Les prix ont doublé en dix ans. | | |
+delay | noun | retard | | | de-LAY | /dɪˈleɪ/ | transports | Sorry for the delay. | Désolé pour le retard. | | |
+emotion | noun | émotion | | feeling | e-MO-tion | /ɪˈmoʊʃən/ | émotions | He doesn't show his emotions. | Il ne montre pas ses émotions. | | |
+expedition | noun | expédition | voyage d'exploration | | ex-pe-DI-tion | /ˌekspəˈdɪʃən/ | voyage | They went on an expedition to the Arctic. | Ils sont partis en expédition dans l'Arctique. | | |
+explorer | noun | explorateur | | | ex-PLOR-er | /ɪkˈsplɔːrɚ/ | voyage | He was a famous explorer. | C'était un explorateur célèbre. | | |
+factor | noun | facteur | élément | | FAC-tor | /ˈfæktɚ/ | travail | Price is an important factor. | Le prix est un facteur important. | | ≠ facteur (= postman) |
+fan | noun | fan / supporter | | supporter | | /fæn/ | sport; loisirs | I'm a big fan of this band. | Je suis un grand fan de ce groupe. | | |
+fiction | noun | fiction | | | FIC-tion | /ˈfɪkʃən/ | loisirs | I prefer fiction to biographies. | Je préfère la fiction aux biographies. | | |
+flavour | noun | goût / parfum | d'un aliment | flavor; taste | FLA-vour | /ˈfleɪvɚ/ | nourriture | Which ice cream flavour do you want? | Quel parfum de glace tu veux ? | | |
+flood | noun | inondation | | | | /flʌd/ | météo; nature | The flood destroyed many houses. | L'inondation a détruit beaucoup de maisons. | | |
+gallery | noun | galerie | d'art | | GAL-ler-y | /ˈɡæləri/ | loisirs; ville | We visited an art gallery. | Nous avons visité une galerie d'art. | | |
+guy | noun | type / mec | | bloke | | /ɡaɪ/ | personnes | He's a nice guy. | C'est un type sympa. | | |
+headline | noun | gros titre | | | HEAD-line | /ˈhedlaɪn/ | communication | Did you see today's headlines? | Tu as vu les gros titres aujourd'hui ? | | |
+heat | noun | chaleur | | | | /hiːt/ | météo | I can't stand the heat. | Je ne supporte pas la chaleur. | | |
+horror | noun | horreur | | | HOR-ror | /ˈhɔːrɚ/ | loisirs; émotions | I don't like horror films. | Je n'aime pas les films d'horreur. | | |
+host | noun | hôte / présentateur | | | | /hoʊst/ | loisirs | Thank our host for the dinner. | Remercie notre hôte pour le dîner. | | |
+instruction | noun | consigne / instruction | | | in-STRUC-tion | /ɪnˈstrʌkʃən/ | école; travail | Read the instructions carefully. | Lis attentivement les instructions. | | |
+instrument | noun | instrument | | | IN-stru-ment | /ˈɪnstrəmənt/ | loisirs | Do you play an instrument? | Tu joues d'un instrument ? | | |
+laboratory | noun | laboratoire | | lab | LAB-ora-to-ry | /ˈlæbrətɔːri/ | école; travail | She works in a laboratory. | Elle travaille dans un laboratoire. | | |
+liquid | noun | liquide | | | LIQ-uid | /ˈlɪkwɪd/ | nourriture | You can't take liquids on the plane. | On ne peut pas prendre de liquides dans l'avion. | | |
+location | noun | emplacement / lieu | | place | lo-CA-tion | /loʊˈkeɪʃən/ | ville | The hotel is in a great location. | L'hôtel est très bien situé. | | ≠ location (= rental) |
+membership | noun | adhésion / abonnement | | | MEM-ber-ship | /ˈmembɚʃɪp/ | loisirs; sport | Gym membership is expensive here. | L'abonnement à la salle est cher ici. | | |
+memory | noun | mémoire / souvenir | | | MEM-o-ry | /ˈmeməri/ | émotions | I have a bad memory for names. | Je n'ai pas la mémoire des noms. | | |
+military | noun | armée | | army | MIL-i-tar-y | /ˈmɪləteri/ | travail | He joined the military at 18. | Il est entré dans l'armée à 18 ans. | | |
+minister | noun | ministre | | | MIN-is-ter | /ˈmɪnɪstɚ/ | travail | The minister gave a speech. | Le ministre a fait un discours. | | |
+mystery | noun | mystère | | | MYS-ter-y | /ˈmɪstəri/ | loisirs | It's still a mystery. | Ça reste un mystère. | | |
+occasion | noun | occasion / événement | | | oc-CA-sion | /əˈkeɪʒən/ | loisirs | It's a special occasion. | C'est une occasion spéciale. | | ≠ occasion (= bargain) |
+opponent | noun | adversaire | | | op-PO-nent | /əˈpoʊnənt/ | sport | He beat his opponent easily. | Il a battu son adversaire facilement. | | |
+option | noun | option / choix | | choice | OP-tion | /ˈɑːpʃən/ | quotidien | We have no other option. | Nous n'avons pas d'autre choix. | | |
+orchestra | noun | orchestre | | | OR-ches-tra | /ˈɔːrkɪstrə/ | loisirs | She plays violin in an orchestra. | Elle joue du violon dans un orchestre. | | |
+packet | noun | paquet / sachet | | pack | PACK-et | /ˈpækɪt/ | shopping; nourriture | A packet of crisps, please. | Un paquet de chips, s'il vous plaît. | | |
+performance | noun | représentation / performance | | | per-FOR-mance | /pɚˈfɔːrməns/ | loisirs; travail | The performance starts at eight. | La représentation commence à vingt heures. | | |
+phrase | noun | expression / locution | | | | /freɪz/ | école; communication | Learn this useful phrase. | Apprends cette expression utile. | | ≠ phrase (= sentence) |
+poll | noun | sondage | | survey | | /poʊl/ | communication | The latest poll shows he's ahead. | Le dernier sondage le montre en tête. | | |
+president | noun | président | | | PRES-i-dent | /ˈprezɪdənt/ | travail | The president lives in the White House. | Le président vit à la Maison Blanche. | | |
+priest | noun | prêtre | | | | /priːst/ | personnes | The priest married them. | Le prêtre les a mariés. | | |
+proposal | noun | proposition / demande en mariage | | | pro-PO-sal | /prəˈpoʊzəl/ | travail | They accepted our proposal. | Ils ont accepté notre proposition. | | |
+pub | noun | pub / bar | | bar | | /pʌb/ | loisirs; ville | Let's meet at the pub. | Retrouvons-nous au pub. | | |
+quarter | noun | quart / trimestre | | | QUAR-ter | /ˈkwɔːrtɚ/ | nombres; temps | A quarter of the students are French. | Un quart des étudiants sont français. | | |
+region | noun | région | | | RE-gion | /ˈriːdʒən/ | voyage | It's a wine region. | C'est une région viticole. | | |
+reply | noun | réponse | à un message | answer | re-PLY | /rɪˈplaɪ/ | communication | I'm still waiting for a reply. | J'attends toujours une réponse. | | |
+request | noun | demande / requête | | | re-QUEST | /rɪˈkwest/ | communication | I have a small request. | J'ai une petite demande. | | |
+route | noun | itinéraire / trajet | | way | | /ruːt/ | transports; voyage | What's the fastest route? | Quel est l'itinéraire le plus rapide ? | | |
+routine | noun | routine | | | rou-TINE | /ruːˈtiːn/ | quotidien | Exercise is part of my routine. | Le sport fait partie de ma routine. | | |
+row | noun | rang / rangée | | line | | /roʊ/ | loisirs | We sat in the front row. | Nous étions assis au premier rang. | | |
+season | noun | saison | | | SEA-son | /ˈsiːzən/ | temps; météo | Autumn is my favourite season. | L'automne est ma saison préférée. | | |
+sector | noun | secteur | | | SEC-tor | /ˈsektɚ/ | travail | He works in the public sector. | Il travaille dans le secteur public. | | |
+shade | noun | ombre / nuance | | | | /ʃeɪd/ | météo; couleurs | Let's sit in the shade. | Asseyons-nous à l'ombre. | | |
+signal | noun | signal / réseau | | | SIG-nal | /ˈsɪɡnəl/ | tech | There's no signal here. | Il n'y a pas de réseau ici. | | |
+silence | noun | silence | | | SI-lence | /ˈsaɪləns/ | communication | There was a long silence. | Il y a eu un long silence. | | |
+site | noun | site / chantier | | | | /saɪt/ | travail; ville | He works on a building site. | Il travaille sur un chantier. | | |
+soil | noun | terre / sol | | earth | | /sɔɪl/ | nature | The soil is very dry. | La terre est très sèche. | | |
+spirit | noun | esprit / moral | | | SPIR-it | /ˈspɪrɪt/ | émotions | The team spirit is great. | L'esprit d'équipe est excellent. | | |
+spot | noun | endroit / tache / bouton | | | | /spɑːt/ | ville | It's a nice spot for a picnic. | C'est un bel endroit pour un pique-nique. | | |
+stranger | noun | inconnu | une personne | | STRAN-ger | /ˈstreɪndʒɚ/ | personnes | Don't talk to strangers. | Ne parle pas aux inconnus. | | ≠ étranger (= foreigner) |
+studio | noun | studio / atelier | | | STU-di-o | /ˈstuːdioʊ/ | loisirs; travail | The band is in the studio. | Le groupe est en studio. | | |
+surface | noun | surface | | | SUR-face | /ˈsɝːfɪs/ | nature | The surface of the lake was calm. | La surface du lac était calme. | | |
+symptom | noun | symptôme | | | SYMP-tom | /ˈsɪmptəm/ | santé | What are your symptoms? | Quels sont vos symptômes ? | | |
+tank | noun | réservoir / char | | | | /tæŋk/ | transports | Fill up the tank, please. | Faites le plein, s'il vous plaît. | | |
+technique | noun | technique | | method | tech-NIQUE | /tekˈniːk/ | travail; sport | You need a good technique. | Il faut une bonne technique. | | |
+tenant | noun | locataire | | | TEN-ant | /ˈtenənt/ | maison | The new tenants arrive tomorrow. | Les nouveaux locataires arrivent demain. | | |
+theme | noun | thème | | topic | | /θiːm/ | école | The theme of the party is the 80s. | Le thème de la fête, c'est les années 80. | | |
+theory | noun | théorie | | | THE-o-ry | /ˈθiːəri/ | école | In theory, it should work. | En théorie, ça devrait marcher. | | |
+thief | noun | voleur | | robber | | /θiːf/ | ville | The thief took my wallet. | Le voleur a pris mon portefeuille. | | |
+tournament | noun | tournoi | | | TOUR-na-ment | /ˈtʊrnəmənt/ | sport | They won the tennis tournament. | Ils ont gagné le tournoi de tennis. | | |
+trap | noun | piège | | | | /træp/ | quotidien | It's a trap! | C'est un piège ! | | |
+treatment | noun | traitement / soin | | | TREAT-ment | /ˈtriːtmənt/ | santé | The treatment worked well. | Le traitement a bien marché. | | |
+tune | noun | air / mélodie | | melody | | /tuːn/ | loisirs | I can't get this tune out of my head. | Je n'arrive pas à me sortir cet air de la tête. | | |
+union | noun | syndicat / union | | | UN-ion | /ˈjuːnjən/ | travail | He's a member of the union. | Il est membre du syndicat. | | |
+vehicle | noun | véhicule | | | VE-hi-cle | /ˈviːɪkəl/ | transports | Park your vehicle here. | Garez votre véhicule ici. | | |
+venue | noun | lieu | d'un événement | | VEN-ue | /ˈvenjuː/ | loisirs | The venue holds 5,000 people. | La salle peut accueillir 5 000 personnes. | | |
+visitor | noun | visiteur | | guest | VIS-i-tor | /ˈvɪzɪtɚ/ | voyage | The museum gets many visitors. | Le musée reçoit beaucoup de visiteurs. | | |
+warning | noun | avertissement | | | WARN-ing | /ˈwɔːrnɪŋ/ | communication | This is your last warning. | C'est ton dernier avertissement. | | |
+witness | noun | témoin | | | WIT-ness | /ˈwɪtnəs/ | personnes | Were there any witnesses? | Il y avait des témoins ? | | |
+wound | noun | blessure / plaie | | injury | | /wuːnd/ | santé; corps | The wound is healing well. | La plaie cicatrise bien. | | |
+envy | verb | envier | | | EN-vy | /ˈenvi/ | émotions | I envy your patience. | J'envie ta patience. | | |
+persuade | verb | persuader / convaincre | | convince | per-SUADE | /pɚˈsweɪd/ | communication | I persuaded him to come. | Je l'ai convaincu de venir. | | |
+swear | verb | jurer | | | | /swer/ | communication | I swear it wasn't me. | Je te jure que ce n'était pas moi. | | |
+selfish | adj | égoïste | | | SELF-ish | /ˈselfɪʃ/ | caractère | That's a selfish thing to do. | C'est égoïste de faire ça. | | |
+anniversary | noun | anniversaire | de mariage, d'un événement | | an-ni-VER-sa-ry | /ˌænɪˈvɝːsəri/ | famille; loisirs | It's our wedding anniversary today. | C'est notre anniversaire de mariage aujourd'hui. | | ≠ anniversaire (= birthday) |
+bargain | noun | bonne affaire | | good deal | BAR-gain | /ˈbɑːrɡən/ | shopping; argent | Only ten euros? What a bargain! | Seulement dix euros ? Quelle bonne affaire ! | | |
+biography | noun | biographie | | | bi-OG-ra-phy | /baɪˈɑːɡrəfi/ | loisirs | I'm reading a biography of Einstein. | Je lis une biographie d'Einstein. | | |
+burglar | noun | cambrioleur | | | BUR-glar | /ˈbɝːɡlɚ/ | ville; maison | A burglar broke into the house. | Un cambrioleur est entré dans la maison. | | |
+cartoon | noun | dessin animé | | | car-TOON | /kɑːrˈtuːn/ | loisirs | The kids are watching cartoons. | Les enfants regardent des dessins animés. | | |
+category | noun | catégorie | | | CAT-e-go-ry | /ˈkætəɡɔːri/ | école | Put the words into categories. | Classe les mots par catégories. | | |
+cave | noun | grotte | | | | /keɪv/ | nature | We explored a cave by the sea. | Nous avons exploré une grotte au bord de la mer. | | ≠ cave (= cellar) |
+climate | noun | climat | | | CLI-mate | /ˈklaɪmət/ | météo; nature | The climate is changing. | Le climat change. | | |
+collection | noun | collection | | | col-LEC-tion | /kəˈlekʃən/ | loisirs | He has a huge stamp collection. | Il a une énorme collection de timbres. | | |
+committee | noun | comité | | | com-MIT-tee | /kəˈmɪti/ | travail | The committee meets every Monday. | Le comité se réunit tous les lundis. | | |
+compliment | noun | compliment | | | COM-pli-ment | /ˈkɑːmplɪmənt/ | communication | Thanks for the compliment! | Merci pour le compliment ! | | |
+crisis | noun | crise | | | CRI-sis | /ˈkraɪsɪs/ | argent; travail | The country is in crisis. | Le pays est en crise. | | |
+critic | noun | critique | la personne | | CRIT-ic | /ˈkrɪtɪk/ | loisirs | The critics loved the film. | Les critiques ont adoré le film. | | |
+engine | noun | moteur | | motor | EN-gine | /ˈendʒɪn/ | transports | The engine won't start. | Le moteur ne démarre pas. | | |
+entertainment | noun | divertissement | | | en-ter-TAIN-ment | /ˌentɚˈteɪnmənt/ | loisirs | There's live entertainment every night. | Il y a des spectacles tous les soirs. | | |
+funeral | noun | enterrement / obsèques | | | FU-ner-al | /ˈfjuːnərəl/ | famille | The funeral is on Friday. | L'enterrement a lieu vendredi. | | |
+gossip | noun | ragots / commérages | | | GOS-sip | /ˈɡɑːsɪp/ | communication | Don't listen to gossip. | N'écoute pas les ragots. | | |
+graduate | noun | diplômé | | | GRAD-u-ate | /ˈɡrædʒuət/ | école | She's a law graduate. | Elle est diplômée en droit. | | |
+identity | noun | identité | | | i-DEN-ti-ty | /aɪˈdentəti/ | personnes | They checked my identity. | Ils ont vérifié mon identité. | | |
+league | noun | championnat / ligue | | | | /liːɡ/ | sport | They play in the top league. | Ils jouent en première division. | | |
+librarian | noun | bibliothécaire | | | li-BRAR-i-an | /laɪˈbreriən/ | travail | Ask the librarian for help. | Demande de l'aide au bibliothécaire. | | ≠ libraire (= bookseller) |
+majority | noun | majorité | | | ma-JOR-i-ty | /məˈdʒɔːrəti/ | nombres | The majority of people agree. | La majorité des gens sont d'accord. | | |
+marriage | noun | mariage | l'union | | MAR-riage | /ˈmerɪdʒ/ | famille | They have a happy marriage. | Ils forment un couple heureux. | | |
+nightmare | noun | cauchemar | | bad dream | NIGHT-mare | /ˈnaɪtmer/ | émotions | I had a terrible nightmare. | J'ai fait un cauchemar horrible. | | |
+outfit | noun | tenue | vestimentaire | | OUT-fit | /ˈaʊtfɪt/ | vêtements | I love your outfit! | J'adore ta tenue ! | | |
+partner | noun | partenaire / conjoint | | | PART-ner | /ˈpɑːrtnɚ/ | famille; travail | Is your partner coming tonight? | Ton conjoint vient ce soir ? | | |
+pleasure | noun | plaisir | | | PLEAS-ure | /ˈpleʒɚ/ | émotions | It's a pleasure to meet you. | Ravi de vous rencontrer. | | |
+punishment | noun | punition | | | PUN-ish-ment | /ˈpʌnɪʃmənt/ | école | That's a harsh punishment. | C'est une punition sévère. | | |
+rumour | noun | rumeur | | rumor | RU-mour | /ˈruːmɚ/ | communication | It's just a rumour. | Ce n'est qu'une rumeur. | | |
+savings | noun | économies | | | SAV-ings | /ˈseɪvɪŋz/ | argent | I spent all my savings on a car. | J'ai dépensé toutes mes économies pour une voiture. | | |
+scenery | noun | paysage / décor | | landscape | SCE-ner-y | /ˈsiːnəri/ | nature; voyage | The scenery in Scotland is amazing. | Les paysages en Écosse sont incroyables. | | |
+tax | noun | impôt / taxe | | | | /tæks/ | argent | We pay a lot of tax. | Nous payons beaucoup d'impôts. | | |
+threat | noun | menace | | | | /θret/ | communication | Is that a threat? | C'est une menace ? | | |
+volunteer | noun | bénévole | | | vol-un-TEER | /ˌvɑːlənˈtɪr/ | travail | She works as a volunteer. | Elle travaille comme bénévole. | | |
+weapon | noun | arme | | | WEAP-on | /ˈwepən/ | ville | The police found a weapon. | La police a trouvé une arme. | | |

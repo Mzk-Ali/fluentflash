@@ -1,0 +1,151 @@
+# B1 — lot 5 : adverbes, connecteurs, prépositions, verbes (suite)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+absolutely | adv | absolument | | | AB-so-lute-ly | /ˈæbsəluːtli/ | communication | You're absolutely right. | Tu as absolument raison. | | |
+accidentally | adv | par erreur / accidentellement | | by accident | ac-ci-DEN-tal-ly | /ˌæksɪˈdentəli/ | quotidien | I accidentally deleted the file. | J'ai supprimé le fichier par erreur. | | |
+afterwards | adv | après coup / par la suite | | afterward | AF-ter-wards | /ˈæftɚwɚdz/ | temps | We had dinner and went for a walk afterwards. | Nous avons dîné, puis nous sommes allés nous promener. | | |
+ahead | adv | devant / en avance | | | a-HEAD | /əˈhed/ | mouvement | Go straight ahead. | Allez tout droit. | | |
+apparently | adv | apparemment | | | ap-PAR-ent-ly | /əˈperəntli/ | communication | Apparently, the shop is closed. | Apparemment, le magasin est fermé. | | |
+approximately | adv | environ / approximativement | | about | ap-PROX-i-mate-ly | /əˈprɑːksɪmətli/ | nombres | It takes approximately two hours. | Ça prend environ deux heures. | | |
+automatically | adv | automatiquement | | | au-to-MAT-i-cal-ly | /ˌɑːtəˈmætɪkəli/ | tech | The door opens automatically. | La porte s'ouvre automatiquement. | | |
+badly | adv | mal | | | BAD-ly | /ˈbædli/ | description | I slept badly last night. | J'ai mal dormi cette nuit. | | |
+basically | adv | en gros / fondamentalement | | | BA-si-cal-ly | /ˈbeɪsɪkəli/ | communication | Basically, he wants more money. | En gros, il veut plus d'argent. | | |
+besides | adv | d'ailleurs / en plus | | | be-SIDES | /bɪˈsaɪdz/ | communication | I'm too tired. Besides, it's late. | Je suis trop fatigué. D'ailleurs, il est tard. | | |
+briefly | adv | brièvement | | | BRIEF-ly | /ˈbriːfli/ | communication | Can you explain briefly? | Tu peux expliquer brièvement ? | | |
+certainly | adv | certainement | | | CER-tain-ly | /ˈsɝːtənli/ | communication | I'll certainly come. | Je viendrai certainement. | | |
+clearly | adv | clairement | | | CLEAR-ly | /ˈklɪrli/ | communication | Please speak clearly. | Parle clairement, s'il te plaît. | | |
+completely | adv | complètement | | | com-PLETE-ly | /kəmˈpliːtli/ | description | I completely forgot! | J'ai complètement oublié ! | | |
+constantly | adv | constamment | | | CON-stant-ly | /ˈkɑːnstəntli/ | temps | He's constantly on his phone. | Il est constamment sur son téléphone. | | |
+currently | adv | actuellement | | | CUR-rent-ly | /ˈkɝːəntli/ | temps | She's currently living in Berlin. | Elle vit actuellement à Berlin. | | |
+definitely | adv | sans aucun doute | | | DEF-i-nite-ly | /ˈdefənətli/ | communication | I'll definitely be there. | J'y serai sans faute. | | |
+deliberately | adv | exprès / délibérément | | on purpose | de-LIB-er-ate-ly | /dɪˈlɪbɚətli/ | quotidien | He did it deliberately. | Il l'a fait exprès. | | |
+directly | adv | directement | | | di-RECT-ly | /dəˈrektli/ | voyage | Go directly to the station. | Va directement à la gare. | | |
+eventually | adv | finalement / au bout du compte | | | e-VEN-tu-al-ly | /ɪˈventʃuəli/ | temps | Eventually, we found the hotel. | Finalement, nous avons trouvé l'hôtel. | | ≠ éventuellement (= possibly) |
+exactly | adv | exactement | | | ex-ACT-ly | /ɪɡˈzæktli/ | communication | That's exactly what I mean. | C'est exactement ce que je veux dire. | | |
+extremely | adv | extrêmement | | | ex-TREME-ly | /ɪkˈstriːmli/ | description | It's extremely hot today. | Il fait extrêmement chaud aujourd'hui. | | |
+firstly | adv | premièrement / d'abord | | first | FIRST-ly | /ˈfɝːstli/ | communication | Firstly, I want to thank you. | Tout d'abord, je veux te remercier. | | |
+fortunately | adv | heureusement | | luckily | FOR-tu-nate-ly | /ˈfɔːrtʃənətli/ | émotions | Fortunately, nobody was hurt. | Heureusement, personne n'a été blessé. | | |
+unfortunately | adv | malheureusement | | | un-FOR-tu-nate-ly | /ʌnˈfɔːrtʃənətli/ | émotions | Unfortunately, I can't come. | Malheureusement, je ne peux pas venir. | | |
+frankly | adv | franchement | | | FRANK-ly | /ˈfræŋkli/ | communication | Frankly, I don't care. | Franchement, ça m'est égal. | | |
+fully | adv | pleinement / entièrement | | | FUL-ly | /ˈfʊli/ | description | The hotel is fully booked. | L'hôtel est complet. | | |
+generally | adv | en général | | | GEN-er-al-ly | /ˈdʒenərəli/ | temps | I generally get up early. | En général, je me lève tôt. | | |
+gently | adv | doucement / délicatement | | | GENT-ly | /ˈdʒentli/ | description | Close the door gently. | Ferme la porte doucement. | | |
+gradually | adv | progressivement | | | GRAD-u-al-ly | /ˈɡrædʒuəli/ | temps | The weather is gradually getting better. | Le temps s'améliore progressivement. | | |
+hardly | adv | à peine / presque pas | | | HARD-ly | /ˈhɑːrdli/ | description | I can hardly hear you. | Je t'entends à peine. | | |
+highly | adv | hautement / très | | | HIGH-ly | /ˈhaɪli/ | description | I highly recommend this book. | Je recommande vivement ce livre. | | |
+honestly | adv | honnêtement | | | HON-est-ly | /ˈɑːnɪstli/ | communication | Honestly, I don't know. | Honnêtement, je ne sais pas. | | |
+hopefully | adv | avec un peu de chance | | | HOPE-ful-ly | /ˈhoʊpfəli/ | émotions | Hopefully, it won't rain. | Avec un peu de chance, il ne pleuvra pas. | | |
+increasingly | adv | de plus en plus | | | in-CREAS-ing-ly | /ɪnˈkriːsɪŋli/ | temps | It's increasingly difficult to find a flat. | C'est de plus en plus difficile de trouver un appartement. | | |
+indeed | adv | en effet / vraiment | | | in-DEED | /ɪnˈdiːd/ | communication | It was indeed a great day. | Ce fut en effet une belle journée. | | |
+instantly | adv | instantanément | | | IN-stant-ly | /ˈɪnstəntli/ | temps | I recognized him instantly. | Je l'ai reconnu tout de suite. | | |
+largely | adv | en grande partie | | | LARGE-ly | /ˈlɑːrdʒli/ | description | The success is largely due to luck. | Le succès est en grande partie dû à la chance. | | |
+mainly | adv | principalement | | | MAIN-ly | /ˈmeɪnli/ | description | The students are mainly French. | Les élèves sont principalement français. | | |
+mostly | adv | en majeure partie | | | MOST-ly | /ˈmoʊstli/ | description | The audience was mostly young. | Le public était en majorité jeune. | | |
+meanwhile | adv | pendant ce temps | | | MEAN-while | /ˈmiːnwaɪl/ | temps | Meanwhile, the children were sleeping. | Pendant ce temps, les enfants dormaient. | | |
+naturally | adv | naturellement | | | NAT-u-ral-ly | /ˈnætʃɚəli/ | description | Her hair is naturally curly. | Ses cheveux sont naturellement bouclés. | | |
+necessarily | adv | nécessairement | | | nec-es-SAR-i-ly | /ˌnesəˈserəli/ | communication | Expensive isn't necessarily better. | Cher ne veut pas forcément dire meilleur. | | |
+nowadays | adv | de nos jours | | | NOW-a-days | /ˈnaʊədeɪz/ | temps | Nowadays, everyone has a phone. | De nos jours, tout le monde a un téléphone. | | |
+obviously | adv | évidemment | | | OB-vi-ous-ly | /ˈɑːbviəsli/ | communication | Obviously, I'll help you. | Évidemment, je vais t'aider. | | |
+occasionally | adv | occasionnellement | | | oc-CA-sion-al-ly | /əˈkeɪʒənəli/ | temps | I occasionally eat meat. | Je mange occasionnellement de la viande. | | |
+officially | adv | officiellement | | | of-FI-cial-ly | /əˈfɪʃəli/ | travail | The shop officially opens tomorrow. | Le magasin ouvre officiellement demain. | | |
+originally | adv | à l'origine | | | o-RIG-i-nal-ly | /əˈrɪdʒənəli/ | personnes | He's originally from Spain. | Il est originaire d'Espagne. | | |
+otherwise | adv | sinon | | | OTH-er-wise | /ˈʌðɚwaɪz/ | communication | Hurry up, otherwise we'll be late. | Dépêche-toi, sinon on va être en retard. | | |
+partly | adv | en partie | | | PART-ly | /ˈpɑːrtli/ | description | It's partly my fault. | C'est en partie ma faute. | | |
+perfectly | adv | parfaitement | | | PER-fect-ly | /ˈpɝːfɪktli/ | description | She speaks English perfectly. | Elle parle parfaitement anglais. | | |
+personally | adv | personnellement | | | PER-son-al-ly | /ˈpɝːsənəli/ | communication | Personally, I prefer the sea. | Personnellement, je préfère la mer. | | |
+possibly | adv | possiblement | | | POS-si-bly | /ˈpɑːsəbli/ | communication | It could possibly rain tonight. | Il pourrait éventuellement pleuvoir ce soir. | | |
+previously | adv | précédemment / auparavant | | | PRE-vi-ous-ly | /ˈpriːviəsli/ | temps | He previously worked in a bank. | Il travaillait auparavant dans une banque. | | |
+properly | adv | correctement / comme il faut | | | PROP-er-ly | /ˈprɑːpɚli/ | description | Close the door properly. | Ferme bien la porte. | | |
+quietly | adv | silencieusement / calmement | | | QUI-et-ly | /ˈkwaɪətli/ | description | Speak quietly, the baby is sleeping. | Parle doucement, le bébé dort. | | |
+rarely | adv | rarement | | seldom | RARE-ly | /ˈrerli/ | temps | I rarely watch TV. | Je regarde rarement la télé. | | |
+rather | adv | plutôt (que) | | | RATH-er | /ˈræðɚ/ | communication | I'd rather stay at home. | Je préférerais rester à la maison. | | |
+regularly | adv | régulièrement | | | REG-u-lar-ly | /ˈreɡjəlɚli/ | temps | I go to the gym regularly. | Je vais régulièrement à la salle. | | |
+relatively | adv | relativement | | | REL-a-tive-ly | /ˈrelətɪvli/ | description | It's relatively cheap. | C'est relativement bon marché. | | |
+seriously | adv | sérieusement / gravement | | | SE-ri-ous-ly | /ˈsɪriəsli/ | communication | Are you seriously going to eat all that? | Tu vas sérieusement manger tout ça ? | | |
+simply | adv | simplement | | | SIM-ply | /ˈsɪmpli/ | description | It's simply the best. | C'est tout simplement le meilleur. | | |
+slightly | adv | légèrement | | | SLIGHT-ly | /ˈslaɪtli/ | description | I'm slightly tired. | Je suis légèrement fatigué. | | |
+somehow | adv | d'une manière ou d'une autre | | | SOME-how | /ˈsʌmhaʊ/ | quotidien | We'll finish it somehow. | On le finira d'une manière ou d'une autre. | | |
+strongly | adv | fortement | | | STRONG-ly | /ˈstrɑːŋli/ | communication | I strongly disagree. | Je ne suis pas du tout d'accord. | | |
+therefore | adv | par conséquent | | | THERE-fore | /ˈðerfɔːr/ | communication | He was ill and therefore stayed at home. | Il était malade et il est donc resté chez lui. | | |
+totally | adv | totalement | | | TO-tal-ly | /ˈtoʊtəli/ | description | I totally agree. | Je suis totalement d'accord. | | |
+truly | adv | sincèrement / réellement | | | TRU-ly | /ˈtruːli/ | communication | I'm truly sorry. | Je suis sincèrement désolé. | | |
+typically | adv | typiquement / en général | | | TYP-i-cal-ly | /ˈtɪpɪkəli/ | description | It's typically British. | C'est typiquement britannique. | | |
+worldwide | adv | dans le monde entier | | | WORLD-wide | /ˈwɝːldwaɪd/ | voyage | The film was a success worldwide. | Le film a été un succès dans le monde entier. | | |
+unless | conj | à moins que / sauf si | | | un-LESS | /ənˈles/ | grammaire | I'll come unless it rains. | Je viendrai sauf s'il pleut. | | |
+whereas | conj | alors que / tandis que | | | where-AS | /werˈæz/ | grammaire | I like tea, whereas my wife prefers coffee. | J'aime le thé, alors que ma femme préfère le café. | | |
+whether | conj | si | alternative | | WHETH-er | /ˈweðɚ/ | grammaire | I don't know whether he's coming. | Je ne sais pas s'il vient. | | |
+within | prep | dans un délai de / à l'intérieur de | | | with-IN | /wɪˈðɪn/ | temps | I'll answer within an hour. | Je répondrai dans l'heure. | | |
+despite | prep | malgré | | in spite of | de-SPITE | /dɪˈspaɪt/ | grammaire | We went out despite the rain. | Nous sommes sortis malgré la pluie. | | |
+beyond | prep | au-delà de | | | be-YOND | /biˈɑːnd/ | mouvement | The village is just beyond the hill. | Le village est juste après la colline. | | |
+throughout | prep | tout au long de | | | through-OUT | /θruːˈaʊt/ | temps | It rained throughout the day. | Il a plu toute la journée. | | |
+among | prep | parmi | | amongst | a-MONG | /əˈmʌŋ/ | grammaire | She was among the best students. | Elle était parmi les meilleurs élèves. | | |
+beside | prep | à côté de | | next to | be-SIDE | /bɪˈsaɪd/ | grammaire | Sit beside me. | Assieds-toi à côté de moi. | | |
+unlike | prep | contrairement à | | | un-LIKE | /ʌnˈlaɪk/ | grammaire | Unlike his brother, he's very calm. | Contrairement à son frère, il est très calme. | | |
+per | prep | par | chaque | | | /pɝː/ | nombres | It costs ten euros per person. | Ça coûte dix euros par personne. | | |
+accuse | verb | accuser | | | ac-CUSE | /əˈkjuːz/ | communication | They accused him of lying. | Ils l'ont accusé de mentir. | | |
+blame | verb | reprocher / rejeter la faute sur | | | | /bleɪm/ | communication | Don't blame me! | Ne me rejette pas la faute ! | | |
+adapt | verb | s'adapter / adapter | | | a-DAPT | /əˈdæpt/ | quotidien | Children adapt quickly. | Les enfants s'adaptent vite. | | |
+admire | verb | admirer | | | ad-MIRE | /ədˈmaɪr/ | émotions | I admire your courage. | J'admire ton courage. | | |
+afford | verb | avoir les moyens de | | | af-FORD | /əˈfɔːrd/ | argent | I can't afford a new car. | Je n'ai pas les moyens d'acheter une nouvelle voiture. | | |
+appreciate | verb | être reconnaissant de | | | ap-PRE-ci-ate | /əˈpriːʃieɪt/ | émotions | I really appreciate your help. | Je te suis très reconnaissant de ton aide. | | |
+assume | verb | supposer | | | as-SUME | /əˈsuːm/ | communication | I assume you're hungry. | Je suppose que tu as faim. | | ≠ assumer (= take responsibility) |
+beat | verb | battre | | | | /biːt/ | sport | We beat them 3-0. | Nous les avons battus 3 à 0. | | |
+beg | verb | supplier / mendier | | | | /beɡ/ | communication | He begged me to stay. | Il m'a supplié de rester. | | |
+calculate | verb | calculer | | | CAL-cu-late | /ˈkælkjəleɪt/ | nombres | Calculate the total price. | Calcule le prix total. | | |
+care | verb | se soucier de / tenir à | | | | /ker/ | émotions | I really care about you. | Je tiens vraiment à toi. | | |
+clap | verb | applaudir | | | | /klæp/ | loisirs | Everyone clapped at the end. | Tout le monde a applaudi à la fin. | i | |
+combine | verb | combiner / associer | | | com-BINE | /kəmˈbaɪn/ | quotidien | Combine the flour and the eggs. | Mélange la farine et les œufs. | | |
+comment | verb | commenter | | | COM-ment | /ˈkɑːment/ | communication | He didn't comment on the news. | Il n'a pas commenté la nouvelle. | | |
+conclude | verb | conclure | | | con-CLUDE | /kənˈkluːd/ | communication | Let me conclude with a story. | Permettez-moi de conclure par une histoire. | | |
+consist | verb | se composer de | | | con-SIST | /kənˈsɪst/ | description | The team consists of five people. | L'équipe se compose de cinq personnes. | | |
+cover | verb | couvrir | | | COV-er | /ˈkʌvɚ/ | quotidien | Cover the pot with a lid. | Couvre la casserole avec un couvercle. | | |
+crash | verb | s'écraser / avoir un accident | | | | /kræʃ/ | transports | The car crashed into a tree. | La voiture s'est écrasée contre un arbre. | | |
+cure | verb | guérir | | | | /kjʊr/ | santé | This medicine can cure the disease. | Ce médicament peut guérir la maladie. | | |
+deserve | verb | mériter | | | de-SERVE | /dɪˈzɝːv/ | émotions | You deserve a holiday. | Tu mérites des vacances. | | |
+dig | verb | creuser | | | | /dɪɡ/ | nature | The dog is digging a hole. | Le chien creuse un trou. | i | |
+disturb | verb | déranger | | bother | dis-TURB | /dɪˈstɝːb/ | quotidien | Sorry to disturb you. | Désolé de te déranger. | | |
+donate | verb | faire un don / donner | | | DO-nate | /ˈdoʊneɪt/ | argent | She donated money to the charity. | Elle a fait un don à l'association. | | |
+drown | verb | se noyer | | | | /draʊn/ | santé | He almost drowned in the sea. | Il a failli se noyer dans la mer. | | |
+escape | verb | s'échapper | | | es-CAPE | /ɪˈskeɪp/ | mouvement | The bird escaped from its cage. | L'oiseau s'est échappé de sa cage. | | |
+examine | verb | examiner | | | ex-AM-ine | /ɪɡˈzæmɪn/ | santé | The doctor examined my knee. | Le médecin a examiné mon genou. | | |
+explode | verb | exploser | | | ex-PLODE | /ɪkˈsploʊd/ | quotidien | The bottle exploded in the freezer. | La bouteille a explosé dans le congélateur. | | |
+face | verb | faire face à | | | | /feɪs/ | émotions | You have to face the problem. | Tu dois faire face au problème. | | |
+flow | verb | couler / s'écouler | | | | /floʊ/ | nature | The river flows into the sea. | La rivière se jette dans la mer. | | |
+freeze | verb | geler / congeler | | | | /friːz/ | météo; nourriture | You can freeze the soup. | Tu peux congeler la soupe. | | |
+melt | verb | fondre | | | | /melt/ | météo | The snow is melting. | La neige fond. | | |
+gather | verb | rassembler / se réunir | | | GATH-er | /ˈɡæðɚ/ | personnes | The family gathered for Christmas. | La famille s'est réunie pour Noël. | | |
+greet | verb | saluer / accueillir | | | | /ɡriːt/ | communication | She greeted us at the door. | Elle nous a accueillis à la porte. | | |
+grab | verb | saisir / empoigner | | | | /ɡræb/ | mouvement | Grab your coat, we're leaving. | Prends ton manteau, on part. | | |
+hire | verb | embaucher | | | | /haɪr/ | travail | They hired two new teachers. | Ils ont embauché deux nouveaux professeurs. | | |
+hunt | verb | chasser | | | | /hʌnt/ | animaux | Cats hunt mice. | Les chats chassent les souris. | | |
+impress | verb | impressionner | | | im-PRESS | /ɪmˈpres/ | émotions | He wants to impress his boss. | Il veut impressionner son patron. | | |
+inspire | verb | inspirer | | | in-SPIRE | /ɪnˈspaɪr/ | émotions | Her story inspired me. | Son histoire m'a inspiré. | | |
+iron | verb | repasser | le linge | | I-ron | /ˈaɪɚn/ | maison | I iron my shirts on Sunday. | Je repasse mes chemises le dimanche. | | |
+lift | verb | soulever | | | | /lɪft/ | mouvement | Can you lift this box? | Tu peux soulever cette boîte ? | | |
+nod | verb | faire un signe de tête | | | | /nɑːd/ | communication | He nodded and smiled. | Il a hoché la tête en souriant. | | |
+owe | verb | devoir | de l'argent | | | /oʊ/ | argent | I owe you ten euros. | Je te dois dix euros. | | |
+perform | verb | se produire / interpréter | sur scène | | per-FORM | /pɚˈfɔːrm/ | loisirs | The band performed for two hours. | Le groupe a joué pendant deux heures. | | |
+plant | verb | planter | | | | /plænt/ | nature | We planted a tree in the garden. | Nous avons planté un arbre dans le jardin. | | |
+point | verb | montrer du doigt | | | | /pɔɪnt/ | communication | Don't point at people. | Ne montre pas les gens du doigt. | | |
+pray | verb | prier | | | | /preɪ/ | personnes | She prays every evening. | Elle prie tous les soirs. | | |
+pronounce | verb | prononcer | | | pro-NOUNCE | /prəˈnaʊns/ | communication | How do you pronounce this word? | Comment prononce-t-on ce mot ? | | |
+quit | verb | laisser tomber / arrêter | | | | /kwɪt/ | travail | She quit her job last month. | Elle a quitté son travail le mois dernier. | | |
+recycle | verb | recycler | | | re-CY-cle | /riˈsaɪkəl/ | nature | We recycle glass and paper. | Nous recyclons le verre et le papier. | | |
+register | verb | s'inscrire | | sign up | REG-is-ter | /ˈredʒɪstɚ/ | école | Register online before Friday. | Inscris-toi en ligne avant vendredi. | | |
+release | verb | libérer / sortir | un film, un album | | re-LEASE | /rɪˈliːs/ | loisirs | Their new album was released today. | Leur nouvel album est sorti aujourd'hui. | | |
+resign | verb | démissionner | | | re-SIGN | /rɪˈzaɪn/ | travail | The minister resigned yesterday. | Le ministre a démissionné hier. | | |
+retire | verb | prendre sa retraite | | | re-TIRE | /rɪˈtaɪr/ | travail | My father retired last year. | Mon père a pris sa retraite l'année dernière. | | |
+rise | verb | monter / se lever | prix, soleil | | | /raɪz/ | nature | The sun rises in the east. | Le soleil se lève à l'est. | | |
+roll | verb | rouler | | | | /roʊl/ | mouvement | The ball rolled under the car. | La balle a roulé sous la voiture. | | |
+sail | verb | faire de la voile / naviguer | | | | /seɪl/ | sport | We sailed around the island. | Nous avons fait le tour de l'île en bateau. | i | |
+scratch | verb | gratter / rayer | | | | /skrætʃ/ | quotidien | The cat scratched me. | Le chat m'a griffé. | | |
+shave | verb | se raser | | | | /ʃeɪv/ | quotidien | He shaves every morning. | Il se rase tous les matins. | | |
+sigh | verb | soupirer | | | | /saɪ/ | émotions | She sighed and closed the book. | Elle a soupiré et refermé le livre. | | |
+spill | verb | renverser | un liquide | | | /spɪl/ | maison | I spilled coffee on my shirt. | J'ai renversé du café sur ma chemise. | | |
+stare | verb | fixer du regard | | | | /ster/ | quotidien | Why are you staring at me? | Pourquoi tu me fixes ? | | |
+stir | verb | remuer / mélanger | | | | /stɝː/ | nourriture | Stir the soup gently. | Remue doucement la soupe. | | |
+stretch | verb | s'étirer | | | | /stretʃ/ | sport | Stretch before running. | Étire-toi avant de courir. | | |
+swing | verb | se balancer | | | | /swɪŋ/ | mouvement | The children are swinging in the park. | Les enfants se balancent au parc. | | |
+update | verb | mettre à jour | | | up-DATE | /ˌʌpˈdeɪt/ | tech | Update the app. | Mets l'appli à jour. | | |
+wave | verb | faire signe de la main | | | | /weɪv/ | communication | She waved at me from the bus. | Elle m'a fait signe depuis le bus. | | |
+weigh | verb | peser | | | | /weɪ/ | nombres | How much do you weigh? | Combien tu pèses ? | | |
+yawn | verb | bâiller | | | | /jɑːn/ | santé | Stop yawning, it's not that boring! | Arrête de bâiller, ce n'est pas si ennuyeux ! | | |

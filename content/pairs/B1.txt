@@ -1,0 +1,23 @@
+# B1 — paires minimales
+# a | ipaA | b | ipaB | contraste
+heard | /hɝːd/ | hard | /hɑːrd/ | /ɝː/ vs /ɑːr/
+firm | /fɝːm/ | farm | /fɑːrm/ | /ɝː/ vs /ɑːr/
+word | /wɝːd/ | ward | /wɔːrd/ | /ɝː/ vs /ɔːr/
+beer | /bɪr/ | bear | /ber/ | /ɪr/ vs /er/
+fear | /fɪr/ | fair | /fer/ | /ɪr/ vs /er/
+yet | /jet/ | jet | /dʒet/ | /j/ vs /dʒ/
+yolk | /joʊk/ | joke | /dʒoʊk/ | /j/ vs /dʒ/
+book | /bʊk/ | buck | /bʌk/ | /ʊ/ vs /ʌ/
+toy | /tɔɪ/ | tie | /taɪ/ | /ɔɪ/ vs /aɪ/
+boil | /bɔɪl/ | bile | /baɪl/ | /ɔɪ/ vs /aɪ/
+bit | /bɪt/ | bet | /bet/ | /ɪ/ vs /e/
+tin | /tɪn/ | ten | /ten/ | /ɪ/ vs /e/
+see | /siː/ | say | /seɪ/ | /iː/ vs /eɪ/
+feel | /fiːl/ | fail | /feɪl/ | /iː/ vs /eɪ/
+sea | /siː/ | she | /ʃiː/ | /s/ vs /ʃ/
+same | /seɪm/ | shame | /ʃeɪm/ | /s/ vs /ʃ/
+cheap | /tʃiːp/ | jeep | /dʒiːp/ | /tʃ/ vs /dʒ/
+choke | /tʃoʊk/ | joke | /dʒoʊk/ | /tʃ/ vs /dʒ/
+back | /bæk/ | bag | /bæɡ/ | /k/ vs /ɡ/ final
+pear | /per/ | bear | /ber/ | /p/ vs /b/
+now | /naʊ/ | know | /noʊ/ | /aʊ/ vs /oʊ/

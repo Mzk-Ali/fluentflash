@@ -1,0 +1,174 @@
+# B1 — expressions
+# fr | en1;en2 | kind (expr, phrasal, colloc, idiom) | register (inf, neu, for) | exampleEn | exampleFr | themes | frHint | formeOrale | fauxAmi
+# — phrasal verbs
+élever | bring up | phrasal | neu | She was brought up in Spain. | Elle a été élevée en Espagne. | famille | un enfant
+aborder / soulever | raise a subject;bring up a subject | phrasal | neu | Don't bring up politics at dinner. | Ne parle pas de politique au dîner. | communication | un sujet
+tomber sur | come across;run into | phrasal | neu | I came across an old photo. | Je suis tombé sur une vieille photo. | quotidien | par hasard
+comprendre / trouver | figure out | phrasal | inf | I can't figure out how it works. | Je n'arrive pas à comprendre comment ça marche. | quotidien | une solution
+reporter / repousser | put off;postpone | phrasal | neu | Don't put off your homework. | Ne repousse pas tes devoirs. | temps
+créer / installer | set up | phrasal | neu | He set up his own company. | Il a créé sa propre entreprise. | travail | une entreprise, un appareil
+s'avérer | turn out | phrasal | neu | It turned out to be a great idea. | Ça s'est avéré être une super idée. | quotidien
+se mettre à | take up | phrasal | neu | I've taken up yoga. | Je me suis mis au yoga. | loisirs | un loisir
+examiner / se pencher sur | look into | phrasal | neu | We'll look into the problem. | Nous allons examiner le problème. | travail
+s'occuper de / gérer | deal with | phrasal | neu | I'll deal with it tomorrow. | Je m'en occuperai demain. | travail | un problème
+supporter / tolérer | put up with | phrasal | neu | I can't put up with the noise. | Je ne supporte plus le bruit. | émotions
+trouver / avoir l'idée de | come up with | phrasal | neu | She came up with a brilliant plan. | Elle a eu l'idée d'un plan génial. | travail | une idée
+finir par | end up | phrasal | neu | We ended up staying at home. | Nous avons fini par rester à la maison. | quotidien
+céder | give in | phrasal | neu | He finally gave in and said yes. | Il a fini par céder et dire oui. | caractère
+patienter / ne pas quitter | hold on | phrasal | neu | Hold on, I'll get him. | Ne quittez pas, je vous le passe. | communication | au téléphone
+suivre le rythme | keep up;keep up with | phrasal | neu | Slow down, I can't keep up! | Ralentis, je n'arrive pas à suivre ! | mouvement; école
+décevoir / laisser tomber | let down | phrasal | neu | Don't let me down. | Ne me laisse pas tomber. | émotions | quelqu'un
+inventer | make up | phrasal | neu | He made up an excuse. | Il a inventé une excuse. | communication | une histoire
+se réconcilier | make it up;make up with | phrasal | inf | They argued but they made up. | Ils se sont disputés mais se sont réconciliés. | personnes | après une dispute
+faire remarquer / signaler | point out | phrasal | neu | She pointed out a mistake. | Elle a signalé une erreur. | communication
+se pointer / débarquer | show up;turn up | phrasal | inf | He showed up two hours late. | Il s'est pointé avec deux heures de retard. | quotidien | arriver
+régler / ranger | sort out | phrasal | neu | Let's sort out this problem. | Réglons ce problème. | quotidien | un problème
+reprendre / prendre le contrôle | take over | phrasal | neu | A big group took over the company. | Un grand groupe a repris l'entreprise. | travail
+se transformer en | turn into | phrasal | neu | The rain turned into snow. | La pluie s'est transformée en neige. | quotidien
+réduire / diminuer | cut down on | phrasal | neu | I'm trying to cut down on sugar. | J'essaie de réduire le sucre. | santé | une consommation
+déposer | drop off | phrasal | neu | I'll drop you off at school. | Je te dépose à l'école. | transports | quelqu'un en voiture
+se brouiller | fall out;fall out with | phrasal | inf | She fell out with her best friend. | Elle s'est brouillée avec sa meilleure amie. | personnes
+s'intégrer | fit in | phrasal | neu | It's hard to fit in at a new school. | C'est dur de s'intégrer dans une nouvelle école. | personnes
+se remettre de | get over | phrasal | neu | He never got over the break-up. | Il ne s'est jamais remis de la rupture. | émotions; santé
+se débarrasser de | get rid of | phrasal | neu | I need to get rid of these old clothes. | Je dois me débarrasser de ces vieux vêtements. | maison
+sonner / se déclencher | go off | phrasal | neu | My alarm went off at six. | Mon réveil a sonné à six heures. | quotidien | une alarme
+rendre / remettre | hand in | phrasal | neu | Hand in your essays on Monday. | Rendez vos dissertations lundi. | école | un devoir
+mépriser / regarder de haut | look down on | phrasal | neu | Don't look down on people. | Ne regarde pas les gens de haut. | caractère
+admirer / respecter | look up to | phrasal | neu | I've always looked up to my father. | J'ai toujours admiré mon père. | famille; émotions
+décéder | pass away | phrasal | for | His grandmother passed away last year. | Sa grand-mère est décédée l'année dernière. | famille | euphémisme
+ranger | put away | phrasal | neu | Put away your toys. | Range tes jouets. | maison | à sa place
+partir / se mettre en route | set off;set out | phrasal | neu | We set off at dawn. | Nous sommes partis à l'aube. | voyage
+se démarquer / ressortir | stand out | phrasal | neu | Her red dress really stood out. | Sa robe rouge ressortait vraiment. | description
+ressembler à | take after | phrasal | neu | She takes after her mother. | Elle tient de sa mère. | famille | un parent
+gronder / passer un savon | tell off | phrasal | inf | The teacher told him off. | Le prof lui a passé un savon. | école
+travailler sur | work on | phrasal | neu | I'm working on a new project. | Je travaille sur un nouveau projet. | travail
+éteindre | put out | phrasal | neu | Firefighters put out the fire. | Les pompiers ont éteint l'incendie. | maison | un feu
+rompre / se séparer | break up;split up | phrasal | neu | They broke up last month. | Ils se sont séparés le mois dernier. | personnes | un couple
+rattraper / se retrouver | catch up | phrasal | inf | Let's meet and catch up. | Voyons-nous pour prendre des nouvelles. | personnes
+remonter le moral | cheer up | phrasal | neu | Cheer up! It's not that bad. | Courage ! Ce n'est pas si grave. | émotions
+compter sur | count on;rely on | phrasal | neu | You can count on me. | Tu peux compter sur moi. | personnes
+se passer de | do without | phrasal | neu | I can't do without coffee. | Je ne peux pas me passer de café. | quotidien
+abandonner ses études | drop out | phrasal | neu | He dropped out of university. | Il a abandonné la fac. | école
+manger au restaurant | eat out | phrasal | neu | We eat out once a week. | Nous mangeons au restaurant une fois par semaine. | nourriture; loisirs
+tomber en morceaux | fall apart | phrasal | neu | My old shoes are falling apart. | Mes vieilles chaussures tombent en morceaux. | quotidien
+s'en tirer | get away with | phrasal | inf | He cheated and got away with it. | Il a triché et s'en est tiré. | quotidien
+traverser / surmonter | get through;go through | phrasal | neu | We got through a difficult year. | Nous avons traversé une année difficile. | émotions | une épreuve
+retarder / bloquer | hold up | phrasal | neu | Sorry, I was held up in traffic. | Désolé, j'ai été retardé dans les bouchons. | transports
+se joindre à / participer | join in | phrasal | neu | Everyone joined in the song. | Tout le monde s'est mis à chanter. | loisirs
+continuer à | keep on | phrasal | neu | He kept on talking. | Il a continué à parler. | quotidien
+omettre / exclure | leave out | phrasal | neu | Don't leave out any details. | N'oublie aucun détail. | communication
+compenser / se rattraper | make up for | phrasal | neu | I'll make up for lost time. | Je vais rattraper le temps perdu. | temps
+confondre | mix up | phrasal | neu | I always mix up their names. | Je confonds toujours leurs prénoms. | quotidien
+emménager | move in | phrasal | neu | We moved in last week. | Nous avons emménagé la semaine dernière. | maison
+déménager | move out | phrasal | neu | My son moved out last year. | Mon fils a quitté la maison l'an dernier. | maison | quitter un logement
+rembourser | pay back | phrasal | neu | I'll pay you back tomorrow. | Je te rembourse demain. | argent | quelqu'un
+s'enfuir | run away | phrasal | neu | The dog ran away. | Le chien s'est enfui. | mouvement
+se poser / s'installer | settle down | phrasal | neu | They settled down in the country. | Ils se sont installés à la campagne. | maison; famille | se ranger
+frimer | show off | phrasal | inf | Stop showing off! | Arrête de frimer ! | caractère
+veiller / rester debout | stay up | phrasal | neu | We stayed up all night. | Nous avons veillé toute la nuit. | quotidien | tard le soir
+retirer | take back | phrasal | neu | I take back what I said. | Je retire ce que j'ai dit. | communication | ses paroles
+réfléchir à | think over;think about | phrasal | neu | Think it over and call me. | Réfléchis-y et rappelle-moi. | communication
+tester / essayer | try out | phrasal | neu | I want to try out the new app. | Je veux tester la nouvelle appli. | tech | un produit
+user / épuiser | wear out | phrasal | neu | The kids wore me out. | Les enfants m'ont épuisé. | santé
+s'échauffer | warm up | phrasal | neu | Warm up before you run. | Échauffe-toi avant de courir. | sport
+se calmer / s'apaiser | die down | phrasal | neu | The wind died down. | Le vent s'est calmé. | météo
+s'assoupir / piquer du nez | nod off;doze off | phrasal | inf | I nodded off in front of the TV. | Je me suis assoupi devant la télé. | quotidien |
+# — collocations
+faire des progrès | make progress | colloc | neu | You're making real progress. | Tu fais de vrais progrès. | école
+faire un effort | make an effort | colloc | neu | Please make an effort. | Fais un effort, s'il te plaît. | caractère
+avoir du sens | make sense | colloc | neu | That doesn't make sense. | Ça n'a pas de sens. | communication
+faire une différence | make a difference | colloc | neu | Every little gesture makes a difference. | Chaque petit geste compte. | quotidien
+porter plainte / se plaindre | make a complaint | colloc | for | I'd like to make a complaint. | J'aimerais faire une réclamation. | shopping
+prendre rendez-vous | make an appointment;book an appointment | colloc | neu | I need to make an appointment with the dentist. | Je dois prendre rendez-vous chez le dentiste. | santé
+rendre service | do someone a favour;do a favour | colloc | neu | Can you do me a favour? | Tu peux me rendre un service ? | communication
+prendre un risque | take a risk | colloc | neu | Don't take any risks. | Ne prends aucun risque. | caractère
+participer à | take part in | colloc | neu | I took part in a marathon. | J'ai participé à un marathon. | sport; loisirs
+avoir lieu | take place | colloc | neu | The wedding will take place in June. | Le mariage aura lieu en juin. | temps
+profiter de | take advantage of | colloc | neu | Take advantage of the sun! | Profite du soleil ! | quotidien
+jeter un coup d'œil | have a look;take a look | colloc | neu | Can I have a look? | Je peux jeter un coup d'œil ? | quotidien
+essayer / tenter le coup | have a go;give it a try | colloc | inf | Let me have a go! | Laisse-moi essayer ! | quotidien
+garder un secret | keep a secret | colloc | neu | Can you keep a secret? | Tu sais garder un secret ? | communication
+garder son calme | keep calm;stay calm | colloc | neu | Keep calm and wait. | Garde ton calme et attends. | émotions
+perdre du poids | lose weight | colloc | neu | I want to lose weight. | Je veux perdre du poids. | santé
+prendre du poids | put on weight;gain weight | colloc | neu | I've put on weight. | J'ai pris du poids. | santé
+tenir une promesse | keep a promise;keep your word | colloc | neu | He always keeps his promises. | Il tient toujours ses promesses. | caractère
+rompre une promesse | break a promise | colloc | neu | You broke your promise! | Tu n'as pas tenu ta promesse ! | caractère
+changer d'avis | change your mind | colloc | neu | I've changed my mind. | J'ai changé d'avis. | communication
+se réaliser | come true | colloc | neu | My dream came true. | Mon rêve s'est réalisé. | émotions | un rêve
+s'endormir | fall asleep | colloc | neu | I fell asleep on the sofa. | Je me suis endormi sur le canapé. | quotidien
+tomber amoureux | fall in love | colloc | neu | They fell in love in Paris. | Ils sont tombés amoureux à Paris. | émotions
+économiser de l'argent | save money;save up | colloc | neu | I'm saving money for a car. | J'économise pour une voiture. | argent
+rater le bus | miss the bus | colloc | neu | Hurry up or we'll miss the bus! | Dépêche-toi ou on va rater le bus ! | transports
+faire un discours | give a speech;make a speech | colloc | neu | He gave a speech at the wedding. | Il a fait un discours au mariage. | communication
+poser une question | ask a question | colloc | neu | Can I ask a question? | Je peux poser une question ? | école; communication
+faire attention à / surveiller | keep an eye on | colloc | inf | Can you keep an eye on my bag? | Tu peux surveiller mon sac ? | quotidien
+se décider | make up your mind | colloc | neu | Make up your mind! | Décide-toi ! | communication |
+bien faire / agir correctement | do the right thing | colloc | neu | You did the right thing. | Tu as bien fait. | caractère
+battre un record | break a record | colloc | neu | She broke the world record. | Elle a battu le record du monde. | sport
+porter ses fruits / payer | pay off | phrasal | neu | All your hard work paid off. | Tout ton travail a porté ses fruits. | travail
+# — expressions courantes
+C'est à toi de voir. | It's up to you. | expr | neu | Pizza or pasta? It's up to you. | Pizza ou pâtes ? C'est toi qui vois. | communication
+J'en ai marre. | I'm fed up.;I've had enough. | expr | inf | I'm fed up with this weather. | J'en ai marre de ce temps. | émotions
+Ça n'en vaut pas la peine. | It's not worth it. | expr | neu | Don't argue, it's not worth it. | Ne te dispute pas, ça n'en vaut pas la peine. | communication
+Ça vaut le coup d'essayer. | It's worth a try. | expr | neu | It might not work, but it's worth a try. | Ça ne marchera peut-être pas, mais ça vaut le coup d'essayer. | communication
+À quoi bon ? | What's the point? | expr | inf | What's the point of waiting? | À quoi bon attendre ? | communication
+Ce n'est pas grave. / Peu importe. | It doesn't matter. | expr | neu | You forgot? It doesn't matter. | Tu as oublié ? Ce n'est pas grave. | communication
+Ça se tient. / D'accord. | Fair enough. | expr | inf | You're tired? Fair enough. | Tu es fatigué ? Ça se comprend. | communication
+Vas-y. / Je t'en prie. | Go ahead. | expr | neu | Can I sit here? — Go ahead. | Je peux m'asseoir ici ? — Je t'en prie. | communication
+Mieux vaut tard que jamais. | Better late than never. | idiom | neu | You finally came! Better late than never. | Tu es enfin venu ! Mieux vaut tard que jamais. | temps
+Plus facile à dire qu'à faire. | Easier said than done. | idiom | neu | Stop worrying? Easier said than done. | Arrêter de s'inquiéter ? Plus facile à dire qu'à faire. | communication
+Je te tiens au courant. | I'll let you know.;I'll keep you posted. | expr | neu | I'll let you know tomorrow. | Je te dis ça demain. | communication
+Hors service. / En panne. | Out of order. | expr | neu | The lift is out of order. | L'ascenseur est en panne. | ville
+Mêle-toi de tes affaires. | Mind your own business. | expr | inf | It's my life, mind your own business! | C'est ma vie, mêle-toi de tes affaires ! | communication
+Doucement. / Détends-toi. | Take it easy. | expr | inf | Take it easy, we have time. | Doucement, on a le temps. | émotions
+Je ne supporte pas ça. | I can't stand it. | expr | neu | Stop that noise, I can't stand it! | Arrête ce bruit, je ne le supporte pas ! | émotions
+Fais comme chez toi. | Make yourself at home. | expr | neu | Come in, make yourself at home. | Entre, fais comme chez toi. | maison
+C'est moi qui invite. | It's on me.;My treat. | expr | inf | Put your wallet away, it's on me. | Range ton portefeuille, c'est moi qui invite. | argent; nourriture
+On partage l'addition ? | Shall we split the bill? | expr | neu | Shall we split the bill? | On partage l'addition ? | argent; nourriture
+Je suis fauché. | I'm broke. | expr | inf | I can't come, I'm broke. | Je ne peux pas venir, je suis fauché. | argent
+Au moins. | At least. | expr | neu | At least it's not raining. | Au moins, il ne pleut pas. | communication
+Finalement. / Au bout du compte. | In the end. | expr | neu | In the end, we stayed home. | Finalement, on est restés à la maison. | temps
+En fait. | In fact.;Actually. | expr | neu | Actually, I don't like coffee. | En fait, je n'aime pas le café. | communication
+Exprès. | On purpose. | expr | neu | Sorry, I didn't do it on purpose. | Désolé, je ne l'ai pas fait exprès. | communication
+Par accident. / Sans le faire exprès. | By accident.;By mistake. | expr | neu | I deleted the file by accident. | J'ai supprimé le fichier sans le faire exprès. | quotidien
+Dès que possible. | As soon as possible.;ASAP. | expr | neu | Call me back as soon as possible. | Rappelle-moi dès que possible. | travail; temps
+À ma connaissance. | As far as I know. | expr | neu | As far as I know, he's still in London. | À ma connaissance, il est toujours à Londres. | communication
+C'est justement le problème. | That's the point. | expr | neu | It's expensive? That's the point! | C'est cher ? C'est bien ça le problème ! | communication
+Ça ne me dit rien. | It doesn't ring a bell. | expr | neu | His name doesn't ring a bell. | Son nom ne me dit rien. | communication
+Il était temps ! | About time! | expr | inf | You're here! About time! | Tu es là ! Il était temps ! | temps
+Rien de spécial. | Nothing much.;Not much. | expr | inf | What's up? — Nothing much. | Quoi de neuf ? — Rien de spécial. | communication
+Tant pis pour lui. | Too bad for him. | expr | inf | He missed the train? Too bad for him. | Il a raté le train ? Tant pis pour lui. | communication
+J'ai hâte d'y être. | I can't wait to get there. | expr | inf | Holidays in Spain? I can't wait to get there. | Des vacances en Espagne ? J'ai hâte d'y être. | voyage
+Quel soulagement ! | What a relief! | expr | neu | You found your keys? What a relief! | Tu as retrouvé tes clés ? Quel soulagement ! | émotions
+Peu m'importe. | It's all the same to me. | expr | neu | Tea or coffee? It's all the same to me. | Thé ou café ? Ça m'est égal. | communication
+Pas question ! | No way!;Not a chance! | expr | inf | Lend you my car? No way! | Te prêter ma voiture ? Pas question ! | communication | refus
+Ça ne fait rien. / Ne t'en fais pas. | Don't worry about it. | expr | neu | You broke a glass? Don't worry about it. | Tu as cassé un verre ? Ne t'en fais pas. | communication
+Je suis d'accord avec toi. | I agree with you. | expr | neu | I agree with you, it's too expensive. | Je suis d'accord avec toi, c'est trop cher. | communication
+Je n'en suis pas sûr. | I'm not sure about that. | expr | neu | Is it open on Sundays? I'm not sure about that. | C'est ouvert le dimanche ? Je n'en suis pas sûr. | communication
+Si j'étais toi… | If I were you… | expr | neu | If I were you, I'd take the job. | Si j'étais toi, j'accepterais le poste. | communication
+C'est pas mes oignons. | It's none of my business. | expr | inf | I won't say anything, it's none of my business. | Je ne dirai rien, ce ne sont pas mes affaires. | communication
+# — idioms
+C'est du gâteau. | It's a piece of cake. | idiom | inf | The test was a piece of cake. | Le test, c'était du gâteau. | école
+Merde ! / Bonne chance ! | Break a leg! | idiom | inf | Your first show tonight? Break a leg! | Ta première ce soir ? Merde ! | loisirs | avant un spectacle
+Être aux anges. | Be over the moon. | idiom | inf | She was over the moon with her results. | Elle était aux anges avec ses résultats. | émotions
+Être patraque. | Be under the weather. | idiom | inf | I'm a bit under the weather today. | Je suis un peu patraque aujourd'hui. | santé
+Coûter les yeux de la tête. | Cost an arm and a leg. | idiom | inf | That car cost an arm and a leg. | Cette voiture a coûté les yeux de la tête. | argent
+Tous les trente-six du mois. | Once in a blue moon. | idiom | inf | I go to the cinema once in a blue moon. | Je vais au cinéma tous les trente-six du mois. | temps
+Prendre la route. | Hit the road. | idiom | inf | It's late, let's hit the road. | Il est tard, prenons la route. | voyage
+Arrêter pour aujourd'hui. | Call it a day. | idiom | inf | I'm tired, let's call it a day. | Je suis fatigué, arrêtons-nous là pour aujourd'hui. | travail
+Prendre le coup de main. | Get the hang of it. | idiom | inf | Skiing is hard, but you'll get the hang of it. | Le ski c'est dur, mais tu vas prendre le coup. | loisirs
+Être dans le même bateau. | Be in the same boat. | idiom | inf | Don't worry, we're all in the same boat. | Ne t'inquiète pas, on est tous dans le même bateau. | personnes
+Avoir sur le bout de la langue. | Be on the tip of my tongue. | idiom | neu | His name is on the tip of my tongue. | J'ai son nom sur le bout de la langue. | communication
+Vendre la mèche. | Spill the beans. | idiom | inf | Come on, spill the beans! | Allez, vends la mèche ! | communication
+Ne pas fermer l'œil. | Not sleep a wink. | idiom | inf | I didn't sleep a wink last night. | Je n'ai pas fermé l'œil de la nuit. | quotidien
+Il pleut des cordes. | It's pouring.;It's raining cats and dogs. | idiom | inf | Take an umbrella, it's pouring. | Prends un parapluie, il pleut des cordes. | météo
+Faire la grasse matinée. | Have a lie-in;Sleep in. | idiom | inf | On Sundays I have a lie-in. | Le dimanche, je fais la grasse matinée. | quotidien
+Avoir le trac. | Have butterflies in your stomach. | idiom | inf | I have butterflies in my stomach before exams. | J'ai le trac avant les examens. | émotions
+Briser la glace. | Break the ice. | idiom | neu | A joke can help break the ice. | Une blague peut aider à briser la glace. | personnes
+Être une perte de temps. | Be a waste of time. | colloc | neu | That meeting was a waste of time. | Cette réunion était une perte de temps. | travail
+Faire d'une pierre deux coups. | Kill two birds with one stone. | idiom | neu | I'll visit my aunt and see the museum: two birds with one stone. | Je visite ma tante et le musée : d'une pierre deux coups. | quotidien
+Garder la tête froide. | Keep a cool head. | idiom | neu | In a crisis, keep a cool head. | En cas de crise, garde la tête froide. | caractère
+Avoir un poil dans la main. | Be bone idle. | idiom | inf | He never helps, he's bone idle. | Il n'aide jamais, il a un poil dans la main. | caractère
+Être sur la même longueur d'onde. | Be on the same wavelength. | idiom | inf | We're on the same wavelength. | Nous sommes sur la même longueur d'onde. | personnes
+Mettre son grain de sel. | Put your two cents in. | idiom | inf | Everyone wants to put their two cents in. | Tout le monde veut mettre son grain de sel. | communication
+Se serrer la ceinture. | Tighten your belt. | idiom | neu | We'll have to tighten our belts this year. | On va devoir se serrer la ceinture cette année. | argent

@@ -1,0 +1,363 @@
+# B1 — grammaire
+# ## titre / rule: / trap: / ex: en | fr / t: fr | en / c: prompt | options | réponse / f: faux | correct / rel: builders
+
+## Present perfect ou prétérit ?
+rule: Prétérit : action terminée à un moment précis ou connu (yesterday, last year, in 2010, when I was…). Present perfect : lien avec le présent, sans moment précis (ever, never, just, already, yet, so far, this week).
+trap: Dès qu'un moment passé précis est donné, on utilise le prétérit, même si le français dit « j'ai… ».
+ex: I've lost my keys. | J'ai perdu mes clés. (je ne les ai pas)
+ex: I lost my keys yesterday. | J'ai perdu mes clés hier.
+t: J'ai vu ce film la semaine dernière. | I saw this film last week.;I saw this movie last week.
+t: J'ai déjà vu ce film. | I've already seen this film.;I have already seen this movie.
+t: Elle est partie il y a dix minutes. | She left ten minutes ago.
+t: Tu as fini ? | Have you finished?
+c: I ___ him in 2019. | have met;met;meet | met
+c: We ___ three films this week. | have watched;watched;watch | have watched
+f: I have seen him yesterday. | I saw him yesterday.
+f: When have you arrived? | When did you arrive?
+rel: Have you ever…?
+
+## for ou since ?
+rule: Avec le present perfect pour « depuis » : for + durée (for two years, for a week), since + point de départ (since 2015, since Monday, since I was a child).
+trap: « Depuis » ne se traduit jamais par le présent : I've lived here for ten years (et non I live here since…).
+ex: I've known her for ten years. | Je la connais depuis dix ans.
+ex: He's been ill since Monday. | Il est malade depuis lundi.
+t: J'habite ici depuis trois ans. | I've lived here for three years.;I've been living here for three years.
+t: Je la connais depuis l'école. | I've known her since school.
+t: Il est marié depuis 2018. | He's been married since 2018.;He has been married since 2018.
+c: I've worked here ___ six months. | for;since;during | for
+c: She's been here ___ eight o'clock. | for;since;from | since
+f: I live in Paris since 2010. | I've lived in Paris since 2010.
+f: I know him for years. | I've known him for years.
+rel: I've been + -ing for…
+
+## Le present perfect continu
+rule: have/has been + -ing : action qui a commencé dans le passé et continue (ou vient de s'arrêter avec un résultat visible). Insiste sur la durée.
+trap: Les verbes d'état (know, like, want, believe, own) ne se mettent pas au continu : I've known him for years.
+ex: I've been waiting for an hour. | J'attends depuis une heure.
+ex: You're wet! — I've been running. | Tu es trempé ! — J'ai couru.
+t: Ça fait une heure qu'il pleut. | It's been raining for an hour.;It has been raining for an hour.
+t: Elle travaille ici depuis mai. | She's been working here since May.;She has been working here since May.
+t: Qu'est-ce que tu as fait ? Tu es tout rouge. | What have you been doing? You're all red.
+c: I've been ___ English for two years. | learn;learning;learned | learning
+c: How long have you ___ waiting? | been;be;being | been
+f: I've been knowing her for years. | I've known her for years.
+f: I'm waiting for two hours. | I've been waiting for two hours.
+rel: How long have you…?
+
+## used to
+rule: used to + base verbale : habitude ou état passé qui n'est plus vrai. Négation : didn't use to. Question : Did you use to…?
+trap: Pour une habitude présente, on n'utilise pas used to : I usually get up at seven (et non I use to…).
+ex: I used to play the piano. | Je jouais du piano (avant).
+ex: There used to be a cinema here. | Il y avait un cinéma ici avant.
+t: Avant, on allait en Bretagne chaque été. | We used to go to Brittany every summer.
+t: Il était très timide. | He used to be very shy.
+t: Avant, je n'aimais pas les légumes. | I didn't use to like vegetables.
+c: I ___ to live in Spain. | use;used;was used | used
+c: Did you ___ to play tennis? | use;used;using | use
+f: I use to go to the gym every day. | I usually go to the gym every day.
+f: I didn't used to smoke. | I didn't use to smoke.
+rel: I used to…
+
+## be used to et get used to
+rule: be used to + -ing ou nom : être habitué à. get used to + -ing ou nom : s'habituer à. Le to est une préposition, donc suivi de -ing.
+trap: Ne pas confondre avec used to + base verbale (habitude passée).
+ex: I'm used to working at night. | J'ai l'habitude de travailler la nuit.
+ex: You'll get used to it. | Tu vas t'y habituer.
+t: Je ne suis pas habitué à ce climat. | I'm not used to this climate.
+t: Elle s'est habituée à vivre seule. | She got used to living alone.
+t: Je commence à m'habituer à mon nouveau travail. | I'm getting used to my new job.
+c: I'm used to ___ up early. | get;getting;got | getting
+c: It took me a month to get used ___ the noise. | to;with;at | to
+f: I'm used to get up early. | I'm used to getting up early.
+f: I can't get used at this bed. | I can't get used to this bed.
+rel: I'm used to…
+
+## Parler du futur : will, going to ou présent continu ?
+rule: Présent continu : rendez-vous fixé (I'm meeting Tom at six). going to : intention ou prédiction fondée sur un indice. will : décision sur le moment, promesse, prédiction générale.
+trap: Une décision prise à l'instant se dit avec will : The phone's ringing — I'll get it!
+ex: I'm flying to Rome on Friday. | Je prends l'avion pour Rome vendredi.
+ex: Look at those clouds, it's going to rain. | Regarde ces nuages, il va pleuvoir.
+t: Je dîne avec Marie demain soir. | I'm having dinner with Marie tomorrow night.;I'm having dinner with Marie tomorrow evening.
+t: Je vais t'aider ! | I'll help you!
+t: Elle va avoir un bébé. | She's going to have a baby.
+c: The phone's ringing. — I ___ answer it. | 'll;'m going to;'m answering | 'll
+c: We ___ to Spain next week, the tickets are booked. | will go;are going;go | are going
+f: I will meet my boss at three, it's in my diary. | I'm meeting my boss at three, it's in my diary.
+f: Wait, I help you. | Wait, I'll help you.
+rel: I'll…
+
+## Le conditionnel 0 et 1
+rule: Conditionnel 0 (vérité générale) : if + présent, présent. Conditionnel 1 (situation réelle future) : if + présent, will + base verbale.
+trap: Pas de will après if : If it rains tomorrow (et non if it will rain).
+ex: If you heat ice, it melts. | Si on chauffe de la glace, elle fond.
+ex: If I see him, I'll tell him. | Si je le vois, je le lui dirai.
+t: Si tu mélanges le rouge et le bleu, tu obtiens du violet. | If you mix red and blue, you get purple.
+t: Si elle a le temps, elle passera. | If she has time, she'll come by.;If she has time, she'll drop by.
+t: S'il fait beau, on fera un pique-nique. | If the weather is nice, we'll have a picnic.;If it's sunny, we'll have a picnic.
+c: If it ___ tomorrow, we'll stay inside. | rains;will rain;rained | rains
+c: If you study, you ___ pass. | will;would;are | will
+f: If it will rain, I'll take an umbrella. | If it rains, I'll take an umbrella.
+f: If I will see her, I tell her. | If I see her, I'll tell her.
+rel: If…, I'll…
+
+## Le conditionnel 2 (l'imaginaire)
+rule: Situation imaginaire ou peu probable : if + prétérit, would + base verbale. Avec be : If I were (forme soignée) ou If I was (courant).
+trap: Pas de would après if : If I had money (et non if I would have money).
+ex: If I won the lottery, I'd travel the world. | Si je gagnais au loto, je ferais le tour du monde.
+ex: If I were you, I wouldn't go. | À ta place, je n'irais pas.
+t: S'il habitait plus près, je le verrais plus souvent. | If he lived closer, I'd see him more often.;If he lived nearer, I would see him more often.
+t: Si j'avais une voiture, je t'emmènerais. | If I had a car, I'd take you.;If I had a car, I would drive you.
+t: Que dirais-tu si je partais ? | What would you say if I left?
+c: If I ___ rich, I'd buy a boat. | am;were;will be | were
+c: If she had more time, she ___ learn Italian. | will;would;can | would
+f: If I would have money, I'd buy it. | If I had money, I'd buy it.
+f: If I am you, I'd say no. | If I were you, I'd say no.
+rel: If I had…, I would…
+
+## Le futur après when, as soon as, before, until
+rule: Après when, as soon as, before, after, until (dans une phrase au futur), on utilise le présent, pas will.
+trap: Le français dit « quand j'arriverai » : l'anglais dit when I arrive.
+ex: I'll call you when I arrive. | Je t'appellerai quand j'arriverai.
+ex: Wait until I come back. | Attends que je revienne.
+t: Quand je serai grand, je serai pilote. | When I grow up, I'll be a pilot.
+t: On mangera quand il rentrera. | We'll eat when he gets home.;We'll eat when he comes home.
+t: Je ne partirai pas avant que tu arrives. | I won't leave before you arrive.;I won't leave until you arrive.
+c: I'll tell you when I ___ the answer. | will know;know;knew | know
+c: Wait here until the bus ___. | comes;will come;came | comes
+f: When I will be in London, I'll visit you. | When I'm in London, I'll visit you.
+f: I'll text you as soon as I will arrive. | I'll text you as soon as I arrive.
+rel: As soon as…
+
+## La voix passive
+rule: be (au temps voulu) + participe passé. On l'utilise quand l'auteur de l'action est inconnu ou peu important. L'auteur s'introduit par by.
+trap: Le « on » français se traduit souvent par un passif : On m'a volé mon vélo → My bike was stolen.
+ex: The house was built in 1850. | La maison a été construite en 1850.
+ex: English is spoken all over the world. | L'anglais est parlé dans le monde entier.
+t: On m'a invité à la fête. | I was invited to the party.
+t: La tour Eiffel a été construite en 1889. | The Eiffel Tower was built in 1889.
+t: Ces voitures sont fabriquées en Allemagne. | These cars are made in Germany.
+t: La réunion a été annulée. | The meeting was cancelled.;The meeting has been cancelled.
+c: This song was ___ by the Beatles. | write;wrote;written | written
+c: The letters ___ delivered every morning. | is;are;were being | are
+f: The window was broke by the ball. | The window was broken by the ball.
+f: My car was stole last night. | My car was stolen last night.
+rel: It was made…
+
+## Verbe + -ing ou verbe + to ?
+rule: Après enjoy, finish, mind, avoid, suggest, keep, can't stand, give up : -ing. Après want, decide, hope, plan, agree, promise, refuse, manage, need : to + base verbale.
+trap: stop + -ing = arrêter de faire ; stop + to = s'arrêter pour faire. remember + -ing = se souvenir d'avoir fait ; remember + to = penser à faire.
+ex: I enjoy cooking. | J'aime cuisiner.
+ex: She decided to leave. | Elle a décidé de partir.
+t: J'ai fini de lire le livre. | I've finished reading the book.;I finished reading the book.
+t: Il a refusé de payer. | He refused to pay.
+t: Évite de manger trop tard. | Avoid eating too late.
+t: Pense à fermer la porte. | Remember to lock the door.;Remember to close the door.
+c: I've given up ___ sugar in my coffee. | to put;putting;put | putting
+c: We hope ___ you soon. | seeing;to see;see | to see
+f: I enjoy to swim. | I enjoy swimming.
+f: She wants going home. | She wants to go home.
+rel: I don't feel like + -ing
+
+## Les pronoms relatifs : who, which, that, whose
+rule: who pour les personnes, which pour les choses, that pour les deux (relatives essentielles). whose = dont (possession). where = où (lieu).
+trap: En anglais courant, le relatif complément peut disparaître : The man (who) I saw. Mais jamais le relatif sujet : The man who lives here.
+ex: The woman who lives next door is a doctor. | La femme qui habite à côté est médecin.
+ex: That's the book I told you about. | C'est le livre dont je t'ai parlé.
+t: C'est l'homme qui m'a aidé. | That's the man who helped me.;That's the man that helped me.
+t: Le film que nous avons vu était génial. | The film we saw was great.;The movie that we saw was great.
+t: C'est la fille dont le père est pilote. | That's the girl whose father is a pilot.
+t: C'est la ville où je suis né. | That's the town where I was born.;It's the city where I was born.
+c: The car ___ I bought is red. | who;which;whose | which
+c: I know a man ___ dog speaks! | who;whose;which | whose
+f: The man which lives here is nice. | The man who lives here is nice.
+f: The boy who his bike was stolen is sad. | The boy whose bike was stolen is sad.
+
+## Le past perfect
+rule: had + participe passé : action antérieure à une autre action passée (le « plus-que-parfait »).
+trap: Avec before ou after, l'ordre est déjà clair : le prétérit simple suffit souvent.
+ex: When I arrived, the film had started. | Quand je suis arrivé, le film avait commencé.
+ex: She had never seen snow before. | Elle n'avait jamais vu de neige.
+t: Le train était déjà parti. | The train had already left.
+t: J'avais oublié mon passeport. | I had forgotten my passport.;I'd forgotten my passport.
+t: Il n'avait jamais pris l'avion avant ce voyage. | He had never flown before that trip.
+c: When we got there, everyone ___ left. | has;had;have | had
+c: I realised I ___ my keys at home. | had left;have left;leave | had left
+f: When I arrived, they already ate. | When I arrived, they had already eaten.
+f: She told me she has lost her job. | She told me she had lost her job.
+rel: I should have…
+
+## Le discours indirect
+rule: Pour rapporter des paroles au passé, on recule d'un temps : présent → prétérit, will → would, can → could, present perfect → past perfect. say + phrase ; tell + personne.
+trap: say to someone, mais tell someone (sans to) : He told me (et non He said me).
+ex: He said he was tired. | Il a dit qu'il était fatigué.
+ex: She told me she would call. | Elle m'a dit qu'elle appellerait.
+t: Il a dit qu'il viendrait. | He said he would come.;He said he'd come.
+t: Elle m'a dit qu'elle ne pouvait pas nager. | She told me she couldn't swim.
+t: Ils ont dit qu'ils avaient fini. | They said they had finished.;They said they'd finished.
+c: She said she ___ hungry. | is;was;be | was
+c: He ___ me he was leaving. | said;told;spoke | told
+f: He said me he was busy. | He told me he was busy.
+f: She said she will come. | She said she would come.
+
+## Les modaux de déduction : must, might, can't
+rule: must : quasi-certitude positive (il doit être…). might / may / could : possibilité. can't : quasi-certitude négative (ça ne peut pas être…).
+trap: Le contraire de must (déduction) est can't, pas mustn't.
+ex: He must be at home, his car is here. | Il doit être chez lui, sa voiture est là.
+ex: That can't be true! | Ça ne peut pas être vrai !
+t: Tu dois être fatigué. | You must be tired.
+t: Elle est peut-être malade. | She might be ill.;She may be sick.
+t: Ce n'est sûrement pas lui, il est en vacances. | It can't be him, he's on holiday.;It can't be him, he's on vacation.
+c: She's not answering. She ___ be asleep. | might;mustn't;can | might
+c: He ___ be French, he doesn't speak a word of it. | can't;mustn't;must | can't
+f: It mustn't be him, he's in Rome. | It can't be him, he's in Rome.
+f: You must to be hungry. | You must be hungry.
+rel: I might…
+
+## should have, could have, would have
+rule: modal + have + participe passé pour parler du passé : should have (j'aurais dû), could have (j'aurais pu), would have (j'aurais fait).
+trap: À l'oral, should have se prononce « should've » : ne pas écrire should of.
+ex: You should have told me. | Tu aurais dû me le dire.
+ex: I could have helped you. | J'aurais pu t'aider.
+t: Tu aurais pu me prévenir ! | You could have warned me!;You could've told me!
+t: Je n'aurais pas dû manger autant. | I shouldn't have eaten so much.
+t: Elle aurait adoré ce concert. | She would have loved this concert.;She'd have loved this concert.
+c: You should have ___ earlier. | come;came;coming | come
+c: I ___ have called, but I forgot. | would;should;must | should
+f: You should of told me. | You should have told me.
+f: I could helped you. | I could have helped you.
+rel: I should have…
+
+## Les questions indirectes
+rule: Après Do you know…?, Can you tell me…?, I wonder…, I don't know…, la question perd son inversion : sujet + verbe, sans do/does/did.
+trap: Pour une question fermée, on ajoute if ou whether : Do you know if he's coming?
+ex: Do you know where the station is? | Savez-vous où est la gare ?
+ex: I don't know what he wants. | Je ne sais pas ce qu'il veut.
+t: Pouvez-vous me dire quelle heure il est ? | Can you tell me what time it is?
+t: Je ne sais pas où elle habite. | I don't know where she lives.
+t: Tu sais s'il est marié ? | Do you know if he's married?;Do you know whether he's married?
+c: Do you know where ___? | is the bank;the bank is;does the bank is | the bank is
+c: Can you tell me what time ___? | the film starts;does the film start;starts the film | the film starts
+f: Do you know where is the toilet? | Do you know where the toilet is?
+f: I wonder what does she think. | I wonder what she thinks.
+rel: I wonder if…
+
+## Les question tags (n'est-ce pas ?)
+rule: Phrase affirmative → tag négatif ; phrase négative → tag affirmatif. On reprend l'auxiliaire (be, do, have, can, will…) et le pronom sujet.
+trap: Il n'existe pas de tag unique comme « n'est-ce pas » : il change avec le verbe. I am → aren't I?
+ex: It's cold, isn't it? | Il fait froid, hein ?
+ex: You don't like cats, do you? | Tu n'aimes pas les chats, si ?
+t: Tu es français, n'est-ce pas ? | You're French, aren't you?
+t: Elle parle anglais, non ? | She speaks English, doesn't she?
+t: Tu n'as pas vu mes clés, si ? | You haven't seen my keys, have you?
+c: He can swim, ___? | can he;can't he;doesn't he | can't he
+c: You didn't call, ___? | did you;didn't you;do you | did you
+f: She lives here, isn't it? | She lives here, doesn't she?
+f: You're coming, don't you? | You're coming, aren't you?
+
+## so ou such ?
+rule: so + adjectif ou adverbe (so tired, so fast). such + (a/an) + adjectif + nom (such a nice day, such good food).
+trap: Avec un nom, jamais so seul : such a beautiful view (et non so beautiful view).
+ex: It's so hot today! | Il fait si chaud aujourd'hui !
+ex: She's such a kind person. | C'est une personne tellement gentille.
+t: Je suis tellement fatigué ! | I'm so tired!
+t: C'était un film tellement drôle ! | It was such a funny film!;It was such a funny movie!
+t: Ils ont de si beaux enfants. | They have such beautiful children.
+c: It was ___ a long day. | so;such;too | such
+c: The exam was ___ difficult! | so;such;such a | so
+f: It's so a good idea. | It's such a good idea.
+f: She has such beautiful a voice. | She has such a beautiful voice.
+
+## Les pronoms réfléchis et each other
+rule: myself, yourself, himself, herself, itself, ourselves, yourselves, themselves : le sujet agit sur lui-même, ou pour insister (moi-même). each other : l'un l'autre.
+trap: Beaucoup de verbes pronominaux français ne le sont pas en anglais : se lever = get up, se sentir = feel, se souvenir = remember.
+ex: I hurt myself. | Je me suis fait mal.
+ex: They love each other. | Ils s'aiment.
+t: Sers-toi ! | Help yourself!
+t: Elle l'a fait elle-même. | She did it herself.
+t: On se connaît depuis longtemps. | We've known each other for a long time.
+c: Did you enjoy ___ at the party? | you;yourself;yours | yourself
+c: They looked at ___ and smiled. | themselves;each other;theirselves | each other
+f: I feel myself tired. | I feel tired.
+f: He made it hisself. | He made it himself.
+
+## few, a few, little, a little
+rule: a few + dénombrable pluriel, a little + indénombrable : « quelques, un peu » (sens positif). few / little sans a : « peu » (sens négatif, pas assez).
+trap: a few friends = quelques amis (c'est bien) ; few friends = peu d'amis (c'est triste).
+ex: I have a few questions. | J'ai quelques questions.
+ex: There's little hope. | Il y a peu d'espoir.
+t: Il me reste un peu d'argent. | I have a little money left.;I've got a little money left.
+t: Peu de gens le savent. | Few people know it.;Not many people know it.
+t: J'ai besoin de quelques minutes. | I need a few minutes.
+c: Can I have ___ milk in my tea? | a few;a little;few | a little
+c: She's sad because she has ___ friends. | few;little;a little | few
+f: I have a little friends in London. | I have a few friends in London.
+f: There's few water left. | There's little water left.
+
+## Les adjectifs en -ed et -ing
+rule: -ed décrit ce qu'on ressent (I'm bored, interested, tired). -ing décrit ce qui provoque le sentiment (The film is boring, interesting, tiring).
+trap: I'm boring = je suis ennuyeux (pour les autres) ! Pour dire « je m'ennuie » : I'm bored.
+ex: I'm bored. | Je m'ennuie.
+ex: This lesson is boring. | Ce cours est ennuyeux.
+t: Je suis très déçu. | I'm very disappointed.
+t: Le voyage était fatigant. | The trip was tiring.;The journey was tiring.
+t: Elle s'intéresse à l'art. | She's interested in art.
+c: The news was really ___. | shocked;shocking;shock | shocking
+c: I was ___ by his answer. | surprised;surprising;surprise | surprised
+f: I'm very interesting in history. | I'm very interested in history.
+f: The film was very bored. | The film was very boring.
+
+## still, yet, already
+rule: still : toujours, encore (ça continue), avant le verbe. already : déjà, plutôt dans l'affirmative. yet : en fin de phrase, dans les questions (déjà ?) et les négations (pas encore).
+trap: « Il n'est toujours pas là » : He still isn't here (still avant la négation).
+ex: I'm still waiting. | J'attends toujours.
+ex: Has the film started yet? | Le film a déjà commencé ?
+t: Il pleut encore. | It's still raining.
+t: Elle n'a toujours pas répondu. | She still hasn't answered.;She still hasn't replied.
+t: Ils sont déjà partis. | They've already left.;They have already left.
+c: I haven't finished ___. | yet;already;still | yet
+c: Do you ___ live in Paris? | yet;still;already | still
+f: I yet haven't eaten. | I haven't eaten yet.
+f: He's yet at work. | He's still at work.
+rel: I've already…
+
+## wish et if only
+rule: wish + prétérit : regret sur le présent (I wish I had…). wish + past perfect : regret sur le passé (I wish I had gone). wish + could : capacité souhaitée.
+trap: On ne dit pas I wish I will… ; pour une demande, wish + would : I wish you would stop.
+ex: I wish I lived by the sea. | J'aimerais habiter au bord de la mer.
+ex: I wish I hadn't said that. | Je regrette d'avoir dit ça.
+t: J'aimerais avoir plus de temps. | I wish I had more time.
+t: Si seulement il était là ! | I wish he was here!;If only he were here!
+t: Je regrette de ne pas avoir étudié. | I wish I had studied.;I wish I'd studied.
+c: I wish I ___ drive. | can;could;will | could
+c: I wish I ___ to the party yesterday. | went;had gone;have gone | had gone
+f: I wish I have a dog. | I wish I had a dog.
+f: I wish I didn't eat so much yesterday. | I wish I hadn't eaten so much yesterday.
+rel: I wish I…
+
+## had better et would rather
+rule: had better ('d better) + base verbale : conseil fort. would rather ('d rather) + base verbale : préférence. Les deux sans to.
+trap: Le 'd ne veut pas dire would dans 'd better : c'est had. Négation : 'd better not, 'd rather not.
+ex: You'd better hurry. | Tu ferais mieux de te dépêcher.
+ex: I'd rather stay here. | Je préfère rester ici.
+t: Tu ferais mieux de prendre un parapluie. | You'd better take an umbrella.
+t: Je préférerais ne pas y aller. | I'd rather not go.
+t: On ferait mieux de rentrer. | We'd better go home.;We'd better go back.
+c: You'd better ___ late again. | not be;not to be;don't be | not be
+c: I'd rather ___ tea, please. | have;to have;having | have
+f: You'd better to go. | You'd better go.
+f: I'd rather to walk. | I'd rather walk.
+rel: I'd rather…;You'd better…
+
+## make, let et have quelqu'un faire
+rule: make + personne + base verbale : obliger. let + personne + base verbale : laisser, permettre. have/get + objet + participe passé : faire faire (par un professionnel).
+trap: Pas de to après make et let : She made me wait (et non made me to wait).
+ex: My parents let me go out. | Mes parents me laissent sortir.
+ex: He made me laugh. | Il m'a fait rire.
+t: Laisse-moi t'aider. | Let me help you.
+t: Le prof nous a fait réécrire le texte. | The teacher made us rewrite the text.
+t: Je fais réparer mon téléphone. | I'm having my phone repaired.;I'm getting my phone fixed.
+c: She made me ___ the dishes. | do;to do;doing | do
+c: My boss let me ___ early. | leave;to leave;left | leave
+f: They didn't let me to enter. | They didn't let me enter.
+f: I cut my hair at the hairdresser's. | I had my hair cut at the hairdresser's.
+rel: I had my… done

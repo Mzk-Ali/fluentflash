@@ -1,0 +1,164 @@
+# B1 — lot 4 : adjectifs
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+able | adj | capable (de) | | | A-ble | /ˈeɪbəl/ | caractère | Will you be able to come? | Est-ce que tu pourras venir ? | | |
+absent | adj | absent | | | AB-sent | /ˈæbsənt/ | école | Two students are absent today. | Deux élèves sont absents aujourd'hui. | | |
+accurate | adj | précis / juste | | | AC-cu-rate | /ˈækjɚət/ | description | The information is accurate. | L'information est exacte. | | |
+active | adj | actif | | | AC-tive | /ˈæktɪv/ | caractère | My grandmother is still very active. | Ma grand-mère est encore très active. | | |
+aggressive | adj | agressif | | | ag-GRES-sive | /əˈɡresɪv/ | caractère | The dog is aggressive. | Le chien est agressif. | | |
+alive | adj | vivant / en vie | | | a-LIVE | /əˈlaɪv/ | santé | Is the fish still alive? | Le poisson est encore vivant ? | | |
+ancient | adj | antique / très ancien | | | AN-cient | /ˈeɪnʃənt/ | voyage | We visited an ancient city. | Nous avons visité une cité antique. | | |
+annoyed | adj | agacé | | irritated | an-NOYED | /əˈnɔɪd/ | émotions | He was annoyed with me. | Il était agacé contre moi. | | |
+annoying | adj | agaçant | | | an-NOY-ing | /əˈnɔɪɪŋ/ | émotions | That noise is really annoying. | Ce bruit est vraiment agaçant. | | |
+anxious | adj | anxieux | | | ANX-ious | /ˈæŋkʃəs/ | émotions | I feel anxious before exams. | Je suis anxieux avant les examens. | | |
+attractive | adj | attirant / séduisant | | | at-TRAC-tive | /əˈtræktɪv/ | description | It's an attractive offer. | C'est une offre attrayante. | | |
+available | adj | disponible | | | a-VAIL-a-ble | /əˈveɪləbəl/ | travail | Is the room available? | La chambre est disponible ? | | |
+aware | adj | conscient / au courant | | | a-WARE | /əˈwer/ | communication | I wasn't aware of the problem. | Je n'étais pas au courant du problème. | | |
+basic | adj | de base / élémentaire | | | BA-sic | /ˈbeɪsɪk/ | école | I only know basic Spanish. | Je ne connais que l'espagnol de base. | | |
+boiling | adj | bouillant | | | BOIL-ing | /ˈbɔɪlɪŋ/ | météo; nourriture | It's boiling today! | Il fait une chaleur écrasante aujourd'hui ! | | |
+brilliant | adj | brillant / excellent | | | BRIL-liant | /ˈbrɪljənt/ | description | What a brilliant idea! | Quelle idée brillante ! | | |
+careless | adj | négligent / imprudent | | | CARE-less | /ˈkerləs/ | caractère | It was a careless mistake. | C'était une erreur d'inattention. | | |
+cheerful | adj | joyeux / gai | | | CHEER-ful | /ˈtʃɪrfəl/ | caractère | She's always cheerful. | Elle est toujours de bonne humeur. | | |
+classic | adj | classique | | | CLAS-sic | /ˈklæsɪk/ | loisirs | It's a classic film. | C'est un film classique. | | |
+complete | adj | complet / total | | | com-PLETE | /kəmˈpliːt/ | description | It was a complete surprise. | Ce fut une surprise totale. | | |
+complicated | adj | compliqué | | | COM-pli-cat-ed | /ˈkɑːmplɪkeɪtɪd/ | description | It's a bit complicated. | C'est un peu compliqué. | | |
+confident | adj | sûr de soi | | | CON-fi-dent | /ˈkɑːnfɪdənt/ | caractère | She's very confident. | Elle est très sûre d'elle. | | ≠ confiant (= trusting) |
+confused | adj | perdu / désorienté | | | con-FUSED | /kənˈfjuːzd/ | émotions | I'm confused, can you explain again? | Je suis perdu, tu peux réexpliquer ? | | |
+confusing | adj | déroutant / peu clair | | | con-FUS-ing | /kənˈfjuːzɪŋ/ | description | The instructions are confusing. | Les instructions sont peu claires. | | |
+constant | adj | constant | | | CON-stant | /ˈkɑːnstənt/ | description | The noise is constant. | Le bruit est constant. | | |
+convenient | adj | pratique | bien adapté | | con-VEN-ient | /kənˈviːnjənt/ | quotidien | Is Monday convenient for you? | Lundi, ça t'arrange ? | | ≠ convenable (= suitable) |
+practical | adj | concret / pragmatique | | | PRAC-ti-cal | /ˈpræktɪkəl/ | caractère | Let's find a practical solution. | Trouvons une solution concrète. | | |
+creative | adj | créatif | | | cre-A-tive | /kriˈeɪtɪv/ | caractère | She's very creative. | Elle est très créative. | | |
+crowded | adj | bondé | | packed | CROWD-ed | /ˈkraʊdɪd/ | ville | The metro is always crowded. | Le métro est toujours bondé. | | |
+cruel | adj | cruel | | | CRU-el | /ˈkruːəl/ | caractère | Don't be cruel to animals. | Ne sois pas cruel envers les animaux. | | |
+curious | adj | curieux | | | CU-ri-ous | /ˈkjʊriəs/ | caractère | Children are curious. | Les enfants sont curieux. | | |
+current | adj | actuel | | | CUR-rent | /ˈkɝːənt/ | temps | What's your current job? | Quel est ton travail actuel ? | | ≠ courant (= common) |
+daily | adj | quotidien | | | DAI-ly | /ˈdeɪli/ | temps | Exercise is part of my daily routine. | Le sport fait partie de ma routine quotidienne. | | |
+dear | adj | cher | affection | | | /dɪr/ | communication | Dear Paul, thank you for your letter. | Cher Paul, merci pour ta lettre. | | |
+delighted | adj | très heureux / aux anges | | | de-LIGHT-ed | /dɪˈlaɪtɪd/ | émotions | I'm delighted with the result. | Je suis ravi du résultat. | | |
+dependent | adj | dépendant | | | de-PEND-ent | /dɪˈpendənt/ | personnes | He's still dependent on his parents. | Il dépend encore de ses parents. | | |
+direct | adj | direct | | | di-RECT | /dəˈrekt/ | voyage | Is there a direct flight? | Il y a un vol direct ? | | |
+disabled | adj | handicapé | | | dis-A-bled | /dɪsˈeɪbəld/ | santé | There's a toilet for disabled people. | Il y a des toilettes pour personnes handicapées. | | |
+disappointed | adj | déçu | | | dis-ap-POINT-ed | /ˌdɪsəˈpɔɪntɪd/ | émotions | I was disappointed with the film. | J'ai été déçu par le film. | | |
+disappointing | adj | décevant | | | dis-ap-POINT-ing | /ˌdɪsəˈpɔɪntɪŋ/ | émotions | The results are disappointing. | Les résultats sont décevants. | | |
+disgusting | adj | dégoûtant / infect | | gross | dis-GUST-ing | /dɪsˈɡʌstɪŋ/ | nourriture | This coffee is disgusting! | Ce café est infect ! | | |
+double | adj | double | | | DOU-ble | /ˈdʌbəl/ | nombres; voyage | A double room, please. | Une chambre double, s'il vous plaît. | | |
+efficient | adj | efficace | | | ef-FI-cient | /ɪˈfɪʃənt/ | travail | She's a very efficient manager. | C'est une responsable très efficace. | | |
+elderly | adj | âgé | poli | | EL-der-ly | /ˈeldɚli/ | personnes | We help an elderly neighbour. | Nous aidons un voisin âgé. | | |
+electric | adj | électrique | | | e-LEC-tric | /ɪˈlektrɪk/ | tech; transports | I have an electric car. | J'ai une voiture électrique. | | |
+electronic | adj | électronique | | | e-lec-TRON-ic | /ɪˌlekˈtrɑːnɪk/ | tech | Turn off all electronic devices. | Éteignez tous les appareils électroniques. | | |
+embarrassed | adj | gêné | | | em-BAR-rassed | /ɪmˈberəst/ | émotions | I was so embarrassed! | J'étais tellement gêné ! | | ≠ embarrassé (= puzzled) |
+embarrassing | adj | gênant | | | em-BAR-rass-ing | /ɪmˈberəsɪŋ/ | émotions | It was an embarrassing moment. | C'était un moment gênant. | | |
+emotional | adj | émotif / émouvant | | | e-MO-tion-al | /ɪˈmoʊʃənəl/ | émotions | It was a very emotional day. | C'était une journée très émouvante. | | |
+equal | adj | égal | | | E-qual | /ˈiːkwəl/ | nombres | Men and women must have equal pay. | Les hommes et les femmes doivent avoir un salaire égal. | | |
+essential | adj | essentiel / indispensable | | | es-SEN-tial | /ɪˈsenʃəl/ | quotidien | Water is essential for life. | L'eau est essentielle à la vie. | | |
+exact | adj | exact | | | ex-ACT | /ɪɡˈzækt/ | nombres | What's the exact time? | Quelle est l'heure exacte ? | | |
+exhausted | adj | épuisé | | | ex-HAUST-ed | /ɪɡˈzɑːstɪd/ | santé | I'm exhausted after the trip. | Je suis épuisé après le voyage. | | |
+experienced | adj | expérimenté | | | ex-PE-ri-enced | /ɪkˈspɪriənst/ | travail | We need an experienced driver. | Nous avons besoin d'un chauffeur expérimenté. | | |
+extreme | adj | extrême | | | ex-TREME | /ɪkˈstriːm/ | description | The heat was extreme. | La chaleur était extrême. | | |
+false | adj | faux | pas vrai | | | /fɑːls/ | communication | True or false? | Vrai ou faux ? | | |
+familiar | adj | familier / connu | | | fa-MIL-iar | /fəˈmɪljɚ/ | personnes | His face looks familiar. | Son visage me dit quelque chose. | | |
+fantastic | adj | fantastique / formidable | | | fan-TAS-tic | /fænˈtæstɪk/ | émotions | The concert was fantastic! | Le concert était formidable ! | | |
+fashionable | adj | à la mode | | trendy | FASH-ion-a-ble | /ˈfæʃənəbəl/ | vêtements | It's a fashionable restaurant. | C'est un restaurant à la mode. | | |
+financial | adj | financier | | | fi-NAN-cial | /faɪˈnænʃəl/ | argent | They have financial problems. | Ils ont des problèmes financiers. | | |
+flat | adj | plat | | | | /flæt/ | description | The Netherlands is very flat. | Les Pays-Bas sont très plats. | | |
+flexible | adj | flexible / souple | | | FLEX-i-ble | /ˈfleksəbəl/ | travail | I have flexible working hours. | J'ai des horaires flexibles. | | |
+fluent | adj | qui parle couramment | | | FLU-ent | /ˈfluːənt/ | communication | She's fluent in three languages. | Elle parle couramment trois langues. | | |
+formal | adj | formel / soutenu | | | FOR-mal | /ˈfɔːrməl/ | communication | It's a formal dinner. | C'est un dîner habillé. | | |
+informal | adj | informel / familier | | casual | in-FOR-mal | /ɪnˈfɔːrməl/ | communication | It's an informal meeting. | C'est une réunion informelle. | | |
+frequent | adj | fréquent | | | FRE-quent | /ˈfriːkwənt/ | temps | There are frequent buses. | Il y a des bus fréquents. | | |
+frightened | adj | effrayé | | | FRIGHT-ened | /ˈfraɪtənd/ | émotions | The child was frightened by the storm. | L'enfant avait peur de l'orage. | | |
+frozen | adj | gelé / surgelé | | | FRO-zen | /ˈfroʊzən/ | nourriture; météo | I bought frozen vegetables. | J'ai acheté des légumes surgelés. | | |
+generous | adj | généreux | | | GEN-er-ous | /ˈdʒenərəs/ | caractère | My uncle is very generous. | Mon oncle est très généreux. | | |
+gentle | adj | doux / délicat | | | GEN-tle | /ˈdʒentl̩/ | caractère | Be gentle with the baby. | Sois doux avec le bébé. | | ≠ gentil (= kind, nice) |
+mild | adj | doux | climat, goût | | | /maɪld/ | météo | The winter was mild this year. | L'hiver a été doux cette année. | | |
+global | adj | mondial | | | GLO-bal | /ˈɡloʊbəl/ | nature | Global warming is a big problem. | Le réchauffement climatique est un gros problème. | | |
+grateful | adj | reconnaissant | | thankful | GRATE-ful | /ˈɡreɪtfəl/ | émotions | I'm grateful for your help. | Je te suis reconnaissant pour ton aide. | | |
+guilty | adj | coupable | | | GUILT-y | /ˈɡɪlti/ | émotions | I feel guilty. | Je me sens coupable. | | |
+innocent | adj | innocent | | | IN-no-cent | /ˈɪnəsənt/ | ville | He says he's innocent. | Il dit qu'il est innocent. | | |
+harmful | adj | nocif / nuisible | | | HARM-ful | /ˈhɑːrmfəl/ | santé | Smoking is harmful to your health. | Fumer est nocif pour la santé. | | |
+homeless | adj | sans-abri | | | HOME-less | /ˈhoʊmləs/ | ville | He gives food to homeless people. | Il donne à manger aux sans-abri. | | |
+horrible | adj | horrible | | | HOR-ri-ble | /ˈhɔːrəbəl/ | description | What a horrible day! | Quelle journée horrible ! | | |
+ideal | adj | idéal | | | i-DE-al | /aɪˈdiːəl/ | description | It's the ideal place for a holiday. | C'est l'endroit idéal pour des vacances. | | |
+illegal | adj | illégal | | | il-LE-gal | /ɪˈliːɡəl/ | ville | It's illegal to park here. | C'est interdit de se garer ici. | | |
+legal | adj | légal | | | LE-gal | /ˈliːɡəl/ | ville | Is it legal? | C'est légal ? | | |
+immediate | adj | immédiat | | | im-ME-di-ate | /ɪˈmiːdiət/ | temps | We need an immediate answer. | Nous avons besoin d'une réponse immédiate. | | |
+impressive | adj | impressionnant | | | im-PRES-sive | /ɪmˈpresɪv/ | description | The view is impressive. | La vue est impressionnante. | | |
+independent | adj | indépendant | | | in-de-PEND-ent | /ˌɪndɪˈpendənt/ | caractère | She's very independent. | Elle est très indépendante. | | |
+individual | adj | individuel | | | in-di-VID-u-al | /ˌɪndɪˈvɪdʒuəl/ | personnes | Each student has an individual plan. | Chaque élève a un programme individuel. | | |
+jealous | adj | jaloux | | | JEAL-ous | /ˈdʒeləs/ | émotions | He's jealous of his brother. | Il est jaloux de son frère. | | |
+keen | adj | passionné / enthousiaste | | | | /kiːn/ | loisirs | He's keen on football. | Il est passionné de foot. | | |
+latest | adj | le plus récent | | | LAT-est | /ˈleɪtɪst/ | temps | Have you seen his latest film? | Tu as vu son dernier film ? | | |
+likely | adj | probable | | | LIKE-ly | /ˈlaɪkli/ | communication | It's likely to rain. | Il va probablement pleuvoir. | | |
+unlikely | adj | peu probable | | | un-LIKE-ly | /ʌnˈlaɪkli/ | communication | It's unlikely that he'll come. | Il est peu probable qu'il vienne. | | |
+limited | adj | limité | | | LIM-it-ed | /ˈlɪmɪtɪd/ | quotidien | We have limited time. | Nous avons un temps limité. | | |
+logical | adj | logique | | | LOG-i-cal | /ˈlɑːdʒɪkəl/ | description | It's the logical answer. | C'est la réponse logique. | | |
+loose | adj | ample / desserré | | | | /luːs/ | vêtements | These trousers are too loose. | Ce pantalon est trop large. | | |
+tight | adj | serré | | | | /taɪt/ | vêtements | My shoes are too tight. | Mes chaussures sont trop serrées. | | |
+lucky | adj | chanceux | | | LUCK-y | /ˈlʌki/ | émotions | You're so lucky! | Tu as tellement de chance ! | | |
+unlucky | adj | malchanceux | | | un-LUCK-y | /ʌnˈlʌki/ | émotions | I was unlucky today. | J'ai eu de la malchance aujourd'hui. | | |
+magic | adj | magique | | magical | MAG-ic | /ˈmædʒɪk/ | loisirs | It was a magic moment. | C'était un moment magique. | | |
+medical | adj | médical | | | MED-i-cal | /ˈmedɪkəl/ | santé | She's a medical student. | Elle est étudiante en médecine. | | |
+mental | adj | mental | | | MEN-tal | /ˈmentəl/ | santé | Mental health is important. | La santé mentale est importante. | | |
+minor | adj | mineur / léger | | | MI-nor | /ˈmaɪnɚ/ | description | It's only a minor problem. | Ce n'est qu'un problème mineur. | | |
+major | adj | majeur / important | | | MA-jor | /ˈmeɪdʒɚ/ | description | It's a major problem. | C'est un problème majeur. | | |
+missing | adj | manquant / disparu | | | MISS-ing | /ˈmɪsɪŋ/ | quotidien | One page is missing. | Il manque une page. | | |
+mixed | adj | mélangé / mitigé | | | | /mɪkst/ | nourriture | I have mixed feelings about it. | J'ai des sentiments mitigés à ce sujet. | | |
+negative | adj | négatif | | | NEG-a-tive | /ˈneɡətɪv/ | caractère | Don't be so negative. | Ne sois pas si négatif. | | |
+positive | adj | positif | | | POS-i-tive | /ˈpɑːzətɪv/ | caractère | Stay positive! | Reste positif ! | | |
+obvious | adj | évident | | | OB-vi-ous | /ˈɑːbviəs/ | communication | The answer is obvious. | La réponse est évidente. | | |
+official | adj | officiel | | | of-FI-cial | /əˈfɪʃəl/ | travail | It's not official yet. | Ce n'est pas encore officiel. | | |
+ordinary | adj | ordinaire | | | OR-di-nar-y | /ˈɔːrdəneri/ | description | It was an ordinary day. | C'était une journée ordinaire. | | |
+original | adj | original / d'origine | | | o-RIG-i-nal | /əˈrɪdʒənəl/ | description | Is this the original painting? | C'est le tableau original ? | | |
+patient | adj | patient | | | PA-tient | /ˈpeɪʃənt/ | caractère | Be patient, he's coming. | Sois patient, il arrive. | | |
+impatient | adj | impatient | | | im-PA-tient | /ɪmˈpeɪʃənt/ | caractère | Don't be so impatient! | Ne sois pas si impatient ! | | |
+permanent | adj | permanent / définitif | | | PER-ma-nent | /ˈpɝːmənənt/ | travail | She has a permanent job. | Elle a un emploi en CDI. | | |
+temporary | adj | temporaire | | | TEM-po-rar-y | /ˈtempəreri/ | travail | It's only a temporary job. | Ce n'est qu'un emploi temporaire. | | |
+personal | adj | personnel | privé | | PER-son-al | /ˈpɝːsənəl/ | personnes | It's a personal question. | C'est une question personnelle. | | |
+physical | adj | physique | | | PHYS-i-cal | /ˈfɪzɪkəl/ | santé; sport | Physical activity is good for you. | L'activité physique est bonne pour la santé. | | |
+pleasant | adj | agréable | | | PLEAS-ant | /ˈplezənt/ | description | We had a pleasant evening. | Nous avons passé une soirée agréable. | | |
+unpleasant | adj | désagréable | | | un-PLEAS-ant | /ʌnˈplezənt/ | description | The smell is unpleasant. | L'odeur est désagréable. | | |
+pleased | adj | satisfait | | | | /pliːzd/ | émotions | I'm pleased with my work. | Je suis satisfait de mon travail. | | |
+precious | adj | précieux | | | PRE-cious | /ˈpreʃəs/ | argent | Time is precious. | Le temps est précieux. | | |
+valuable | adj | de valeur / précieux | | | VAL-u-a-ble | /ˈvæljuəbəl/ | argent | Don't leave valuable things in the car. | Ne laisse pas d'objets de valeur dans la voiture. | | |
+previous | adj | précédent | | | PRE-vi-ous | /ˈpriːviəs/ | temps | I met him the previous day. | Je l'ai rencontré la veille. | | |
+private | adj | privé | | | PRI-vate | /ˈpraɪvət/ | quotidien | This is a private beach. | C'est une plage privée. | | |
+professional | adj | professionnel | | | pro-FES-sion-al | /prəˈfeʃənəl/ | travail | He's a professional photographer. | C'est un photographe professionnel. | | |
+pure | adj | pur | | | | /pjʊr/ | nature | The air is pure in the mountains. | L'air est pur à la montagne. | | |
+rare | adj | rare / saignant | | | | /rer/ | description; nourriture | It's a very rare bird. | C'est un oiseau très rare. | | |
+raw | adj | cru | pas cuit | | | /rɑː/ | nourriture | Don't eat raw chicken. | Ne mange pas de poulet cru. | | |
+reasonable | adj | raisonnable | prix, demande | | REA-son-a-ble | /ˈriːzənəbəl/ | argent | The prices are reasonable. | Les prix sont raisonnables. | | |
+sensible | adj | sensé / plein de bon sens | | | SEN-si-ble | /ˈsensəbəl/ | caractère | That's a sensible idea. | C'est une idée sensée. | | ≠ sensible (= sensitive) |
+sensitive | adj | sensible | | | SEN-si-tive | /ˈsensətɪv/ | caractère | She's very sensitive. | Elle est très sensible. | | ≠ sensitive (fr) = sensible |
+recent | adj | récent | | | RE-cent | /ˈriːsənt/ | temps | It's a recent photo. | C'est une photo récente. | | |
+regular | adj | régulier | | | REG-u-lar | /ˈreɡjəlɚ/ | temps | Regular exercise is important. | Le sport régulier est important. | | |
+reliable | adj | fiable | | | re-LI-a-ble | /rɪˈlaɪəbəl/ | caractère | My car is very reliable. | Ma voiture est très fiable. | | |
+responsible | adj | responsable | | | re-SPON-si-ble | /rɪˈspɑːnsəbəl/ | caractère | Who is responsible for this? | Qui est responsable de ça ? | | |
+rough | adj | rugueux / agité | | | | /rʌf/ | description | The sea is rough today. | La mer est agitée aujourd'hui. | | |
+smooth | adj | lisse | | | | /smuːð/ | description | Her skin is very smooth. | Sa peau est très lisse. | | |
+rude | adj | impoli / grossier | | | | /ruːd/ | caractère | Don't be rude! | Ne sois pas impoli ! | | ≠ rude (fr) = hard, tough |
+severe | adj | grave / sévère | | | se-VERE | /səˈvɪr/ | santé | He has severe back pain. | Il a de fortes douleurs au dos. | | |
+strict | adj | strict | | | | /strɪkt/ | école | My teacher is very strict. | Mon professeur est très strict. | | |
+similar | adj | similaire / semblable | | | SIM-i-lar | /ˈsɪməlɚ/ | description | Our ideas are similar. | Nos idées sont semblables. | | |
+sincere | adj | sincère | | | sin-CERE | /sɪnˈsɪr/ | caractère | He seems sincere. | Il a l'air sincère. | | |
+single | adj | célibataire / simple | | | SIN-gle | /ˈsɪŋɡəl/ | personnes; voyage | Is she married or single? | Elle est mariée ou célibataire ? | | |
+social | adj | social | | | SO-cial | /ˈsoʊʃəl/ | personnes | I use social media every day. | J'utilise les réseaux sociaux tous les jours. | | |
+solid | adj | solide | | | SOL-id | /ˈsɑːlɪd/ | description | The table is made of solid wood. | La table est en bois massif. | | |
+spare | adj | de rechange / libre | | | | /sper/ | quotidien | Do you have a spare key? | Tu as un double des clés ? | | |
+specific | adj | spécifique / particulier | | | spe-CIF-ic | /spəˈsɪfɪk/ | description | Can you be more specific? | Tu peux être plus précis ? | | |
+sticky | adj | collant | | | STICK-y | /ˈstɪki/ | description | My hands are sticky. | J'ai les mains collantes. | | |
+sudden | adj | soudain | | | SUD-den | /ˈsʌdən/ | temps | It was a sudden decision. | C'était une décision soudaine. | | |
+suitable | adj | adapté / approprié | | | SUIT-a-ble | /ˈsuːtəbəl/ | quotidien | This film isn't suitable for children. | Ce film n'est pas adapté aux enfants. | | |
+tiny | adj | minuscule | | | TI-ny | /ˈtaɪni/ | description | They live in a tiny flat. | Ils habitent dans un appartement minuscule. | | |
+tough | adj | dur / coriace | | | | /tʌf/ | description | It was a tough day. | C'était une journée difficile. | | |
+traditional | adj | traditionnel | | | tra-DI-tion-al | /trəˈdɪʃənəl/ | voyage | We ate a traditional meal. | Nous avons mangé un repas traditionnel. | | |
+typical | adj | typique | | | TYP-i-cal | /ˈtɪpɪkəl/ | voyage | It's a typical English breakfast. | C'est un petit-déjeuner anglais typique. | | |
+unexpected | adj | inattendu | | | un-ex-PECT-ed | /ˌʌnɪkˈspektɪd/ | quotidien | It was an unexpected visit. | C'était une visite inattendue. | | |
+unfair | adj | injuste | | | un-FAIR | /ʌnˈfer/ | caractère | That's so unfair! | C'est tellement injuste ! | | |
+unknown | adj | inconnu | | | un-KNOWN | /ʌnˈnoʊn/ | quotidien | The cause is unknown. | La cause est inconnue. | | |
+urgent | adj | urgent | | | UR-gent | /ˈɝːdʒənt/ | travail | It's urgent, call me back. | C'est urgent, rappelle-moi. | | |
+various | adj | divers / différents | | | VAR-i-ous | /ˈveriəs/ | description | There are various options. | Il y a plusieurs options. | | |
+violent | adj | violent | | | VI-o-lent | /ˈvaɪələnt/ | description | It's a very violent film. | C'est un film très violent. | | |
+visible | adj | visible | | | VIS-i-ble | /ˈvɪzəbəl/ | description | The mountains are visible from here. | Les montagnes sont visibles d'ici. | | |
+wealthy | adj | aisé / fortuné | | | WEALTH-y | /ˈwelθi/ | argent | They live in a wealthy area. | Ils habitent dans un quartier aisé. | | |
+wise | adj | sage | | | | /waɪz/ | caractère | My grandmother is very wise. | Ma grand-mère est très sage. | | |
+wooden | adj | en bois | | | WOOD-en | /ˈwʊdən/ | maison | We have a wooden table. | Nous avons une table en bois. | | |

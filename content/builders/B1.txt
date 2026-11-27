@@ -1,0 +1,195 @@
+# B1 — sentence builders
+# = fr | en1;en2 | note | formeOrale
+# - mini-phrase fr | traduction1;traduction2
+
+= Avant, je… (habitude passée) | I used to…;I didn't use to… | used to + base verbale : habitude ou état passé qui n'existe plus. Négation : didn't use to. | I yoosta
+- Avant, j'habitais à Lyon. | I used to live in Lyon.
+- Avant, je fumais. | I used to smoke.
+- Avant, il ne buvait pas de café. | He didn't use to drink coffee.
+- Tu jouais au foot avant ? | Did you use to play football?;Did you use to play soccer?
+
+= Je suis habitué à… | I'm used to…;I'm not used to… | be used to + -ing ou nom : être habitué. À ne pas confondre avec used to + verbe (habitude passée).
+- Je suis habitué à me lever tôt. | I'm used to getting up early.
+- Elle n'est pas habituée au froid. | She isn't used to the cold.;She's not used to the cold.
+- Je ne suis pas habitué à conduire à gauche. | I'm not used to driving on the left.
+- Tu t'y habitueras. | You'll get used to it.
+
+= Je préférerais… | I'd rather…;I would rather… | would rather + base verbale, sans to. « Plutôt que » : than. | I'd rather
+- Je préférerais rester à la maison. | I'd rather stay at home.;I'd rather stay home.
+- Je préférerais ne pas en parler. | I'd rather not talk about it.
+- Elle préférerait prendre le train. | She'd rather take the train.
+- Je préférerais marcher plutôt que prendre le bus. | I'd rather walk than take the bus.
+
+= Tu ferais mieux de… | You'd better…;You had better… | had better + base verbale : conseil fort, avec une idée de conséquence. Négation : 'd better not.
+- Tu ferais mieux de partir maintenant. | You'd better leave now.;You'd better go now.
+- On ferait mieux de se dépêcher. | We'd better hurry.;We'd better hurry up.
+- Tu ferais mieux de ne pas être en retard. | You'd better not be late.
+- Je ferais mieux d'appeler ma mère. | I'd better call my mum.;I'd better call my mom.
+
+= Je pourrais… / Je ne pouvais pas… | I could…;I couldn't… | could : possibilité (je pourrais) ou capacité passée (je pouvais). | I couldn't
+- On pourrait aller au cinéma. | We could go to the cinema.;We could go to the movies.
+- Je ne pouvais pas dormir. | I couldn't sleep.
+- À cinq ans, elle savait nager. | She could swim when she was five.
+- Tu pourrais m'aider ? | Could you help me?
+
+= Il se peut que… / Peut-être que… | I might…;It might… | might + base verbale : possibilité incertaine (peut-être). | it might
+- Il va peut-être pleuvoir. | It might rain.
+- Je viendrai peut-être plus tard. | I might come later.
+- Elle n'est peut-être pas d'accord. | She might not agree.
+- On sera peut-être en retard. | We might be late.
+
+= Je fais… depuis… | I've been + -ing for…;I've been + -ing since… | present perfect continu : action commencée dans le passé qui continue. for + durée, since + point de départ. | I've been
+- J'apprends l'anglais depuis deux ans. | I've been learning English for two years.
+- Je t'attends depuis une heure. | I've been waiting for you for an hour.
+- Il pleut depuis ce matin. | It's been raining since this morning.;It has been raining since this morning.
+- Elle travaille ici depuis 2020. | She's been working here since 2020.
+
+= Ça fait combien de temps que… ? | How long have you…?;How long have you been…? | How long + present perfect pour une durée qui continue jusqu'à maintenant.
+- Ça fait combien de temps que tu habites ici ? | How long have you lived here?;How long have you been living here?
+- Depuis combien de temps tu le connais ? | How long have you known him?
+- Depuis combien de temps tu attends ? | How long have you been waiting?
+- Ça fait combien de temps qu'ils sont mariés ? | How long have they been married?
+
+= Ça fait des siècles que je n'ai pas… | I haven't… for ages;I haven't… since… | present perfect négatif + for/since pour « ça fait longtemps que… ne… pas ».
+- Ça fait des siècles que je ne l'ai pas vu. | I haven't seen him for ages.;I haven't seen him in ages.
+- Je n'ai pas mangé depuis ce matin. | I haven't eaten since this morning.
+- Ça fait un an que je ne suis pas allé à Londres. | I haven't been to London for a year.
+- On ne s'est pas parlé depuis Noël. | We haven't spoken since Christmas.
+
+= C'est la première fois que je… | It's the first time I've…;This is the first time I've… | It's the first time + present perfect (et non présent comme en français !).
+- C'est la première fois que je viens ici. | It's the first time I've been here.;This is the first time I've been here.
+- C'est la première fois que je mange des huîtres. | It's the first time I've eaten oysters.
+- C'est la première fois qu'elle prend l'avion. | It's the first time she's flown.
+- C'est la première fois que je le vois. | It's the first time I've seen him.
+
+= S'il…, je… (réel) | If…, I'll…;If…, I will… | Conditionnel 1 : if + présent, puis will. Jamais will après if.
+- S'il pleut, je resterai à la maison. | If it rains, I'll stay at home.;If it rains, I'll stay home.
+- Si tu te dépêches, tu auras le train. | If you hurry, you'll catch the train.
+- Si j'ai le temps, je t'appellerai. | If I have time, I'll call you.
+- Si tu ne manges pas, tu auras faim. | If you don't eat, you'll be hungry.
+
+= Si j'avais…, je… (imaginaire) | If I had…, I would…;If I were…, I'd… | Conditionnel 2 : if + prétérit, puis would + base verbale. If I were est la forme soignée.
+- Si j'avais de l'argent, j'achèterais une maison. | If I had money, I'd buy a house.;If I had money, I would buy a house.
+- Si j'étais toi, je partirais. | If I were you, I'd leave.;If I were you, I would leave.
+- S'il faisait beau, on irait à la plage. | If the weather was nice, we'd go to the beach.;If it was sunny, we'd go to the beach.
+- Que ferais-tu si tu gagnais au loto ? | What would you do if you won the lottery?
+
+= J'aimerais que… / Si seulement… | I wish I…;If only… | wish + prétérit : regret sur le présent. wish + past perfect : regret sur le passé.
+- J'aimerais être plus grand. | I wish I was taller.;I wish I were taller.
+- Si seulement j'avais une voiture ! | I wish I had a car!;If only I had a car!
+- J'aimerais parler japonais. | I wish I could speak Japanese.
+- Je regrette de ne pas être venu. | I wish I had come.;I wish I'd come.
+
+= J'aurais dû… | I should have…;I shouldn't have… | should have + participe passé : regret ou reproche. Prononcé souvent « should've ». | I should've
+- J'aurais dû t'écouter. | I should have listened to you.;I should've listened to you.
+- Tu n'aurais pas dû dire ça. | You shouldn't have said that.
+- On aurait dû partir plus tôt. | We should have left earlier.;We should've left earlier.
+- Il aurait dû appeler. | He should have called.;He should've called.
+
+= J'étais sur le point de… | I'm about to…;I was about to… | be about to + base verbale : action imminente.
+- Je suis sur le point de partir. | I'm about to leave.
+- Le film va commencer. | The film is about to start.;The movie is about to start.
+- J'allais t'appeler. | I was about to call you.
+- Elle était sur le point d'abandonner. | She was about to give up.
+
+= J'allais… (mais) | I was going to…;I was going to… but… | was going to : intention passée qui ne s'est pas réalisée. | I was gonna
+- J'allais t'appeler, mais j'ai oublié. | I was going to call you, but I forgot.
+- On allait sortir, mais il pleuvait. | We were going to go out, but it was raining.
+- Elle allait venir. | She was going to come.
+- J'allais te le dire. | I was going to tell you.
+
+= Je pense… (envisager) | I'm thinking of + -ing;I'm thinking about + -ing | think of/about + -ing : envisager de faire quelque chose.
+- Je pense changer de travail. | I'm thinking of changing jobs.;I'm thinking about changing jobs.
+- On pense déménager. | We're thinking of moving.;We're thinking about moving.
+- Elle pense apprendre le piano. | She's thinking of learning the piano.
+- Tu penses venir ce week-end ? | Are you thinking of coming this weekend?
+
+= Je n'ai pas envie de… | I don't feel like + -ing;I don't feel like it | feel like + -ing ou nom : avoir envie de.
+- Je n'ai pas envie de sortir ce soir. | I don't feel like going out tonight.
+- Tu as envie d'une glace ? | Do you feel like an ice cream?;Do you fancy an ice cream?
+- Je n'ai pas envie de cuisiner. | I don't feel like cooking.
+- J'ai envie de pleurer. | I feel like crying.
+
+= Ça te dérangerait de… ? | Would you mind + -ing…?;Do you mind + -ing…? | mind + -ing : demande polie. Réponse « non » = ça ne me dérange pas.
+- Ça te dérangerait de fermer la fenêtre ? | Would you mind closing the window?
+- Ça vous dérangerait d'attendre un peu ? | Would you mind waiting a moment?;Would you mind waiting a bit?
+- Ça te dérange de répéter ? | Do you mind repeating that?
+- Ça vous dérangerait de baisser la musique ? | Would you mind turning the music down?
+
+= Je suis censé… | I'm supposed to…;I was supposed to… | be supposed to : ce qui est prévu ou attendu (obligation, règle, plan).
+- Je suis censé travailler demain. | I'm supposed to work tomorrow.
+- On était censés se retrouver à huit heures. | We were supposed to meet at eight.
+- Tu n'es pas censé fumer ici. | You're not supposed to smoke here.;You aren't supposed to smoke here.
+- Le train est censé arriver à midi. | The train is supposed to arrive at noon.
+
+= Je vais devoir… | I'll have to…;I'll need to… | will have to : obligation future (must n'a pas de futur).
+- Je vais devoir partir tôt. | I'll have to leave early.
+- Tu vas devoir attendre. | You'll have to wait.
+- On va devoir prendre un taxi. | We'll have to take a taxi.;We'll have to get a taxi.
+- Elle va devoir travailler samedi. | She'll have to work on Saturday.
+
+= Ça vaut la peine de… | It's worth + -ing;It's not worth + -ing | be worth + -ing : valoir la peine.
+- Ça vaut la peine de visiter ce musée. | It's worth visiting this museum.;This museum is worth visiting.
+- Ce n'est pas la peine d'attendre. | It's not worth waiting.;It isn't worth waiting.
+- Ce film vaut le coup d'être vu. | This film is worth seeing.;This movie is worth seeing.
+- Ça ne vaut pas la peine de se disputer. | It's not worth arguing.
+
+= Pas besoin de… | There's no need to…;You don't need to… | no need to + base verbale : ce n'est pas nécessaire.
+- Pas besoin de crier. | There's no need to shout.
+- Pas besoin de te dépêcher. | There's no need to hurry.;You don't need to hurry.
+- Pas besoin de réserver. | There's no need to book.;You don't need to book.
+- Pas besoin de t'excuser. | There's no need to apologise.;There's no need to apologize.
+
+= Je ne peux pas m'empêcher de… | I can't help + -ing;I couldn't help + -ing | can't help + -ing : ne pas pouvoir s'en empêcher.
+- Je ne peux pas m'empêcher de rire. | I can't help laughing.
+- Elle ne peut pas s'empêcher de manger du chocolat. | She can't help eating chocolate.
+- Je n'ai pas pu m'empêcher de pleurer. | I couldn't help crying.
+- Il ne peut pas s'empêcher de parler. | He can't help talking.
+
+= Dès que… | As soon as…;When… | as soon as + présent pour un futur (pas de will après as soon as).
+- Appelle-moi dès que tu arrives. | Call me as soon as you arrive.;Call me as soon as you get there.
+- Je te le dirai dès que je saurai. | I'll tell you as soon as I know.
+- Dès qu'il est rentré, il s'est couché. | As soon as he got home, he went to bed.
+- On part dès qu'elle est prête. | We'll leave as soon as she's ready.
+
+= À moins que… / Sauf si… | Unless…;If… not… | unless = if not. Suivi d'une forme affirmative.
+- Je viendrai, sauf s'il pleut. | I'll come unless it rains.
+- Tu ne réussiras pas, à moins de travailler. | You won't pass unless you work.
+- On ira à pied, sauf si tu es fatigué. | We'll walk unless you're tired.
+- Ne m'appelle pas, sauf si c'est urgent. | Don't call me unless it's urgent.
+
+= Même si… / Bien que… | Even though…;Even if…;Although… | even though : même si (fait réel). even if : même si (hypothèse).
+- Il est sorti même s'il pleuvait. | He went out even though it was raining.
+- Bien qu'elle soit fatiguée, elle travaille. | Although she's tired, she's working.;Even though she's tired, she's working.
+- J'irai, même si c'est cher. | I'll go even if it's expensive.
+- Même si je suis d'accord, je ne peux pas t'aider. | Even though I agree, I can't help you.
+
+= Assure-toi de… | Make sure you…;Make sure to… | make sure + présent ou + to : vérifier, ne pas oublier.
+- Assure-toi de fermer la porte. | Make sure you lock the door.;Make sure you close the door.
+- Assure-toi d'avoir ton passeport. | Make sure you have your passport.;Make sure you've got your passport.
+- Assurez-vous d'arriver à l'heure. | Make sure you arrive on time.;Make sure you're on time.
+- Vérifie bien qu'il a mangé. | Make sure he has eaten.;Make sure he's eaten.
+
+= On dirait que… / Il semble que… | It seems that…;It looks like… | seem : sembler. It looks like + phrase : on dirait que (souvent visuel).
+- On dirait qu'il va neiger. | It looks like it's going to snow.;It looks like snow.
+- Il semble qu'il soit parti. | It seems that he's left.;It seems he has left.
+- On dirait que tu es fatigué. | You seem tired.;You look tired.
+- Il semble que personne ne le sache. | It seems that nobody knows.;It seems nobody knows.
+
+= Ça a été fait… (passif) | It was made…;It's made… | Voix passive : be + participe passé. by + l'auteur si besoin.
+- Ça a été fabriqué en Chine. | It was made in China.
+- Ce livre a été écrit par une femme. | This book was written by a woman.
+- La maison a été construite en 1900. | The house was built in 1900.
+- On parle anglais ici. | English is spoken here.
+
+= Je me suis fait… (faire faire) | I had my… done;I got my… done | have/get + objet + participe passé : faire faire par quelqu'un.
+- Je me suis fait couper les cheveux. | I had my hair cut.;I got my hair cut.
+- Je vais faire réparer ma voiture. | I'm going to have my car repaired.;I'm going to get my car fixed.
+- Elle s'est fait voler son sac. | She had her bag stolen.
+- On fait nettoyer le tapis. | We're having the carpet cleaned.
+
+= Je me demande si… | I wonder if…;I wonder whether… | wonder if + ordre affirmatif (sujet + verbe), sans inversion.
+- Je me demande s'il viendra. | I wonder if he'll come.;I wonder whether he'll come.
+- Je me demande où elle habite. | I wonder where she lives.
+- Je me demande ce qu'il pense. | I wonder what he thinks.
+- Je me demande pourquoi ils sont partis. | I wonder why they left.

@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "s_b1_0001",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Avant, je… (habitude passée)",
+    "en": [
+      "I used to…",
+      "I didn't use to…"
+    ],
+    "note": "used to + base verbale : habitude ou état passé qui n'existe plus. Négation : didn't use to.",
+    "spokenForm": "I yoosta",
+    "audio": "audio/en_US/s_b1_0001.mp3",
+    "drills": [
+      {
+        "fr": "Avant, j'habitais à Lyon.",
+        "en": [
+          "I used to live in Lyon."
+        ]
+      },
+      {
+        "fr": "Avant, je fumais.",
+        "en": [
+          "I used to smoke."
+        ]
+      },
+      {
+        "fr": "Avant, il ne buvait pas de café.",
+        "en": [
+          "He didn't use to drink coffee."
+        ]
+      },
+      {
+        "fr": "Tu jouais au foot avant ?",
+        "en": [
+          "Did you use to play football?",
+          "Did you use to play soccer?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0002",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je suis habitué à…",
+    "en": [
+      "I'm used to…",
+      "I'm not used to…"
+    ],
+    "note": "be used to + -ing ou nom : être habitué. À ne pas confondre avec used to + verbe (habitude passée).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0002.mp3",
+    "drills": [
+      {
+        "fr": "Je suis habitué à me lever tôt.",
+        "en": [
+          "I'm used to getting up early."
+        ]
+      },
+      {
+        "fr": "Elle n'est pas habituée au froid.",
+        "en": [
+          "She isn't used to the cold.",
+          "She's not used to the cold."
+        ]
+      },
+      {
+        "fr": "Je ne suis pas habitué à conduire à gauche.",
+        "en": [
+          "I'm not used to driving on the left."
+        ]
+      },
+      {
+        "fr": "Tu t'y habitueras.",
+        "en": [
+          "You'll get used to it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0003",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je préférerais…",
+    "en": [
+      "I'd rather…",
+      "I would rather…"
+    ],
+    "note": "would rather + base verbale, sans to. « Plutôt que » : than.",
+    "spokenForm": "I'd rather",
+    "audio": "audio/en_US/s_b1_0003.mp3",
+    "drills": [
+      {
+        "fr": "Je préférerais rester à la maison.",
+        "en": [
+          "I'd rather stay at home.",
+          "I'd rather stay home."
+        ]
+      },
+      {
+        "fr": "Je préférerais ne pas en parler.",
+        "en": [
+          "I'd rather not talk about it."
+        ]
+      },
+      {
+        "fr": "Elle préférerait prendre le train.",
+        "en": [
+          "She'd rather take the train."
+        ]
+      },
+      {
+        "fr": "Je préférerais marcher plutôt que prendre le bus.",
+        "en": [
+          "I'd rather walk than take the bus."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0004",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Tu ferais mieux de…",
+    "en": [
+      "You'd better…",
+      "You had better…"
+    ],
+    "note": "had better + base verbale : conseil fort, avec une idée de conséquence. Négation : 'd better not.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0004.mp3",
+    "drills": [
+      {
+        "fr": "Tu ferais mieux de partir maintenant.",
+        "en": [
+          "You'd better leave now.",
+          "You'd better go now."
+        ]
+      },
+      {
+        "fr": "On ferait mieux de se dépêcher.",
+        "en": [
+          "We'd better hurry.",
+          "We'd better hurry up."
+        ]
+      },
+      {
+        "fr": "Tu ferais mieux de ne pas être en retard.",
+        "en": [
+          "You'd better not be late."
+        ]
+      },
+      {
+        "fr": "Je ferais mieux d'appeler ma mère.",
+        "en": [
+          "I'd better call my mum.",
+          "I'd better call my mom."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0005",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je pourrais… / Je ne pouvais pas…",
+    "en": [
+      "I could…",
+      "I couldn't…"
+    ],
+    "note": "could : possibilité (je pourrais) ou capacité passée (je pouvais).",
+    "spokenForm": "I couldn't",
+    "audio": "audio/en_US/s_b1_0005.mp3",
+    "drills": [
+      {
+        "fr": "On pourrait aller au cinéma.",
+        "en": [
+          "We could go to the cinema.",
+          "We could go to the movies."
+        ]
+      },
+      {
+        "fr": "Je ne pouvais pas dormir.",
+        "en": [
+          "I couldn't sleep."
+        ]
+      },
+      {
+        "fr": "À cinq ans, elle savait nager.",
+        "en": [
+          "She could swim when she was five."
+        ]
+      },
+      {
+        "fr": "Tu pourrais m'aider ?",
+        "en": [
+          "Could you help me?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0006",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Il se peut que… / Peut-être que…",
+    "en": [
+      "I might…",
+      "It might…"
+    ],
+    "note": "might + base verbale : possibilité incertaine (peut-être).",
+    "spokenForm": "it might",
+    "audio": "audio/en_US/s_b1_0006.mp3",
+    "drills": [
+      {
+        "fr": "Il va peut-être pleuvoir.",
+        "en": [
+          "It might rain."
+        ]
+      },
+      {
+        "fr": "Je viendrai peut-être plus tard.",
+        "en": [
+          "I might come later."
+        ]
+      },
+      {
+        "fr": "Elle n'est peut-être pas d'accord.",
+        "en": [
+          "She might not agree."
+        ]
+      },
+      {
+        "fr": "On sera peut-être en retard.",
+        "en": [
+          "We might be late."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0007",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je fais… depuis…",
+    "en": [
+      "I've been + -ing for…",
+      "I've been + -ing since…"
+    ],
+    "note": "present perfect continu : action commencée dans le passé qui continue. for + durée, since + point de départ.",
+    "spokenForm": "I've been",
+    "audio": "audio/en_US/s_b1_0007.mp3",
+    "drills": [
+      {
+        "fr": "J'apprends l'anglais depuis deux ans.",
+        "en": [
+          "I've been learning English for two years."
+        ]
+      },
+      {
+        "fr": "Je t'attends depuis une heure.",
+        "en": [
+          "I've been waiting for you for an hour."
+        ]
+      },
+      {
+        "fr": "Il pleut depuis ce matin.",
+        "en": [
+          "It's been raining since this morning.",
+          "It has been raining since this morning."
+        ]
+      },
+      {
+        "fr": "Elle travaille ici depuis 2020.",
+        "en": [
+          "She's been working here since 2020."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0008",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Ça fait combien de temps que… ?",
+    "en": [
+      "How long have you…?",
+      "How long have you been…?"
+    ],
+    "note": "How long + present perfect pour une durée qui continue jusqu'à maintenant.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0008.mp3",
+    "drills": [
+      {
+        "fr": "Ça fait combien de temps que tu habites ici ?",
+        "en": [
+          "How long have you lived here?",
+          "How long have you been living here?"
+        ]
+      },
+      {
+        "fr": "Depuis combien de temps tu le connais ?",
+        "en": [
+          "How long have you known him?"
+        ]
+      },
+      {
+        "fr": "Depuis combien de temps tu attends ?",
+        "en": [
+          "How long have you been waiting?"
+        ]
+      },
+      {
+        "fr": "Ça fait combien de temps qu'ils sont mariés ?",
+        "en": [
+          "How long have they been married?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0009",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Ça fait des siècles que je n'ai pas…",
+    "en": [
+      "I haven't… for ages",
+      "I haven't… since…"
+    ],
+    "note": "present perfect négatif + for/since pour « ça fait longtemps que… ne… pas ».",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0009.mp3",
+    "drills": [
+      {
+        "fr": "Ça fait des siècles que je ne l'ai pas vu.",
+        "en": [
+          "I haven't seen him for ages.",
+          "I haven't seen him in ages."
+        ]
+      },
+      {
+        "fr": "Je n'ai pas mangé depuis ce matin.",
+        "en": [
+          "I haven't eaten since this morning."
+        ]
+      },
+      {
+        "fr": "Ça fait un an que je ne suis pas allé à Londres.",
+        "en": [
+          "I haven't been to London for a year."
+        ]
+      },
+      {
+        "fr": "On ne s'est pas parlé depuis Noël.",
+        "en": [
+          "We haven't spoken since Christmas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0010",
+    "level": "B1",
+    "type": "builder",
+    "fr": "C'est la première fois que je…",
+    "en": [
+      "It's the first time I've…",
+      "This is the first time I've…"
+    ],
+    "note": "It's the first time + present perfect (et non présent comme en français !).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0010.mp3",
+    "drills": [
+      {
+        "fr": "C'est la première fois que je viens ici.",
+        "en": [
+          "It's the first time I've been here.",
+          "This is the first time I've been here."
+        ]
+      },
+      {
+        "fr": "C'est la première fois que je mange des huîtres.",
+        "en": [
+          "It's the first time I've eaten oysters."
+        ]
+      },
+      {
+        "fr": "C'est la première fois qu'elle prend l'avion.",
+        "en": [
+          "It's the first time she's flown."
+        ]
+      },
+      {
+        "fr": "C'est la première fois que je le vois.",
+        "en": [
+          "It's the first time I've seen him."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0011",
+    "level": "B1",
+    "type": "builder",
+    "fr": "S'il…, je… (réel)",
+    "en": [
+      "If…, I'll…",
+      "If…, I will…"
+    ],
+    "note": "Conditionnel 1 : if + présent, puis will. Jamais will après if.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0011.mp3",
+    "drills": [
+      {
+        "fr": "S'il pleut, je resterai à la maison.",
+        "en": [
+          "If it rains, I'll stay at home.",
+          "If it rains, I'll stay home."
+        ]
+      },
+      {
+        "fr": "Si tu te dépêches, tu auras le train.",
+        "en": [
+          "If you hurry, you'll catch the train."
+        ]
+      },
+      {
+        "fr": "Si j'ai le temps, je t'appellerai.",
+        "en": [
+          "If I have time, I'll call you."
+        ]
+      },
+      {
+        "fr": "Si tu ne manges pas, tu auras faim.",
+        "en": [
+          "If you don't eat, you'll be hungry."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0012",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Si j'avais…, je… (imaginaire)",
+    "en": [
+      "If I had…, I would…",
+      "If I were…, I'd…"
+    ],
+    "note": "Conditionnel 2 : if + prétérit, puis would + base verbale. If I were est la forme soignée.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0012.mp3",
+    "drills": [
+      {
+        "fr": "Si j'avais de l'argent, j'achèterais une maison.",
+        "en": [
+          "If I had money, I'd buy a house.",
+          "If I had money, I would buy a house."
+        ]
+      },
+      {
+        "fr": "Si j'étais toi, je partirais.",
+        "en": [
+          "If I were you, I'd leave.",
+          "If I were you, I would leave."
+        ]
+      },
+      {
+        "fr": "S'il faisait beau, on irait à la plage.",
+        "en": [
+          "If the weather was nice, we'd go to the beach.",
+          "If it was sunny, we'd go to the beach."
+        ]
+      },
+      {
+        "fr": "Que ferais-tu si tu gagnais au loto ?",
+        "en": [
+          "What would you do if you won the lottery?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0013",
+    "level": "B1",
+    "type": "builder",
+    "fr": "J'aimerais que… / Si seulement…",
+    "en": [
+      "I wish I…",
+      "If only…"
+    ],
+    "note": "wish + prétérit : regret sur le présent. wish + past perfect : regret sur le passé.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0013.mp3",
+    "drills": [
+      {
+        "fr": "J'aimerais être plus grand.",
+        "en": [
+          "I wish I was taller.",
+          "I wish I were taller."
+        ]
+      },
+      {
+        "fr": "Si seulement j'avais une voiture !",
+        "en": [
+          "I wish I had a car!",
+          "If only I had a car!"
+        ]
+      },
+      {
+        "fr": "J'aimerais parler japonais.",
+        "en": [
+          "I wish I could speak Japanese."
+        ]
+      },
+      {
+        "fr": "Je regrette de ne pas être venu.",
+        "en": [
+          "I wish I had come.",
+          "I wish I'd come."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0014",
+    "level": "B1",
+    "type": "builder",
+    "fr": "J'aurais dû…",
+    "en": [
+      "I should have…",
+      "I shouldn't have…"
+    ],
+    "note": "should have + participe passé : regret ou reproche. Prononcé souvent « should've ».",
+    "spokenForm": "I should've",
+    "audio": "audio/en_US/s_b1_0014.mp3",
+    "drills": [
+      {
+        "fr": "J'aurais dû t'écouter.",
+        "en": [
+          "I should have listened to you.",
+          "I should've listened to you."
+        ]
+      },
+      {
+        "fr": "Tu n'aurais pas dû dire ça.",
+        "en": [
+          "You shouldn't have said that."
+        ]
+      },
+      {
+        "fr": "On aurait dû partir plus tôt.",
+        "en": [
+          "We should have left earlier.",
+          "We should've left earlier."
+        ]
+      },
+      {
+        "fr": "Il aurait dû appeler.",
+        "en": [
+          "He should have called.",
+          "He should've called."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0015",
+    "level": "B1",
+    "type": "builder",
+    "fr": "J'étais sur le point de…",
+    "en": [
+      "I'm about to…",
+      "I was about to…"
+    ],
+    "note": "be about to + base verbale : action imminente.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0015.mp3",
+    "drills": [
+      {
+        "fr": "Je suis sur le point de partir.",
+        "en": [
+          "I'm about to leave."
+        ]
+      },
+      {
+        "fr": "Le film va commencer.",
+        "en": [
+          "The film is about to start.",
+          "The movie is about to start."
+        ]
+      },
+      {
+        "fr": "J'allais t'appeler.",
+        "en": [
+          "I was about to call you."
+        ]
+      },
+      {
+        "fr": "Elle était sur le point d'abandonner.",
+        "en": [
+          "She was about to give up."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0016",
+    "level": "B1",
+    "type": "builder",
+    "fr": "J'allais… (mais)",
+    "en": [
+      "I was going to…",
+      "I was going to… but…"
+    ],
+    "note": "was going to : intention passée qui ne s'est pas réalisée.",
+    "spokenForm": "I was gonna",
+    "audio": "audio/en_US/s_b1_0016.mp3",
+    "drills": [
+      {
+        "fr": "J'allais t'appeler, mais j'ai oublié.",
+        "en": [
+          "I was going to call you, but I forgot."
+        ]
+      },
+      {
+        "fr": "On allait sortir, mais il pleuvait.",
+        "en": [
+          "We were going to go out, but it was raining."
+        ]
+      },
+      {
+        "fr": "Elle allait venir.",
+        "en": [
+          "She was going to come."
+        ]
+      },
+      {
+        "fr": "J'allais te le dire.",
+        "en": [
+          "I was going to tell you."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0017",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je pense… (envisager)",
+    "en": [
+      "I'm thinking of + -ing",
+      "I'm thinking about + -ing"
+    ],
+    "note": "think of/about + -ing : envisager de faire quelque chose.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0017.mp3",
+    "drills": [
+      {
+        "fr": "Je pense changer de travail.",
+        "en": [
+          "I'm thinking of changing jobs.",
+          "I'm thinking about changing jobs."
+        ]
+      },
+      {
+        "fr": "On pense déménager.",
+        "en": [
+          "We're thinking of moving.",
+          "We're thinking about moving."
+        ]
+      },
+      {
+        "fr": "Elle pense apprendre le piano.",
+        "en": [
+          "She's thinking of learning the piano."
+        ]
+      },
+      {
+        "fr": "Tu penses venir ce week-end ?",
+        "en": [
+          "Are you thinking of coming this weekend?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0018",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je n'ai pas envie de…",
+    "en": [
+      "I don't feel like + -ing",
+      "I don't feel like it"
+    ],
+    "note": "feel like + -ing ou nom : avoir envie de.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0018.mp3",
+    "drills": [
+      {
+        "fr": "Je n'ai pas envie de sortir ce soir.",
+        "en": [
+          "I don't feel like going out tonight."
+        ]
+      },
+      {
+        "fr": "Tu as envie d'une glace ?",
+        "en": [
+          "Do you feel like an ice cream?",
+          "Do you fancy an ice cream?"
+        ]
+      },
+      {
+        "fr": "Je n'ai pas envie de cuisiner.",
+        "en": [
+          "I don't feel like cooking."
+        ]
+      },
+      {
+        "fr": "J'ai envie de pleurer.",
+        "en": [
+          "I feel like crying."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0019",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Ça te dérangerait de… ?",
+    "en": [
+      "Would you mind + -ing…?",
+      "Do you mind + -ing…?"
+    ],
+    "note": "mind + -ing : demande polie. Réponse « non » = ça ne me dérange pas.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0019.mp3",
+    "drills": [
+      {
+        "fr": "Ça te dérangerait de fermer la fenêtre ?",
+        "en": [
+          "Would you mind closing the window?"
+        ]
+      },
+      {
+        "fr": "Ça vous dérangerait d'attendre un peu ?",
+        "en": [
+          "Would you mind waiting a moment?",
+          "Would you mind waiting a bit?"
+        ]
+      },
+      {
+        "fr": "Ça te dérange de répéter ?",
+        "en": [
+          "Do you mind repeating that?"
+        ]
+      },
+      {
+        "fr": "Ça vous dérangerait de baisser la musique ?",
+        "en": [
+          "Would you mind turning the music down?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0020",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je suis censé…",
+    "en": [
+      "I'm supposed to…",
+      "I was supposed to…"
+    ],
+    "note": "be supposed to : ce qui est prévu ou attendu (obligation, règle, plan).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0020.mp3",
+    "drills": [
+      {
+        "fr": "Je suis censé travailler demain.",
+        "en": [
+          "I'm supposed to work tomorrow."
+        ]
+      },
+      {
+        "fr": "On était censés se retrouver à huit heures.",
+        "en": [
+          "We were supposed to meet at eight."
+        ]
+      },
+      {
+        "fr": "Tu n'es pas censé fumer ici.",
+        "en": [
+          "You're not supposed to smoke here.",
+          "You aren't supposed to smoke here."
+        ]
+      },
+      {
+        "fr": "Le train est censé arriver à midi.",
+        "en": [
+          "The train is supposed to arrive at noon."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0021",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je vais devoir…",
+    "en": [
+      "I'll have to…",
+      "I'll need to…"
+    ],
+    "note": "will have to : obligation future (must n'a pas de futur).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0021.mp3",
+    "drills": [
+      {
+        "fr": "Je vais devoir partir tôt.",
+        "en": [
+          "I'll have to leave early."
+        ]
+      },
+      {
+        "fr": "Tu vas devoir attendre.",
+        "en": [
+          "You'll have to wait."
+        ]
+      },
+      {
+        "fr": "On va devoir prendre un taxi.",
+        "en": [
+          "We'll have to take a taxi.",
+          "We'll have to get a taxi."
+        ]
+      },
+      {
+        "fr": "Elle va devoir travailler samedi.",
+        "en": [
+          "She'll have to work on Saturday."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0022",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Ça vaut la peine de…",
+    "en": [
+      "It's worth + -ing",
+      "It's not worth + -ing"
+    ],
+    "note": "be worth + -ing : valoir la peine.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0022.mp3",
+    "drills": [
+      {
+        "fr": "Ça vaut la peine de visiter ce musée.",
+        "en": [
+          "It's worth visiting this museum.",
+          "This museum is worth visiting."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas la peine d'attendre.",
+        "en": [
+          "It's not worth waiting.",
+          "It isn't worth waiting."
+        ]
+      },
+      {
+        "fr": "Ce film vaut le coup d'être vu.",
+        "en": [
+          "This film is worth seeing.",
+          "This movie is worth seeing."
+        ]
+      },
+      {
+        "fr": "Ça ne vaut pas la peine de se disputer.",
+        "en": [
+          "It's not worth arguing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0023",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Pas besoin de…",
+    "en": [
+      "There's no need to…",
+      "You don't need to…"
+    ],
+    "note": "no need to + base verbale : ce n'est pas nécessaire.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0023.mp3",
+    "drills": [
+      {
+        "fr": "Pas besoin de crier.",
+        "en": [
+          "There's no need to shout."
+        ]
+      },
+      {
+        "fr": "Pas besoin de te dépêcher.",
+        "en": [
+          "There's no need to hurry.",
+          "You don't need to hurry."
+        ]
+      },
+      {
+        "fr": "Pas besoin de réserver.",
+        "en": [
+          "There's no need to book.",
+          "You don't need to book."
+        ]
+      },
+      {
+        "fr": "Pas besoin de t'excuser.",
+        "en": [
+          "There's no need to apologise.",
+          "There's no need to apologize."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0024",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je ne peux pas m'empêcher de…",
+    "en": [
+      "I can't help + -ing",
+      "I couldn't help + -ing"
+    ],
+    "note": "can't help + -ing : ne pas pouvoir s'en empêcher.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0024.mp3",
+    "drills": [
+      {
+        "fr": "Je ne peux pas m'empêcher de rire.",
+        "en": [
+          "I can't help laughing."
+        ]
+      },
+      {
+        "fr": "Elle ne peut pas s'empêcher de manger du chocolat.",
+        "en": [
+          "She can't help eating chocolate."
+        ]
+      },
+      {
+        "fr": "Je n'ai pas pu m'empêcher de pleurer.",
+        "en": [
+          "I couldn't help crying."
+        ]
+      },
+      {
+        "fr": "Il ne peut pas s'empêcher de parler.",
+        "en": [
+          "He can't help talking."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0025",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Dès que…",
+    "en": [
+      "As soon as…",
+      "When…"
+    ],
+    "note": "as soon as + présent pour un futur (pas de will après as soon as).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0025.mp3",
+    "drills": [
+      {
+        "fr": "Appelle-moi dès que tu arrives.",
+        "en": [
+          "Call me as soon as you arrive.",
+          "Call me as soon as you get there."
+        ]
+      },
+      {
+        "fr": "Je te le dirai dès que je saurai.",
+        "en": [
+          "I'll tell you as soon as I know."
+        ]
+      },
+      {
+        "fr": "Dès qu'il est rentré, il s'est couché.",
+        "en": [
+          "As soon as he got home, he went to bed."
+        ]
+      },
+      {
+        "fr": "On part dès qu'elle est prête.",
+        "en": [
+          "We'll leave as soon as she's ready."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0026",
+    "level": "B1",
+    "type": "builder",
+    "fr": "À moins que… / Sauf si…",
+    "en": [
+      "Unless…",
+      "If… not…"
+    ],
+    "note": "unless = if not. Suivi d'une forme affirmative.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0026.mp3",
+    "drills": [
+      {
+        "fr": "Je viendrai, sauf s'il pleut.",
+        "en": [
+          "I'll come unless it rains."
+        ]
+      },
+      {
+        "fr": "Tu ne réussiras pas, à moins de travailler.",
+        "en": [
+          "You won't pass unless you work."
+        ]
+      },
+      {
+        "fr": "On ira à pied, sauf si tu es fatigué.",
+        "en": [
+          "We'll walk unless you're tired."
+        ]
+      },
+      {
+        "fr": "Ne m'appelle pas, sauf si c'est urgent.",
+        "en": [
+          "Don't call me unless it's urgent."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0027",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Même si… / Bien que…",
+    "en": [
+      "Even though…",
+      "Even if…",
+      "Although…"
+    ],
+    "note": "even though : même si (fait réel). even if : même si (hypothèse).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0027.mp3",
+    "drills": [
+      {
+        "fr": "Il est sorti même s'il pleuvait.",
+        "en": [
+          "He went out even though it was raining."
+        ]
+      },
+      {
+        "fr": "Bien qu'elle soit fatiguée, elle travaille.",
+        "en": [
+          "Although she's tired, she's working.",
+          "Even though she's tired, she's working."
+        ]
+      },
+      {
+        "fr": "J'irai, même si c'est cher.",
+        "en": [
+          "I'll go even if it's expensive."
+        ]
+      },
+      {
+        "fr": "Même si je suis d'accord, je ne peux pas t'aider.",
+        "en": [
+          "Even though I agree, I can't help you."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0028",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Assure-toi de…",
+    "en": [
+      "Make sure you…",
+      "Make sure to…"
+    ],
+    "note": "make sure + présent ou + to : vérifier, ne pas oublier.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0028.mp3",
+    "drills": [
+      {
+        "fr": "Assure-toi de fermer la porte.",
+        "en": [
+          "Make sure you lock the door.",
+          "Make sure you close the door."
+        ]
+      },
+      {
+        "fr": "Assure-toi d'avoir ton passeport.",
+        "en": [
+          "Make sure you have your passport.",
+          "Make sure you've got your passport."
+        ]
+      },
+      {
+        "fr": "Assurez-vous d'arriver à l'heure.",
+        "en": [
+          "Make sure you arrive on time.",
+          "Make sure you're on time."
+        ]
+      },
+      {
+        "fr": "Vérifie bien qu'il a mangé.",
+        "en": [
+          "Make sure he has eaten.",
+          "Make sure he's eaten."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0029",
+    "level": "B1",
+    "type": "builder",
+    "fr": "On dirait que… / Il semble que…",
+    "en": [
+      "It seems that…",
+      "It looks like…"
+    ],
+    "note": "seem : sembler. It looks like + phrase : on dirait que (souvent visuel).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0029.mp3",
+    "drills": [
+      {
+        "fr": "On dirait qu'il va neiger.",
+        "en": [
+          "It looks like it's going to snow.",
+          "It looks like snow."
+        ]
+      },
+      {
+        "fr": "Il semble qu'il soit parti.",
+        "en": [
+          "It seems that he's left.",
+          "It seems he has left."
+        ]
+      },
+      {
+        "fr": "On dirait que tu es fatigué.",
+        "en": [
+          "You seem tired.",
+          "You look tired."
+        ]
+      },
+      {
+        "fr": "Il semble que personne ne le sache.",
+        "en": [
+          "It seems that nobody knows.",
+          "It seems nobody knows."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0030",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Ça a été fait… (passif)",
+    "en": [
+      "It was made…",
+      "It's made…"
+    ],
+    "note": "Voix passive : be + participe passé. by + l'auteur si besoin.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0030.mp3",
+    "drills": [
+      {
+        "fr": "Ça a été fabriqué en Chine.",
+        "en": [
+          "It was made in China."
+        ]
+      },
+      {
+        "fr": "Ce livre a été écrit par une femme.",
+        "en": [
+          "This book was written by a woman."
+        ]
+      },
+      {
+        "fr": "La maison a été construite en 1900.",
+        "en": [
+          "The house was built in 1900."
+        ]
+      },
+      {
+        "fr": "On parle anglais ici.",
+        "en": [
+          "English is spoken here."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0031",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je me suis fait… (faire faire)",
+    "en": [
+      "I had my… done",
+      "I got my… done"
+    ],
+    "note": "have/get + objet + participe passé : faire faire par quelqu'un.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0031.mp3",
+    "drills": [
+      {
+        "fr": "Je me suis fait couper les cheveux.",
+        "en": [
+          "I had my hair cut.",
+          "I got my hair cut."
+        ]
+      },
+      {
+        "fr": "Je vais faire réparer ma voiture.",
+        "en": [
+          "I'm going to have my car repaired.",
+          "I'm going to get my car fixed."
+        ]
+      },
+      {
+        "fr": "Elle s'est fait voler son sac.",
+        "en": [
+          "She had her bag stolen."
+        ]
+      },
+      {
+        "fr": "On fait nettoyer le tapis.",
+        "en": [
+          "We're having the carpet cleaned."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b1_0032",
+    "level": "B1",
+    "type": "builder",
+    "fr": "Je me demande si…",
+    "en": [
+      "I wonder if…",
+      "I wonder whether…"
+    ],
+    "note": "wonder if + ordre affirmatif (sujet + verbe), sans inversion.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b1_0032.mp3",
+    "drills": [
+      {
+        "fr": "Je me demande s'il viendra.",
+        "en": [
+          "I wonder if he'll come.",
+          "I wonder whether he'll come."
+        ]
+      },
+      {
+        "fr": "Je me demande où elle habite.",
+        "en": [
+          "I wonder where she lives."
+        ]
+      },
+      {
+        "fr": "Je me demande ce qu'il pense.",
+        "en": [
+          "I wonder what he thinks."
+        ]
+      },
+      {
+        "fr": "Je me demande pourquoi ils sont partis.",
+        "en": [
+          "I wonder why they left."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,153 @@
+# B1 — lot 1 : verbes
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+achieve | verb | accomplir / réussir à | | | a-CHIEVE | /əˈtʃiːv/ | travail | She achieved all her goals this year. | Elle a atteint tous ses objectifs cette année. | | |
+admit | verb | admettre / avouer | | | ad-MIT | /ədˈmɪt/ | communication | He admitted that he was wrong. | Il a admis qu'il avait tort. | | |
+advise | verb | conseiller | | | ad-VISE | /ədˈvaɪz/ | communication | I advise you to book early. | Je te conseille de réserver tôt. | | |
+affect | verb | affecter / toucher | | | af-FECT | /əˈfekt/ | quotidien | The weather affects my mood. | Le temps influe sur mon humeur. | | |
+aim | verb | viser | | | | /eɪm/ | travail | We aim to finish by Friday. | Nous visons à finir d'ici vendredi. | | |
+announce | verb | annoncer | | | an-NOUNCE | /əˈnaʊns/ | communication | They announced their wedding. | Ils ont annoncé leur mariage. | | |
+apologize | verb | s'excuser | | apologise | a-POL-o-gize | /əˈpɑːlədʒaɪz/ | communication | You should apologize to her. | Tu devrais t'excuser auprès d'elle. | | |
+apply | verb | postuler / appliquer | | | ap-PLY | /əˈplaɪ/ | travail | I applied for a job in London. | J'ai postulé à un emploi à Londres. | | |
+approve | verb | approuver | | | ap-PROVE | /əˈpruːv/ | travail | My boss approved my plan. | Mon patron a approuvé mon projet. | | |
+arrange | verb | arranger / fixer | un rendez-vous | | ar-RANGE | /əˈreɪndʒ/ | travail | Let's arrange a meeting for Monday. | Fixons une réunion lundi. | | |
+attach | verb | joindre / attacher | | | at-TACH | /əˈtætʃ/ | tech; travail | I attached the file to the email. | J'ai joint le fichier à l'e-mail. | | |
+attack | verb | attaquer | | | at-TACK | /əˈtæk/ | quotidien | The dog attacked the cat. | Le chien a attaqué le chat. | | |
+attend | verb | assister à | | | at-TEND | /əˈtend/ | école; travail | Did you attend the meeting? | Tu as assisté à la réunion ? | | ≠ attendre (= wait) |
+attract | verb | attirer | | | at-TRACT | /əˈtrækt/ | description | The city attracts many tourists. | La ville attire beaucoup de touristes. | | |
+behave | verb | se comporter | | | be-HAVE | /bɪˈheɪv/ | caractère | The children behaved very well. | Les enfants se sont très bien comportés. | | |
+cause | verb | causer / provoquer | | | | /kɑːz/ | quotidien | The storm caused a lot of damage. | La tempête a causé beaucoup de dégâts. | | |
+communicate | verb | communiquer | | | com-MU-ni-cate | /kəˈmjuːnɪkeɪt/ | communication | We communicate by email. | Nous communiquons par e-mail. | | |
+compete | verb | rivaliser / concourir | | | com-PETE | /kəmˈpiːt/ | sport | Ten teams will compete. | Dix équipes vont s'affronter. | | |
+concentrate | verb | se concentrer | | focus | CON-cen-trate | /ˈkɑːnsəntreɪt/ | école | I can't concentrate with this noise. | Je n'arrive pas à me concentrer avec ce bruit. | | |
+confirm | verb | confirmer | | | con-FIRM | /kənˈfɝːm/ | communication | Please confirm your booking. | Veuillez confirmer votre réservation. | | |
+connect | verb | connecter / brancher | | | con-NECT | /kəˈnekt/ | tech | Connect your phone to the speaker. | Connecte ton téléphone à l'enceinte. | | |
+consider | verb | envisager / considérer | | | con-SID-er | /kənˈsɪdɚ/ | quotidien | We are considering moving abroad. | Nous envisageons de partir à l'étranger. | | |
+contain | verb | contenir | | | con-TAIN | /kənˈteɪn/ | quotidien | This drink contains a lot of sugar. | Cette boisson contient beaucoup de sucre. | | |
+contact | verb | contacter | | | CON-tact | /ˈkɑːntækt/ | communication | Contact me if you need anything. | Contacte-moi si tu as besoin de quoi que ce soit. | | |
+control | verb | contrôler / maîtriser | | | con-TROL | /kənˈtroʊl/ | quotidien | Try to control your anger. | Essaie de maîtriser ta colère. | | |
+convince | verb | convaincre | | persuade | con-VINCE | /kənˈvɪns/ | communication | She convinced me to come. | Elle m'a convaincu de venir. | | |
+create | verb | créer | | | cre-ATE | /kriˈeɪt/ | travail | He created his own company. | Il a créé sa propre entreprise. | | |
+criticize | verb | critiquer | | criticise | CRIT-i-cize | /ˈkrɪtɪsaɪz/ | communication | Don't criticize her work. | Ne critique pas son travail. | | |
+damage | verb | endommager / abîmer | | | DAM-age | /ˈdæmɪdʒ/ | maison | The rain damaged the roof. | La pluie a abîmé le toit. | | |
+declare | verb | déclarer | | | de-CLARE | /dɪˈkler/ | communication | Do you have anything to declare? | Avez-vous quelque chose à déclarer ? | | |
+decrease | verb | diminuer / baisser | | | de-CREASE | /dɪˈkriːs/ | nombres | Prices decreased last month. | Les prix ont baissé le mois dernier. | | |
+increase | verb | augmenter | en quantité | | in-CREASE | /ɪnˈkriːs/ | nombres | The population is increasing. | La population augmente. | | |
+defend | verb | défendre | | | de-FEND | /dɪˈfend/ | quotidien | He always defends his sister. | Il défend toujours sa sœur. | | ≠ défendre de (= forbid) |
+demand | verb | exiger | | | de-MAND | /dɪˈmænd/ | communication | They demanded an explanation. | Ils ont exigé une explication. | | ≠ demander (= ask) |
+deny | verb | nier | | | de-NY | /dɪˈnaɪ/ | communication | He denied everything. | Il a tout nié. | | |
+design | verb | concevoir / dessiner | un objet, un plan | | de-SIGN | /dɪˈzaɪn/ | travail | She designs websites. | Elle conçoit des sites web. | | |
+destroy | verb | détruire | | | de-STROY | /dɪˈstrɔɪ/ | quotidien | The fire destroyed the forest. | Le feu a détruit la forêt. | | |
+develop | verb | développer | | | de-VEL-op | /dɪˈveləp/ | travail | We are developing a new app. | Nous développons une nouvelle appli. | | |
+disagree | verb | ne pas être d'accord | | | dis-a-GREE | /ˌdɪsəˈɡriː/ | communication | I disagree with you. | Je ne suis pas d'accord avec toi. | | |
+disappear | verb | disparaître | | | dis-ap-PEAR | /ˌdɪsəˈpɪr/ | quotidien | My keys have disappeared. | Mes clés ont disparu. | | |
+discuss | verb | discuter de / débattre de | | | dis-CUSS | /dɪˈskʌs/ | communication | We need to discuss the problem. | Nous devons discuter du problème. | | ≠ discuss about (sans about) |
+divide | verb | diviser / partager | | | di-VIDE | /dɪˈvaɪd/ | nombres | Divide the cake into eight pieces. | Coupe le gâteau en huit parts. | | |
+doubt | verb | douter | | | | /daʊt/ | communication | I doubt he'll come. | Je doute qu'il vienne. | | |
+educate | verb | éduquer / instruire | | | ED-u-cate | /ˈedʒəkeɪt/ | école | Parents educate their children. | Les parents éduquent leurs enfants. | | |
+employ | verb | employer | | hire | em-PLOY | /ɪmˈplɔɪ/ | travail | The company employs 200 people. | L'entreprise emploie 200 personnes. | | |
+encourage | verb | encourager | | | en-COUR-age | /ɪnˈkɝːɪdʒ/ | émotions | My parents always encouraged me. | Mes parents m'ont toujours encouragé. | | |
+estimate | verb | estimer | | | ES-ti-mate | /ˈestɪmeɪt/ | nombres | I estimate it will take two hours. | J'estime que ça prendra deux heures. | | |
+exchange | verb | échanger | | swap | ex-CHANGE | /ɪksˈtʃeɪndʒ/ | shopping | Can I exchange this shirt? | Je peux échanger cette chemise ? | | |
+exist | verb | exister | | | ex-IST | /ɪɡˈzɪst/ | quotidien | Do ghosts exist? | Les fantômes existent-ils ? | | |
+expect | verb | s'attendre à / attendre | | | ex-PECT | /ɪkˈspekt/ | quotidien | I didn't expect to see you here. | Je ne m'attendais pas à te voir ici. | | |
+express | verb | exprimer | | | ex-PRESS | /ɪkˈspres/ | communication | It's hard to express my feelings. | C'est difficile d'exprimer mes sentiments. | | |
+force | verb | forcer / obliger | | | | /fɔːrs/ | quotidien | Nobody forced you to come. | Personne ne t'a obligé à venir. | | |
+gain | verb | prendre / acquérir | du poids, de l'expérience | | | /ɡeɪn/ | quotidien | I gained three kilos on holiday. | J'ai pris trois kilos en vacances. | | |
+hesitate | verb | hésiter | | | HES-i-tate | /ˈhezɪteɪt/ | communication | Don't hesitate to call me. | N'hésite pas à m'appeler. | | |
+identify | verb | identifier | | | i-DEN-ti-fy | /aɪˈdentɪfaɪ/ | quotidien | Can you identify the problem? | Peux-tu identifier le problème ? | | |
+ignore | verb | ignorer | ne pas tenir compte | | ig-NORE | /ɪɡˈnɔːr/ | communication | He ignored my message. | Il a ignoré mon message. | | ≠ ignorer (= not know) |
+include | verb | inclure / comprendre | | | in-CLUDE | /ɪnˈkluːd/ | argent | Breakfast is included. | Le petit-déjeuner est compris. | | |
+influence | verb | influencer | | | IN-flu-ence | /ˈɪnfluəns/ | quotidien | Music influences our mood. | La musique influence notre humeur. | | |
+inform | verb | informer | | | in-FORM | /ɪnˈfɔːrm/ | communication | Please inform us of any changes. | Veuillez nous informer de tout changement. | | |
+injure | verb | blesser | | hurt | IN-jure | /ˈɪndʒɚ/ | santé | He was injured in an accident. | Il a été blessé dans un accident. | | |
+insist | verb | insister | | | in-SIST | /ɪnˈsɪst/ | communication | She insisted on paying. | Elle a insisté pour payer. | | |
+install | verb | installer | un logiciel, un appareil | | in-STALL | /ɪnˈstɑːl/ | tech | I installed the new update. | J'ai installé la nouvelle mise à jour. | | |
+intend | verb | avoir l'intention de | | | in-TEND | /ɪnˈtend/ | quotidien | I intend to stay for a week. | J'ai l'intention de rester une semaine. | | |
+interrupt | verb | interrompre | | | in-ter-RUPT | /ˌɪntəˈrʌpt/ | communication | Sorry to interrupt you. | Désolé de t'interrompre. | | |
+invent | verb | inventer | | | in-VENT | /ɪnˈvent/ | quotidien | Who invented the telephone? | Qui a inventé le téléphone ? | | |
+invest | verb | investir | | | in-VEST | /ɪnˈvest/ | argent | He invested his money in a house. | Il a investi son argent dans une maison. | | |
+involve | verb | impliquer / comporter | | | in-VOLVE | /ɪnˈvɑːlv/ | travail | The job involves a lot of travel. | Le poste implique beaucoup de déplacements. | | |
+judge | verb | juger | | | | /dʒʌdʒ/ | quotidien | Don't judge people by their clothes. | Ne juge pas les gens sur leurs vêtements. | | |
+last | verb | durer | | | | /læst/ | temps | The film lasts two hours. | Le film dure deux heures. | | |
+lead | verb | mener / diriger | | | | /liːd/ | travail | She leads a team of ten. | Elle dirige une équipe de dix personnes. | | |
+limit | verb | limiter | | | LIM-it | /ˈlɪmɪt/ | quotidien | Limit your screen time. | Limite ton temps d'écran. | | |
+link | verb | relier / faire le lien | | | | /lɪŋk/ | quotidien | The two problems are linked. | Les deux problèmes sont liés. | | |
+manage | verb | gérer / réussir à | | | MAN-age | /ˈmænɪdʒ/ | travail | Did you manage to finish? | Tu as réussi à finir ? | | |
+mention | verb | mentionner | | | MEN-tion | /ˈmenʃən/ | communication | She didn't mention it. | Elle n'en a pas parlé. | | |
+obey | verb | obéir | | | o-BEY | /oʊˈbeɪ/ | quotidien | The dog obeys me. | Le chien m'obéit. | | |
+observe | verb | observer | | | ob-SERVE | /əbˈzɝːv/ | nature | We observed the birds. | Nous avons observé les oiseaux. | | |
+obtain | verb | obtenir | formel | | ob-TAIN | /əbˈteɪn/ | travail | You must obtain a visa. | Vous devez obtenir un visa. | | |
+occur | verb | se produire | | | oc-CUR | /əˈkɝː/ | quotidien | The accident occurred at night. | L'accident s'est produit la nuit. | | |
+organize | verb | organiser | | organise | OR-ga-nize | /ˈɔːrɡənaɪz/ | travail; loisirs | We organized a party. | Nous avons organisé une fête. | | |
+predict | verb | prédire / prévoir | | | pre-DICT | /prɪˈdɪkt/ | quotidien | Nobody can predict the future. | Personne ne peut prédire l'avenir. | | |
+pretend | verb | faire semblant | | | pre-TEND | /prɪˈtend/ | quotidien | He pretended to be asleep. | Il a fait semblant de dormir. | | ≠ prétendre (= claim) |
+prevent | verb | empêcher | | | pre-VENT | /prɪˈvent/ | quotidien | The rain prevented us from going out. | La pluie nous a empêchés de sortir. | | ≠ prévenir (= warn) |
+produce | verb | produire | | | pro-DUCE | /prəˈduːs/ | travail | This factory produces cars. | Cette usine produit des voitures. | | |
+prove | verb | prouver | | | | /pruːv/ | communication | Can you prove it? | Tu peux le prouver ? | | |
+provide | verb | fournir | | | pro-VIDE | /prəˈvaɪd/ | travail | The hotel provides towels. | L'hôtel fournit les serviettes. | | |
+publish | verb | publier | | | PUB-lish | /ˈpʌblɪʃ/ | communication | She published her first book. | Elle a publié son premier livre. | | |
+punish | verb | punir | | | PUN-ish | /ˈpʌnɪʃ/ | école | He was punished for lying. | Il a été puni pour avoir menti. | | |
+raise | verb | lever / élever | la main, des enfants | | | /reɪz/ | quotidien | Raise your hand if you know. | Lève la main si tu sais. | | |
+react | verb | réagir | | | re-ACT | /riˈækt/ | émotions | How did he react? | Comment a-t-il réagi ? | | |
+realize | verb | se rendre compte | | realise | RE-al-ize | /ˈriːəlaɪz/ | quotidien | I didn't realize it was so late. | Je ne m'étais pas rendu compte qu'il était si tard. | | ≠ réaliser (= carry out) |
+recommend | verb | recommander | | | rec-om-MEND | /ˌrekəˈmend/ | communication | Can you recommend a good restaurant? | Tu peux recommander un bon restaurant ? | | |
+record | verb | enregistrer | | | re-CORD | /rɪˈkɔːrd/ | tech | I recorded the concert on my phone. | J'ai enregistré le concert sur mon téléphone. | | |
+recover | verb | se remettre / récupérer | | | re-COV-er | /rɪˈkʌvɚ/ | santé | She is recovering from the flu. | Elle se remet de la grippe. | | |
+reduce | verb | réduire | | | re-DUCE | /rɪˈduːs/ | nombres | We must reduce our costs. | Nous devons réduire nos coûts. | | |
+refuse | verb | refuser | | | re-FUSE | /rɪˈfjuːz/ | communication | He refused to help me. | Il a refusé de m'aider. | | |
+regret | verb | regretter | | | re-GRET | /rɪˈɡret/ | émotions | I regret saying that. | Je regrette d'avoir dit ça. | | |
+reject | verb | rejeter / refuser | une offre, un projet | | re-JECT | /rɪˈdʒekt/ | travail | They rejected my offer. | Ils ont rejeté mon offre. | | |
+rely | verb | compter sur | | depend | re-LY | /rɪˈlaɪ/ | émotions | You can rely on me. | Tu peux compter sur moi. | | |
+remain | verb | demeurer / rester | | | re-MAIN | /rɪˈmeɪn/ | quotidien | Please remain seated. | Veuillez rester assis. | | |
+remind | verb | rappeler | faire penser à | | re-MIND | /rɪˈmaɪnd/ | communication | Remind me to buy milk. | Rappelle-moi d'acheter du lait. | | |
+remove | verb | enlever / retirer | | | re-MOVE | /rɪˈmuːv/ | quotidien | Remove the label before washing. | Enlève l'étiquette avant le lavage. | | |
+replace | verb | remplacer | | | re-PLACE | /rɪˈpleɪs/ | quotidien | We need to replace the battery. | Il faut remplacer la pile. | | |
+report | verb | signaler / rapporter | | | re-PORT | /rɪˈpɔːrt/ | communication | I reported the problem to my boss. | J'ai signalé le problème à mon patron. | | |
+represent | verb | représenter | | | rep-re-SENT | /ˌreprɪˈzent/ | travail | She represents our company. | Elle représente notre entreprise. | | |
+require | verb | nécessiter / avoir besoin de | | | re-QUIRE | /rɪˈkwaɪr/ | travail | This job requires experience. | Ce poste nécessite de l'expérience. | | |
+rescue | verb | secourir / sauver | | | RES-cue | /ˈreskjuː/ | santé | The firefighters rescued the cat. | Les pompiers ont sauvé le chat. | | |
+respect | verb | respecter | | | re-SPECT | /rɪˈspekt/ | caractère | I respect your decision. | Je respecte ta décision. | | |
+reveal | verb | révéler | | | re-VEAL | /rɪˈviːl/ | communication | He revealed the secret. | Il a révélé le secret. | | |
+ruin | verb | gâcher / ruiner | | | RU-in | /ˈruːɪn/ | quotidien | The rain ruined our picnic. | La pluie a gâché notre pique-nique. | | |
+rush | verb | se précipiter | | | | /rʌʃ/ | mouvement | Don't rush, we have time. | Ne te précipite pas, on a le temps. | | |
+satisfy | verb | satisfaire | | | SAT-is-fy | /ˈsætɪsfaɪ/ | émotions | Nothing satisfies him. | Rien ne le satisfait. | | |
+scream | verb | hurler | | | | /skriːm/ | émotions | She screamed when she saw the spider. | Elle a hurlé en voyant l'araignée. | | |
+search | verb | fouiller / rechercher | | | | /sɝːtʃ/ | quotidien | The police searched the house. | La police a fouillé la maison. | | |
+select | verb | sélectionner | | | se-LECT | /səˈlekt/ | tech | Select the photos you want. | Sélectionne les photos que tu veux. | | |
+separate | verb | séparer | | | SEP-a-rate | /ˈsepəreɪt/ | quotidien | Separate the eggs. | Sépare les œufs. | | |
+serve | verb | servir | | | | /sɝːv/ | nourriture | Dinner is served at eight. | Le dîner est servi à huit heures. | | |
+settle | verb | s'installer / régler | | | SET-tle | /ˈsetl̩/ | maison | They settled in Canada. | Ils se sont installés au Canada. | | |
+shoot | verb | tirer | avec une arme | | | /ʃuːt/ | quotidien | Don't shoot! | Ne tirez pas ! | | |
+sink | verb | couler | dans l'eau | | | /sɪŋk/ | nature | The boat sank in the storm. | Le bateau a coulé pendant la tempête. | | |
+float | verb | flotter | | | | /floʊt/ | nature | Wood floats on water. | Le bois flotte sur l'eau. | | |
+fold | verb | plier | | | | /foʊld/ | maison | Fold your clothes. | Plie tes vêtements. | | |
+bend | verb | se pencher / courber | | | | /bend/ | corps | Bend your knees. | Plie les genoux. | | |
+tear | verb | déchirer | | rip | | /ter/ | quotidien | I tore my jeans. | J'ai déchiré mon jean. | | |
+bite | verb | mordre | | | | /baɪt/ | animaux | Does your dog bite? | Ton chien mord ? | | |
+blow | verb | souffler | | | | /bloʊ/ | météo | Blow out the candles! | Souffle les bougies ! | | |
+bet | verb | parier | | | | /bet/ | argent | I bet you can't do it. | Je parie que tu n'y arrives pas. | | |
+chase | verb | poursuivre / courir après | | | | /tʃeɪs/ | mouvement | The dog chased the cat. | Le chien a couru après le chat. | | |
+cheat | verb | tricher | | | | /tʃiːt/ | école | He cheated in the exam. | Il a triché à l'examen. | | |
+claim | verb | affirmer / réclamer | | | | /kleɪm/ | communication | He claims he saw a ghost. | Il affirme avoir vu un fantôme. | | |
+charge | verb | facturer / recharger | un prix, une batterie | | | /tʃɑːrdʒ/ | argent; tech | They charged me twenty euros. | Ils m'ont facturé vingt euros. | | |
+store | verb | stocker / conserver | | | | /stɔːr/ | maison | Store in a cool place. | À conserver au frais. | | |
+spread | verb | répandre / étaler | | | | /spred/ | quotidien | Spread the butter on the bread. | Étale le beurre sur le pain. | | |
+stick | verb | coller | | | | /stɪk/ | école | Stick the photo here. | Colle la photo ici. | | |
+struggle | verb | avoir du mal / lutter | | | STRUG-gle | /ˈstrʌɡl̩/ | émotions | I struggle to wake up in the morning. | J'ai du mal à me réveiller le matin. | | |
+suffer | verb | souffrir | | | SUF-fer | /ˈsʌfɚ/ | santé | She suffers from headaches. | Elle souffre de maux de tête. | | |
+supply | verb | approvisionner / fournir | | | sup-PLY | /səˈplaɪ/ | travail | They supply the restaurants with fish. | Ils fournissent du poisson aux restaurants. | | |
+support | verb | soutenir | | | sup-PORT | /səˈpɔːrt/ | émotions | My family supports me. | Ma famille me soutient. | | ≠ supporter (= stand, bear) |
+surround | verb | entourer | | | sur-ROUND | /səˈraʊnd/ | nature | The house is surrounded by trees. | La maison est entourée d'arbres. | | |
+survive | verb | survivre | | | sur-VIVE | /sɚˈvaɪv/ | santé | Everyone survived the crash. | Tout le monde a survécu à l'accident. | | |
+suspect | verb | soupçonner | | | sus-PECT | /səˈspekt/ | quotidien | I suspect he's lying. | Je le soupçonne de mentir. | | |
+swallow | verb | avaler | | | SWAL-low | /ˈswɑːloʊ/ | corps | Swallow the pill with water. | Avale le comprimé avec de l'eau. | | |
+tend | verb | avoir tendance à | | | | /tend/ | caractère | I tend to forget names. | J'ai tendance à oublier les prénoms. | | |
+threaten | verb | menacer | | | THREAT-en | /ˈθretn̩/ | quotidien | He threatened to leave. | Il a menacé de partir. | | |
+tie | verb | attacher / nouer | | | | /taɪ/ | vêtements | Tie your shoelaces. | Fais tes lacets. | | |
+treat | verb | traiter / soigner | | | | /triːt/ | santé | The doctor treated my injury. | Le médecin a soigné ma blessure. | | |
+upload | verb | mettre en ligne | | | UP-load | /ˈʌploʊd/ | tech | I uploaded the video. | J'ai mis la vidéo en ligne. | | |
+vote | verb | voter | | | | /voʊt/ | ville | Did you vote yesterday? | Tu as voté hier ? | | |
+warn | verb | avertir / prévenir | | | | /wɔːrn/ | communication | I warned you! | Je t'avais prévenu ! | | |
+whisper | verb | chuchoter | | | WHIS-per | /ˈwɪspɚ/ | communication | She whispered in my ear. | Elle m'a chuchoté à l'oreille. | | |
+wipe | verb | essuyer | | | | /waɪp/ | maison | Wipe the table, please. | Essuie la table, s'il te plaît. | | |
+skip | verb | sauter / zapper | omettre | | | /skɪp/ | quotidien | I skipped breakfast this morning. | J'ai sauté le petit-déjeuner ce matin. | | |

@@ -1,0 +1,159 @@
+# B1 — lot 2 : noms abstraits (société, travail, argent, idées)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+ability | noun | capacité | | | a-BIL-i-ty | /əˈbɪləti/ | caractère | She has the ability to learn fast. | Elle a la capacité d'apprendre vite. | | |
+advantage | noun | avantage | | | ad-VAN-tage | /ədˈvæntɪdʒ/ | description | Speaking English is a big advantage. | Parler anglais est un gros avantage. | | |
+disadvantage | noun | inconvénient | | drawback | dis-ad-VAN-tage | /ˌdɪsədˈvæntɪdʒ/ | description | The only disadvantage is the price. | Le seul inconvénient, c'est le prix. | | |
+agreement | noun | accord | | deal | a-GREE-ment | /əˈɡriːmənt/ | travail | We reached an agreement. | Nous sommes parvenus à un accord. | | |
+application | noun | candidature / demande | | | ap-pli-CA-tion | /ˌæplɪˈkeɪʃən/ | travail | I sent my application yesterday. | J'ai envoyé ma candidature hier. | | |
+argument | noun | dispute | | row | AR-gu-ment | /ˈɑːrɡjəmənt/ | émotions | They had an argument about money. | Ils se sont disputés à propos d'argent. | | ≠ argument (= point, reason) |
+attempt | noun | tentative | | try | at-TEMPT | /əˈtempt/ | quotidien | He passed at the first attempt. | Il a réussi du premier coup. | | |
+attitude | noun | attitude / état d'esprit | | | AT-ti-tude | /ˈætɪtuːd/ | caractère | She has a positive attitude. | Elle a un état d'esprit positif. | | |
+audience | noun | public / spectateurs | | | AU-di-ence | /ˈɑːdiəns/ | loisirs | The audience loved the show. | Le public a adoré le spectacle. | | ≠ audience (fr) = hearing |
+average | noun | moyenne | | | AV-er-age | /ˈævɚɪdʒ/ | nombres | The average is 12 out of 20. | La moyenne est de 12 sur 20. | | |
+award | noun | prix / distinction | officielle | | a-WARD | /əˈwɔːrd/ | loisirs | The film won three awards. | Le film a remporté trois prix. | | |
+reward | noun | récompense | | | re-WARD | /rɪˈwɔːrd/ | émotions | You deserve a reward. | Tu mérites une récompense. | | |
+background | noun | milieu / arrière-plan | | | BACK-ground | /ˈbækɡraʊnd/ | personnes | She comes from a poor background. | Elle vient d'un milieu modeste. | | |
+behaviour | noun | comportement | | behavior | be-HAV-iour | /bɪˈheɪvjɚ/ | caractère | His behaviour was strange. | Son comportement était bizarre. | | |
+benefit | noun | bienfait / avantage | | | BEN-e-fit | /ˈbenɪfɪt/ | santé | The benefits of sport are clear. | Les bienfaits du sport sont évidents. | | |
+budget | noun | budget | | | BUD-get | /ˈbʌdʒɪt/ | argent | We have a small budget. | Nous avons un petit budget. | | |
+candidate | noun | candidat / candidate | | | CAN-di-date | /ˈkændɪdeɪt/ | travail | There are five candidates for the job. | Il y a cinq candidats pour le poste. | | |
+challenge | noun | défi | | | CHAL-lenge | /ˈtʃælɪndʒ/ | travail | Learning Chinese is a real challenge. | Apprendre le chinois est un vrai défi. | | |
+character | noun | caractère / personnage | | | CHAR-ac-ter | /ˈkerəktɚ/ | caractère; loisirs | The main character is a young girl. | Le personnage principal est une jeune fille. | | |
+charity | noun | association caritative | | | CHAR-i-ty | /ˈtʃerəti/ | personnes | She works for a charity. | Elle travaille pour une association caritative. | | |
+citizen | noun | citoyen / citoyenne | | | CIT-i-zen | /ˈsɪtɪzən/ | ville | He's a French citizen. | Il est citoyen français. | | |
+community | noun | communauté | | | com-MU-ni-ty | /kəˈmjuːnəti/ | personnes | It's a small community. | C'est une petite communauté. | | |
+condition | noun | état / condition | | | con-DI-tion | /kənˈdɪʃən/ | description | The car is in good condition. | La voiture est en bon état. | | |
+confidence | noun | confiance en soi | | | CON-fi-dence | /ˈkɑːnfɪdəns/ | émotions | She lacks confidence. | Elle manque de confiance en elle. | | ≠ confidence (fr) = secret |
+trust | noun | confiance | envers quelqu'un | | | /trʌst/ | émotions | Trust is important in a relationship. | La confiance est importante dans une relation. | | |
+conflict | noun | conflit | | | CON-flict | /ˈkɑːnflɪkt/ | personnes | There's a conflict between the two teams. | Il y a un conflit entre les deux équipes. | | |
+contract | noun | contrat | | | CON-tract | /ˈkɑːntrækt/ | travail | Read the contract before signing. | Lis le contrat avant de signer. | | |
+cost | noun | coût | | | | /kɑːst/ | argent | The cost of living is high here. | Le coût de la vie est élevé ici. | | |
+crime | noun | crime / délinquance | | | | /kraɪm/ | ville | Crime is rising in the city. | La délinquance augmente en ville. | | |
+criminal | noun | criminel / délinquant | | | CRIM-i-nal | /ˈkrɪmɪnəl/ | ville | The police caught the criminal. | La police a arrêté le criminel. | | |
+victim | noun | victime | | | VIC-tim | /ˈvɪktɪm/ | ville | The victim was taken to hospital. | La victime a été emmenée à l'hôpital. | | |
+violence | noun | violence | | | VI-o-lence | /ˈvaɪələns/ | ville | There's too much violence on TV. | Il y a trop de violence à la télé. | | |
+deadline | noun | date limite | | | DEAD-line | /ˈdedlaɪn/ | travail | The deadline is Friday. | La date limite, c'est vendredi. | | |
+debt | noun | dette | | | | /det/ | argent | He has a lot of debts. | Il a beaucoup de dettes. | | |
+decision | noun | décision | | | de-CI-sion | /dɪˈsɪʒən/ | travail | It was a difficult decision. | C'était une décision difficile. | | |
+degree [university] | noun | diplôme | universitaire | | de-GREE | /dɪˈɡriː/ | école | She has a degree in biology. | Elle a un diplôme de biologie. | | |
+department | noun | service / rayon | | | de-PART-ment | /dɪˈpɑːrtmənt/ | travail; shopping | He works in the sales department. | Il travaille au service commercial. | | ≠ département (= county) |
+description | noun | description | | | de-SCRIP-tion | /dɪˈskrɪpʃən/ | communication | Give me a description of the man. | Donne-moi une description de l'homme. | | |
+detail | noun | détail | | | DE-tail | /ˈdiːteɪl/ | description | Don't forget any details. | N'oublie aucun détail. | | |
+development | noun | développement | | | de-VEL-op-ment | /dɪˈveləpmənt/ | travail | The development of the city is fast. | Le développement de la ville est rapide. | | |
+device | noun | appareil | | gadget | de-VICE | /dɪˈvaɪs/ | tech | Turn off all electronic devices. | Éteignez tous les appareils électroniques. | | |
+disaster | noun | catastrophe | | | dis-AS-ter | /dɪˈzæstɚ/ | nature | The party was a disaster. | La fête a été une catastrophe. | | |
+discussion | noun | discussion | | | dis-CUS-sion | /dɪˈskʌʃən/ | communication | We had a long discussion. | Nous avons eu une longue discussion. | | |
+distance | noun | distance | | | DIS-tance | /ˈdɪstəns/ | voyage | What's the distance to Paris? | Quelle est la distance jusqu'à Paris ? | | |
+education | noun | éducation / enseignement | | | ed-u-CA-tion | /ˌedʒəˈkeɪʃən/ | école | Education is free in France. | L'enseignement est gratuit en France. | | |
+effect | noun | effet | | | ef-FECT | /ɪˈfekt/ | quotidien | The medicine had no effect. | Le médicament n'a eu aucun effet. | | |
+effort | noun | effort | | | EF-fort | /ˈefɚt/ | travail | Thanks for your effort. | Merci pour ton effort. | | |
+election | noun | élection | | | e-LEC-tion | /ɪˈlekʃən/ | ville | The election is next month. | L'élection a lieu le mois prochain. | | |
+employee | noun | employé / employée | | | em-ploy-EE | /ˌɪmplɔɪˈiː/ | travail | The company has 50 employees. | L'entreprise a 50 employés. | | |
+employer | noun | employeur | | | em-PLOY-er | /ɪmˈplɔɪɚ/ | travail | My employer pays well. | Mon employeur paie bien. | | |
+environment | noun | environnement | | | en-VI-ron-ment | /ɪnˈvaɪrənmənt/ | nature | We must protect the environment. | Nous devons protéger l'environnement. | | |
+equipment | noun | équipement / matériel | | | e-QUIP-ment | /ɪˈkwɪpmənt/ | sport; travail | You need special equipment for diving. | Il faut du matériel spécial pour la plongée. | | |
+event | noun | événement | | | e-VENT | /ɪˈvent/ | loisirs | It was a big event. | C'était un grand événement. | | |
+evidence | noun | preuves | | proof | EV-i-dence | /ˈevɪdəns/ | ville | There is no evidence against him. | Il n'y a aucune preuve contre lui. | | ≠ évidence (= obviousness) |
+expert | noun | expert / experte | | | EX-pert | /ˈekspɝːt/ | travail | Ask an expert. | Demande à un expert. | | |
+explanation | noun | explication | | | ex-pla-NA-tion | /ˌekspləˈneɪʃən/ | communication | Thanks for the explanation. | Merci pour l'explication. | | |
+failure | noun | échec | | | FAIL-ure | /ˈfeɪljɚ/ | travail | The project was a failure. | Le projet a été un échec. | | |
+success | noun | succès / réussite | | | suc-CESS | /səkˈses/ | travail | The concert was a great success. | Le concert a été un grand succès. | | |
+fault | noun | faute | responsabilité | | | /fɑːlt/ | quotidien | It's not my fault! | Ce n'est pas ma faute ! | | |
+feature | noun | caractéristique / fonction | | | FEA-ture | /ˈfiːtʃɚ/ | tech | This phone has a lot of features. | Ce téléphone a beaucoup de fonctions. | | |
+fee | noun | frais / tarif | | | | /fiː/ | argent | The entrance fee is ten euros. | L'entrée coûte dix euros. | | |
+freedom | noun | liberté | | | FREE-dom | /ˈfriːdəm/ | personnes | Freedom of speech is important. | La liberté d'expression est importante. | | |
+gap | noun | écart / trou | | | | /ɡæp/ | quotidien | There's a gap between the two walls. | Il y a un espace entre les deux murs. | | |
+generation | noun | génération | | | gen-er-A-tion | /ˌdʒenəˈreɪʃən/ | famille | Three generations live in this house. | Trois générations vivent dans cette maison. | | |
+government | noun | gouvernement | | | GOV-ern-ment | /ˈɡʌvɚnmənt/ | ville | The government announced new rules. | Le gouvernement a annoncé de nouvelles règles. | | |
+growth | noun | croissance | | | | /ɡroʊθ/ | argent | Economic growth is slow. | La croissance économique est lente. | | |
+height | noun | taille / hauteur | d'une personne, d'un objet | | | /haɪt/ | description | What's your height? | Combien mesures-tu ? | | |
+weight | noun | poids | | | | /weɪt/ | santé | I want to lose weight. | Je veux perdre du poids. | | |
+hero | noun | héros / héroïne | | | HE-ro | /ˈhɪroʊ/ | personnes | My grandfather is my hero. | Mon grand-père est mon héros. | | |
+income | noun | revenu | | | IN-come | /ˈɪnkʌm/ | argent | What's your monthly income? | Quel est ton revenu mensuel ? | | |
+industry | noun | industrie | | | IN-dus-try | /ˈɪndəstri/ | travail | The car industry is important here. | L'industrie automobile est importante ici. | | |
+injury | noun | blessure | | | IN-ju-ry | /ˈɪndʒəri/ | santé | He has a knee injury. | Il a une blessure au genou. | | |
+insurance | noun | assurance | | | in-SUR-ance | /ɪnˈʃʊrəns/ | argent | Do you have travel insurance? | Tu as une assurance voyage ? | | |
+interest | noun | intérêt | | | IN-ter-est | /ˈɪntərest/ | loisirs | He has no interest in sport. | Il ne s'intéresse pas au sport. | | |
+issue | noun | question / sujet | à débattre | | IS-sue | /ˈɪʃuː/ | communication | Climate change is a big issue. | Le changement climatique est une question importante. | | |
+topic | noun | thème / sujet de conversation | | | TOP-ic | /ˈtɑːpɪk/ | communication | Let's change the topic. | Changeons de sujet. | | |
+knowledge | noun | connaissances / savoir | | | KNOWL-edge | /ˈnɑːlɪdʒ/ | école | He has a good knowledge of history. | Il a de bonnes connaissances en histoire. | | |
+lack | noun | manque | | | | /læk/ | quotidien | I'm tired from lack of sleep. | Je suis fatigué par manque de sommeil. | | |
+law | noun | loi / droit | | | | /lɑː/ | ville | It's against the law. | C'est contraire à la loi. | | |
+leader | noun | chef / dirigeant | | | LEAD-er | /ˈliːdɚ/ | travail | She's a natural leader. | C'est une meneuse née. | | |
+level | noun | niveau | | | LEV-el | /ˈlevəl/ | école | What's your level of English? | Quel est ton niveau d'anglais ? | | |
+licence | noun | permis | | license | LI-cence | /ˈlaɪsəns/ | transports | Do you have a driving licence? | Tu as le permis de conduire ? | | |
+limit | noun | limite | | | LIM-it | /ˈlɪmɪt/ | transports | The speed limit is 50. | La vitesse est limitée à 50. | | |
+loan | noun | prêt | d'argent | | | /loʊn/ | argent | We got a loan from the bank. | Nous avons obtenu un prêt de la banque. | | |
+loss | noun | perte | | | | /lɑːs/ | argent | It's a big loss for the company. | C'est une grosse perte pour l'entreprise. | | |
+profit | noun | bénéfice | | | PROF-it | /ˈprɑːfɪt/ | argent | They made a profit this year. | Ils ont fait un bénéfice cette année. | | |
+management | noun | gestion / direction | | | MAN-age-ment | /ˈmænɪdʒmənt/ | travail | He studied business management. | Il a étudié la gestion d'entreprise. | | |
+material | noun | matériau / matière | | | ma-TE-ri-al | /məˈtɪriəl/ | maison | What material is it made of? | En quelle matière c'est fait ? | | |
+method | noun | méthode | | | METH-od | /ˈmeθəd/ | école | I have my own method. | J'ai ma propre méthode. | | |
+mind | noun | esprit | | | | /maɪnd/ | émotions | I changed my mind. | J'ai changé d'avis. | | |
+mood | noun | humeur | | | | /muːd/ | émotions | He's in a good mood today. | Il est de bonne humeur aujourd'hui. | | |
+neighbourhood | noun | quartier | | neighborhood | NEIGH-bour-hood | /ˈneɪbɚhʊd/ | ville | It's a quiet neighbourhood. | C'est un quartier calme. | | |
+network | noun | réseau | | | NET-work | /ˈnetwɝːk/ | tech | The network is down. | Le réseau est en panne. | | |
+opinion | noun | opinion / avis | | | o-PIN-ion | /əˈpɪnjən/ | communication | What's your opinion? | Quel est ton avis ? | | |
+origin | noun | origine | | | OR-i-gin | /ˈɔːrɪdʒɪn/ | personnes | What's the origin of this word? | Quelle est l'origine de ce mot ? | | |
+owner | noun | propriétaire | | | OWN-er | /ˈoʊnɚ/ | maison | Who's the owner of this car? | Qui est le propriétaire de cette voiture ? | | |
+property | noun | propriété / biens | | | PROP-er-ty | /ˈprɑːpɚti/ | maison | This is private property. | C'est une propriété privée. | | |
+patience | noun | patience | | | PA-tience | /ˈpeɪʃəns/ | caractère | Teaching needs a lot of patience. | Enseigner demande beaucoup de patience. | | |
+period | noun | période | | | PE-ri-od | /ˈpɪriəd/ | temps | It was a difficult period. | C'était une période difficile. | | |
+permission | noun | permission / autorisation | | | per-MIS-sion | /pɚˈmɪʃən/ | quotidien | You need permission to park here. | Il faut une autorisation pour se garer ici. | | |
+personality | noun | personnalité | | | per-son-AL-i-ty | /ˌpɝːsəˈnæləti/ | caractère | She has a strong personality. | Elle a une forte personnalité. | | |
+politics | noun | politique | la vie politique | | POL-i-tics | /ˈpɑːlətɪks/ | ville | I'm not interested in politics. | La politique ne m'intéresse pas. | | |
+population | noun | population | | | pop-u-LA-tion | /ˌpɑːpjəˈleɪʃən/ | ville | The population of the city is growing. | La population de la ville augmente. | | |
+poverty | noun | pauvreté | | | POV-er-ty | /ˈpɑːvɚti/ | argent | Many people live in poverty. | Beaucoup de gens vivent dans la pauvreté. | | |
+wealth | noun | richesse | | | | /welθ/ | argent | Health is more important than wealth. | La santé est plus importante que la richesse. | | |
+power | noun | pouvoir / énergie | | | POW-er | /ˈpaʊɚ/ | quotidien | There's no power in the house. | Il n'y a plus de courant dans la maison. | | |
+pressure | noun | pression | | | PRES-sure | /ˈpreʃɚ/ | travail | I work well under pressure. | Je travaille bien sous pression. | | |
+process | noun | processus | | | PRO-cess | /ˈprɑːses/ | travail | Learning is a long process. | L'apprentissage est un long processus. | | |
+product | noun | produit | | | PROD-uct | /ˈprɑːdʌkt/ | shopping | This product is very popular. | Ce produit est très populaire. | | |
+progress | noun | progrès | | | PROG-ress | /ˈprɑːɡres/ | école | You've made a lot of progress! | Tu as fait beaucoup de progrès ! | | |
+purpose | noun | objectif / raison d'être | | | PUR-pose | /ˈpɝːpəs/ | quotidien | What's the purpose of this meeting? | Quel est l'objectif de cette réunion ? | | |
+target | noun | cible / objectif chiffré | | | TAR-get | /ˈtɑːrɡɪt/ | travail; sport | We reached our sales target. | Nous avons atteint notre objectif de ventes. | i | |
+quality | noun | qualité | | | QUAL-i-ty | /ˈkwɑːləti/ | description | The quality is excellent. | La qualité est excellente. | | |
+quantity | noun | quantité | | | QUAN-ti-ty | /ˈkwɑːntəti/ | nombres | A small quantity is enough. | Une petite quantité suffit. | | |
+range | noun | gamme / éventail | | | | /reɪndʒ/ | shopping | They sell a wide range of products. | Ils vendent une large gamme de produits. | | |
+rate | noun | taux | | | | /reɪt/ | argent | The unemployment rate is falling. | Le taux de chômage baisse. | | |
+relationship | noun | relation | | | re-LA-tion-ship | /rɪˈleɪʃənʃɪp/ | personnes | They have a good relationship. | Ils ont une bonne relation. | | |
+religion | noun | religion | | | re-LI-gion | /rɪˈlɪdʒən/ | personnes | We don't talk about religion. | Nous ne parlons pas de religion. | | |
+reputation | noun | réputation | | | rep-u-TA-tion | /ˌrepjəˈteɪʃən/ | personnes | The hotel has a good reputation. | L'hôtel a une bonne réputation. | | |
+research | noun | recherche | scientifique | | re-SEARCH | /rɪˈsɝːtʃ/ | école; travail | She does research on cancer. | Elle fait de la recherche sur le cancer. | | |
+resource | noun | ressource | | | RE-source | /ˈriːsɔːrs/ | nature | Water is a precious resource. | L'eau est une ressource précieuse. | | |
+responsibility | noun | responsabilité | | | re-spon-si-BIL-i-ty | /rɪˌspɑːnsəˈbɪləti/ | travail | It's your responsibility. | C'est ta responsabilité. | | |
+risk | noun | risque | | | | /rɪsk/ | quotidien | It's not worth the risk. | Ça ne vaut pas le risque. | | |
+role | noun | rôle | | | | /roʊl/ | travail; loisirs | She plays the main role. | Elle joue le rôle principal. | | |
+safety | noun | sécurité | contre les accidents | | SAFE-ty | /ˈseɪfti/ | santé | Safety comes first. | La sécurité avant tout. | | |
+security | noun | sécurité | surveillance, protection | | se-CU-ri-ty | /səˈkjʊrəti/ | voyage | Go through security at the airport. | Passe la sécurité à l'aéroport. | | |
+schedule | noun | emploi du temps / planning | | timetable | SCHED-ule | /ˈskedʒuːl/ | travail | I have a busy schedule this week. | J'ai un emploi du temps chargé cette semaine. | | |
+sense | noun | sens | | | | /sens/ | corps | Dogs have a good sense of smell. | Les chiens ont un bon odorat. | | |
+series | noun | série | | | SE-ries | /ˈsɪriːz/ | loisirs | I'm watching a new series. | Je regarde une nouvelle série. | | |
+service | noun | service | | | SER-vice | /ˈsɝːvɪs/ | shopping | The service was very slow. | Le service était très lent. | | |
+situation | noun | situation | | | sit-u-A-tion | /ˌsɪtʃuˈeɪʃən/ | quotidien | It's a difficult situation. | C'est une situation difficile. | | |
+society | noun | société | | | so-CI-e-ty | /səˈsaɪəti/ | personnes | We live in a modern society. | Nous vivons dans une société moderne. | | |
+solution | noun | solution | | | so-LU-tion | /səˈluːʃən/ | travail | There's always a solution. | Il y a toujours une solution. | | |
+source | noun | source | | | | /sɔːrs/ | communication | What's the source of this information? | Quelle est la source de cette information ? | | |
+speech | noun | discours / parole | | | | /spiːtʃ/ | communication | He gave a speech at the wedding. | Il a fait un discours au mariage. | | |
+staff | noun | personnel | | | | /stæf/ | travail | The staff are very friendly. | Le personnel est très sympathique. | | |
+standard | noun | norme / niveau | | | STAN-dard | /ˈstændɚd/ | travail | The food was of a high standard. | La nourriture était d'un excellent niveau. | | |
+statement | noun | déclaration | | | STATE-ment | /ˈsteɪtmənt/ | communication | The minister made a statement. | Le ministre a fait une déclaration. | | |
+stress | noun | stress | | | | /stres/ | santé | I have a lot of stress at work. | J'ai beaucoup de stress au travail. | | |
+structure | noun | structure | | | STRUC-ture | /ˈstrʌktʃɚ/ | travail | The structure of the text is clear. | La structure du texte est claire. | | |
+style | noun | style | | | | /staɪl/ | vêtements | I like your style. | J'aime ton style. | | |
+fashion | noun | mode | | | FASH-ion | /ˈfæʃən/ | vêtements | She works in fashion. | Elle travaille dans la mode. | | |
+suggestion | noun | suggestion / proposition | | | sug-GES-tion | /səɡˈdʒestʃən/ | communication | Do you have any suggestions? | Tu as des suggestions ? | | |
+survey | noun | sondage / enquête | | | SUR-vey | /ˈsɝːveɪ/ | communication | Please answer our survey. | Merci de répondre à notre sondage. | | |
+system | noun | système | | | SYS-tem | /ˈsɪstəm/ | tech | The system is very simple. | Le système est très simple. | | |
+talent | noun | talent / don | | | TAL-ent | /ˈtælənt/ | caractère | She has a talent for music. | Elle a un don pour la musique. | | |
+task | noun | tâche | | | | /tæsk/ | travail | I have many tasks today. | J'ai beaucoup de tâches aujourd'hui. | | |
+technology | noun | technologie | | | tech-NOL-o-gy | /tekˈnɑːlədʒi/ | tech | Technology changes fast. | La technologie évolue vite. | | |
+tool | noun | outil | | | | /tuːl/ | maison | I need a tool to fix this. | J'ai besoin d'un outil pour réparer ça. | i | |
+training | noun | entraînement / formation | | | TRAIN-ing | /ˈtreɪnɪŋ/ | sport; travail | Training starts at six. | L'entraînement commence à six heures. | | |
+trend | noun | tendance | | | | /trend/ | vêtements | It's the latest trend. | C'est la dernière tendance. | | |
+unemployment | noun | chômage | | | un-em-PLOY-ment | /ˌʌnɪmˈplɔɪmənt/ | travail | Unemployment is a big problem. | Le chômage est un gros problème. | | |
+value | noun | valeur | | | VAL-ue | /ˈvæljuː/ | argent | The value of the house has increased. | La valeur de la maison a augmenté. | | |
+version | noun | version | | | VER-sion | /ˈvɝːʒən/ | tech | Download the latest version. | Télécharge la dernière version. | | |
+volume | noun | volume | | | VOL-ume | /ˈvɑːljuːm/ | loisirs | Turn down the volume. | Baisse le volume. | | |
+youth | noun | jeunesse | | | | /juːθ/ | personnes | In my youth, I travelled a lot. | Dans ma jeunesse, j'ai beaucoup voyagé. | | |
+wildlife | noun | faune / vie sauvage | | | WILD-life | /ˈwaɪldlaɪf/ | nature; animaux | The park is full of wildlife. | Le parc regorge d'animaux sauvages. | | |
