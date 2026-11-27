@@ -6,7 +6,7 @@ import { card, Screen, TopBar } from '../ui/common';
 export type ExtraScreen = 'baladeur' | 'shadowing';
 
 interface ModuleTile {
-  id: SessionModule | 'grammar' | ExtraScreen;
+  id: SessionModule | ExtraScreen;
   name: string;
   icon: string;
   hint?: string;
@@ -21,7 +21,7 @@ const MODULES: ModuleTile[] = [
   { id: 'builder', name: 'Sentence builders', icon: '🧱' },
   { id: 'listening', name: 'Écoute', icon: '🎧' },
   { id: 'pronunciation', name: 'Prononciation', icon: '🗣️' },
-  { id: 'grammar', name: 'Grammaire', icon: '📘', soon: 'phase 5.2' },
+  { id: 'grammar', name: 'Grammaire', icon: '📘' },
   { id: 'mix', name: 'Mix', icon: '🔀' },
   { id: 'baladeur', name: 'Baladeur', icon: '🚶', hint: 'Écoute passive en boucle' },
   { id: 'shadowing', name: 'Shadowing', icon: '🎙️', hint: 'Répéter et s’enregistrer' },

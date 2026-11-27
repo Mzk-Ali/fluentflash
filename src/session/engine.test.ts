@@ -2,9 +2,10 @@ import 'fake-indexeddb/auto';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import a1Builders from '../data/builders/A1.json';
 import a1Expressions from '../data/expressions/A1.json';
+import a1Grammar from '../data/grammar/A1.json';
 import a1Pairs from '../data/pairs/A1.json';
 import a1Words from '../data/words/A1.json';
-import type { Builder, Expression, Pair, Word } from '../content/schemas';
+import type { Builder, Expression, Grammar, Pair, Word } from '../content/schemas';
 import { DEFAULT_SETTINGS, FluentDB, type Settings } from '../db/db';
 import { localDay, reviewsPerDay, streak } from '../db/repo';
 import { createFsrs, type Fsrs } from '../srs/fsrs';
@@ -18,7 +19,12 @@ const content = {
   expressions: a1Expressions as Expression[],
   builders: a1Builders as Builder[],
   pairs: a1Pairs as Pair[],
+  grammar: a1Grammar as Grammar[],
 };
+
+/** Identifiant d'une fiche découverte. */
+const discId = (d: { kind: 'builder'; builder: Builder } | { kind: 'grammar'; rule: Grammar }) =>
+  d.kind === 'builder' ? d.builder.id : d.rule.id;
 let fsrs: Fsrs;
 let db: FluentDB;
 let t: number;
@@ -189,13 +195,13 @@ describe('SessionEngine — Expressions et Sentence builders', () => {
     expect(first).not.toBeNull();
     await e.acknowledgeDiscovery();
     expect(e.discovery).toBeNull();
-    expect(await db.discovered.get(first.id)).toBeDefined();
+    expect(await db.discovered.get(discId(first))).toBeDefined();
 
     // Toute la séance : chaque builder n'a sa fiche qu'une fois.
-    const fiches: string[] = [first.id];
+    const fiches: string[] = [discId(first)];
     while (!e.finished) {
       if (e.discovery) {
-        fiches.push(e.discovery.id);
+        fiches.push(discId(e.discovery));
         await e.acknowledgeDiscovery();
       }
       await e.grade('found', 2000);
@@ -206,7 +212,7 @@ describe('SessionEngine — Expressions et Sentence builders', () => {
     t += 90 * 86_400_000;
     const next = await start({}, undefined, 'builder');
     while (!next.finished) {
-      if (next.discovery) expect(fiches).not.toContain(next.discovery.id);
+      if (next.discovery) expect(fiches).not.toContain(discId(next.discovery));
       if (next.discovery) await next.acknowledgeDiscovery();
       await next.grade('found', 2000);
     }
@@ -243,10 +249,10 @@ describe('SessionEngine — Expressions et Sentence builders', () => {
       }
     })();
     // + quelques paires minimales ; l'écoute n'entre qu'après les mots vus à l'écrit.
-    expect([...kinds]).toEqual(expect.arrayContaining(['drill', 'expression', 'image', 'word']));
+    expect([...kinds]).toEqual(expect.arrayContaining(['drill', 'expression', 'word']));
     expect(
       [...kinds].every((k) =>
-        ['drill', 'expression', 'image', 'word', 'pair', 'listen'].includes(k),
+        ['drill', 'expression', 'image', 'word', 'pair', 'listen', 'grammar'].includes(k),
       ),
     ).toBe(true);
     const summary = await e.finish();
@@ -313,6 +319,57 @@ describe('SessionEngine — Écoute', () => {
     expect(v.def.direction).toBe('audio-write');
     expect(v.timerMs).toBe(25_000);
     expect(v.def.kind === 'listen' && v.def.clip.src).toMatch(/^audio\/en_US\/w_a1_\d{4}_ex\.mp3$/);
+  });
+});
+
+describe('SessionEngine — Grammaire', () => {
+  it('fiche découverte, puis 2 nouvelles règles par jour au maximum, dans l’ordre', async () => {
+    const play = async () => {
+      const e = await start(
+        { sessionSize: { kind: 'cards', value: 40 }, newPerSession: 20 },
+        undefined,
+        'grammar',
+      );
+      const rules = new Set<string>();
+      while (!e.finished) {
+        if (e.discovery) {
+          expect(e.discovery.kind).toBe('grammar');
+          await e.acknowledgeDiscovery();
+        }
+        const d = e.view!.def;
+        if (d.kind === 'grammar') rules.add(d.rule.id);
+        await e.grade('found', 1500);
+      }
+      return rules;
+    };
+    const day1 = await play();
+    expect([...day1].sort()).toEqual(
+      content.grammar
+        .slice(0, 2)
+        .map((g) => g.id)
+        .sort(),
+    );
+    // Même jour : aucune nouvelle règle.
+    const again = await play();
+    expect([...again].every((id) => day1.has(id))).toBe(true);
+    // Lendemain : les deux règles suivantes du programme.
+    t += 86_400_000;
+    const day2 = await play();
+    const fresh = [...day2].filter((id) => !day1.has(id)).sort();
+    expect(fresh).toEqual(
+      content.grammar
+        .slice(2, 4)
+        .map((g) => g.id)
+        .sort(),
+    );
+  });
+
+  it('exercices : chrono +3 s pour traduire et corriger, base pour choisir', () => {
+    const defs = buildDefs('grammar', content, { direction: 'fr-en', themeFilter: [] });
+    const total = content.grammar.reduce((n, g) => n + g.drills.length, 0);
+    expect(defs).toHaveLength(total);
+    for (const d of defs)
+      if (d.kind === 'grammar') expect(d.timerBonusMs).toBe(d.drill.kind === 'choose' ? 0 : 3000);
   });
 });
 

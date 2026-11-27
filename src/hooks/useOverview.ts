@@ -25,6 +25,8 @@ export interface Overview {
   streak: number;
   /** Par module, pour le(s) niveau(x) et le sens choisis. */
   modules: Record<SessionModule, ModuleStats>;
+  /** Niveaux dont l'examen de passage est réussi. */
+  passed: Level[];
 }
 
 const MODULES: SessionModule[] = [
@@ -33,6 +35,7 @@ const MODULES: SessionModule[] = [
   'expression',
   'builder',
   'listening',
+  'grammar',
   'pronunciation',
   'mix',
 ];
@@ -49,7 +52,11 @@ export function useOverview(settings: Settings | null, version: number): Overvie
     let cancelled = false;
     (async () => {
       const now = new Date();
-      const [cards, perDay] = await Promise.all([allCards(db), reviewsPerDay(db)]);
+      const [cards, perDay, exams] = await Promise.all([
+        allCards(db),
+        reviewsPerDay(db),
+        db.exams.toArray(),
+      ]);
       const wordCards = cards.filter((c) => c.module === 'word' && c.direction === 'fr-en');
 
       // Maîtrise du niveau = mots maîtrisés dans le sens FR→EN ÷ mots du niveau.
@@ -87,6 +94,7 @@ export function useOverview(settings: Settings | null, version: number): Overvie
         today: perDay.get(localDay(now)) ?? 0,
         streak: streak(perDay, settings.dailyGoalCards, now),
         modules,
+        passed: [...new Set(exams.filter((x) => x.passed).map((x) => x.level))],
       };
       if (!cancelled) setOverview(result);
     })();

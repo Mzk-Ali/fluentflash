@@ -1,8 +1,9 @@
 import 'fake-indexeddb/auto';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it } from 'vitest';
 import App from './App';
 import { db } from './db/db';
+import { saveSettings } from './db/repo';
 
 /** Attend la question suivante, en validant une éventuelle fiche découverte. */
 async function nextQuestion() {
@@ -14,12 +15,55 @@ async function nextQuestion() {
   return btn;
 }
 
+describe('App — premier lancement', () => {
+  it('propose le test de placement ; 40 cartes ; niveau proposé ; choix du niveau', async () => {
+    const { unmount } = render(<App />);
+    expect(await screen.findByText('Test de placement')).toBeInTheDocument();
+    const start = screen.getByRole('button', { name: 'Commencer le test' });
+    await waitFor(() => expect(start).toBeEnabled());
+    fireEvent.click(start);
+    for (let i = 0; i < 40; i++) {
+      await waitFor(() =>
+        expect(
+          screen.queryByRole('button', { name: /Je l'ai/ }) ??
+            screen.queryByText('Choisis la bonne forme'),
+        ).not.toBeNull(),
+      );
+      const gotIt = screen.queryByRole('button', { name: /Je l'ai/ });
+      if (gotIt) {
+        fireEvent.click(gotIt);
+        fireEvent.click(await screen.findByRole('button', { name: /Trouvé/ }));
+      } else {
+        // Choix de grammaire : première option, puis Suivant.
+        fireEvent.click(document.querySelector('div[lang="en"] button')!);
+        fireEvent.click(await screen.findByRole('button', { name: 'Suivant' }));
+      }
+    }
+    expect(await screen.findByText('Niveau de départ proposé')).toBeInTheDocument();
+    const choose = screen.getAllByRole('button', { name: /Commencer en/ })[0]!;
+    const proposed = choose.textContent!.replace('Commencer en ', '');
+    fireEvent.click(choose);
+    await screen.findByRole('button', { name: /Séance du jour/ });
+    const s = await db.settings.get('me');
+    expect(s!.placementDone).toBe(true);
+    expect(s!.level).toBe(proposed);
+    // Le placement n'écrit rien dans la répétition espacée.
+    expect(await db.cards.count()).toBe(0);
+    await db.settings.update('me', { level: 'A1' });
+    unmount();
+  });
+});
+
 describe('App — parcours', () => {
+  beforeEach(async () => {
+    await saveSettings(db, { placementDone: true });
+  });
+
   it('Séance du jour : démarre sur une carte', async () => {
     const { unmount } = render(<App />);
     const start = await screen.findByRole('button', { name: /Séance du jour/ });
     await waitFor(() => expect(start).toBeEnabled());
-    expect(screen.getByRole('button', { name: /A1/ })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: /^A1/ })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByRole('button', { name: /C2/ })).toBeDisabled();
     expect(screen.getByRole('region', { name: 'Audio hors ligne' })).toBeInTheDocument();
     fireEvent.click(start);
@@ -118,6 +162,39 @@ describe('App — parcours', () => {
     expect(await screen.findByText(/zzz/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Réécouter/ })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Raté/ })).toBeInTheDocument();
+  });
+
+  it('Grammaire : fiche de la règle, exercice, « Voir la règle »', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Choisir un module/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /^Grammaire/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
+    expect(await screen.findByText('Nouvelle règle')).toBeInTheDocument();
+    expect(screen.queryByTestId('timer')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Compris/ }));
+    // Répondre (Je l'ai ou choix), puis ouvrir la règle depuis la réponse.
+    await waitFor(() =>
+      expect(
+        screen.queryByRole('button', { name: /Je l'ai/ }) ??
+          screen.queryByText('Choisis la bonne forme'),
+      ).not.toBeNull(),
+    );
+    const gotIt = screen.queryByRole('button', { name: /Je l'ai/ });
+    if (gotIt) fireEvent.click(gotIt);
+    else fireEvent.click(document.querySelector('div[lang="en"] button')!);
+    fireEvent.click(await screen.findByRole('button', { name: /Voir la règle/ }));
+    expect(await screen.findByRole('dialog')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Fermer' }));
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  });
+
+  it('Programme : catégories, règles, examen verrouillé', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Programme A1/ }));
+    expect(await screen.findByText('Progression')).toBeInTheDocument();
+    expect(screen.getByText('Sentence builders')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Passer l'examen A1/ })).toBeDisabled();
+    expect(screen.getByText(/Le verbe be/)).toBeInTheDocument();
   });
 
   it('Sentence builders : fiche découverte puis mini-phrase', async () => {

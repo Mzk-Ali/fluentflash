@@ -2,11 +2,19 @@
  * Catalogue des cartes jouables : transforme le contenu en définitions de cartes
  * pour la file de séance.
  */
-import { loadBuildersFor, loadExpressionsFor, loadPairsFor, loadWordsFor } from '../content/load';
+import {
+  loadBuildersFor,
+  loadExpressionsFor,
+  loadGrammarFor,
+  loadPairsFor,
+  loadWordsFor,
+} from '../content/load';
 import {
   audioPath,
   type Builder,
   type Expression,
+  type Grammar,
+  type GrammarDrill,
   type Level,
   type Pair,
   type Word,
@@ -17,7 +25,7 @@ import type { Direction, Module } from '../srs/types';
 import { cardKey } from '../srs/types';
 
 export type SessionModule =
-  'word' | 'image' | 'expression' | 'builder' | 'listening' | 'pronunciation' | 'mix';
+  'word' | 'image' | 'expression' | 'builder' | 'listening' | 'grammar' | 'pronunciation' | 'mix';
 
 export const MODULE_NAMES: Record<SessionModule, string> = {
   word: 'Mots',
@@ -25,6 +33,7 @@ export const MODULE_NAMES: Record<SessionModule, string> = {
   expression: 'Expressions',
   builder: 'Sentence builders',
   listening: 'Écoute',
+  grammar: 'Grammaire',
   pronunciation: 'Prononciation',
   mix: 'Séance du jour',
 };
@@ -70,6 +79,7 @@ export type CardDef =
       fr: string;
       word: Word | null;
     })
+  | (DefBase & { kind: 'grammar'; rule: Grammar; index: number; drill: GrammarDrill })
   | (DefBase & { kind: 'pair'; pair: Pair })
   | (DefBase & { kind: 'stress'; word: Word & { syllables: string[]; stress: number } })
   | (DefBase & {
@@ -417,6 +427,56 @@ export function spokenDefs(content: {
     });
 }
 
+// ---------------------------------------------------------------- grammaire
+
+/** Nouvelles règles introduites par jour au maximum (section 3). */
+export const NEW_RULES_PER_DAY = 2;
+
+/** Réponse attendue d'un exercice de grammaire. */
+export function grammarAnswer(drill: GrammarDrill): string[] {
+  switch (drill.kind) {
+    case 'translate':
+      return drill.en;
+    case 'choose':
+      return [drill.prompt.replace('___', drill.answer)];
+    case 'fix':
+      return [drill.answer];
+  }
+}
+
+/**
+ * Exercices de grammaire, dans l'ordre du programme du niveau (ordre des règles
+ * dans le fichier). Le groupe est la règle : les exercices de règles différentes
+ * se mélangent. Ils n'entrent qu'après la fiche découverte (gérée par le moteur).
+ */
+export function grammarDefs(rules: readonly Grammar[]): CardDef[] {
+  return rules.flatMap((rule) =>
+    rule.drills.map((drill, index) => {
+      const entryId = `${rule.id}#${index}`;
+      return {
+        kind: 'grammar' as const,
+        key: cardKey(entryId, 'single'),
+        entryId,
+        group: rule.id,
+        direction: 'single' as const,
+        level: rule.level,
+        module: 'grammar' as const,
+        timerBonusMs: drill.kind === 'choose' ? 0 : LONG_CARD_BONUS_MS,
+        rule,
+        index,
+        drill,
+      };
+    }),
+  );
+}
+
+/** Règles liées à chaque sentence builder (bouton « Voir la règle »). */
+export function rulesByBuilder(rules: readonly Grammar[]): Map<string, Grammar[]> {
+  const map = new Map<string, Grammar[]>();
+  for (const r of rules) for (const b of r.relatedBuilders) map.set(b, [...(map.get(b) ?? []), r]);
+  return map;
+}
+
 // ---------------------------------------------------------------- assemblage
 
 /**
@@ -444,7 +504,23 @@ export interface Content {
   expressions: readonly Expression[];
   builders: readonly Builder[];
   pairs: readonly Pair[];
+  grammar: readonly Grammar[];
 }
+
+/**
+ * Équilibre de la Séance du jour (section 4) : environ 40 % mots et images,
+ * 20 % expressions et builders, 20 % écoute, 15 % grammaire, 5 % prononciation.
+ * Il ordonne les nouvelles cartes ; les cartes dues passent toujours avant.
+ */
+export const MIX_WEIGHTS = {
+  word: 0.3,
+  image: 0.1,
+  expression: 0.1,
+  builder: 0.1,
+  listening: 0.2,
+  grammar: 0.15,
+  pronunciation: 0.05,
+} as const;
 
 export interface BuildOptions {
   direction: DirectionSetting;
@@ -507,18 +583,25 @@ export function buildDefs(module: SessionModule, content: Content, opts: BuildOp
       return drills();
     case 'listening':
       return listenDefs(themedContent, opts.listeningSource ?? 'mix', listenOpts);
+    case 'grammar':
+      return grammarDefs(content.grammar);
     case 'pronunciation':
       return pronunciation(opts.pronunciationExercise ?? 'mix');
-    case 'mix':
-      // Équilibre provisoire (l'équilibre fin de la section 4 arrive en phase 5.2).
+    case 'mix': {
+      const w = MIX_WEIGHTS;
       return interleave([
-        { items: words(), weight: 1.5 },
-        { items: images(), weight: 0.5 },
-        { items: expressions(), weight: 1 },
-        { items: drills(), weight: 1 },
-        { items: listenDefs(themedContent, 'mix', { ...listenOpts, dictation: false }), weight: 1 },
-        { items: pairDefs(content.pairs), weight: 0.25 },
+        { items: words(), weight: w.word },
+        { items: images(), weight: w.image },
+        { items: expressions(), weight: w.expression },
+        { items: drills(), weight: w.builder },
+        {
+          items: listenDefs(themedContent, 'mix', { ...listenOpts, dictation: false }),
+          weight: w.listening,
+        },
+        { items: grammarDefs(content.grammar), weight: w.grammar },
+        { items: pairDefs(content.pairs), weight: w.pronunciation },
       ]);
+    }
   }
 }
 
@@ -527,13 +610,18 @@ export interface CatalogOptions extends BuildOptions {
 }
 
 export async function loadDefs(module: SessionModule, opts: CatalogOptions): Promise<CardDef[]> {
-  const [words, expressions, builders, pairs] = await Promise.all([
-    loadWordsFor(opts.levels),
-    loadExpressionsFor(opts.levels),
-    loadBuildersFor(opts.levels),
-    loadPairsFor(opts.levels),
+  return buildDefs(module, await loadContent(opts.levels), opts);
+}
+
+export async function loadContent(levels: readonly Level[]): Promise<Content> {
+  const [words, expressions, builders, pairs, grammar] = await Promise.all([
+    loadWordsFor(levels),
+    loadExpressionsFor(levels),
+    loadBuildersFor(levels),
+    loadPairsFor(levels),
+    loadGrammarFor(levels),
   ]);
-  return buildDefs(module, { words, expressions, builders, pairs }, opts);
+  return { words, expressions, builders, pairs, grammar };
 }
 
 /** Texte court d'une carte, pour les listes (résumé, points faibles). */
@@ -555,6 +643,11 @@ export function defText(def: CardDef): { fr: string; en: string } {
       return { fr: def.pair.contrast, en: `${def.pair.a.word} / ${def.pair.b.word}` };
     case 'spoken':
       return { fr: def.full, en: def.spoken };
+    case 'grammar':
+      return {
+        fr: def.drill.kind === 'translate' ? def.drill.fr : def.rule.title,
+        en: grammarAnswer(def.drill)[0]!,
+      };
   }
 }
 
@@ -576,6 +669,9 @@ export function defClip(def: CardDef): Clip {
       return def.clip;
     case 'pair':
       return { src: def.pair.a.audio, text: def.pair.a.word };
+    case 'grammar':
+      // Pas de fichier pour les réponses d'exercices : voix du système.
+      return { src: null, text: grammarAnswer(def.drill)[0]! };
   }
 }
 

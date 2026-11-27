@@ -3,7 +3,7 @@
  * Fonctionne pour tous les modules à partir des définitions de cartes (catalog).
  * Sans React, pour être testé directement.
  */
-import type { Builder, Level } from '../content/schemas';
+import type { Builder, Grammar, Level } from '../content/schemas';
 import type { FluentDB, SessionRecord, Settings } from '../db/db';
 import { allCards, recordAnswer, undoAnswer } from '../db/repo';
 import type { Fsrs } from '../srs/fsrs';
@@ -19,7 +19,10 @@ import {
 } from '../srs/queue';
 import { applyReview, createCardState } from '../srs/review';
 import type { CardState } from '../srs/types';
-import type { CardDef, SessionModule } from './catalog';
+import { NEW_RULES_PER_DAY, type CardDef, type SessionModule } from './catalog';
+
+/** Fiche découverte : un sentence builder ou une règle de grammaire. */
+export type Discovery = { kind: 'builder'; builder: Builder } | { kind: 'grammar'; rule: Grammar };
 import { prepareSession } from './prepare';
 
 export interface EngineDeps {
@@ -100,7 +103,12 @@ export class SessionEngine {
     const [cards, discovered] = await Promise.all([allCards(db), db.discovered.toArray()]);
     for (const c of cards) this.cards.set(c.key, c);
     for (const d of discovered) this.discovered.add(d.id);
-    const prepared = prepareSession({ defs, cards, now, onlyKeys });
+    const prepared = prepareSession({
+      defs: onlyKeys ? defs : this.withRuleQuota(defs, discovered, now),
+      cards,
+      now,
+      onlyKeys,
+    });
     const size = settings.sessionSize;
     this.queue = createSession({
       ...prepared,
@@ -138,21 +146,51 @@ export class SessionEngine {
   }
 
   /**
-   * Fiche « découverte » à montrer avant la carte en cours : première rencontre
-   * d'un sentence builder (structure, note, exemples, sans chrono).
+   * Nouvelles règles de grammaire : au plus NEW_RULES_PER_DAY par jour, dans
+   * l'ordre du programme. Les exercices des autres règles non découvertes
+   * attendent les jours suivants.
    */
-  get discovery(): Builder | null {
-    const def = this.current && this.defByKey.get(this.current.key);
-    if (!def || def.kind !== 'drill' || this.discovered.has(def.builder.id)) return null;
-    return def.builder;
+  private withRuleQuota(
+    defs: readonly CardDef[],
+    discovered: readonly { id: string; ts: string }[],
+    now: Date,
+  ): CardDef[] {
+    const today = now.toDateString();
+    const usedToday = discovered.filter(
+      (d) => d.id.startsWith('g_') && new Date(d.ts).toDateString() === today,
+    ).length;
+    const allowed = new Set<string>();
+    for (const d of defs) {
+      if (d.kind !== 'grammar' || this.discovered.has(d.rule.id) || allowed.has(d.rule.id))
+        continue;
+      if (allowed.size >= Math.max(0, NEW_RULES_PER_DAY - usedToday)) break;
+      allowed.add(d.rule.id);
+    }
+    return defs.filter(
+      (d) => d.kind !== 'grammar' || this.discovered.has(d.rule.id) || allowed.has(d.rule.id),
+    );
   }
 
-  /** La fiche découverte a été lue : la mini-phrase peut être posée. */
+  /**
+   * Fiche « découverte » à montrer avant la carte en cours : première rencontre
+   * d'un sentence builder ou d'une règle de grammaire (sans chrono).
+   */
+  get discovery(): Discovery | null {
+    const def = this.current && this.defByKey.get(this.current.key);
+    if (def?.kind === 'drill' && !this.discovered.has(def.builder.id))
+      return { kind: 'builder', builder: def.builder };
+    if (def?.kind === 'grammar' && !this.discovered.has(def.rule.id))
+      return { kind: 'grammar', rule: def.rule };
+    return null;
+  }
+
+  /** La fiche découverte a été lue : l'exercice peut être posé. */
   async acknowledgeDiscovery(): Promise<void> {
-    const b = this.discovery;
-    if (!b) return;
-    this.discovered.add(b.id);
-    await this.deps.db.discovered.put({ id: b.id, ts: this.now().toISOString() });
+    const d = this.discovery;
+    if (!d) return;
+    const id = d.kind === 'builder' ? d.builder.id : d.rule.id;
+    this.discovered.add(id);
+    await this.deps.db.discovered.put({ id, ts: this.now().toISOString() });
   }
 
   /** Carte à afficher, ou null si la séance est terminée. */

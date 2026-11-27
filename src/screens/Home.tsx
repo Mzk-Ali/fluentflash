@@ -20,9 +20,17 @@ interface Props {
   onSettings: (patch: Partial<Settings>) => void;
   onDailySession: () => void;
   onModules: () => void;
+  onProgram: () => void;
 }
 
-export function Home({ settings, overview, onSettings, onDailySession, onModules }: Props) {
+export function Home({
+  settings,
+  overview,
+  onSettings,
+  onDailySession,
+  onModules,
+  onProgram,
+}: Props) {
   const goal = settings.dailyGoalCards;
   const today = overview?.today ?? 0;
   const available = overview ? overview.modules.mix.due + overview.modules.mix.fresh : 0;
@@ -63,6 +71,13 @@ export function Home({ settings, overview, onSettings, onDailySession, onModules
             const stats = overview?.levels[level];
             const selected = settings.level === level;
             const ratio = stats && stats.total ? stats.mastered / stats.total : 0;
+            const passed = overview?.passed.includes(level) ?? false;
+            // Niveau suivant mis en avant après un examen réussi (ou un niveau bien avancé).
+            const suggested =
+              !passed &&
+              !!stats &&
+              !selected &&
+              (overview?.passed.includes(LEVELS[LEVELS.indexOf(level) - 1]!) ?? false);
             return (
               <button
                 key={level}
@@ -80,10 +95,22 @@ export function Home({ settings, overview, onSettings, onDailySession, onModules
                   <span className="text-base font-bold">{level}</span>
                 </Ring>
                 <span className="min-w-0">
-                  <span className="block truncate font-semibold">{LEVEL_NAMES[level]}</span>
+                  <span className="block truncate font-semibold">
+                    {LEVEL_NAMES[level]}
+                    {passed && (
+                      <span aria-label="examen réussi" className="ml-1">
+                        🏅
+                      </span>
+                    )}
+                  </span>
                   <span className="block text-xs text-slate-500 dark:text-slate-400">
                     {stats ? `${Math.round(ratio * 100)} % maîtrisé` : 'Bientôt'}
                   </span>
+                  {suggested && (
+                    <span className="block text-xs font-semibold text-emerald-600">
+                      → niveau suivant
+                    </span>
+                  )}
                 </span>
               </button>
             );
@@ -119,9 +146,14 @@ export function Home({ settings, overview, onSettings, onDailySession, onModules
             </span>
           )}
         </button>
-        <button type="button" className={secondaryButton} onClick={onModules}>
-          Choisir un module
-        </button>
+        <div className="grid grid-cols-2 gap-3">
+          <button type="button" className={secondaryButton} onClick={onModules}>
+            Choisir un module
+          </button>
+          <button type="button" className={secondaryButton} onClick={onProgram}>
+            Programme {settings.level}
+          </button>
+        </div>
         {overview && available === 0 && (
           <p className="text-center text-sm text-slate-500">Tout est à jour pour ce niveau.</p>
         )}

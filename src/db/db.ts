@@ -41,6 +41,8 @@ export interface Settings {
   listeningTimerMs: number;
   // Module Prononciation.
   pronunciationExercise: PronunciationExercise;
+  /** Test de placement fait (ou passé) : ne plus le proposer au lancement. */
+  placementDone: boolean;
 }
 
 export type ListeningSource = 'word' | 'expression' | 'builder' | 'example' | 'mix';
@@ -68,6 +70,7 @@ export const DEFAULT_SETTINGS: Settings = {
   listeningOnly: false,
   listeningTimerMs: 8000,
   pronunciationExercise: 'mix',
+  placementDone: false,
 };
 
 export interface SessionRecord {
@@ -89,6 +92,19 @@ export interface Discovery {
   ts: string;
 }
 
+/** Examen de passage (section 3) : résultat et points faibles. */
+export interface ExamRecord {
+  id?: number;
+  level: Level;
+  ts: string;
+  total: number;
+  correct: number;
+  medianMs: number;
+  passed: boolean;
+  /** Cartes ratées (pour la séance ciblée). */
+  weakKeys: string[];
+}
+
 /** Écoute passive (Baladeur) : une carte entendue, sans note FSRS. */
 export interface Exposure {
   id?: number;
@@ -103,6 +119,7 @@ export class FluentDB extends Dexie {
   settings!: Table<Settings, string>;
   discovered!: Table<Discovery, string>;
   exposures!: Table<Exposure, number>;
+  exams!: Table<ExamRecord, number>;
 
   constructor(name = 'fluentflash') {
     super(name);
@@ -116,6 +133,8 @@ export class FluentDB extends Dexie {
     this.version(2).stores({ discovered: 'id' });
     // v3 (phase 5.1) : expositions du mode Baladeur (comptées à part des révisions).
     this.version(3).stores({ exposures: '++id, key, ts' });
+    // v4 (phase 5.2) : historique des examens de passage.
+    this.version(4).stores({ exams: '++id, level, ts' });
   }
 }
 

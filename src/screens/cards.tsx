@@ -2,7 +2,7 @@
  * Affichage des cartes : question, réponse et fiche découverte, pour chaque
  * type de carte (mot, image, expression, mini-phrase, écoute, prononciation).
  */
-import type { Builder, Expression, Word } from '../content/schemas';
+import type { Builder, Expression, Grammar, Word } from '../content/schemas';
 import { play, type Clip } from '../lib/audio';
 import { audioPath } from '../content/schemas';
 import { defClip, exampleClip, type CardDef } from '../session/catalog';
@@ -85,6 +85,8 @@ function labelOf(def: CardDef): string {
       return 'Syllabe accentuée';
     case 'spoken':
       return 'Forme orale';
+    case 'grammar':
+      return 'Grammaire';
     default:
       return LABELS[def.direction] ?? '';
   }
@@ -172,7 +174,7 @@ function promptOf(def: CardDef): {
 }
 
 /** Corps de la question pour les cartes « Je l'ai » (sans les boutons de choix). */
-export function Question({ view, rate }: { view: CardView; rate: number }) {
+export function Question({ view }: { view: CardView }) {
   const { def } = view;
   if (def.kind === 'image') {
     return (
@@ -197,7 +199,6 @@ export function Question({ view, rate }: { view: CardView; rate: number }) {
                 ? 'Quel mot entends-tu ?'
                 : 'Le son se répète — touche l’icône pour réécouter'}
           </span>
-          <span className="sr-only">{rate}</span>
         </span>
       </span>
     );
@@ -209,6 +210,27 @@ export function Question({ view, rate }: { view: CardView; rate: number }) {
         <span className="flex flex-1 flex-col items-center justify-center gap-2 px-5">
           <span className="text-sm text-slate-400">Quelle syllabe est accentuée ?</span>
           <span className="text-sm text-slate-400">({def.word.fr})</span>
+        </span>
+      </span>
+    );
+  }
+  if (def.kind === 'grammar') {
+    const d = def.drill;
+    const consigne =
+      d.kind === 'translate'
+        ? 'Traduis en appliquant la règle'
+        : d.kind === 'choose'
+          ? 'Choisis la bonne forme'
+          : 'Trouve et corrige l’erreur';
+    return (
+      <span className="flex flex-1 flex-col">
+        <Tag view={view} />
+        <span className="flex flex-1 flex-col items-center justify-center gap-3 px-5">
+          <span className="text-sm text-slate-400">{consigne}</span>
+          <Big lang={d.kind === 'translate' ? 'fr' : 'en'}>
+            {d.kind === 'translate' ? d.fr : d.prompt}
+          </Big>
+          <span className="text-sm text-slate-400 italic">{def.rule.title}</span>
         </span>
       </span>
     );
@@ -447,10 +469,74 @@ function Verdict({ ok, children }: { ok: boolean; children?: React.ReactNode }) 
 export interface AnswerExtra {
   /** Dictée : texte tapé et correction. */
   typed?: { text: string; result: DictationResult };
-  /** Paire minimale : mot entendu (a/b) et mot choisi. */
-  pair?: { heard: 'a' | 'b'; chosen: 'a' | 'b' };
-  /** Syllabe accentuée : index choisi. */
-  stressChoice?: number;
+  /** Paire minimale : mot entendu (a/b) et mot choisi (null : pas de réponse). */
+  pair?: { heard: 'a' | 'b'; chosen: 'a' | 'b' | null };
+  /** Syllabe accentuée ou option de grammaire : index choisi (-1 : pas de réponse). */
+  choice?: number;
+}
+
+function GrammarAnswer({
+  def,
+  choice,
+}: {
+  def: Extract<CardDef, { kind: 'grammar' }>;
+  choice?: number;
+}) {
+  const d = def.drill;
+  const clip = defClip(def);
+  if (d.kind === 'translate')
+    return (
+      <>
+        <FrenchBlock fr={d.fr} hint={null} big={false} />
+        <EnglishBlock en={d.en} big={false} clip={clip} />
+      </>
+    );
+  if (d.kind === 'choose') {
+    const picked = d.options[choice ?? -1];
+    return (
+      <>
+        <Verdict ok={picked === d.answer}>
+          {picked === undefined
+            ? 'Pas de réponse'
+            : picked === d.answer
+              ? 'Bonne forme'
+              : `Pas « ${picked} »`}
+        </Verdict>
+        <EnglishBlock en={[d.prompt.replace('___', d.answer)]} big={false} clip={clip} />
+      </>
+    );
+  }
+  return (
+    <>
+      <div lang="en" className="text-lg text-red-500 line-through">
+        {d.prompt}
+      </div>
+      <EnglishBlock en={[d.answer]} big={false} clip={clip} />
+    </>
+  );
+}
+
+/** Bouton « Voir la règle » (grammaire, et builders liés à une règle). */
+function RuleLinks({ rules, onShow }: { rules: Grammar[]; onShow: (r: Grammar) => void }) {
+  if (!rules.length) return null;
+  return (
+    <div className="flex flex-wrap justify-center gap-2">
+      {rules.map((r) => (
+        <button
+          key={r.id}
+          type="button"
+          onPointerDown={(e) => e.stopPropagation()}
+          onClick={(e) => {
+            e.stopPropagation();
+            onShow(r);
+          }}
+          className="min-h-11 rounded-full bg-indigo-100 px-4 text-sm font-medium text-indigo-900 active:bg-indigo-200 dark:bg-indigo-500/15 dark:text-indigo-200"
+        >
+          📘 Voir la règle : {r.title}
+        </button>
+      ))}
+    </div>
+  );
 }
 
 export function Answer({
@@ -458,11 +544,15 @@ export function Answer({
   latency,
   rate,
   extra,
+  rules = [],
+  onShowRule,
 }: {
   view: CardView;
   latency: number | null;
   rate: number;
   extra: AnswerExtra;
+  rules?: Grammar[];
+  onShowRule?: (r: Grammar) => void;
 }) {
   const { def } = view;
   const frToEn = def.direction === 'fr-en' || def.direction === 'img-en';
@@ -470,6 +560,8 @@ export function Answer({
     <div className="flex h-full flex-col">
       <Tag view={view} />
       <div className="flex flex-1 flex-col items-center justify-center gap-3 overflow-y-auto px-5 py-3 text-center">
+        {def.kind === 'grammar' && <GrammarAnswer def={def} choice={extra.choice} />}
+        {onShowRule && <RuleLinks rules={rules} onShow={onShowRule} />}
         {def.kind === 'word' && <WordAnswer word={def.word} frToEn={frToEn} def={def} />}
         {def.kind === 'image' && (
           <>
@@ -548,15 +640,15 @@ export function Answer({
         )}
         {def.kind === 'stress' && (
           <>
-            <Verdict ok={extra.stressChoice === def.word.stress}>
-              {extra.stressChoice === def.word.stress
+            <Verdict ok={extra.choice === def.word.stress}>
+              {extra.choice === def.word.stress
                 ? 'Bonne syllabe'
-                : extra.stressChoice === -1
+                : extra.choice === -1
                   ? 'Pas de réponse'
                   : 'Accent ailleurs'}
             </Verdict>
             <div className="text-3xl">
-              <Syllables word={def.word} chosen={extra.stressChoice} />
+              <Syllables word={def.word} chosen={extra.choice} />
             </div>
             <EnglishBlock
               en={[def.word.en[0]!]}
@@ -575,6 +667,90 @@ export function Answer({
           ? ' · glisse ← raté, → trouvé'
           : ''}
       </div>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------------- règles
+
+/** Contenu d'une règle : explication, piège des francophones, exemples écoutables. */
+export function RuleDetails({ rule }: { rule: Grammar }) {
+  return (
+    <div className="flex flex-col gap-3 text-left">
+      <p className="text-base leading-relaxed">{rule.rule}</p>
+      {rule.frTrap && (
+        <div className="rounded-xl bg-amber-100 px-3 py-2 text-sm text-amber-900 dark:bg-amber-500/15 dark:text-amber-200">
+          ⚠️ Piège des francophones : {rule.frTrap}
+        </div>
+      )}
+      <ul className="space-y-2">
+        {rule.examples.map((x, i) => (
+          <li
+            key={x.en}
+            className="flex items-center gap-3 rounded-xl bg-slate-100 px-3 py-2 dark:bg-slate-800"
+          >
+            <span className="flex-1">
+              <span lang="en" className="block font-medium">
+                {x.en}
+              </span>
+              <span lang="fr" className="block text-sm text-slate-500 dark:text-slate-400">
+                {x.fr}
+              </span>
+            </span>
+            <Speaker clip={{ src: audioPath(`${rule.id}#ex${i}`), text: x.en }} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/** Fiche de règle en surimpression (« Voir la règle »). */
+export function RuleSheet({ rule, onClose }: { rule: Grammar; onClose: () => void }) {
+  return (
+    <div className="fixed inset-0 z-30 flex items-end bg-black/40" onClick={onClose}>
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label={rule.title}
+        className="safe-area mx-auto max-h-[88%] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-50 px-5 pt-4 pb-6 dark:bg-slate-950"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <span className="text-xs font-semibold tracking-wide text-indigo-500 uppercase">
+          Grammaire · {rule.level}
+        </span>
+        <h2 className="mb-3 text-xl font-bold">{rule.title}</h2>
+        <RuleDetails rule={rule} />
+        <button
+          type="button"
+          onClick={onClose}
+          className="mt-4 min-h-14 w-full rounded-2xl bg-slate-200 font-semibold dark:bg-slate-800"
+        >
+          Fermer
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/** Première rencontre d'une règle : fiche découverte, sans chrono. */
+export function RuleDiscovery({ rule, onContinue }: { rule: Grammar; onContinue: () => void }) {
+  return (
+    <div className="mt-3 flex flex-1 flex-col rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+      <span className="pt-4 text-center text-xs font-semibold tracking-wide text-indigo-500 uppercase">
+        Nouvelle règle
+      </span>
+      <div className="flex flex-1 flex-col gap-3 overflow-y-auto px-5 py-3">
+        <h2 className="text-center text-2xl font-bold">{rule.title}</h2>
+        <RuleDetails rule={rule} />
+      </div>
+      <button
+        type="button"
+        onClick={onContinue}
+        className="mx-4 mb-4 flex min-h-16 items-center justify-center rounded-2xl bg-indigo-600 text-xl font-bold text-white active:bg-indigo-700"
+      >
+        Compris, on s'entraîne
+      </button>
     </div>
   );
 }

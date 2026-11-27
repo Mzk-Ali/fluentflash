@@ -4,7 +4,10 @@ import { loadSettings, saveSettings } from './db/repo';
 import { useOverview } from './hooks/useOverview';
 import { unlockAudio } from './lib/audio';
 import { requestPersistentStorage } from './lib/storage';
+import type { Level } from './content/schemas';
+import { ExamFlow, PlacementFlow } from './screens/Assessment';
 import { Baladeur } from './screens/Baladeur';
+import { Program } from './screens/Program';
 import { Shadowing } from './screens/Shadowing';
 import { applyTheme } from './lib/theme';
 import { Home } from './screens/Home';
@@ -23,6 +26,9 @@ type Route =
   | { name: 'modules' }
   | { name: 'baladeur' }
   | { name: 'shadowing' }
+  | { name: 'program' }
+  | { name: 'exam'; level: Level }
+  | { name: 'placement' }
   | { name: 'session'; module: SessionModule; onlyKeys?: string[]; id: number }
   | { name: 'summary'; module: SessionModule; summary: SessionSummary };
 
@@ -41,7 +47,13 @@ export default function App() {
 
   useEffect(() => {
     void requestPersistentStorage();
-    void loadSettings(db).then(setSettings);
+    void (async () => {
+      const s = await loadSettings(db);
+      setSettings(s);
+      // Premier lancement (aucune carte) : proposer le test de placement.
+      if (!s.placementDone && (await db.cards.count()) === 0)
+        setRoute((r) => (r.name === 'home' ? { name: 'placement' } : r));
+    })();
     void createFsrs().then(setFsrs);
     // iOS : l'audio n'est autorisé qu'après un geste ; on le débloque au premier toucher.
     const unlock = () => unlockAudio();
@@ -76,7 +88,45 @@ export default function App() {
     );
   }
 
+  const home = () => setRoute({ name: 'home' });
+
   switch (route.name) {
+    case 'placement':
+      return (
+        <PlacementFlow
+          settings={settings}
+          onChooseLevel={async (level) => {
+            await updateSettings({ level, placementDone: true });
+            setVersion((v) => v + 1);
+            home();
+          }}
+          onSkip={async () => {
+            await updateSettings({ placementDone: true });
+            home();
+          }}
+        />
+      );
+    case 'program':
+      return (
+        <Program
+          settings={settings}
+          onBack={home}
+          onExam={(level) => setRoute({ name: 'exam', level })}
+          onPlacement={() => setRoute({ name: 'placement' })}
+        />
+      );
+    case 'exam':
+      return (
+        <ExamFlow
+          settings={settings}
+          level={route.level}
+          onBack={() => {
+            setVersion((v) => v + 1);
+            setRoute({ name: 'program' });
+          }}
+          onTargeted={(keys) => startSession('mix', keys)}
+        />
+      );
     case 'image-review':
       return <ImageReview onBack={() => setRoute({ name: 'home' })} />;
     case 'baladeur':
@@ -136,6 +186,7 @@ export default function App() {
           onSettings={(patch) => void updateSettings(patch)}
           onDailySession={() => startSession('mix')}
           onModules={() => setRoute({ name: 'modules' })}
+          onProgram={() => setRoute({ name: 'program' })}
         />
       );
   }
