@@ -1,0 +1,156 @@
+# B2 — lot 5 : adjectifs
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+absurd | adj | absurde | | ridiculous | ab-SURD | /əbˈsɝːd/ | description | That's an absurd idea. | C'est une idée absurde. | | |
+academic | adj | universitaire / scolaire | | | ac-a-DEM-ic | /ˌækəˈdemɪk/ | école | The academic year starts in September. | L'année universitaire commence en septembre. | | |
+adequate | adj | suffisant / adéquat | | enough | AD-e-quate | /ˈædɪkwət/ | description | The salary is adequate. | Le salaire est suffisant. | | |
+affordable | adj | abordable | | cheap | af-FORD-a-ble | /əˈfɔːrdəbəl/ | argent | We need affordable housing. | Il faut des logements abordables. | | |
+alert | adj | vigilant / éveillé | | | a-LERT | /əˈlɝːt/ | caractère | Stay alert when driving at night. | Reste vigilant quand tu conduis la nuit. | | |
+ambitious | adj | ambitieux | | | am-BI-tious | /æmˈbɪʃəs/ | caractère | She's very ambitious. | Elle est très ambitieuse. | | |
+apparent | adj | apparent / évident | | obvious | ap-PAR-ent | /əˈperənt/ | description | For no apparent reason. | Sans raison apparente. | | |
+appropriate | adj | approprié / adapté | | suitable | ap-PRO-pri-ate | /əˈproʊpriət/ | description | Wear appropriate clothes. | Porte des vêtements adaptés. | | |
+artificial | adj | artificiel | | fake | ar-ti-FI-cial | /ˌɑːrtɪˈfɪʃəl/ | description; tech | It contains artificial colours. | Ça contient des colorants artificiels. | | |
+ashamed | adj | honteux | | | a-SHAMED | /əˈʃeɪmd/ | émotions | I'm ashamed of what I did. | J'ai honte de ce que j'ai fait. | | |
+assertive | adj | sûr de soi / affirmé | | confident | as-SER-tive | /əˈsɝːtɪv/ | caractère | You need to be more assertive. | Tu dois t'affirmer davantage. | | |
+authentic | adj | authentique | | genuine; real | au-THEN-tic | /ɑːˈθentɪk/ | description | It's an authentic Italian recipe. | C'est une authentique recette italienne. | | |
+awkward | adj | gênant / maladroit | | | AWK-ward | /ˈɑːkwɚd/ | émotions | There was an awkward silence. | Il y a eu un silence gênant. | | |
+bitter | adj | amer | | | BIT-ter | /ˈbɪtɚ/ | nourriture; émotions | This coffee is bitter. | Ce café est amer. | | |
+bizarre | adj | bizarre / étrange | très inhabituel | strange | bi-ZARRE | /bɪˈzɑːr/ | description | What a bizarre story! | Quelle histoire étrange ! | | |
+bold | adj | audacieux / gras | | daring | | /boʊld/ | caractère | That was a bold decision. | C'était une décision audacieuse. | | |
+brutal | adj | brutal | | | BRU-tal | /ˈbruːtəl/ | caractère | It was a brutal attack. | C'était une attaque brutale. | | |
+casual | adj | décontracté / occasionnel | | relaxed | CAS-u-al | /ˈkæʒuəl/ | vêtements | Wear casual clothes. | Mets une tenue décontractée. | | |
+cautious | adj | prudent | | careful | CAU-tious | /ˈkɑːʃəs/ | caractère | She's a cautious driver. | C'est une conductrice prudente. | | |
+challenging | adj | stimulant / difficile | | demanding | CHAL-leng-ing | /ˈtʃælɪndʒɪŋ/ | travail | It's a challenging job. | C'est un travail exigeant. | | |
+charming | adj | charmant | | | CHARM-ing | /ˈtʃɑːrmɪŋ/ | caractère; description | What a charming village! | Quel village charmant ! | | |
+chronic | adj | chronique | | | CHRON-ic | /ˈkrɑːnɪk/ | santé | He suffers from chronic back pain. | Il souffre de douleurs chroniques au dos. | | |
+clumsy | adj | maladroit / empoté | | | CLUM-sy | /ˈklʌmzi/ | caractère | I'm so clumsy! | Je suis tellement maladroit ! | | |
+competent | adj | compétent | | capable | COM-pe-tent | /ˈkɑːmpɪtənt/ | travail | She's a very competent nurse. | C'est une infirmière très compétente. | | |
+competitive | adj | compétitif | | | com-PET-i-tive | /kəmˈpetətɪv/ | sport; travail | He's very competitive. | Il a l'esprit de compétition. | | |
+complex | adj | complexe | | complicated | COM-plex | /ˈkɑːmpleks/ | description | It's a complex problem. | C'est un problème complexe. | | |
+comprehensive | adj | complet / exhaustif | | thorough | com-pre-HEN-sive | /ˌkɑːmprɪˈhensɪv/ | école | A comprehensive guide to London. | Un guide complet de Londres. | | ≠ compréhensif (= understanding) |
+compulsory | adj | obligatoire | | mandatory | com-PUL-so-ry | /kəmˈpʌlsəri/ | école | School is compulsory until 16. | L'école est obligatoire jusqu'à 16 ans. | | |
+confidential | adj | confidentiel | | secret | con-fi-DEN-tial | /ˌkɑːnfɪˈdenʃəl/ | travail | This information is confidential. | Cette information est confidentielle. | | |
+considerable | adj | considérable | | | con-SID-er-a-ble | /kənˈsɪdɚəbəl/ | nombres | It cost a considerable amount. | Ça a coûté une somme considérable. | | |
+consistent | adj | constant / cohérent | | | con-SIS-tent | /kənˈsɪstənt/ | caractère; travail | His work is consistent. | Son travail est régulier. | | ≠ consistant (= substantial) |
+contemporary | adj | contemporain | | modern | con-TEM-po-rar-y | /kənˈtempəreri/ | loisirs | I love contemporary art. | J'adore l'art contemporain. | | |
+controversial | adj | controversé | | | con-tro-VER-sial | /ˌkɑːntrəˈvɝːʃəl/ | communication | It's a controversial topic. | C'est un sujet controversé. | | |
+conventional | adj | classique / conventionnel | | traditional | con-VEN-tion-al | /kənˈvenʃənəl/ | description | He has very conventional ideas. | Il a des idées très classiques. | | |
+convincing | adj | convaincant | | | con-VINC-ing | /kənˈvɪnsɪŋ/ | communication | That's not very convincing. | Ce n'est pas très convaincant. | | |
+cosy | adj | douillet / confortable | | cozy | CO-sy | /ˈkoʊzi/ | maison | What a cosy little flat! | Quel petit appartement douillet ! | | |
+courageous | adj | courageux | soutenu | brave | cou-RA-geous | /kəˈreɪdʒəs/ | caractère | It was a courageous decision. | C'était une décision courageuse. | | |
+crucial | adj | crucial / essentiel | | vital | CRU-cial | /ˈkruːʃəl/ | description | This is a crucial moment. | C'est un moment crucial. | | |
+decent | adj | correct / convenable | | | DE-cent | /ˈdiːsənt/ | description | He earns a decent salary. | Il gagne un salaire correct. | | |
+deliberate | adj | délibéré / intentionnel | | intentional | de-LIB-er-ate | /dɪˈlɪbɚət/ | communication | It was a deliberate lie. | C'était un mensonge délibéré. | | |
+delicate | adj | délicat / fragile | | | DEL-i-cate | /ˈdelɪkət/ | description | It's a delicate situation. | C'est une situation délicate. | | |
+dense | adj | dense / épais | | thick | | /dens/ | nature | We walked through a dense forest. | Nous avons traversé une forêt dense. | | |
+desperate | adj | désespéré | | | DES-per-ate | /ˈdespɚət/ | émotions | I'm desperate for a coffee. | Je meurs d'envie d'un café. | | |
+devoted | adj | dévoué | | | de-VOT-ed | /dɪˈvoʊtɪd/ | caractère; famille | She's a devoted mother. | C'est une mère dévouée. | | |
+distinct | adj | distinct / net | | clear | dis-TINCT | /dɪˈstɪŋkt/ | description | There's a distinct smell of gas. | Il y a une nette odeur de gaz. | | |
+diverse | adj | varié / divers | | varied | di-VERSE | /daɪˈvɝːs/ | description | It's a very diverse city. | C'est une ville très diverse. | | |
+dramatic | adj | spectaculaire / théâtral | | | dra-MAT-ic | /drəˈmætɪk/ | description | There's been a dramatic change. | Il y a eu un changement spectaculaire. | | ≠ dramatique (= tragic) |
+dull | adj | terne / ennuyeux | | boring | | /dʌl/ | description | It was a dull day. | C'était une journée terne. | | |
+durable | adj | résistant / durable | un objet | | DU-ra-ble | /ˈdʊrəbəl/ | shopping | These boots are very durable. | Ces bottes sont très résistantes. | | |
+eager | adj | impatient / désireux | | keen | EA-ger | /ˈiːɡɚ/ | émotions | She's eager to start. | Elle a hâte de commencer. | | |
+elaborate | adj | élaboré / compliqué | | | e-LAB-o-rate | /ɪˈlæbɚət/ | description | They had an elaborate plan. | Ils avaient un plan élaboré. | | |
+eligible | adj | admissible / qui a droit à | | | EL-i-gi-ble | /ˈelɪdʒəbəl/ | travail | You're eligible for a discount. | Vous avez droit à une réduction. | | |
+enormous | adj | énorme / gigantesque | | huge | e-NOR-mous | /ɪˈnɔːrməs/ | description | They live in an enormous house. | Ils habitent une maison énorme. | | |
+enthusiastic | adj | enthousiaste | | keen | en-thu-si-AS-tic | /ɪnˌθuːziˈæstɪk/ | émotions | The fans were enthusiastic. | Les fans étaient enthousiastes. | | |
+ethical | adj | éthique / moral | | moral | ETH-i-cal | /ˈeθɪkəl/ | travail | Is it ethical? | Est-ce éthique ? | | |
+evident | adj | évident / manifeste | | obvious | EV-i-dent | /ˈevɪdənt/ | description | It was evident that he was lying. | Il était évident qu'il mentait. | | |
+exceptional | adj | exceptionnel | | outstanding | ex-CEP-tion-al | /ɪkˈsepʃənəl/ | description | She's an exceptional student. | C'est une élève exceptionnelle. | | |
+excessive | adj | excessif | | | ex-CES-sive | /ɪkˈsesɪv/ | description | The price seems excessive. | Le prix semble excessif. | | |
+exclusive | adj | exclusif / sélect | | | ex-CLU-sive | /ɪkˈskluːsɪv/ | shopping | It's a very exclusive club. | C'est un club très sélect. | | |
+extensive | adj | vaste / étendu | | wide | ex-TEN-sive | /ɪkˈstensɪv/ | description | He has extensive experience. | Il a une vaste expérience. | | |
+fierce | adj | féroce / acharné | | | | /fɪrs/ | animaux; caractère | There's fierce competition. | La concurrence est féroce. | | |
+fond | adj | qui aime bien / tendre | fond of | | | /fɑːnd/ | émotions | I'm very fond of her. | Je l'aime beaucoup. | | |
+fragile | adj | fragile | | delicate | FRAG-ile | /ˈfrædʒəl/ | description | Be careful, it's fragile. | Attention, c'est fragile. | | |
+frank | adj | franc / direct | | honest | | /fræŋk/ | caractère; communication | To be frank, I don't like it. | Pour être franc, je n'aime pas ça. | | |
+frustrated | adj | frustré | | | FRUS-trat-ed | /ˈfrʌstreɪtɪd/ | émotions | I feel frustrated. | Je me sens frustré. | | |
+genuine | adj | authentique / sincère | | real | GEN-u-ine | /ˈdʒenjuɪn/ | caractère | He showed genuine interest. | Il a montré un intérêt sincère. | | |
+gloomy | adj | sombre / morose | | dark | GLOOM-y | /ˈɡluːmi/ | émotions; météo | It's a gloomy day. | C'est une journée morose. | | |
+graceful | adj | gracieux | | elegant | GRACE-ful | /ˈɡreɪsfəl/ | description | She's a graceful dancer. | C'est une danseuse gracieuse. | | |
+gradual | adj | progressif | | | GRAD-u-al | /ˈɡrædʒuəl/ | description | There's been a gradual improvement. | Il y a eu une amélioration progressive. | | |
+greedy | adj | gourmand / avide | | | GREED-y | /ˈɡriːdi/ | caractère | Don't be greedy! | Ne sois pas gourmand ! | | |
+harsh | adj | dur / sévère | | severe | | /hɑːrʃ/ | caractère; météo | The winters are harsh here. | Les hivers sont rudes ici. | | |
+hostile | adj | hostile | | unfriendly | HOS-tile | /ˈhɑːstəl/ | caractère | The crowd was hostile. | La foule était hostile. | | |
+humble | adj | humble / modeste | | | HUM-ble | /ˈhʌmbəl/ | caractère | He stayed humble despite his success. | Il est resté humble malgré son succès. | | |
+identical | adj | identique | | the same | i-DEN-ti-cal | /aɪˈdentɪkəl/ | description | They're identical twins. | Ce sont de vrais jumeaux. | | |
+ignorant | adj | ignorant | | | IG-no-rant | /ˈɪɡnərənt/ | caractère | Don't be so ignorant! | Ne sois pas si ignorant ! | | |
+immense | adj | immense | | huge | im-MENSE | /ɪˈmens/ | description | It was an immense success. | Ce fut un immense succès. | | |
+inevitable | adj | inévitable | | | in-EV-i-ta-ble | /ɪˈnevɪtəbəl/ | description | Change is inevitable. | Le changement est inévitable. | | |
+influential | adj | influent | | powerful | in-flu-EN-tial | /ˌɪnfluˈenʃəl/ | personnes | She's a very influential woman. | C'est une femme très influente. | | |
+intense | adj | intense | | | in-TENSE | /ɪnˈtens/ | description | The heat was intense. | La chaleur était intense. | | |
+intimate | adj | intime | | | IN-ti-mate | /ˈɪntɪmət/ | personnes | It's an intimate restaurant. | C'est un restaurant intime. | | |
+irritating | adj | agaçant / irritant | | annoying | IR-ri-tat-ing | /ˈɪrɪteɪtɪŋ/ | émotions | That noise is irritating. | Ce bruit est agaçant. | | |
+literal | adj | littéral | | | LIT-er-al | /ˈlɪtɚəl/ | école | That's a literal translation. | C'est une traduction littérale. | | |
+loyal | adj | loyal / fidèle | | faithful | LOY-al | /ˈlɔɪəl/ | caractère | He's a loyal friend. | C'est un ami fidèle. | | |
+mature | adj | mûr / mature | | grown-up | ma-TURE | /məˈtʊr/ | caractère | She's very mature for her age. | Elle est très mûre pour son âge. | | |
+mediocre | adj | médiocre | | average | me-di-O-cre | /ˌmiːdiˈoʊkɚ/ | description | The food was mediocre. | La nourriture était médiocre. | | |
+moderate | adj | modéré | | | MOD-er-ate | /ˈmɑːdɚət/ | description | Cook over a moderate heat. | Fais cuire à feu moyen. | | |
+modest | adj | modeste | | humble | MOD-est | /ˈmɑːdɪst/ | caractère | He's very modest about his success. | Il est très modeste quant à son succès. | | |
+naive | adj | naïf | | | na-IVE | /naɪˈiːv/ | caractère | Don't be so naive. | Ne sois pas si naïf. | | |
+neat | adj | soigné / ordonné | | tidy | | /niːt/ | maison; description | Her handwriting is very neat. | Son écriture est très soignée. | | |
+nostalgic | adj | nostalgique | | | nos-TAL-gic | /nɑːˈstældʒɪk/ | émotions | This song makes me nostalgic. | Cette chanson me rend nostalgique. | | |
+numerous | adj | nombreux | | many | NU-mer-ous | /ˈnuːmərəs/ | nombres | On numerous occasions. | À de nombreuses reprises. | | |
+obedient | adj | obéissant | | | o-BE-di-ent | /oʊˈbiːdiənt/ | caractère; animaux | Our dog is very obedient. | Notre chien est très obéissant. | | |
+obsessed | adj | obsédé | | | ob-SESSED | /əbˈsest/ | émotions | He's obsessed with football. | Il est obsédé par le foot. | | |
+offensive | adj | choquant / insultant | | rude | of-FEN-sive | /əˈfensɪv/ | communication | That joke is offensive. | Cette blague est insultante. | | |
+optimistic | adj | optimiste | | positive | op-ti-MIS-tic | /ˌɑːptɪˈmɪstɪk/ | caractère | I'm optimistic about the future. | Je suis optimiste pour l'avenir. | | |
+outstanding | adj | exceptionnel / remarquable | | excellent | out-STAND-ing | /aʊtˈstændɪŋ/ | description | It was an outstanding performance. | Ce fut une prestation remarquable. | | |
+overwhelming | adj | accablant / écrasant | | | o-ver-WHELM-ing | /ˌoʊvɚˈwelmɪŋ/ | émotions | The response was overwhelming. | La réaction a été massive. | | |
+painful | adj | douloureux | | sore | PAIN-ful | /ˈpeɪnfəl/ | santé | Is it painful? | C'est douloureux ? | | |
+passionate | adj | passionné | | | PAS-sion-ate | /ˈpæʃənət/ | émotions | She's passionate about music. | Elle est passionnée de musique. | | |
+pessimistic | adj | pessimiste | | negative | pes-si-MIS-tic | /ˌpesɪˈmɪstɪk/ | caractère | Don't be so pessimistic! | Ne sois pas si pessimiste ! | | |
+precise | adj | précis | | exact | pre-CISE | /prɪˈsaɪs/ | description | Can you be more precise? | Tu peux être plus précis ? | | |
+predictable | adj | prévisible | | | pre-DICT-a-ble | /prɪˈdɪktəbəl/ | description | The ending was predictable. | La fin était prévisible. | | |
+promising | adj | prometteur | | | PROM-is-ing | /ˈprɑːmɪsɪŋ/ | description | She's a promising young actress. | C'est une jeune actrice prometteuse. | | |
+prompt | adj | rapide / ponctuel | | quick | | /prɑːmpt/ | temps | Thank you for your prompt reply. | Merci pour votre réponse rapide. | | |
+prosperous | adj | prospère | | wealthy | PROS-per-ous | /ˈprɑːspɚəs/ | argent | It's a prosperous region. | C'est une région prospère. | | |
+radical | adj | radical | | | RAD-i-cal | /ˈrædɪkəl/ | description | We need radical change. | Il faut un changement radical. | | |
+rational | adj | rationnel | | logical | RA-tion-al | /ˈræʃənəl/ | caractère | Let's be rational about this. | Soyons rationnels. | | |
+realistic | adj | réaliste | | | re-al-IS-tic | /ˌriːəˈlɪstɪk/ | description | Set realistic goals. | Fixe-toi des objectifs réalistes. | | |
+reckless | adj | imprudent / téméraire | | careless | RECK-less | /ˈrekləs/ | caractère | He's a reckless driver. | C'est un conducteur imprudent. | | |
+relevant | adj | pertinent | | | REL-e-vant | /ˈreləvənt/ | communication | That's not relevant. | Ce n'est pas pertinent. | | |
+reluctant | adj | réticent | | unwilling | re-LUC-tant | /rɪˈlʌktənt/ | émotions | He was reluctant to help. | Il était réticent à aider. | | |
+remarkable | adj | remarquable | | | re-MARK-a-ble | /rɪˈmɑːrkəbəl/ | description | She made a remarkable recovery. | Elle s'est remarquablement rétablie. | | |
+remote | adj | isolé / lointain | | distant | re-MOTE | /rɪˈmoʊt/ | voyage | They live in a remote village. | Ils habitent un village isolé. | | |
+respectable | adj | respectable | | | re-SPECT-a-ble | /rɪˈspektəbəl/ | caractère | He comes from a respectable family. | Il vient d'une famille respectable. | | |
+restless | adj | agité / nerveux | | | REST-less | /ˈrestləs/ | émotions | The children are restless. | Les enfants sont agités. | | |
+rigid | adj | rigide | | stiff | RIG-id | /ˈrɪdʒɪd/ | description | The rules are too rigid. | Les règles sont trop rigides. | | |
+rural | adj | rural | | | RU-ral | /ˈrʊrəl/ | nature; ville | They live in a rural area. | Ils vivent en zone rurale. | | |
+sceptical | adj | sceptique | | skeptical | SCEP-ti-cal | /ˈskeptɪkəl/ | caractère | I'm sceptical about it. | J'en doute. | | |
+selective | adj | sélectif | | choosy | se-LEC-tive | /sɪˈlektɪv/ | caractère | She's very selective about her friends. | Elle choisit ses amis avec soin. | | |
+shallow | adj | peu profond / superficiel | | | SHAL-low | /ˈʃæloʊ/ | nature; caractère | The water is shallow here. | L'eau est peu profonde ici. | | |
+significant | adj | important / significatif | | | sig-NIF-i-cant | /sɪɡˈnɪfɪkənt/ | description | There's been a significant increase. | Il y a eu une hausse importante. | | |
+sophisticated | adj | sophistiqué / raffiné | | | so-PHIS-ti-cat-ed | /səˈfɪstɪkeɪtɪd/ | description | It's a sophisticated system. | C'est un système sophistiqué. | | |
+spontaneous | adj | spontané | | | spon-TA-ne-ous | /spɑːnˈteɪniəs/ | caractère | It was a spontaneous decision. | C'était une décision spontanée. | | |
+stable | adj | stable | | steady | STA-ble | /ˈsteɪbəl/ | description | His condition is stable. | Son état est stable. | | |
+steady | adj | régulier / stable | | | STEAD-y | /ˈstedi/ | description | She has a steady job. | Elle a un emploi stable. | | |
+straightforward | adj | simple / direct | | simple | straight-FOR-ward | /ˌstreɪtˈfɔːrwɚd/ | description | The instructions are straightforward. | Les instructions sont simples. | | |
+striking | adj | frappant / saisissant | | | STRIK-ing | /ˈstraɪkɪŋ/ | description | There's a striking resemblance. | La ressemblance est frappante. | | |
+stubborn | adj | têtu / obstiné | | | STUB-born | /ˈstʌbɚn/ | caractère | He's as stubborn as a mule. | Il est têtu comme une mule. | | |
+subtle | adj | subtil | | | SUB-tle | /ˈsʌtl̩/ | description | There's a subtle difference. | Il y a une différence subtile. | | |
+sufficient | adj | suffisant | soutenu | enough | suf-FI-cient | /səˈfɪʃənt/ | description | We don't have sufficient time. | Nous n'avons pas suffisamment de temps. | | |
+superficial | adj | superficiel | | shallow | su-per-FI-cial | /ˌsuːpɚˈfɪʃəl/ | caractère; santé | It's only a superficial wound. | Ce n'est qu'une blessure superficielle. | | |
+superior | adj | supérieur | | better | su-PE-ri-or | /suˈpɪriɚ/ | description | This model is far superior. | Ce modèle est bien supérieur. | | |
+suspicious | adj | méfiant / suspect | | | sus-PI-cious | /səˈspɪʃəs/ | caractère | I found it very suspicious. | J'ai trouvé ça très suspect. | | |
+sustainable | adj | durable / écologique | | green | sus-TAIN-a-ble | /səˈsteɪnəbəl/ | nature | We need sustainable energy. | Il nous faut une énergie durable. | | |
+tender | adj | tendre | | soft | TEN-der | /ˈtendɚ/ | nourriture; émotions | The meat is very tender. | La viande est très tendre. | | |
+tense | adj | tendu | | stressed | | /tens/ | émotions | Why are you so tense? | Pourquoi es-tu si tendu ? | | |
+thorough | adj | minutieux / approfondi | | careful | THOR-ough | /ˈθɝːoʊ/ | travail | The police did a thorough search. | La police a fait une fouille minutieuse. | | |
+thoughtful | adj | attentionné / réfléchi | | considerate | THOUGHT-ful | /ˈθɑːtfəl/ | caractère | That's very thoughtful of you. | C'est très attentionné de ta part. | | |
+tidy | adj | rangé / ordonné | | | TI-dy | /ˈtaɪdi/ | maison | Keep your room tidy. | Garde ta chambre rangée. | | |
+tolerant | adj | tolérant | | open-minded | TOL-er-ant | /ˈtɑːlɚənt/ | caractère | We should be more tolerant. | Nous devrions être plus tolérants. | | |
+transparent | adj | transparent | | clear | trans-PAR-ent | /trænsˈperənt/ | description | The bag is transparent. | Le sac est transparent. | | |
+trivial | adj | insignifiant / anodin | | minor | TRIV-i-al | /ˈtrɪviəl/ | description | Don't worry about trivial things. | Ne t'inquiète pas pour des broutilles. | | |
+ultimate | adj | ultime / suprême | | final | UL-ti-mate | /ˈʌltɪmət/ | description | Our ultimate goal is peace. | Notre but ultime est la paix. | | |
+unbearable | adj | insupportable | | | un-BEAR-a-ble | /ʌnˈberəbəl/ | émotions | The pain was unbearable. | La douleur était insupportable. | | |
+urban | adj | urbain | | | UR-ban | /ˈɝːbən/ | ville | Urban areas are crowded. | Les zones urbaines sont surpeuplées. | | |
+vague | adj | vague / flou | | unclear | | /veɪɡ/ | communication | His answer was very vague. | Sa réponse était très vague. | | |
+valid | adj | valable / valide | | | VAL-id | /ˈvælɪd/ | voyage | Your passport is no longer valid. | Ton passeport n'est plus valable. | | |
+vast | adj | vaste / immense | | huge | | /væst/ | description | A vast majority agreed. | Une vaste majorité était d'accord. | | |
+vital | adj | vital / essentiel | | crucial | VI-tal | /ˈvaɪtəl/ | santé | Water is vital for life. | L'eau est vitale. | | |
+vivid | adj | vif / éclatant | | bright | VIV-id | /ˈvɪvɪd/ | couleurs | I have vivid memories of that day. | J'ai des souvenirs très vifs de ce jour-là. | | |
+vulnerable | adj | vulnérable | | | VUL-ner-a-ble | /ˈvʌlnɚəbəl/ | santé | Old people are more vulnerable. | Les personnes âgées sont plus vulnérables. | | |
+weird | adj | bizarre / chelou | familier | strange | | /wɪrd/ | description | That's weird! | C'est bizarre ! | | |
+witty | adj | spirituel / plein d'esprit | | funny | WIT-ty | /ˈwɪti/ | caractère | He's very witty. | Il a beaucoup d'esprit. | | |
+worthwhile | adj | qui en vaut la peine | | | worth-WHILE | /ˌwɝːθˈwaɪl/ | description | It's a worthwhile project. | C'est un projet qui en vaut la peine. | | |

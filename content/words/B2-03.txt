@@ -1,0 +1,155 @@
+# B2 — lot 3 : noms abstraits (société, économie, droit, idées)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+abuse | noun | abus / maltraitance | | | a-BUSE | /əˈbjuːs/ | personnes | Child abuse is a serious crime. | La maltraitance des enfants est un crime grave. | | |
+acceptance | noun | acceptation | | | ac-CEPT-ance | /əkˈseptəns/ | émotions | Acceptance is the first step. | L'acceptation est la première étape. | | |
+access | noun | accès | | | AC-cess | /ˈækses/ | tech; ville | Do you have internet access? | Tu as accès à internet ? | | |
+accusation | noun | accusation | | | ac-cu-SA-tion | /ˌækjəˈzeɪʃən/ | communication | He denied the accusations. | Il a nié les accusations. | | |
+addiction | noun | dépendance / addiction | | | ad-DIC-tion | /əˈdɪkʃən/ | santé | He's fighting his addiction to gambling. | Il lutte contre son addiction au jeu. | | |
+administration | noun | administration | | | ad-min-is-TRA-tion | /ədˌmɪnɪˈstreɪʃən/ | travail | She works in administration. | Elle travaille dans l'administration. | | |
+agenda | noun | ordre du jour / programme | | | a-GEN-da | /əˈdʒendə/ | travail | What's on the agenda today? | Qu'y a-t-il à l'ordre du jour ? | | ≠ agenda (= diary) |
+alliance | noun | alliance | entre pays, groupes | | al-LI-ance | /əˈlaɪəns/ | communication | The two parties formed an alliance. | Les deux partis ont formé une alliance. | | |
+allowance | noun | argent de poche / indemnité | | pocket money | al-LOW-ance | /əˈlaʊəns/ | argent | My son gets a weekly allowance. | Mon fils reçoit de l'argent de poche chaque semaine. | | |
+alternative | noun | alternative / solution de rechange | | option | al-TER-na-tive | /ɑːlˈtɝːnətɪv/ | quotidien | We have no alternative. | Nous n'avons pas d'autre solution. | | |
+analysis | noun | analyse | | | a-NAL-y-sis | /əˈnæləsɪs/ | travail; école | We need a detailed analysis. | Il nous faut une analyse détaillée. | | |
+anxiety | noun | anxiété | | worry | anx-I-e-ty | /æŋˈzaɪəti/ | émotions; santé | Exams cause a lot of anxiety. | Les examens provoquent beaucoup d'anxiété. | | |
+approach | noun | approche / méthode | | method | ap-PROACH | /əˈproʊtʃ/ | travail | We need a new approach. | Il nous faut une nouvelle approche. | | |
+approval | noun | approbation / accord | | | ap-PROV-al | /əˈpruːvəl/ | travail | We need the boss's approval. | Il nous faut l'accord du patron. | | |
+assessment | noun | évaluation | | | as-SESS-ment | /əˈsesmənt/ | école; travail | The final assessment is in June. | L'évaluation finale a lieu en juin. | | |
+assumption | noun | supposition / hypothèse | | | as-SUMP-tion | /əˈsʌmpʃən/ | communication | That's a big assumption. | C'est une sacrée supposition. | | |
+asylum | noun | asile | politique | | a-SY-lum | /əˈsaɪləm/ | voyage | They asked for political asylum. | Ils ont demandé l'asile politique. | | |
+authority | noun | autorité | | | au-THOR-i-ty | /əˈθɔːrəti/ | travail | The local authorities closed the road. | Les autorités locales ont fermé la route. | | |
+awareness | noun | conscience / sensibilisation | | | a-WARE-ness | /əˈwernəs/ | communication | We want to raise awareness of the problem. | Nous voulons sensibiliser au problème. | | |
+ban | noun | interdiction | | | | /bæn/ | communication | There's a ban on smoking here. | Il est interdit de fumer ici. | | |
+bias | noun | parti pris / préjugé | | | BI-as | /ˈbaɪəs/ | communication | The article shows a clear bias. | L'article montre un parti pris évident. | | |
+boom | noun | essor / boom | | | | /buːm/ | argent | There's a boom in online shopping. | Les achats en ligne sont en plein essor. | | |
+bureaucracy | noun | bureaucratie / paperasse | | red tape | bu-REAU-cra-cy | /bjʊˈrɑːkrəsi/ | travail | There's too much bureaucracy. | Il y a trop de paperasse. | | |
+burden | noun | fardeau / charge | | | BUR-den | /ˈbɝːdən/ | émotions | I don't want to be a burden. | Je ne veux pas être un fardeau. | | |
+capacity | noun | capacité / contenance | | | ca-PAC-i-ty | /kəˈpæsəti/ | nombres | The stadium has a capacity of 80,000. | Le stade a une capacité de 80 000 places. | | |
+capital | noun | capital / majuscule | | | CAP-i-tal | /ˈkæpɪtəl/ | argent; école | Write your name in capitals. | Écris ton nom en majuscules. | | |
+census | noun | recensement | | | CEN-sus | /ˈsensəs/ | nombres | The census takes place every ten years. | Le recensement a lieu tous les dix ans. | | |
+circumstance | noun | circonstance | | situation | CIR-cum-stance | /ˈsɝːkəmstæns/ | quotidien | Under no circumstances open this door. | N'ouvre cette porte sous aucun prétexte. | | |
+citizenship | noun | citoyenneté / nationalité | | nationality | CIT-i-zen-ship | /ˈsɪtɪzənʃɪp/ | voyage | She has dual citizenship. | Elle a la double nationalité. | | |
+coalition | noun | coalition | | | co-a-LI-tion | /ˌkoʊəˈlɪʃən/ | communication | They formed a coalition government. | Ils ont formé un gouvernement de coalition. | | |
+commitment | noun | engagement | | | com-MIT-ment | /kəˈmɪtmənt/ | travail; caractère | It's a long-term commitment. | C'est un engagement à long terme. | | |
+compensation | noun | indemnisation / dédommagement | | | com-pen-SA-tion | /ˌkɑːmpenˈseɪʃən/ | argent | They received compensation for the delay. | Ils ont été indemnisés pour le retard. | | |
+competence | noun | compétence | | skill | COM-pe-tence | /ˈkɑːmpɪtəns/ | travail | Nobody doubts her competence. | Personne ne doute de sa compétence. | | |
+compromise | noun | compromis | | | COM-pro-mise | /ˈkɑːmprəmaɪz/ | communication | We reached a compromise. | Nous sommes arrivés à un compromis. | | |
+concept | noun | concept / notion | | idea | CON-cept | /ˈkɑːnsept/ | école | It's a difficult concept to explain. | C'est une notion difficile à expliquer. | | |
+concern | noun | inquiétude / préoccupation | | worry | con-CERN | /kənˈsɝːn/ | émotions | There's growing concern about pollution. | La pollution inquiète de plus en plus. | | |
+conscience | noun | conscience | morale | | CON-science | /ˈkɑːnʃəns/ | caractère | I have a clear conscience. | J'ai la conscience tranquille. | | |
+consensus | noun | consensus | | agreement | con-SEN-sus | /kənˈsensəs/ | communication | There's no consensus on this. | Il n'y a pas de consensus là-dessus. | | |
+conservation | noun | protection / préservation | de la nature | | con-ser-VA-tion | /ˌkɑːnsɚˈveɪʃən/ | nature | She works in wildlife conservation. | Elle travaille dans la protection de la faune. | | |
+constitution | noun | constitution | | | con-sti-TU-tion | /ˌkɑːnstɪˈtuːʃən/ | communication | The constitution protects free speech. | La constitution protège la liberté d'expression. | | |
+consumer | noun | consommateur | | customer | con-SUM-er | /kənˈsuːmɚ/ | shopping; argent | Consumers want lower prices. | Les consommateurs veulent des prix plus bas. | | |
+consumption | noun | consommation | | | con-SUMP-tion | /kənˈsʌmpʃən/ | argent; nature | Reduce your energy consumption. | Réduis ta consommation d'énergie. | | |
+controversy | noun | controverse / polémique | | | CON-tro-ver-sy | /ˈkɑːntrəvɝːsi/ | communication | The decision caused controversy. | La décision a fait polémique. | | |
+corruption | noun | corruption | | | cor-RUP-tion | /kəˈrʌpʃən/ | argent | The minister was accused of corruption. | Le ministre a été accusé de corruption. | | |
+council | noun | conseil / mairie | municipal | | COUN-cil | /ˈkaʊnsəl/ | ville | The council repaired the road. | La mairie a réparé la route. | | |
+criticism | noun | critique | le reproche | | CRIT-i-ci-sm | /ˈkrɪtɪsɪzəm/ | communication | He can't take criticism. | Il ne supporte pas la critique. | | |
+debate | noun | débat | | discussion | de-BATE | /dɪˈbeɪt/ | communication | There was a heated debate. | Il y a eu un débat animé. | | |
+deficit | noun | déficit | | | DEF-i-cit | /ˈdefɪsɪt/ | argent | The country has a huge deficit. | Le pays a un énorme déficit. | | |
+democracy | noun | démocratie | | | de-MOC-ra-cy | /dɪˈmɑːkrəsi/ | communication | Free elections are essential to democracy. | Les élections libres sont essentielles à la démocratie. | | |
+deposit | noun | acompte / caution | | | de-POS-it | /dɪˈpɑːzɪt/ | argent; maison | We paid a deposit on the flat. | Nous avons versé une caution pour l'appartement. | | |
+dilemma | noun | dilemme | | | di-LEM-ma | /dɪˈlemə/ | émotions | I'm facing a real dilemma. | Je suis face à un vrai dilemme. | | |
+diplomacy | noun | diplomatie | | tact | di-PLO-ma-cy | /dɪˈploʊməsi/ | communication | It needs a bit of diplomacy. | Ça demande un peu de diplomatie. | | |
+discrimination | noun | discrimination | | | dis-crim-i-NA-tion | /dɪˌskrɪmɪˈneɪʃən/ | personnes | Discrimination at work is illegal. | La discrimination au travail est illégale. | | |
+dispute | noun | conflit / litige | | disagreement | dis-PUTE | /dɪˈspjuːt/ | travail | There's a dispute over pay. | Il y a un conflit sur les salaires. | | |
+diversity | noun | diversité | | variety | di-VER-si-ty | /dɪˈvɝːsəti/ | personnes | London is known for its diversity. | Londres est connue pour sa diversité. | | |
+donation | noun | don | en argent | gift | do-NA-tion | /doʊˈneɪʃən/ | argent | Thank you for your donation. | Merci pour votre don. | | |
+economy | noun | économie | d'un pays | | e-CON-o-my | /ɪˈkɑːnəmi/ | argent | The economy is growing. | L'économie est en croissance. | | |
+efficiency | noun | efficacité / rendement | | | ef-FI-cien-cy | /ɪˈfɪʃənsi/ | travail | We need to improve efficiency. | Nous devons améliorer le rendement. | | |
+element | noun | élément | | part | EL-e-ment | /ˈelɪmənt/ | école | Trust is a key element. | La confiance est un élément clé. | | |
+emission | noun | émission | de gaz | | e-MIS-sion | /ɪˈmɪʃən/ | nature | We must cut carbon emissions. | Nous devons réduire les émissions de carbone. | | ≠ émission (= TV programme) |
+emphasis | noun | accent / insistance | | stress | EM-pha-sis | /ˈemfəsɪs/ | communication | The emphasis is on speaking. | L'accent est mis sur l'oral. | | |
+employment | noun | emploi | | work | em-PLOY-ment | /ɪmˈplɔɪmənt/ | travail | Employment is rising. | L'emploi est en hausse. | | |
+equality | noun | égalité | | | e-QUAL-i-ty | /ɪˈkwɑːləti/ | personnes | They fight for equality. | Ils se battent pour l'égalité. | | |
+ethics | noun | éthique / morale | | morals | ETH-ics | /ˈeθɪks/ | travail | It's a question of ethics. | C'est une question d'éthique. | | |
+evolution | noun | évolution | | development | ev-o-LU-tion | /ˌevəˈluːʃən/ | nature; école | Darwin's theory of evolution. | La théorie de l'évolution de Darwin. | | |
+exception | noun | exception | | | ex-CEP-tion | /ɪkˈsepʃən/ | grammaire | There's an exception to every rule. | Toute règle a son exception. | | |
+expansion | noun | expansion / agrandissement | | growth | ex-PAN-sion | /ɪkˈspænʃən/ | travail | The company plans further expansion. | L'entreprise prévoit de s'agrandir encore. | | |
+expenditure | noun | dépenses | | spending | ex-PEN-di-ture | /ɪkˈspendɪtʃɚ/ | argent | Public expenditure has risen. | Les dépenses publiques ont augmenté. | | |
+faith | noun | foi / confiance | | trust | | /feɪθ/ | émotions | I have faith in you. | J'ai confiance en toi. | | |
+finance | noun | finance / financement | | | FI-nance | /ˈfaɪnæns/ | argent | She works in finance. | Elle travaille dans la finance. | | |
+foundation | noun | fondation / fondement | | | foun-DA-tion | /faʊnˈdeɪʃən/ | maison; travail | Trust is the foundation of a relationship. | La confiance est le fondement d'une relation. | | |
+fraud | noun | fraude / escroquerie | | scam | | /frɑːd/ | argent | He was arrested for fraud. | Il a été arrêté pour fraude. | | |
+function | noun | fonction | | | FUNC-tion | /ˈfʌŋkʃən/ | tech | What's the function of this button? | À quoi sert ce bouton ? | | |
+globalisation | noun | mondialisation | | globalization | glo-bal-i-SA-tion | /ˌɡloʊbələˈzeɪʃən/ | argent | Globalisation has changed trade. | La mondialisation a changé le commerce. | | |
+grant | noun | bourse / subvention | | scholarship | | /ɡrænt/ | argent; école | She got a grant to study abroad. | Elle a obtenu une bourse pour étudier à l'étranger. | | |
+guilt | noun | culpabilité | | | | /ɡɪlt/ | émotions | He felt a lot of guilt. | Il éprouvait beaucoup de culpabilité. | | |
+household | noun | foyer / ménage | | home | HOUSE-hold | /ˈhaʊshoʊld/ | maison; famille | Most households have a car. | La plupart des foyers ont une voiture. | | |
+immigration | noun | immigration | | | im-mi-GRA-tion | /ˌɪmɪˈɡreɪʃən/ | voyage | Immigration is a hot topic. | L'immigration est un sujet brûlant. | | |
+impact | noun | impact / effet | | effect | IM-pact | /ˈɪmpækt/ | quotidien | It had a big impact on my life. | Ça a eu un gros impact sur ma vie. | | |
+independence | noun | indépendance | | | in-de-PEN-dence | /ˌɪndɪˈpendəns/ | caractère | Teenagers want more independence. | Les ados veulent plus d'indépendance. | | |
+inequality | noun | inégalité | | | in-e-QUAL-i-ty | /ˌɪnɪˈkwɑːləti/ | argent; personnes | Inequality is growing. | Les inégalités se creusent. | | |
+inflation | noun | inflation | | | in-FLA-tion | /ɪnˈfleɪʃən/ | argent | Inflation is at 5%. | L'inflation est à 5 %. | | |
+infrastructure | noun | infrastructures | | | IN-fra-struc-ture | /ˈɪnfrəstrʌktʃɚ/ | ville; transports | The country needs better infrastructure. | Le pays a besoin de meilleures infrastructures. | | |
+initiative | noun | initiative | | | i-NI-tia-tive | /ɪˈnɪʃətɪv/ | travail; caractère | She took the initiative. | Elle a pris l'initiative. | | |
+injustice | noun | injustice | | | in-JUS-tice | /ɪnˈdʒʌstɪs/ | émotions | He fought against injustice. | Il s'est battu contre l'injustice. | | |
+innovation | noun | innovation | | | in-no-VA-tion | /ˌɪnəˈveɪʃən/ | tech; travail | The company is known for innovation. | L'entreprise est connue pour son innovation. | | |
+insight | noun | aperçu / compréhension | | | IN-sight | /ˈɪnsaɪt/ | école | The book gives a great insight into his life. | Le livre donne un excellent aperçu de sa vie. | | |
+institution | noun | institution / établissement | | | in-sti-TU-tion | /ˌɪnstɪˈtuːʃən/ | travail | Banks and other financial institutions. | Les banques et autres établissements financiers. | | |
+intention | noun | intention | | | in-TEN-tion | /ɪnˈtenʃən/ | communication | I have no intention of leaving. | Je n'ai aucune intention de partir. | | |
+investment | noun | investissement | | | in-VEST-ment | /ɪnˈvestmənt/ | argent | A house is a good investment. | Une maison est un bon investissement. | | |
+justice | noun | justice | | | JUS-tice | /ˈdʒʌstɪs/ | travail | They want justice for their son. | Ils veulent que justice soit rendue pour leur fils. | | |
+labour | noun | main-d'œuvre / travail | | labor; work | LA-bour | /ˈleɪbɚ/ | travail | Labour costs are high. | Le coût de la main-d'œuvre est élevé. | | ≠ labour (= ploughing) |
+legislation | noun | législation | | law | leg-is-LA-tion | /ˌledʒɪˈsleɪʃən/ | travail | New legislation comes into force today. | Une nouvelle loi entre en vigueur aujourd'hui. | | |
+liberty | noun | liberté | soutenu | freedom | LIB-er-ty | /ˈlɪbɚti/ | communication | Liberty, equality, fraternity. | Liberté, égalité, fraternité. | | |
+loyalty | noun | loyauté / fidélité | | | LOY-al-ty | /ˈlɔɪəlti/ | caractère | Dogs are known for their loyalty. | Les chiens sont connus pour leur fidélité. | | |
+merit | noun | mérite | | | MER-it | /ˈmerɪt/ | travail | Each idea has its merits. | Chaque idée a ses mérites. | | |
+minority | noun | minorité | | | mi-NOR-i-ty | /maɪˈnɔːrəti/ | personnes | Only a minority agree. | Seule une minorité est d'accord. | | |
+mortgage | noun | prêt immobilier | | home loan | MORT-gage | /ˈmɔːrɡɪdʒ/ | argent; maison | We took out a mortgage to buy the house. | Nous avons fait un prêt immobilier pour acheter la maison. | | |
+motive | noun | mobile / motif | | reason | MO-tive | /ˈmoʊtɪv/ | communication | What was his motive? | Quel était son mobile ? | | |
+negotiation | noun | négociation | | | ne-go-ti-A-tion | /nɪˌɡoʊʃiˈeɪʃən/ | travail | Negotiations are still going on. | Les négociations se poursuivent. | | |
+norm | noun | norme | sociale | | | /nɔːrm/ | personnes | Working from home is now the norm. | Le télétravail est désormais la norme. | | |
+objective | noun | objectif | | goal; aim | ob-JEC-tive | /əbˈdʒektɪv/ | travail | Our main objective is growth. | Notre objectif principal est la croissance. | | |
+obligation | noun | obligation | | duty | ob-li-GA-tion | /ˌɑːblɪˈɡeɪʃən/ | travail | You're under no obligation to buy. | Vous n'êtes pas obligé d'acheter. | | |
+obstacle | noun | obstacle | | | OB-sta-cle | /ˈɑːbstəkəl/ | quotidien | Money is the main obstacle. | L'argent est le principal obstacle. | | |
+offence | noun | infraction / délit | | offense; crime | of-FENCE | /əˈfens/ | ville | Speeding is an offence. | L'excès de vitesse est une infraction. | | |
+outcome | noun | résultat / issue | | result | OUT-come | /ˈaʊtkʌm/ | quotidien | We're waiting for the outcome. | Nous attendons le résultat. | | |
+output | noun | production / rendement | | production | OUT-put | /ˈaʊtpʊt/ | travail | The factory's output has doubled. | La production de l'usine a doublé. | | |
+parliament | noun | parlement | | | PAR-lia-ment | /ˈpɑːrləmənt/ | communication | The law was passed by parliament. | La loi a été votée par le parlement. | | |
+perspective | noun | point de vue / perspective | | point of view | per-SPEC-tive | /pɚˈspektɪv/ | communication | Try to see it from my perspective. | Essaie de voir les choses de mon point de vue. | | |
+petition | noun | pétition | | | pe-TI-tion | /pəˈtɪʃən/ | communication | Sign our petition! | Signez notre pétition ! | | |
+policy | noun | politique / règlement | d'une organisation | | POL-i-cy | /ˈpɑːləsi/ | travail | It's company policy. | C'est la politique de l'entreprise. | | ≠ police (= police) |
+prejudice | noun | préjugé | | bias | PREJ-u-dice | /ˈpredʒədɪs/ | personnes | We must fight racial prejudice. | Nous devons combattre les préjugés raciaux. | | ≠ préjudice (= harm) |
+priority | noun | priorité | | | pri-OR-i-ty | /praɪˈɔːrəti/ | travail | Safety is our top priority. | La sécurité est notre priorité absolue. | | |
+privacy | noun | vie privée / intimité | | | PRI-va-cy | /ˈpraɪvəsi/ | tech; maison | Respect my privacy. | Respecte ma vie privée. | | |
+privilege | noun | privilège | | | PRIV-i-lege | /ˈprɪvəlɪdʒ/ | personnes | It's a privilege to be here. | C'est un privilège d'être ici. | | |
+procedure | noun | procédure / démarche | | process | pro-CE-dure | /prəˈsiːdʒɚ/ | travail | Follow the usual procedure. | Suivez la procédure habituelle. | | |
+prosperity | noun | prospérité | | | pros-PER-i-ty | /prɑːˈsperəti/ | argent | A period of peace and prosperity. | Une période de paix et de prospérité. | | |
+protest | noun | manifestation / protestation | | demonstration | PRO-test | /ˈproʊtest/ | ville; communication | Thousands joined the protest. | Des milliers de personnes ont rejoint la manifestation. | | |
+provision | noun | fourniture / disposition | | supply | pro-VI-sion | /prəˈvɪʒən/ | travail | The provision of clean water. | La fourniture d'eau potable. | | |
+purchase | noun | achat | | buy | PUR-chase | /ˈpɝːtʃəs/ | shopping | Keep the receipt of your purchase. | Gardez le ticket de votre achat. | | |
+racism | noun | racisme | | | RAC-i-sm | /ˈreɪsɪzəm/ | personnes | Racism has no place here. | Le racisme n'a pas sa place ici. | | |
+recession | noun | récession | | | re-CES-sion | /rɪˈseʃən/ | argent | The country is in recession. | Le pays est en récession. | | |
+reform | noun | réforme | | | re-FORM | /rɪˈfɔːrm/ | communication | The government announced a pension reform. | Le gouvernement a annoncé une réforme des retraites. | | |
+refugee | noun | réfugié | | | ref-u-GEE | /ˌrefjuˈdʒiː/ | voyage; personnes | The camp shelters thousands of refugees. | Le camp abrite des milliers de réfugiés. | | |
+regulation | noun | règlement / réglementation | | rule | reg-u-LA-tion | /ˌreɡjəˈleɪʃən/ | travail | Safety regulations are strict. | Les règles de sécurité sont strictes. | | |
+revenue | noun | recettes / chiffre d'affaires | | income | REV-e-nue | /ˈrevənuː/ | argent | The company's revenue grew by 10%. | Le chiffre d'affaires a augmenté de 10 %. | | |
+revolution | noun | révolution | | | rev-o-LU-tion | /ˌrevəˈluːʃən/ | communication | The French Revolution began in 1789. | La Révolution française a commencé en 1789. | | |
+scandal | noun | scandale | | | SCAN-dal | /ˈskændəl/ | communication | The scandal ruined his career. | Le scandale a ruiné sa carrière. | | |
+shortage | noun | pénurie / manque | | lack | SHORT-age | /ˈʃɔːrtɪdʒ/ | quotidien | There's a shortage of doctors. | Il y a une pénurie de médecins. | | |
+solidarity | noun | solidarité | | | sol-i-DAR-i-ty | /ˌsɑːlɪˈderəti/ | personnes | A show of solidarity. | Une marque de solidarité. | | |
+stability | noun | stabilité | | | sta-BIL-i-ty | /stəˈbɪləti/ | argent | Children need stability. | Les enfants ont besoin de stabilité. | | |
+stake | noun | enjeu / participation | | | | /steɪk/ | argent | There's a lot at stake. | L'enjeu est énorme. | | |
+status | noun | statut / situation | | | STA-tus | /ˈsteɪtəs/ | personnes | What's your marital status? | Quelle est votre situation familiale ? | | |
+strategy | noun | stratégie | | plan | STRAT-e-gy | /ˈstrætədʒi/ | travail | We need a new marketing strategy. | Il nous faut une nouvelle stratégie marketing. | | |
+strike | noun | grève | | walkout | | /straɪk/ | travail | The workers are on strike. | Les ouvriers sont en grève. | | |
+subsidy | noun | subvention | publique | | SUB-si-dy | /ˈsʌbsədi/ | argent | Farmers receive subsidies. | Les agriculteurs reçoivent des subventions. | | |
+surplus | noun | excédent / surplus | | | SUR-plus | /ˈsɝːpləs/ | argent | There's a food surplus this year. | Il y a un excédent alimentaire cette année. | | |
+tension | noun | tension | | stress | TEN-sion | /ˈtenʃən/ | émotions | You could feel the tension in the room. | On sentait la tension dans la pièce. | | |
+territory | noun | territoire | | | TER-ri-to-ry | /ˈterətɔːri/ | nature; animaux | Cats defend their territory. | Les chats défendent leur territoire. | | |
+terrorism | noun | terrorisme | | | TER-ror-i-sm | /ˈterɚɪzəm/ | communication | The fight against terrorism. | La lutte contre le terrorisme. | | |
+tolerance | noun | tolérance | | | TOL-er-ance | /ˈtɑːlɚəns/ | caractère | We need more tolerance. | Il faut plus de tolérance. | | |
+trade | noun | commerce / échanges | | business | | /treɪd/ | argent | International trade is growing. | Le commerce international se développe. | | |
+transaction | noun | transaction / opération | bancaire | | trans-AC-tion | /trænˈzækʃən/ | argent | The transaction was refused. | L'opération a été refusée. | | |
+trial | noun | procès / essai | | | TRI-al | /ˈtraɪəl/ | travail | The trial lasted three weeks. | Le procès a duré trois semaines. | | |
+welfare | noun | bien-être / aide sociale | | | WEL-fare | /ˈwelfer/ | argent; santé | Animal welfare matters to me. | Le bien-être animal compte pour moi. | | |
+hierarchy | noun | hiérarchie | | | HI-er-ar-chy | /ˈhaɪərɑːrki/ | travail | He's at the top of the hierarchy. | Il est au sommet de la hiérarchie. | | |
+integrity | noun | intégrité | | honesty | in-TEG-ri-ty | /ɪnˈteɡrəti/ | caractère | She's a woman of integrity. | C'est une femme intègre. | | |
+transparency | noun | transparence | | | trans-PAR-en-cy | /trænsˈperənsi/ | communication | We demand more transparency. | Nous exigeons plus de transparence. | | |
+sustainability | noun | durabilité / développement durable | | | sus-tain-a-BIL-i-ty | /səˌsteɪnəˈbɪləti/ | nature | Sustainability is at the heart of our project. | Le développement durable est au cœur de notre projet. | | |
+perception | noun | perception | | view | per-CEP-tion | /pɚˈsepʃən/ | communication | Our perception of time changes with age. | Notre perception du temps change avec l'âge. | | |
+mechanism | noun | mécanisme | | | MECH-a-ni-sm | /ˈmekənɪzəm/ | tech | The mechanism is very simple. | Le mécanisme est très simple. | | |
+criterion | noun | critère | | | cri-TE-ri-on | /kraɪˈtɪriən/ | travail | Price is the main criterion. | Le prix est le critère principal. | | |
+implication | noun | conséquence / implication | | consequence | im-pli-CA-tion | /ˌɪmplɪˈkeɪʃən/ | communication | Have you thought about the implications? | Tu as pensé aux conséquences ? | | |

@@ -1,0 +1,128 @@
+# B2 — lot 8 : noms (personnes, émotions, caractère, paysages)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+acquaintance | noun | connaissance | une personne | | ac-QUAIN-tance | /əˈkweɪntəns/ | personnes | He's just an acquaintance. | C'est juste une connaissance. | | |
+adolescence | noun | adolescence | | | ad-o-LES-cence | /ˌædəˈlesəns/ | personnes | Adolescence can be a difficult time. | L'adolescence peut être une période difficile. | | |
+adulthood | noun | âge adulte | | | A-dult-hood | /ˈædʌlthʊd/ | personnes | The transition to adulthood. | Le passage à l'âge adulte. | | |
+ancestor | noun | ancêtre | | | AN-ces-tor | /ˈænsestɚ/ | famille | My ancestors came from Ireland. | Mes ancêtres venaient d'Irlande. | | |
+annoyance | noun | agacement / contrariété | | irritation | an-NOY-ance | /əˈnɔɪəns/ | émotions | She couldn't hide her annoyance. | Elle n'arrivait pas à cacher son agacement. | | |
+anticipation | noun | attente / impatience | | | an-tic-i-PA-tion | /ænˌtɪsɪˈpeɪʃən/ | émotions | The crowd waited in anticipation. | La foule attendait avec impatience. | | |
+apprentice | noun | apprenti | | trainee | ap-PREN-tice | /əˈprentɪs/ | travail | He's an apprentice electrician. | Il est apprenti électricien. | | |
+arrogance | noun | arrogance | | | AR-ro-gance | /ˈerəɡəns/ | caractère | His arrogance annoys everyone. | Son arrogance agace tout le monde. | | |
+assault | noun | agression | | attack | as-SAULT | /əˈsɑːlt/ | ville | He was arrested for assault. | Il a été arrêté pour agression. | | |
+bachelor | noun | célibataire / licence | un homme ; diplôme | | BACH-e-lor | /ˈbætʃəlɚ/ | personnes; école | He has a bachelor's degree in history. | Il a une licence d'histoire. | | |
+betrayal | noun | trahison | | | be-TRAY-al | /bɪˈtreɪəl/ | émotions | It felt like a betrayal. | Ça ressemblait à une trahison. | | |
+bond | noun | lien / attache | | tie | | /bɑːnd/ | personnes; famille | There's a strong bond between them. | Il y a un lien fort entre eux. | | |
+boredom | noun | ennui | | | BORE-dom | /ˈbɔːrdəm/ | émotions | I was dying of boredom. | Je mourais d'ennui. | | |
+bravery | noun | bravoure / courage | | courage | BRAV-er-y | /ˈbreɪvəri/ | caractère | He got a medal for bravery. | Il a reçu une médaille pour sa bravoure. | | |
+breakdown | noun | panne / dépression | | | BREAK-down | /ˈbreɪkdaʊn/ | transports; santé | We had a breakdown on the motorway. | Nous sommes tombés en panne sur l'autoroute. | | |
+bride | noun | mariée | | | | /braɪd/ | famille | The bride wore a white dress. | La mariée portait une robe blanche. | | |
+groom | noun | jeune marié | | bridegroom | | /ɡruːm/ | famille | The groom was very nervous. | Le marié était très nerveux. | | |
+brochure | noun | brochure / dépliant | | leaflet | bro-CHURE | /broʊˈʃʊr/ | voyage | Take a brochure at reception. | Prenez une brochure à l'accueil. | | |
+burglary | noun | cambriolage | | break-in | BUR-gla-ry | /ˈbɝːɡləri/ | maison; ville | There's been a burglary next door. | Il y a eu un cambriolage à côté. | | |
+bystander | noun | témoin / passant | | passer-by | BY-stand-er | /ˈbaɪstændɚ/ | ville | A bystander called the police. | Un passant a appelé la police. | | |
+chore | noun | corvée / tâche ménagère | | | | /tʃɔːr/ | maison | I hate household chores. | Je déteste les tâches ménagères. | | |
+clue | noun | indice | | hint | | /kluː/ | communication | Give me a clue! | Donne-moi un indice ! | | |
+coincidence | noun | coïncidence / hasard | | | co-IN-ci-dence | /koʊˈɪnsɪdəns/ | quotidien | What a coincidence! | Quel hasard ! | | |
+companion | noun | compagnon | | | com-PAN-ion | /kəmˈpænjən/ | personnes | My dog is my best companion. | Mon chien est mon meilleur compagnon. | | |
+compassion | noun | compassion | | | com-PAS-sion | /kəmˈpæʃən/ | émotions | She showed great compassion. | Elle a fait preuve d'une grande compassion. | | |
+confusion | noun | confusion | | | con-FU-sion | /kənˈfjuːʒən/ | émotions | There was some confusion about the time. | Il y a eu une confusion sur l'heure. | | |
+contempt | noun | mépris | | | con-TEMPT | /kənˈtempt/ | émotions | He looked at me with contempt. | Il m'a regardé avec mépris. | | |
+craving | noun | envie irrésistible | | | CRAV-ing | /ˈkreɪvɪŋ/ | nourriture; émotions | I have a craving for chocolate. | J'ai une envie folle de chocolat. | | |
+cruelty | noun | cruauté | | | CRU-el-ty | /ˈkruːəlti/ | caractère | We fight against cruelty to animals. | Nous luttons contre la cruauté envers les animaux. | | |
+curiosity | noun | curiosité | | | cu-ri-OS-i-ty | /ˌkjʊriˈɑːsəti/ | caractère | Curiosity killed the cat. | La curiosité est un vilain défaut. | | |
+delight | noun | plaisir / joie | | joy | de-LIGHT | /dɪˈlaɪt/ | émotions | To my delight, she said yes. | À ma grande joie, elle a dit oui. | | |
+despair | noun | désespoir | | | de-SPAIR | /dɪˈsper/ | émotions | He was in despair. | Il était au désespoir. | | |
+devotion | noun | dévouement | | dedication | de-VO-tion | /dɪˈvoʊʃən/ | caractère | Her devotion to her work is amazing. | Son dévouement au travail est incroyable. | | |
+dignity | noun | dignité | | | DIG-ni-ty | /ˈdɪɡnəti/ | caractère | He faced death with dignity. | Il a affronté la mort avec dignité. | | |
+disgust | noun | dégoût | | | dis-GUST | /dɪsˈɡʌst/ | émotions | She looked at it with disgust. | Elle l'a regardé avec dégoût. | | |
+distress | noun | détresse | | | dis-TRESS | /dɪˈstres/ | émotions | The ship was in distress. | Le navire était en détresse. | | |
+embarrassment | noun | gêne / embarras | | | em-BAR-rass-ment | /ɪmˈberəsmənt/ | émotions | His face went red with embarrassment. | Son visage est devenu rouge de gêne. | | |
+empathy | noun | empathie | | | EM-pa-thy | /ˈempəθi/ | émotions | Good doctors show empathy. | Les bons médecins font preuve d'empathie. | | |
+enthusiasm | noun | enthousiasme | | | en-THU-si-a-sm | /ɪnˈθuːziæzəm/ | émotions | She has a lot of enthusiasm. | Elle a beaucoup d'enthousiasme. | | |
+fame | noun | célébrité / gloire | | | | /feɪm/ | loisirs | He found fame and fortune. | Il a trouvé la gloire et la fortune. | | |
+frustration | noun | frustration | | | frus-TRA-tion | /frʌˈstreɪʃən/ | émotions | I understand your frustration. | Je comprends ta frustration. | | |
+generosity | noun | générosité | | | gen-er-OS-i-ty | /ˌdʒenəˈrɑːsəti/ | caractère | Thank you for your generosity. | Merci pour votre générosité. | | |
+gratitude | noun | gratitude / reconnaissance | | thanks | GRAT-i-tude | /ˈɡrætɪtuːd/ | émotions | I want to express my gratitude. | Je veux exprimer ma reconnaissance. | | |
+greed | noun | cupidité / avidité | | | | /ɡriːd/ | caractère | Greed caused the crisis. | La cupidité a provoqué la crise. | | |
+grief | noun | chagrin / deuil | | sorrow | | /ɡriːf/ | émotions | She was overcome with grief. | Elle était accablée de chagrin. | | |
+guardian | noun | tuteur / gardien | | | GUARD-i-an | /ˈɡɑːrdiən/ | famille | Parents or guardians must sign. | Les parents ou tuteurs doivent signer. | | |
+hardship | noun | épreuve / difficultés | | difficulty | HARD-ship | /ˈhɑːrdʃɪp/ | argent; émotions | They lived through years of hardship. | Ils ont traversé des années difficiles. | | |
+hatred | noun | haine | | hate | HA-tred | /ˈheɪtrɪd/ | émotions | Hatred is never the answer. | La haine n'est jamais la solution. | | |
+heritage | noun | patrimoine / héritage | culturel | | HER-i-tage | /ˈherɪtɪdʒ/ | voyage | It's part of our cultural heritage. | Ça fait partie de notre patrimoine culturel. | | |
+honour | noun | honneur | | honor | HON-our | /ˈɑːnɚ/ | caractère | It's an honour to meet you. | C'est un honneur de vous rencontrer. | | |
+hostility | noun | hostilité | | | hos-TIL-i-ty | /hɑːˈstɪləti/ | émotions | There was open hostility between them. | Il y avait une hostilité ouverte entre eux. | | |
+humility | noun | humilité | | modesty | hu-MIL-i-ty | /hjuːˈmɪləti/ | caractère | He accepted the prize with humility. | Il a accepté le prix avec humilité. | | |
+humour | noun | humour | | humor | HU-mour | /ˈhjuːmɚ/ | caractère | She has a great sense of humour. | Elle a un grand sens de l'humour. | | ≠ humeur (= mood) |
+hypocrisy | noun | hypocrisie | | | hy-POC-ri-sy | /hɪˈpɑːkrəsi/ | caractère | That's pure hypocrisy! | C'est de l'hypocrisie pure ! | | |
+impatience | noun | impatience | | | im-PA-tience | /ɪmˈpeɪʃəns/ | émotions | She waited with impatience. | Elle attendait avec impatience. | | |
+impulse | noun | impulsion / envie soudaine | | urge | IM-pulse | /ˈɪmpʌls/ | émotions | I bought it on impulse. | Je l'ai acheté sur un coup de tête. | | |
+insecurity | noun | manque d'assurance / insécurité | | | in-se-CU-ri-ty | /ˌɪnsɪˈkjʊrəti/ | émotions | Teenagers often feel insecurity. | Les ados manquent souvent d'assurance. | | |
+inspiration | noun | inspiration | | | in-spi-RA-tion | /ˌɪnspəˈreɪʃən/ | loisirs | Where do you find your inspiration? | Où trouves-tu ton inspiration ? | | |
+intuition | noun | intuition | | instinct | in-tu-I-tion | /ˌɪntuˈɪʃən/ | caractère | Trust your intuition. | Fais confiance à ton intuition. | | |
+jealousy | noun | jalousie | | envy | JEAL-ous-y | /ˈdʒeləsi/ | émotions | Jealousy can ruin a relationship. | La jalousie peut ruiner une relation. | | |
+joy | noun | joie | | happiness | | /dʒɔɪ/ | émotions | She jumped for joy. | Elle a sauté de joie. | | |
+kindness | noun | gentillesse | | | KIND-ness | /ˈkaɪndnəs/ | caractère | Thank you for your kindness. | Merci pour votre gentillesse. | | |
+laziness | noun | paresse | | | LA-zi-ness | /ˈleɪzinəs/ | caractère | His laziness drives me crazy. | Sa paresse me rend fou. | | |
+loneliness | noun | solitude | le sentiment | | LONE-li-ness | /ˈloʊnlinəs/ | émotions | Loneliness is common in old age. | La solitude est fréquente chez les personnes âgées. | | |
+misery | noun | malheur / détresse | | | MIS-er-y | /ˈmɪzəri/ | émotions | They lived in misery. | Ils vivaient dans le malheur. | | ≠ misère (= poverty) |
+misunderstanding | noun | malentendu | | | mis-un-der-STAND-ing | /ˌmɪsʌndɚˈstændɪŋ/ | communication | It was just a misunderstanding. | Ce n'était qu'un malentendu. | | |
+nostalgia | noun | nostalgie | | | nos-TAL-gia | /nɑːˈstældʒə/ | émotions | He spoke with nostalgia about his youth. | Il parlait de sa jeunesse avec nostalgie. | | |
+obsession | noun | obsession | | | ob-SES-sion | /əbˈseʃən/ | émotions | Football is his obsession. | Le foot, c'est son obsession. | | |
+offspring | noun | progéniture / descendance | | children | OFF-spring | /ˈɑːfsprɪŋ/ | famille; animaux | Animals protect their offspring. | Les animaux protègent leurs petits. | | |
+optimism | noun | optimisme | | | OP-ti-mi-sm | /ˈɑːptɪmɪzəm/ | caractère | There's reason for optimism. | Il y a des raisons d'être optimiste. | | |
+outrage | noun | indignation / scandale | | anger | OUT-rage | /ˈaʊtreɪdʒ/ | émotions | The decision caused public outrage. | La décision a provoqué l'indignation générale. | | ≠ outrage (= insult) |
+panic | noun | panique | | | PAN-ic | /ˈpænɪk/ | émotions | Don't panic! There's no need for panic. | Pas de panique ! | | |
+peer | noun | pair / camarade | du même âge | | | /pɪr/ | personnes; école | Teenagers feel pressure from their peers. | Les ados subissent la pression de leurs camarades. | | |
+persistence | noun | persévérance / persistance | | perseverance | per-SIST-ence | /pɚˈsɪstəns/ | caractère | Success takes persistence. | Le succès demande de la persévérance. | | |
+pessimism | noun | pessimisme | | | PES-si-mi-sm | /ˈpesəmɪzəm/ | caractère | There's a mood of pessimism. | Il règne un climat de pessimisme. | | |
+pity | noun | pitié / dommage | | | PIT-y | /ˈpɪti/ | émotions | I don't want your pity. | Je ne veux pas de ta pitié. | | |
+prank | noun | farce / blague | | practical joke | | /præŋk/ | loisirs | It was just a prank. | Ce n'était qu'une farce. | | |
+pride | noun | fierté / orgueil | | | | /praɪd/ | émotions | She spoke with pride about her son. | Elle parlait de son fils avec fierté. | | |
+relief | noun | soulagement | | | re-LIEF | /rɪˈliːf/ | émotions | It's such a relief! | Quel soulagement ! | | |
+remorse | noun | remords | | regret | re-MORSE | /rɪˈmɔːrs/ | émotions | He showed no remorse. | Il n'a montré aucun remords. | | |
+resentment | noun | rancune / ressentiment | | | re-SENT-ment | /rɪˈzentmənt/ | émotions | There's a lot of resentment between them. | Il y a beaucoup de rancune entre eux. | | |
+revenge | noun | vengeance / revanche | | | re-VENGE | /rɪˈvendʒ/ | émotions | He wanted revenge. | Il voulait se venger. | | |
+rivalry | noun | rivalité | | competition | RI-val-ry | /ˈraɪvəlri/ | sport; personnes | There's a strong rivalry between the clubs. | Il y a une forte rivalité entre les clubs. | | |
+sadness | noun | tristesse | | sorrow | SAD-ness | /ˈsædnəs/ | émotions | I felt a deep sadness. | J'ai ressenti une profonde tristesse. | | |
+sarcasm | noun | sarcasme / ironie | | | SAR-ca-sm | /ˈsɑːrkæzəm/ | communication | Was that sarcasm? | C'était de l'ironie ? | | |
+satisfaction | noun | satisfaction | | | sat-is-FAC-tion | /ˌsætɪsˈfækʃən/ | émotions | Customer satisfaction is our priority. | La satisfaction des clients est notre priorité. | | |
+self-esteem | noun | estime de soi | | confidence | | /ˌself ɪˈstiːm/ | émotions | Sport can boost your self-esteem. | Le sport peut renforcer l'estime de soi. | | |
+sibling | noun | frère ou sœur | | | SIB-ling | /ˈsɪblɪŋ/ | famille | Do you have any siblings? | Tu as des frères et sœurs ? | | |
+sincerity | noun | sincérité | | honesty | sin-CER-i-ty | /sɪnˈserəti/ | caractère | I don't doubt his sincerity. | Je ne doute pas de sa sincérité. | | |
+spouse | noun | époux / conjoint | | husband; wife | | /spaʊs/ | famille | You and your spouse are invited. | Vous et votre conjoint êtes invités. | | |
+stepmother | noun | belle-mère | épouse du père | | STEP-moth-er | /ˈstepmʌðɚ/ | famille | I get on well with my stepmother. | Je m'entends bien avec ma belle-mère. | | |
+sympathy | noun | compassion / condoléances | | | SYM-pa-thy | /ˈsɪmpəθi/ | émotions | You have my deepest sympathy. | Toutes mes condoléances. | | ≠ sympathie (= liking) |
+temper | noun | caractère / colère | | | TEM-per | /ˈtempɚ/ | caractère; émotions | He lost his temper. | Il s'est mis en colère. | | |
+tenderness | noun | tendresse | | | TEN-der-ness | /ˈtendɚnəs/ | émotions | She looked at him with tenderness. | Elle le regardait avec tendresse. | | |
+toddler | noun | tout-petit / bambin | | | TOD-dler | /ˈtɑːdlɚ/ | famille | Toddlers need constant attention. | Les tout-petits demandent une attention constante. | | |
+trait | noun | trait | de caractère | feature | | /treɪt/ | caractère | Patience is his best trait. | La patience est sa plus grande qualité. | | |
+triumph | noun | triomphe | | victory | TRI-umph | /ˈtraɪʌmf/ | sport | The concert was a triumph. | Le concert a été un triomphe. | | |
+upbringing | noun | éducation | familiale | | UP-bring-ing | /ˈʌpbrɪŋɪŋ/ | famille | She had a strict upbringing. | Elle a reçu une éducation stricte. | | |
+vanity | noun | vanité | | | VAN-i-ty | /ˈvænəti/ | caractère | It was pure vanity. | C'était de la pure vanité. | | |
+widow | noun | veuve | | | WID-ow | /ˈwɪdoʊ/ | famille | She's been a widow for ten years. | Elle est veuve depuis dix ans. | | |
+widower | noun | veuf | | | WID-ow-er | /ˈwɪdoʊɚ/ | famille | He's a widower with two children. | Il est veuf avec deux enfants. | | |
+wisdom | noun | sagesse | | | WIS-dom | /ˈwɪzdəm/ | caractère | With age comes wisdom. | Avec l'âge vient la sagesse. | | |
+avalanche | noun | avalanche | | | AV-a-lanche | /ˈævəlæntʃ/ | nature; météo | Skiers were caught in an avalanche. | Des skieurs ont été pris dans une avalanche. | | |
+bay | noun | baie | | | | /beɪ/ | nature | We sailed across the bay. | Nous avons traversé la baie en bateau. | | |
+breeze | noun | brise | | | | /briːz/ | météo | There's a nice breeze. | Il y a une petite brise agréable. | | |
+canyon | noun | canyon | | | CAN-yon | /ˈkænjən/ | nature | We visited the Grand Canyon. | Nous avons visité le Grand Canyon. | | |
+cliff | noun | falaise | | | | /klɪf/ | nature | Don't go too close to the cliff. | Ne t'approche pas trop de la falaise. | | |
+creek | noun | ruisseau | | stream | | /kriːk/ | nature | The kids played in the creek. | Les enfants ont joué dans le ruisseau. | | |
+dawn | noun | aube | | sunrise | | /dɑːn/ | temps | We left at dawn. | Nous sommes partis à l'aube. | | |
+dusk | noun | crépuscule / tombée de la nuit | | twilight | | /dʌsk/ | temps | Bats come out at dusk. | Les chauves-souris sortent à la tombée de la nuit. | | |
+frost | noun | gel / givre | | | | /frɑːst/ | météo | There was frost on the car this morning. | Il y avait du givre sur la voiture ce matin. | | |
+glacier | noun | glacier | | | GLA-cier | /ˈɡleɪʃɚ/ | nature | The glaciers are melting. | Les glaciers fondent. | | |
+hail | noun | grêle | | | | /heɪl/ | météo | The hail damaged the crops. | La grêle a abîmé les récoltes. | | |
+horizon | noun | horizon | | | ho-RI-zon | /həˈraɪzən/ | nature | The sun disappeared below the horizon. | Le soleil a disparu à l'horizon. | | |
+landslide | noun | glissement de terrain / raz-de-marée électoral | | | LAND-slide | /ˈlændslaɪd/ | nature | A landslide blocked the road. | Un glissement de terrain a bloqué la route. | | |
+meadow | noun | pré / prairie | | field | MEAD-ow | /ˈmedoʊ/ | nature | Cows were grazing in the meadow. | Des vaches broutaient dans le pré. | | |
+peak | noun | sommet / pic | | top | | /piːk/ | nature; nombres | We reached the peak at noon. | Nous avons atteint le sommet à midi. | | |
+puddle | noun | flaque | | | PUD-dle | /ˈpʌdl̩/ | météo | The kids jumped in the puddles. | Les enfants ont sauté dans les flaques. | | |
+ridge | noun | crête / arête | | | | /rɪdʒ/ | nature | We walked along the ridge. | Nous avons marché le long de la crête. | | |
+shore | noun | rivage / bord | de mer, de lac | coast | | /ʃɔːr/ | nature | We swam back to the shore. | Nous sommes revenus au rivage à la nage. | | |
+slope | noun | pente / piste | | | | /sloʊp/ | nature; sport | The ski slopes are open. | Les pistes de ski sont ouvertes. | | |
+stream | noun | ruisseau / flux | | | | /striːm/ | nature | A small stream runs through the garden. | Un petit ruisseau traverse le jardin. | | |
+summit | noun | sommet | d'une montagne, réunion | | SUM-mit | /ˈsʌmɪt/ | nature | World leaders met at the summit. | Les dirigeants mondiaux se sont réunis au sommet. | | |
+swamp | noun | marécage | | marsh | | /swɑːmp/ | nature | Alligators live in the swamp. | Des alligators vivent dans le marécage. | | |
+tide | noun | marée | | | | /taɪd/ | nature | The tide is coming in. | La marée monte. | | |
+woods | noun | bois | la forêt | forest | | /wʊdz/ | nature | We went for a walk in the woods. | Nous sommes allés nous promener dans les bois. | | |

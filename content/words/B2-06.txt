@@ -1,0 +1,69 @@
+# B2 — lot 6 : adverbes, connecteurs, prépositions
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+accordingly | adv | en conséquence | | | ac-CORD-ing-ly | /əˈkɔːrdɪŋli/ | grammaire | The rules changed, so we acted accordingly. | Les règles ont changé, alors nous avons agi en conséquence. | | |
+admittedly | adv | il faut bien l'admettre | | | ad-MIT-ted-ly | /ədˈmɪtɪdli/ | communication | Admittedly, it was my fault. | Il faut bien l'admettre, c'était ma faute. | | |
+alternatively | adv | sinon / ou bien | | otherwise | al-TER-na-tive-ly | /ɑːlˈtɝːnətɪvli/ | grammaire | Alternatively, you can take the bus. | Sinon, tu peux prendre le bus. | | |
+arguably | adv | sans doute / sûrement | on peut soutenir que | | AR-gu-a-bly | /ˈɑːrɡjuəbli/ | communication | He's arguably the best player in the world. | C'est sans doute le meilleur joueur du monde. | | |
+barely | adv | à peine | | hardly | BARE-ly | /ˈberli/ | quotidien | I could barely see. | Je voyais à peine. | | |
+consequently | adv | de ce fait / par conséquent | | therefore | CON-se-quent-ly | /ˈkɑːnsəkwentli/ | grammaire | He missed the train and consequently was late. | Il a raté le train et, par conséquent, il était en retard. | | |
+considerably | adv | considérablement | | a lot | con-SID-er-a-bly | /kənˈsɪdɚəbli/ | nombres | Prices have risen considerably. | Les prix ont considérablement augmenté. | | |
+conversely | adv | inversement | | | con-VERSE-ly | /kənˈvɝːsli/ | grammaire | Conversely, some people prefer the cold. | Inversement, certains préfèrent le froid. | | |
+evidently | adv | manifestement / de toute évidence | | clearly | EV-i-dent-ly | /ˈevɪdəntli/ | communication | Evidently, he didn't get my message. | De toute évidence, il n'a pas eu mon message. | | |
+exclusively | adv | exclusivement | | only | ex-CLU-sive-ly | /ɪkˈskluːsɪvli/ | description | This offer is exclusively for members. | Cette offre est réservée aux membres. | | |
+fairly | adv | assez / plutôt | | quite | FAIR-ly | /ˈferli/ | description | It's fairly easy. | C'est assez facile. | | |
+furthermore | adv | de plus / en outre | | moreover | FUR-ther-more | /ˈfɝːðɚmɔːr/ | grammaire | It's cheap. Furthermore, it's very good. | C'est bon marché. De plus, c'est très bon. | | |
+hence | adv | d'où / par conséquent | | therefore | | /hens/ | grammaire | He's French, hence his accent. | Il est français, d'où son accent. | | |
+ideally | adv | idéalement | | | i-DE-al-ly | /aɪˈdiːəli/ | quotidien | Ideally, we'd leave at six. | Idéalement, nous partirions à six heures. | | |
+inevitably | adv | inévitablement | | | in-EV-i-ta-bly | /ɪˈnevɪtəbli/ | quotidien | Inevitably, there were delays. | Inévitablement, il y a eu des retards. | | |
+initially | adv | au départ / initialement | | at first | i-NI-tial-ly | /ɪˈnɪʃəli/ | temps | Initially, I didn't like him. | Au départ, je ne l'aimais pas. | | |
+merely | adv | simplement / seulement | | only; just | MERE-ly | /ˈmɪrli/ | communication | I was merely asking. | Je posais simplement la question. | | |
+moreover | adv | de plus / en outre | soutenu | furthermore | more-O-ver | /mɔːrˈoʊvɚ/ | grammaire | Moreover, the price has doubled. | En outre, le prix a doublé. | | |
+namely | adv | à savoir | | that is | NAME-ly | /ˈneɪmli/ | grammaire | Two people were absent, namely Tom and Ann. | Deux personnes étaient absentes, à savoir Tom et Ann. | | |
+nevertheless | adv | néanmoins / pourtant | | however | nev-er-the-LESS | /ˌnevɚðəˈles/ | grammaire | It was raining. Nevertheless, we went out. | Il pleuvait. Nous sommes néanmoins sortis. | | |
+nonetheless | adv | cependant / malgré tout | | nevertheless | none-the-LESS | /ˌnʌnðəˈles/ | grammaire | It's hard, but worth it nonetheless. | C'est dur, mais ça vaut le coup malgré tout. | | |
+notably | adv | notamment | | especially | NO-ta-bly | /ˈnoʊtəbli/ | grammaire | Several countries, notably France, agreed. | Plusieurs pays, notamment la France, ont accepté. | | |
+overall | adv | dans l'ensemble / globalement | | on the whole | o-ver-ALL | /ˌoʊvɚˈɑːl/ | communication | Overall, it was a good year. | Dans l'ensemble, ce fut une bonne année. | | |
+permanently | adv | définitivement / en permanence | | for good | PER-ma-nent-ly | /ˈpɝːmənəntli/ | temps | They moved to Spain permanently. | Ils se sont installés définitivement en Espagne. | | |
+precisely | adv | précisément / exactement | | exactly | pre-CISE-ly | /prɪˈsaɪsli/ | communication | That's precisely what I mean. | C'est précisément ce que je veux dire. | | |
+presumably | adv | vraisemblablement / sans doute | | probably | pre-SUM-a-bly | /prɪˈzuːməbli/ | communication | Presumably he's still at work. | Il est sans doute encore au travail. | | |
+primarily | adv | principalement / avant tout | | mainly | pri-MAR-i-ly | /praɪˈmerəli/ | description | The course is primarily for beginners. | Le cours s'adresse avant tout aux débutants. | | |
+readily | adv | volontiers / facilement | | easily | READ-i-ly | /ˈredəli/ | quotidien | The information is readily available. | L'information est facilement accessible. | | |
+roughly | adv | environ / à peu près | | about | ROUGH-ly | /ˈrʌfli/ | nombres | It costs roughly 50 euros. | Ça coûte à peu près 50 euros. | | |
+seemingly | adv | apparemment / en apparence | | apparently | SEEM-ing-ly | /ˈsiːmɪŋli/ | communication | A seemingly simple question. | Une question en apparence simple. | | |
+seldom | adv | rarement | soutenu | rarely | SEL-dom | /ˈseldəm/ | temps | We seldom go out. | Nous sortons rarement. | | |
+significantly | adv | sensiblement / de manière significative | | considerably | sig-NIF-i-cant-ly | /sɪɡˈnɪfɪkəntli/ | nombres | Sales have increased significantly. | Les ventes ont nettement augmenté. | | |
+simultaneously | adv | simultanément / en même temps | | at the same time | si-mul-TA-ne-ous-ly | /ˌsaɪməlˈteɪniəsli/ | temps | They both spoke simultaneously. | Ils ont parlé tous les deux en même temps. | | |
+somewhat | adv | quelque peu / un peu | | rather | SOME-what | /ˈsʌmwʌt/ | description | I was somewhat surprised. | J'ai été quelque peu surpris. | | |
+specifically | adv | spécifiquement / expressément | | especially | spe-CIF-i-cal-ly | /spəˈsɪfɪkəli/ | communication | I specifically asked for no sugar. | J'ai expressément demandé sans sucre. | | |
+strictly | adv | strictement | | | STRICT-ly | /ˈstrɪktli/ | quotidien | Smoking is strictly forbidden. | Il est strictement interdit de fumer. | | |
+subsequently | adv | par la suite / ensuite | | afterwards | SUB-se-quent-ly | /ˈsʌbsɪkwəntli/ | temps | He was subsequently arrested. | Il a ensuite été arrêté. | | |
+supposedly | adv | soi-disant / censément | | allegedly | sup-POS-ed-ly | /səˈpoʊzɪdli/ | communication | He's supposedly ill. | Il est soi-disant malade. | | |
+surely | adv | sûrement / quand même | | | SURE-ly | /ˈʃʊrli/ | communication | Surely you don't believe him? | Tu ne le crois quand même pas ? | | |
+temporarily | adv | temporairement / provisoirement | | | tem-po-RAR-i-ly | /ˌtempəˈrerəli/ | temps | The shop is temporarily closed. | Le magasin est provisoirement fermé. | | |
+thereby | adv | ainsi / de ce fait | | | there-BY | /ðerˈbaɪ/ | grammaire | He left early, thereby missing the speech. | Il est parti tôt, manquant ainsi le discours. | | |
+thoroughly | adv | à fond / minutieusement | | completely | THOR-ough-ly | /ˈθɝːoʊli/ | travail | Clean it thoroughly. | Nettoie-le à fond. | | |
+thus | adv | ainsi / donc | soutenu | so; therefore | | /ðʌs/ | grammaire | He didn't study and thus failed. | Il n'a pas révisé et a donc échoué. | | |
+ultimately | adv | en fin de compte / finalement | | in the end | UL-ti-mate-ly | /ˈʌltɪmətli/ | communication | Ultimately, it's your decision. | En fin de compte, c'est ta décision. | | |
+undoubtedly | adv | indubitablement / sans aucun doute | | definitely | un-DOUBT-ed-ly | /ʌnˈdaʊtɪdli/ | communication | She's undoubtedly the best. | C'est sans aucun doute la meilleure. | | |
+utterly | adv | complètement / totalement | | completely | UT-ter-ly | /ˈʌtɚli/ | description | I'm utterly exhausted. | Je suis complètement épuisé. | | |
+virtually | adv | pratiquement / quasiment | | almost | VIR-tu-al-ly | /ˈvɝːtʃuəli/ | description | It's virtually impossible. | C'est pratiquement impossible. | | ≠ virtuellement (= potentially) |
+wherever | conj | partout où / où que | | | wher-EV-er | /werˈevɚ/ | grammaire | Sit wherever you like. | Assieds-toi où tu veux. | | |
+whilst | conj | pendant que / alors que | soutenu | while | | /waɪlst/ | grammaire | Whilst I agree, I can't help. | Bien que je sois d'accord, je ne peux pas aider. | | |
+likewise | adv | de même / pareillement | | similarly | LIKE-wise | /ˈlaɪkwaɪz/ | communication | Nice to meet you. — Likewise. | Ravi de vous rencontrer. — Moi de même. | | |
+regardless | adv | quoi qu'il en soit / malgré tout | | anyway | re-GARD-less | /rɪˈɡɑːrdləs/ | communication | It was raining, but we went regardless. | Il pleuvait, mais nous y sommes allés malgré tout. | | |
+beneath | prep | sous / en dessous de | soutenu | below | be-NEATH | /bɪˈniːθ/ | grammaire | The cat hid beneath the bed. | Le chat s'est caché sous le lit. | | |
+amid | prep | au milieu de / dans un climat de | | amidst | a-MID | /əˈmɪd/ | grammaire | He resigned amid rumours of a scandal. | Il a démissionné sur fond de rumeurs de scandale. | | |
+upon | prep | sur / dès | soutenu | on | up-ON | /əˈpɑːn/ | grammaire | Upon arrival, call me. | Dès ton arrivée, appelle-moi. | | |
+via | prep | via / par | | through | VI-a | /ˈvaɪə/ | voyage; communication | We flew to Tokyo via Dubai. | Nous sommes allés à Tokyo via Dubaï. | | |
+altogether | adv | complètement / en tout | | in total | al-to-GETH-er | /ˌɑːltəˈɡeðɚ/ | nombres | That's 30 euros altogether. | Ça fait 30 euros en tout. | | |
+whatsoever | adv | du tout / quel qu'il soit | après une négation | at all | what-so-EV-er | /ˌwʌtsoʊˈevɚ/ | communication | I have no idea whatsoever. | Je n'en ai pas la moindre idée. | | |
+elsewhere | adv | ailleurs | | somewhere else | ELSE-where | /ˈelswer/ | ville | Let's eat elsewhere. | Allons manger ailleurs. | | |
+thereafter | adv | par la suite | soutenu | afterwards | there-AF-ter | /ðerˈæftɚ/ | temps | He retired and died shortly thereafter. | Il a pris sa retraite et il est mort peu après. | | |
+aside | adv | de côté / à part | | | a-SIDE | /əˈsaɪd/ | mouvement | Put some money aside. | Mets de l'argent de côté. | | |
+apart | adv | séparé / à part | | | a-PART | /əˈpɑːrt/ | personnes | They've been living apart for a year. | Ils vivent séparés depuis un an. | | |
+alongside | prep | à côté de / aux côtés de | | next to | a-long-SIDE | /əˌlɑːŋˈsaɪd/ | personnes | I worked alongside her for years. | J'ai travaillé à ses côtés pendant des années. | | |
+nearby | adv | à proximité / tout près | | close by | near-BY | /ˌnɪrˈbaɪ/ | ville | Is there a pharmacy nearby? | Il y a une pharmacie près d'ici ? | | |
+indoors | adv | à l'intérieur | | inside | in-DOORS | /ˌɪnˈdɔːrz/ | maison | Let's stay indoors today. | Restons à l'intérieur aujourd'hui. | | |
+outdoors | adv | dehors / en plein air | | outside | out-DOORS | /ˌaʊtˈdɔːrz/ | nature | The kids play outdoors. | Les enfants jouent dehors. | | |
+overseas | adv | à l'étranger / outre-mer | | abroad | o-ver-SEAS | /ˌoʊvɚˈsiːz/ | voyage | She works overseas. | Elle travaille à l'étranger. | | |
+forth | adv | en avant | back and forth | | | /fɔːrθ/ | mouvement | He walked back and forth. | Il faisait les cent pas. | | |

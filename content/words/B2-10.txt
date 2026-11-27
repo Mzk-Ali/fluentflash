@@ -1,0 +1,144 @@
+# B2 — lot 10 : verbes et adjectifs complémentaires
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+allocate | verb | allouer / attribuer | des ressources | | AL-lo-cate | /ˈæləkeɪt/ | travail; argent | We allocated more money to education. | Nous avons alloué plus d'argent à l'éducation. | | |
+breed | verb | élever / se reproduire | des animaux | | | /briːd/ | animaux | They breed horses on their farm. | Ils élèvent des chevaux dans leur ferme. | | |
+cite | verb | citer / mentionner | une source | quote | | /saɪt/ | école | Cite your sources. | Cite tes sources. | | |
+comprise | verb | comprendre / se composer de | | consist of | com-PRISE | /kəmˈpraɪz/ | description | The team comprises ten people. | L'équipe se compose de dix personnes. | | |
+confine | verb | limiter / confiner | | restrict | con-FINE | /kənˈfaɪn/ | santé | He was confined to bed for a week. | Il a été cloué au lit pendant une semaine. | | |
+conserve | verb | économiser / préserver | | save | con-SERVE | /kənˈsɝːv/ | nature | Conserve water during the drought. | Économisez l'eau pendant la sécheresse. | | |
+convict | verb | déclarer coupable / condamner | en justice | | con-VICT | /kənˈvɪkt/ | travail | He was convicted of murder. | Il a été reconnu coupable de meurtre. | | |
+depict | verb | représenter / dépeindre | | portray | de-PICT | /dɪˈpɪkt/ | loisirs | The painting depicts a battle. | Le tableau représente une bataille. | | |
+derive | verb | tirer / provenir de | | come from | de-RIVE | /dɪˈraɪv/ | école | The word derives from Latin. | Le mot vient du latin. | | |
+disclose | verb | divulguer / révéler | | reveal | dis-CLOSE | /dɪsˈkloʊz/ | communication | They refused to disclose the price. | Ils ont refusé de révéler le prix. | | |
+dispose | verb | se débarrasser de / éliminer | dispose of | get rid of | dis-POSE | /dɪˈspoʊz/ | maison | How do I dispose of old batteries? | Comment se débarrasser des vieilles piles ? | | |
+distort | verb | déformer / fausser | | twist | dis-TORT | /dɪˈstɔːrt/ | communication | The media distorted his words. | Les médias ont déformé ses propos. | | |
+enforce | verb | faire respecter / appliquer | une loi | | en-FORCE | /ɪnˈfɔːrs/ | travail | Police must enforce the law. | La police doit faire respecter la loi. | | |
+enlarge | verb | agrandir | | | en-LARGE | /ɪnˈlɑːrdʒ/ | tech | Can you enlarge this photo? | Tu peux agrandir cette photo ? | | |
+entitle | verb | donner droit à | | | en-TI-tle | /ɪnˈtaɪtl̩/ | travail | You're entitled to a refund. | Vous avez droit à un remboursement. | | |
+execute | verb | exécuter | | carry out | EX-e-cute | /ˈeksɪkjuːt/ | travail | They executed the plan perfectly. | Ils ont parfaitement exécuté le plan. | | |
+foresee | verb | prévoir | | predict | fore-SEE | /fɔːrˈsiː/ | temps | Nobody could foresee the crisis. | Personne n'aurait pu prévoir la crise. | | |
+govern | verb | gouverner | | rule | GOV-ern | /ˈɡʌvɚn/ | communication | The country is governed by a coalition. | Le pays est gouverné par une coalition. | | |
+grind | verb | moudre / broyer | | | | /ɡraɪnd/ | nourriture | Grind the coffee beans. | Mouds les grains de café. | | |
+halt | verb | arrêter / stopper | | stop | | /hɑːlt/ | quotidien | Work was halted by the strike. | Le travail a été arrêté par la grève. | | |
+imprison | verb | emprisonner | | jail | im-PRIS-on | /ɪmˈprɪzən/ | ville | He was imprisoned for ten years. | Il a été emprisonné pendant dix ans. | | |
+inject | verb | injecter | | | in-JECT | /ɪnˈdʒekt/ | santé; argent | The government injected money into the economy. | Le gouvernement a injecté de l'argent dans l'économie. | | |
+integrate | verb | intégrer / s'intégrer | | fit in | IN-te-grate | /ˈɪntɪɡreɪt/ | personnes | Immigrants want to integrate. | Les immigrés veulent s'intégrer. | | |
+intervene | verb | intervenir | | step in | in-ter-VENE | /ˌɪntɚˈviːn/ | communication | The teacher had to intervene. | Le professeur a dû intervenir. | | |
+linger | verb | s'attarder / persister | | | LIN-ger | /ˈlɪŋɡɚ/ | temps | The smell lingered for hours. | L'odeur a persisté pendant des heures. | | |
+minimise | verb | réduire au minimum / minimiser | | minimize | MIN-i-mise | /ˈmɪnɪmaɪz/ | travail | We want to minimise the risks. | Nous voulons réduire les risques au minimum. | | |
+oblige | verb | obliger / rendre service | | force | o-BLIGE | /əˈblaɪdʒ/ | travail | You're not obliged to answer. | Vous n'êtes pas obligé de répondre. | | |
+pose | verb | poser | un problème, pour une photo | | | /poʊz/ | communication | It poses a serious problem. | Cela pose un sérieux problème. | | |
+precede | verb | précéder | | come before | pre-CEDE | /prɪˈsiːd/ | temps | Lightning precedes thunder. | L'éclair précède le tonnerre. | | |
+prolong | verb | prolonger | | extend | pro-LONG | /prəˈlɑːŋ/ | temps | Don't prolong the meeting. | Ne prolonge pas la réunion. | | |
+prosecute | verb | engager des poursuites | au pénal | sue | PROS-e-cute | /ˈprɑːsɪkjuːt/ | travail | Trespassers will be prosecuted. | Les intrus seront poursuivis. | | |
+refrain | verb | s'abstenir | soutenu | avoid | re-FRAIN | /rɪˈfreɪn/ | communication | Please refrain from smoking. | Veuillez vous abstenir de fumer. | | |
+reproduce | verb | reproduire / se reproduire | | copy | re-pro-DUCE | /ˌriːprəˈduːs/ | nature; école | Rabbits reproduce quickly. | Les lapins se reproduisent vite. | | |
+retreat | verb | battre en retraite / se retirer | | withdraw | re-TREAT | /rɪˈtriːt/ | mouvement | The army retreated. | L'armée a battu en retraite. | | |
+rotate | verb | tourner / faire pivoter | | turn | RO-tate | /ˈroʊteɪt/ | tech; mouvement | The Earth rotates once a day. | La Terre tourne sur elle-même une fois par jour. | | |
+speculate | verb | spéculer / faire des suppositions | | guess | SPEC-u-late | /ˈspekjəleɪt/ | communication | I don't want to speculate. | Je ne veux pas faire de suppositions. | | |
+strive | verb | s'efforcer | soutenu | try hard | | /straɪv/ | travail | We strive to improve. | Nous nous efforçons de progresser. | | |
+sustain | verb | maintenir / subir | | keep up | sus-TAIN | /səˈsteɪn/ | santé; travail | He sustained serious injuries. | Il a subi de graves blessures. | | ≠ soutenir (= support) |
+terminate | verb | résilier / mettre fin à | | end | TER-mi-nate | /ˈtɝːmɪneɪt/ | travail | They terminated his contract. | Ils ont résilié son contrat. | | |
+testify | verb | témoigner | en justice | | TES-ti-fy | /ˈtestɪfaɪ/ | travail | She agreed to testify in court. | Elle a accepté de témoigner au tribunal. | | |
+thrive | verb | prospérer / s'épanouir | | flourish | | /θraɪv/ | nature; travail | The business is thriving. | L'entreprise est florissante. | | |
+vow | verb | jurer / faire le vœu de | | swear | | /vaʊ/ | communication | He vowed never to return. | Il a juré de ne jamais revenir. | | |
+accessible | adj | accessible | | | ac-CES-si-ble | /əkˈsesəbəl/ | ville | The museum is accessible by metro. | Le musée est accessible en métro. | | |
+addictive | adj | addictif / qui rend accro | | | ad-DIC-tive | /əˈdɪktɪv/ | santé; tech | This game is really addictive. | Ce jeu est vraiment addictif. | | |
+adorable | adj | adorable | | cute | a-DOR-a-ble | /əˈdɔːrəbəl/ | description | What an adorable puppy! | Quel chiot adorable ! | | |
+alarming | adj | inquiétant / alarmant | | worrying | a-LARM-ing | /əˈlɑːrmɪŋ/ | description | The figures are alarming. | Les chiffres sont alarmants. | | |
+anonymous | adj | anonyme | | | a-NON-y-mous | /əˈnɑːnɪməs/ | communication | She received an anonymous letter. | Elle a reçu une lettre anonyme. | | |
+appealing | adj | attrayant / séduisant | | attractive | ap-PEAL-ing | /əˈpiːlɪŋ/ | description | The idea is very appealing. | L'idée est très séduisante. | | |
+astonishing | adj | étonnant / stupéfiant | | amazing | as-TON-ish-ing | /əˈstɑːnɪʃɪŋ/ | description | It's an astonishing result. | C'est un résultat stupéfiant. | | |
+bald | adj | chauve | | | | /bɑːld/ | corps; description | My uncle is bald. | Mon oncle est chauve. | | |
+beneficial | adj | bénéfique / profitable | | good | ben-e-FI-cial | /ˌbenɪˈfɪʃəl/ | santé | Exercise is beneficial to your health. | Le sport est bénéfique pour la santé. | | |
+biased | adj | partial / de parti pris | | unfair | BI-ased | /ˈbaɪəst/ | communication | The referee was biased. | L'arbitre était partial. | | |
+bilingual | adj | bilingue | | | bi-LIN-gual | /baɪˈlɪŋɡwəl/ | communication | Their kids are bilingual. | Leurs enfants sont bilingues. | | |
+blunt | adj | brusque / émoussé | franc, sans détour | | | /blʌnt/ | caractère | To be blunt, it's terrible. | Pour être franc, c'est nul. | | |
+breathtaking | adj | à couper le souffle | | stunning | BREATH-tak-ing | /ˈbreθteɪkɪŋ/ | nature; description | The view is breathtaking. | La vue est à couper le souffle. | | |
+chilly | adj | frais / frisquet | | cold | CHIL-ly | /ˈtʃɪli/ | météo | It's a bit chilly this morning. | Il fait un peu frisquet ce matin. | | |
+clueless | adj | paumé / qui n'y connaît rien | | | CLUE-less | /ˈkluːləs/ | caractère | I'm clueless about cars. | Je n'y connais rien en voitures. | | |
+compassionate | adj | compatissant | | caring | com-PAS-sion-ate | /kəmˈpæʃənət/ | caractère | She's a compassionate nurse. | C'est une infirmière pleine de compassion. | | |
+conscious | adj | conscient | | aware | CON-scious | /ˈkɑːnʃəs/ | santé; émotions | Is he conscious? | Il est conscient ? | | |
+cooperative | adj | coopératif | | helpful | co-OP-er-a-tive | /koʊˈɑːpɚətɪv/ | caractère | The staff were very cooperative. | Le personnel a été très coopératif. | | |
+damp | adj | humide | froid et humide | moist | | /dæmp/ | maison; météo | The walls are damp. | Les murs sont humides. | | |
+daring | adj | audacieux / osé | | bold | DAR-ing | /ˈderɪŋ/ | caractère | It was a daring escape. | Ce fut une évasion audacieuse. | | |
+deceptive | adj | trompeur | | misleading | de-CEP-tive | /dɪˈseptɪv/ | description | Appearances can be deceptive. | Les apparences sont parfois trompeuses. | | ≠ décevant (= disappointing) |
+demanding | adj | exigeant | | | de-MAND-ing | /dɪˈmændɪŋ/ | travail; caractère | My boss is very demanding. | Mon patron est très exigeant. | | |
+dependable | adj | fiable / sur qui on peut compter | | reliable | de-PEND-a-ble | /dɪˈpendəbəl/ | caractère | She's a dependable friend. | C'est une amie sur qui on peut compter. | | |
+dizzy | adj | pris de vertige / étourdi | | | DIZ-zy | /ˈdɪzi/ | santé | I feel dizzy. | J'ai la tête qui tourne. | | |
+eccentric | adj | excentrique | | odd | ec-CEN-tric | /ɪkˈsentrɪk/ | caractère | My aunt is a bit eccentric. | Ma tante est un peu excentrique. | | |
+edible | adj | comestible | | | ED-i-ble | /ˈedəbəl/ | nourriture; nature | Are these mushrooms edible? | Ces champignons sont-ils comestibles ? | | |
+effective | adj | efficace | qui produit l'effet voulu | | ef-FEC-tive | /ɪˈfektɪv/ | travail; santé | This medicine is very effective. | Ce médicament est très efficace. | | ≠ effectif (= actual) |
+elegant | adj | élégant | | stylish | EL-e-gant | /ˈelɪɡənt/ | vêtements; description | She looks very elegant. | Elle est très élégante. | | |
+energetic | adj | énergique / dynamique | | lively | en-er-GET-ic | /ˌenɚˈdʒetɪk/ | caractère | The kids are very energetic. | Les enfants sont très énergiques. | | |
+exotic | adj | exotique | | | ex-OT-ic | /ɪɡˈzɑːtɪk/ | voyage | They sell exotic fruits. | Ils vendent des fruits exotiques. | | |
+fascinating | adj | fascinant | | | FAS-ci-nat-ing | /ˈfæsɪneɪtɪŋ/ | description | It's a fascinating book. | C'est un livre fascinant. | | |
+faulty | adj | défectueux | | broken | FAUL-ty | /ˈfɑːlti/ | shopping; tech | The phone was faulty. | Le téléphone était défectueux. | | |
+foolish | adj | stupide / insensé | | silly | FOOL-ish | /ˈfuːlɪʃ/ | caractère | It was a foolish thing to do. | C'était stupide de faire ça. | | |
+furious | adj | furieux | | very angry | FU-ri-ous | /ˈfjʊriəs/ | émotions | My dad was furious. | Mon père était furieux. | | |
+gifted | adj | doué | | talented | GIFT-ed | /ˈɡɪftɪd/ | école; caractère | She's a gifted musician. | C'est une musicienne douée. | | |
+glamorous | adj | glamour / séduisant | | | GLAM-or-ous | /ˈɡlæmɚəs/ | description | She leads a glamorous life. | Elle mène une vie de rêve. | | |
+gorgeous | adj | magnifique / superbe | | stunning | GOR-geous | /ˈɡɔːrdʒəs/ | description | What a gorgeous day! | Quelle journée magnifique ! | | |
+gullible | adj | crédule / naïf | | naive | GUL-li-ble | /ˈɡʌləbəl/ | caractère | Don't be so gullible. | Ne sois pas si crédule. | | |
+handy | adj | pratique / utile | | useful | HAN-dy | /ˈhændi/ | quotidien | This little bag is very handy. | Ce petit sac est très pratique. | | |
+hilarious | adj | hilarant / tordant | | very funny | hi-LAR-i-ous | /hɪˈleriəs/ | loisirs | The film was hilarious. | Le film était hilarant. | | |
+hopeless | adj | sans espoir / nul | | | HOPE-less | /ˈhoʊpləs/ | émotions | I'm hopeless at maths. | Je suis nul en maths. | | |
+humid | adj | humide | chaud et humide | | HU-mid | /ˈhjuːmɪd/ | météo | It's very humid in Singapore. | Il fait très humide à Singapour. | | |
+impulsive | adj | impulsif | | | im-PUL-sive | /ɪmˈpʌlsɪv/ | caractère | He's very impulsive. | Il est très impulsif. | | |
+inadequate | adj | insuffisant / inadapté | | | in-AD-e-quate | /ɪnˈædɪkwət/ | description | The facilities are inadequate. | Les équipements sont insuffisants. | | |
+indifferent | adj | indifférent | | | in-DIF-fer-ent | /ɪnˈdɪfɚənt/ | émotions | He seemed indifferent. | Il semblait indifférent. | | |
+insecure | adj | complexé / peu sûr de soi | | | in-se-CURE | /ˌɪnsɪˈkjʊr/ | émotions | She feels insecure about her looks. | Elle est complexée par son physique. | | |
+intact | adj | intact | | | in-TACT | /ɪnˈtækt/ | description | The vase arrived intact. | Le vase est arrivé intact. | | |
+invisible | adj | invisible | | | in-VIS-i-ble | /ɪnˈvɪzəbəl/ | description | Air is invisible. | L'air est invisible. | | |
+isolated | adj | isolé | | remote | I-so-lat-ed | /ˈaɪsəleɪtɪd/ | émotions; voyage | Old people often feel isolated. | Les personnes âgées se sentent souvent isolées. | | |
+lengthy | adj | long / interminable | | long | LENGTH-y | /ˈleŋθi/ | temps | It was a lengthy process. | Ce fut un long processus. | | |
+lethal | adj | mortel / létal | | deadly | LE-thal | /ˈliːθəl/ | santé | It's a lethal dose. | C'est une dose mortelle. | | |
+likeable | adj | sympathique / attachant | | nice | LIKE-a-ble | /ˈlaɪkəbəl/ | caractère | He's a very likeable guy. | C'est un type très sympathique. | | |
+lively | adj | animé / vif | | | LIVE-ly | /ˈlaɪvli/ | ville; caractère | It's a lively neighbourhood. | C'est un quartier animé. | | |
+lukewarm | adj | tiède | | tepid | luke-WARM | /ˌluːkˈwɔːrm/ | nourriture | The coffee is lukewarm. | Le café est tiède. | | |
+magnificent | adj | magnifique / splendide | | splendid | mag-NIF-i-cent | /mæɡˈnɪfɪsənt/ | description | The palace is magnificent. | Le palais est splendide. | | |
+mandatory | adj | obligatoire | soutenu | compulsory | MAN-da-to-ry | /ˈmændətɔːri/ | travail | Wearing a helmet is mandatory. | Le port du casque est obligatoire. | | |
+marvellous | adj | merveilleux / formidable | | marvelous | MAR-vel-lous | /ˈmɑːrvələs/ | description | We had a marvellous time. | Nous avons passé un moment merveilleux. | | |
+massive | adj | énorme / massif | | huge | MAS-sive | /ˈmæsɪv/ | description | It was a massive success. | Ce fut un succès énorme. | | |
+meaningful | adj | significatif / qui a du sens | | | MEAN-ing-ful | /ˈmiːnɪŋfəl/ | émotions | I want a meaningful job. | Je veux un métier qui a du sens. | | |
+messy | adj | en désordre / salissant | | untidy | MESS-y | /ˈmesi/ | maison | His room is always messy. | Sa chambre est toujours en désordre. | | |
+minimal | adj | minimal / minime | | | MIN-i-mal | /ˈmɪnɪməl/ | description | The damage was minimal. | Les dégâts étaient minimes. | | |
+miserable | adj | malheureux / misérable | | unhappy | MIS-er-a-ble | /ˈmɪzɚəbəl/ | émotions | I feel miserable. | Je me sens malheureux. | | |
+mysterious | adj | mystérieux | | | mys-TE-ri-ous | /mɪˈstɪriəs/ | description | A mysterious man called. | Un homme mystérieux a appelé. | | |
+nasty | adj | méchant / désagréable | | horrible | NAS-ty | /ˈnæsti/ | caractère | That was a nasty thing to say. | C'était méchant de dire ça. | | |
+notable | adj | notable / remarquable | | | NO-ta-ble | /ˈnoʊtəbəl/ | description | It was a notable achievement. | Ce fut une réussite notable. | | |
+obsolete | adj | obsolète / dépassé | | out of date | ob-so-LETE | /ˌɑːbsəˈliːt/ | tech | This technology is obsolete. | Cette technologie est obsolète. | | |
+overdue | adj | en retard / attendu depuis longtemps | | late | o-ver-DUE | /ˌoʊvɚˈduː/ | argent; temps | The rent is overdue. | Le loyer est en retard. | | |
+overweight | adj | en surpoids | | | o-ver-WEIGHT | /ˌoʊvɚˈweɪt/ | santé | He's a bit overweight. | Il est un peu en surpoids. | | |
+persuasive | adj | persuasif / convaincant | | convincing | per-SUA-sive | /pɚˈsweɪsɪv/ | communication | She's very persuasive. | Elle est très persuasive. | | |
+picturesque | adj | pittoresque | | | pic-tur-ESQUE | /ˌpɪktʃəˈresk/ | voyage | It's a picturesque village. | C'est un village pittoresque. | | |
+pointless | adj | inutile / vain | | useless | POINT-less | /ˈpɔɪntləs/ | description | It's pointless to argue. | Ça ne sert à rien de se disputer. | | |
+pregnant | adj | enceinte | | expecting | PREG-nant | /ˈpreɡnənt/ | santé; famille | She's six months pregnant. | Elle est enceinte de six mois. | | |
+punctual | adj | ponctuel | | on time | PUNC-tu-al | /ˈpʌŋktʃuəl/ | caractère; temps | Please be punctual. | Merci d'être ponctuel. | | |
+rebellious | adj | rebelle | | | re-BEL-lious | /rɪˈbeljəs/ | caractère | He was a rebellious teenager. | C'était un ado rebelle. | | |
+refreshing | adj | rafraîchissant | | | re-FRESH-ing | /rɪˈfreʃɪŋ/ | nourriture | A refreshing drink. | Une boisson rafraîchissante. | | |
+renowned | adj | réputé / célèbre | | famous | re-NOWNED | /rɪˈnaʊnd/ | description | The city is renowned for its food. | La ville est réputée pour sa cuisine. | | |
+rotten | adj | pourri | | bad | ROT-ten | /ˈrɑːtən/ | nourriture | These apples are rotten. | Ces pommes sont pourries. | | |
+scruffy | adj | négligé / débraillé | | untidy | SCRUF-fy | /ˈskrʌfi/ | vêtements | He looks a bit scruffy. | Il a l'air un peu négligé. | | |
+shabby | adj | miteux / usé | | worn | SHAB-by | /ˈʃæbi/ | description | They stayed in a shabby hotel. | Ils ont dormi dans un hôtel miteux. | | |
+skilled | adj | qualifié / habile | | skilful | | /skɪld/ | travail | We need skilled workers. | Nous avons besoin de travailleurs qualifiés. | | |
+sleepy | adj | somnolent / qui a sommeil | | drowsy | SLEEP-y | /ˈsliːpi/ | santé | I feel sleepy after lunch. | J'ai sommeil après le déjeuner. | | |
+slippery | adj | glissant | | | SLIP-per-y | /ˈslɪpɚi/ | météo; ville | Careful, the floor is slippery. | Attention, le sol est glissant. | | |
+sober | adj | sobre / à jeun | | | SO-ber | /ˈsoʊbɚ/ | santé | He's not sober enough to drive. | Il n'est pas assez sobre pour conduire. | | |
+spacious | adj | spacieux | | roomy | SPA-cious | /ˈspeɪʃəs/ | maison | The flat is very spacious. | L'appartement est très spacieux. | | |
+sore | adj | douloureux / irrité | | painful | | /sɔːr/ | santé | I have a sore throat. | J'ai mal à la gorge. | | |
+stunning | adj | superbe / éblouissant | | gorgeous | STUN-ning | /ˈstʌnɪŋ/ | description | You look stunning! | Tu es superbe ! | | |
+sturdy | adj | solide / robuste | | strong | STUR-dy | /ˈstɝːdi/ | description | This table is very sturdy. | Cette table est très solide. | | |
+tedious | adj | fastidieux / ennuyeux | | boring | TE-di-ous | /ˈtiːdiəs/ | travail | It's a tedious job. | C'est un travail fastidieux. | | |
+thrilled | adj | ravi / enchanté | | delighted | | /θrɪld/ | émotions | I'm thrilled with the result. | Je suis ravi du résultat. | | |
+timid | adj | timide / craintif | | shy | TIM-id | /ˈtɪmɪd/ | caractère | The cat is very timid. | Le chat est très craintif. | | |
+toxic | adj | toxique | | poisonous | TOX-ic | /ˈtɑːksɪk/ | santé; nature | These chemicals are toxic. | Ces produits chimiques sont toxiques. | | |
+tremendous | adj | énorme / formidable | | huge | tre-MEN-dous | /trəˈmendəs/ | description | It made a tremendous difference. | Ça a fait une énorme différence. | | |
+unaware | adj | inconscient de / qui ignore | | | un-a-WARE | /ˌʌnəˈwer/ | communication | I was unaware of the problem. | J'ignorais le problème. | | |
+unemployed | adj | au chômage | | out of work | un-em-PLOYED | /ˌʌnɪmˈplɔɪd/ | travail | He's been unemployed for a year. | Il est au chômage depuis un an. | | |
+unpredictable | adj | imprévisible | | | un-pre-DICT-a-ble | /ˌʌnprɪˈdɪktəbəl/ | description; météo | The weather is unpredictable. | Le temps est imprévisible. | | |
+versatile | adj | polyvalent / multifonction | | | VER-sa-tile | /ˈvɝːsətəl/ | travail; tech | He's a very versatile actor. | C'est un acteur très polyvalent. | | |
+vibrant | adj | vibrant / plein de vie | | lively | VI-brant | /ˈvaɪbrənt/ | ville; couleurs | It's a vibrant city. | C'est une ville pleine de vie. | | |
+voluntary | adj | volontaire / bénévole | | | VOL-un-tar-y | /ˈvɑːlənteri/ | travail | She does voluntary work. | Elle fait du bénévolat. | | |
+wary | adj | méfiant / prudent | | cautious | WAR-y | /ˈweri/ | caractère | Be wary of strangers. | Méfie-toi des inconnus. | | |
+worthless | adj | sans valeur | | | WORTH-less | /ˈwɝːθləs/ | argent | The painting is worthless. | Le tableau n'a aucune valeur. | | |

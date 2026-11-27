@@ -1,0 +1,121 @@
+# B2 — lot 7 : noms (travail, sciences, tech, environnement, santé, médias)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+algorithm | noun | algorithme | | | AL-go-ri-thm | /ˈælɡərɪðəm/ | tech | The app uses a smart algorithm. | L'appli utilise un algorithme intelligent. | | |
+appliance | noun | appareil ménager | | | ap-PLI-ance | /əˈplaɪəns/ | maison | The kitchen has new appliances. | La cuisine a de nouveaux appareils électroménagers. | | |
+architect | noun | architecte | | | AR-chi-tect | /ˈɑːrkɪtekt/ | travail | The architect designed a modern house. | L'architecte a conçu une maison moderne. | | |
+asset | noun | atout / bien | | | AS-set | /ˈæset/ | travail; argent | She's a real asset to the team. | C'est un véritable atout pour l'équipe. | | |
+attachment | noun | pièce jointe / attachement | | | at-TACH-ment | /əˈtætʃmənt/ | tech; émotions | I've sent the file as an attachment. | J'ai envoyé le fichier en pièce jointe. | | |
+audit | noun | audit / vérification des comptes | | | AU-dit | /ˈɑːdɪt/ | travail; argent | The company had an audit last year. | L'entreprise a eu un audit l'an dernier. | | |
+bandwidth | noun | bande passante / disponibilité | | | BAND-width | /ˈbændwɪdθ/ | tech | I don't have the bandwidth for this. | Je n'ai pas la disponibilité pour ça. | | |
+breakthrough | noun | percée / avancée | | | BREAK-through | /ˈbreɪkθruː/ | tech; santé | It's a major medical breakthrough. | C'est une avancée médicale majeure. | | |
+browser | noun | navigateur | internet | | BROWS-er | /ˈbraʊzɚ/ | tech | Update your browser. | Mets à jour ton navigateur. | | |
+carbon | noun | carbone | | | CAR-bon | /ˈkɑːrbən/ | nature | We need to reduce carbon emissions. | Nous devons réduire les émissions de carbone. | | |
+chemical | noun | produit chimique | | | CHEM-i-cal | /ˈkemɪkəl/ | nature; travail | Don't mix these chemicals. | Ne mélange pas ces produits chimiques. | | |
+circuit | noun | circuit | | | CIR-cuit | /ˈsɝːkɪt/ | tech; sport | It's an electric circuit. | C'est un circuit électrique. | | |
+commute | noun | trajet quotidien | domicile-travail | | com-MUTE | /kəˈmjuːt/ | transports; travail | My commute takes an hour. | Mon trajet pour aller au travail prend une heure. | | |
+component | noun | composant / élément | | part | com-PO-nent | /kəmˈpoʊnənt/ | tech | Each component is tested. | Chaque composant est testé. | | |
+contractor | noun | entrepreneur / prestataire | | | CON-trac-tor | /ˈkɑːntræktɚ/ | travail | We hired a contractor for the roof. | Nous avons engagé une entreprise pour le toit. | | |
+copyright | noun | droit d'auteur | | | COP-y-right | /ˈkɑːpiraɪt/ | loisirs; travail | The photo is protected by copyright. | La photo est protégée par le droit d'auteur. | | |
+crop | noun | récolte / culture | | harvest | | /krɑːp/ | nature | The drought destroyed the crops. | La sécheresse a détruit les récoltes. | | |
+curriculum | noun | programme scolaire | | syllabus | cur-RIC-u-lum | /kəˈrɪkjələm/ | école | Coding is now on the curriculum. | Le code fait maintenant partie du programme. | | ≠ curriculum vitae (= CV) |
+database | noun | base de données | | | DA-ta-base | /ˈdeɪtəbeɪs/ | tech | All customers are in the database. | Tous les clients sont dans la base de données. | | |
+diagnosis | noun | diagnostic | | | di-ag-NO-sis | /ˌdaɪəɡˈnoʊsɪs/ | santé | The doctor confirmed the diagnosis. | Le médecin a confirmé le diagnostic. | | |
+disability | noun | handicap | | | dis-a-BIL-i-ty | /ˌdɪsəˈbɪləti/ | santé | The building is accessible to people with disabilities. | Le bâtiment est accessible aux personnes handicapées. | | |
+discipline | noun | discipline | | | DIS-ci-pline | /ˈdɪsəplɪn/ | école; caractère | The school is known for its strict discipline. | L'école est connue pour sa discipline stricte. | | |
+dose | noun | dose | | | | /doʊs/ | santé | Don't exceed the recommended dose. | Ne dépassez pas la dose recommandée. | | |
+drought | noun | sécheresse | | | | /draʊt/ | météo; nature | The region is suffering from drought. | La région souffre de la sécheresse. | | |
+ecosystem | noun | écosystème | | | E-co-sys-tem | /ˈiːkoʊsɪstəm/ | nature | Pollution damages the ecosystem. | La pollution abîme l'écosystème. | | |
+editor | noun | rédacteur en chef / éditeur | de presse | | ED-i-tor | /ˈedɪtɚ/ | communication; travail | She's the editor of a magazine. | Elle est rédactrice en chef d'un magazine. | | |
+entrepreneur | noun | entrepreneur | créateur d'entreprise | | en-tre-pre-NEUR | /ˌɑːntrəprəˈnɝː/ | travail | He's a young entrepreneur. | C'est un jeune entrepreneur. | | |
+erosion | noun | érosion | | | e-RO-sion | /ɪˈroʊʒən/ | nature | The coast is threatened by erosion. | La côte est menacée par l'érosion. | | |
+expertise | noun | expertise / savoir-faire | | know-how | ex-per-TISE | /ˌekspɚˈtiːz/ | travail | We need your expertise. | Nous avons besoin de votre savoir-faire. | | |
+extinction | noun | extinction | des espèces | | ex-TINC-tion | /ɪkˈstɪŋkʃən/ | animaux; nature | Many species face extinction. | De nombreuses espèces sont menacées d'extinction. | | |
+fertiliser | noun | engrais | | fertilizer | FER-ti-lis-er | /ˈfɝːtəlaɪzɚ/ | nature | Farmers use too much fertiliser. | Les agriculteurs utilisent trop d'engrais. | | |
+gadget | noun | gadget | | | GADG-et | /ˈɡædʒɪt/ | tech | He loves electronic gadgets. | Il adore les gadgets électroniques. | | |
+gene | noun | gène | | | | /dʒiːn/ | santé; école | It's in her genes. | C'est dans ses gènes. | | |
+genre | noun | genre | littéraire, musical | | GEN-re | /ˈʒɑːnrə/ | loisirs | What's your favourite film genre? | Quel est ton genre de film préféré ? | | |
+greenhouse | noun | serre | | | GREEN-house | /ˈɡriːnhaʊs/ | nature | We grow tomatoes in a greenhouse. | Nous faisons pousser des tomates sous serre. | | |
+habitat | noun | habitat | naturel | | HAB-i-tat | /ˈhæbɪtæt/ | animaux; nature | The forest is their natural habitat. | La forêt est leur habitat naturel. | | |
+hardware | noun | matériel informatique | | | HARD-ware | /ˈhɑːrdwer/ | tech | The software needs new hardware. | Le logiciel a besoin de nouveau matériel. | | |
+harvest | noun | récolte / moisson | | | HAR-vest | /ˈhɑːrvɪst/ | nature | The grape harvest starts in September. | Les vendanges commencent en septembre. | | |
+headquarters | noun | siège | social | HQ | HEAD-quar-ters | /ˈhedkwɔːrtɚz/ | travail | The headquarters are in London. | Le siège est à Londres. | | |
+infection | noun | infection | | | in-FEC-tion | /ɪnˈfekʃən/ | santé | She has an ear infection. | Elle a une otite. | | |
+internship | noun | stage | en entreprise | placement | IN-tern-ship | /ˈɪntɝːnʃɪp/ | travail; école | I did an internship in a bank. | J'ai fait un stage dans une banque. | | |
+inventory | noun | inventaire / stock | | | IN-ven-to-ry | /ˈɪnvəntɔːri/ | travail; shopping | We do an inventory every year. | Nous faisons un inventaire chaque année. | | |
+journalism | noun | journalisme | | | JOUR-nal-i-sm | /ˈdʒɝːnəlɪzəm/ | communication | She studied journalism. | Elle a fait des études de journalisme. | | |
+landfill | noun | décharge | | dump | LAND-fill | /ˈlændfɪl/ | nature | Most plastic ends up in landfill. | La plupart du plastique finit à la décharge. | | |
+landlord | noun | propriétaire | qui loue | | LAND-lord | /ˈlændlɔːrd/ | maison | My landlord raised the rent. | Mon propriétaire a augmenté le loyer. | | |
+layout | noun | disposition / mise en page | | | LAY-out | /ˈleɪaʊt/ | maison; tech | I like the layout of the flat. | J'aime l'agencement de l'appartement. | | |
+lifestyle | noun | mode de vie | | | LIFE-style | /ˈlaɪfstaɪl/ | quotidien; santé | He has a healthy lifestyle. | Il a un mode de vie sain. | | |
+livestock | noun | bétail | | cattle | LIVE-stock | /ˈlaɪvstɑːk/ | animaux | The farmer sold his livestock. | Le fermier a vendu son bétail. | | |
+manuscript | noun | manuscrit | | | MAN-u-script | /ˈmænjəskrɪpt/ | loisirs | She sent her manuscript to a publisher. | Elle a envoyé son manuscrit à un éditeur. | | |
+margin | noun | marge | | | MAR-gin | /ˈmɑːrdʒɪn/ | école; argent | Write your notes in the margin. | Écris tes notes dans la marge. | | |
+masterpiece | noun | chef-d'œuvre | | | MAS-ter-piece | /ˈmæstɚpiːs/ | loisirs | The Mona Lisa is a masterpiece. | La Joconde est un chef-d'œuvre. | | |
+medication | noun | médicament / traitement | | medicine | med-i-CA-tion | /ˌmedɪˈkeɪʃən/ | santé | Are you taking any medication? | Prenez-vous un traitement ? | | |
+nutrition | noun | nutrition / alimentation | | | nu-TRI-tion | /nuˈtrɪʃən/ | santé; nourriture | Good nutrition is important for children. | Une bonne alimentation est importante pour les enfants. | | |
+outbreak | noun | épidémie / éclatement | | epidemic | OUT-break | /ˈaʊtbreɪk/ | santé | There's been an outbreak of flu. | Il y a eu une épidémie de grippe. | | |
+overtime | noun | heures supplémentaires | | | O-ver-time | /ˈoʊvɚtaɪm/ | travail | I worked overtime all week. | J'ai fait des heures sup toute la semaine. | | |
+patent | noun | brevet | | | PAT-ent | /ˈpætənt/ | tech; travail | He holds a patent for his invention. | Il a déposé un brevet pour son invention. | | |
+pesticide | noun | pesticide | | | PES-ti-cide | /ˈpestɪsaɪd/ | nature | Organic farmers don't use pesticides. | Les agriculteurs bio n'utilisent pas de pesticides. | | |
+portfolio | noun | portfolio / portefeuille | | | port-FO-li-o | /pɔːrtˈfoʊlioʊ/ | travail | Bring your portfolio to the interview. | Apporte ton portfolio à l'entretien. | | |
+premiere | noun | avant-première / première | | | pre-MIERE | /prɪˈmɪr/ | loisirs | The stars came to the premiere. | Les stars sont venues à l'avant-première. | | |
+prototype | noun | prototype | | | PRO-to-type | /ˈproʊtətaɪp/ | tech | They built a prototype of the car. | Ils ont construit un prototype de la voiture. | | |
+publisher | noun | éditeur | de livres | | PUB-lish-er | /ˈpʌblɪʃɚ/ | loisirs; travail | She found a publisher for her novel. | Elle a trouvé un éditeur pour son roman. | | |
+questionnaire | noun | questionnaire | | survey | ques-tion-NAIRE | /ˌkwestʃəˈner/ | communication | Please fill in this questionnaire. | Merci de remplir ce questionnaire. | | |
+radiation | noun | radiation / rayonnement | | | ra-di-A-tion | /ˌreɪdiˈeɪʃən/ | santé; tech | Too much radiation is dangerous. | Trop de radiations, c'est dangereux. | | |
+recruitment | noun | recrutement | | hiring | re-CRUIT-ment | /rɪˈkruːtmənt/ | travail | She works in recruitment. | Elle travaille dans le recrutement. | | |
+recycling | noun | recyclage | | | re-CY-cling | /riːˈsaɪklɪŋ/ | nature; maison | Put the bottles in the recycling. | Mets les bouteilles au recyclage. | | |
+retirement | noun | retraite | la période | | re-TIRE-ment | /rɪˈtaɪrmənt/ | travail | He's enjoying his retirement. | Il profite de sa retraite. | | |
+sample | noun | échantillon | | | SAM-ple | /ˈsæmpəl/ | santé; shopping | They took a blood sample. | Ils ont fait une prise de sang. | | |
+sequel | noun | suite | d'un film, d'un livre | | SE-quel | /ˈsiːkwəl/ | loisirs | The sequel is better than the first film. | La suite est meilleure que le premier film. | | |
+shareholder | noun | actionnaire | | | SHARE-hold-er | /ˈʃerhoʊldɚ/ | argent | The shareholders approved the plan. | Les actionnaires ont approuvé le projet. | | |
+soundtrack | noun | bande originale / bande-son | | | SOUND-track | /ˈsaʊndtræk/ | loisirs | I love the soundtrack of this film. | J'adore la bande originale de ce film. | | |
+specialist | noun | spécialiste | | expert | SPE-cial-ist | /ˈspeʃəlɪst/ | santé; travail | You should see a specialist. | Tu devrais voir un spécialiste. | | |
+spreadsheet | noun | tableur / feuille de calcul | | | SPREAD-sheet | /ˈspredʃiːt/ | tech; travail | Put the figures in a spreadsheet. | Mets les chiffres dans un tableur. | | |
+stock | noun | stock / actions | | | | /stɑːk/ | shopping; argent | Sorry, it's out of stock. | Désolé, c'est en rupture de stock. | | |
+subtitle | noun | sous-titre | | | SUB-ti-tle | /ˈsʌbtaɪtl̩/ | loisirs | I watch films with subtitles. | Je regarde les films avec des sous-titres. | | |
+supplier | noun | fournisseur | | | sup-PLI-er | /səˈplaɪɚ/ | travail | We changed our supplier. | Nous avons changé de fournisseur. | | |
+surgeon | noun | chirurgien | | | SUR-geon | /ˈsɝːdʒən/ | santé; travail | She's a heart surgeon. | Elle est chirurgienne cardiaque. | | |
+surgery | noun | opération / chirurgie | | operation | SUR-ger-y | /ˈsɝːdʒəri/ | santé | He needs surgery on his knee. | Il doit se faire opérer du genou. | | |
+therapy | noun | thérapie | | treatment | THER-a-py | /ˈθerəpi/ | santé | She's in therapy. | Elle suit une thérapie. | | |
+transplant | noun | greffe | | | TRANS-plant | /ˈtrænsplænt/ | santé | He had a heart transplant. | Il a eu une greffe du cœur. | | |
+upgrade | noun | mise à niveau / surclassement | | | UP-grade | /ˈʌpɡreɪd/ | tech; voyage | We got a free upgrade to business class. | Nous avons été surclassés gratuitement en classe affaires. | | |
+vaccine | noun | vaccin | | jab | vac-CINE | /vækˈsiːn/ | santé | Have you had the flu vaccine? | Tu as fait le vaccin contre la grippe ? | | |
+virus | noun | virus | | | VI-rus | /ˈvaɪrəs/ | santé; tech | My computer has a virus. | Mon ordinateur a un virus. | | |
+warranty | noun | garantie | d'un produit | guarantee | WAR-ran-ty | /ˈwɔːrənti/ | shopping | It's still under warranty. | C'est encore sous garantie. | | |
+wildfire | noun | feu de forêt | | forest fire | WILD-fire | /ˈwaɪldfaɪr/ | nature; météo | Wildfires are spreading in the south. | Des feux de forêt se propagent dans le sud. | | |
+workforce | noun | main-d'œuvre / effectifs | | staff | WORK-force | /ˈwɝːkfɔːrs/ | travail | Half of the workforce are women. | La moitié des effectifs sont des femmes. | | |
+workload | noun | charge de travail | | | WORK-load | /ˈwɝːkloʊd/ | travail | My workload is too heavy. | Ma charge de travail est trop lourde. | | |
+workshop | noun | atelier | | | WORK-shop | /ˈwɝːkʃɑːp/ | travail; loisirs | I went to a writing workshop. | J'ai participé à un atelier d'écriture. | | |
+allergy | noun | allergie | | | AL-ler-gy | /ˈælɚdʒi/ | santé | I have a nut allergy. | J'ai une allergie aux fruits à coque. | | |
+appetite | noun | appétit | | | AP-pe-tite | /ˈæpɪtaɪt/ | santé; nourriture | I've lost my appetite. | J'ai perdu l'appétit. | | |
+bruise | noun | bleu / ecchymose | | | | /bruːz/ | santé; corps | I've got a bruise on my leg. | J'ai un bleu sur la jambe. | | |
+fatigue | noun | fatigue | soutenu | tiredness | fa-TIGUE | /fəˈtiːɡ/ | santé | Symptoms include fever and fatigue. | Les symptômes sont la fièvre et la fatigue. | | |
+fracture | noun | fracture | | break | FRAC-ture | /ˈfræktʃɚ/ | santé | The X-ray showed a fracture. | La radio a montré une fracture. | | |
+insomnia | noun | insomnie | | | in-SOM-ni-a | /ɪnˈsɑːmniə/ | santé | He suffers from insomnia. | Il souffre d'insomnie. | | |
+migraine | noun | migraine | | | MI-graine | /ˈmaɪɡreɪn/ | santé | I've got a terrible migraine. | J'ai une migraine terrible. | | |
+obesity | noun | obésité | | | o-BE-si-ty | /oʊˈbiːsəti/ | santé | Child obesity is increasing. | L'obésité infantile augmente. | | |
+pregnancy | noun | grossesse | | | PREG-nan-cy | /ˈpreɡnənsi/ | santé; famille | She felt sick during her pregnancy. | Elle avait des nausées pendant sa grossesse. | | |
+rash | noun | éruption cutanée / rougeurs | | | | /ræʃ/ | santé | I have a rash on my arm. | J'ai des rougeurs sur le bras. | | |
+recovery | noun | rétablissement / reprise | | | re-COV-er-y | /rɪˈkʌvɚi/ | santé; argent | I wish you a speedy recovery. | Je vous souhaite un prompt rétablissement. | | |
+stroke | noun | AVC / attaque | | | | /stroʊk/ | santé | My grandfather had a stroke. | Mon grand-père a fait un AVC. | | |
+sprain | noun | entorse | | | | /spreɪn/ | santé | It's not broken, it's just a sprain. | Ce n'est pas cassé, c'est juste une entorse. | | |
+wellbeing | noun | bien-être | | well-being | well-BE-ing | /ˌwelˈbiːɪŋ/ | santé; émotions | Exercise improves your wellbeing. | Le sport améliore le bien-être. | | |
+celebrity | noun | célébrité | la personne | star | ce-LEB-ri-ty | /səˈlebrəti/ | loisirs | She's a TV celebrity. | C'est une célébrité de la télé. | | |
+column | noun | colonne / chronique | | | COL-umn | /ˈkɑːləm/ | communication | He writes a column for the Times. | Il tient une chronique dans le Times. | | |
+coverage | noun | couverture | médiatique | | COV-er-age | /ˈkʌvɚɪdʒ/ | communication | The event got a lot of media coverage. | L'événement a été très médiatisé. | | |
+editorial | noun | éditorial | | | ed-i-TO-ri-al | /ˌedɪˈtɔːriəl/ | communication | Did you read today's editorial? | Tu as lu l'éditorial d'aujourd'hui ? | | |
+episode | noun | épisode | | | EP-i-sode | /ˈepɪsoʊd/ | loisirs | I've watched the first episode. | J'ai regardé le premier épisode. | | |
+footage | noun | images / séquences | vidéo | | FOOT-age | /ˈfʊtɪdʒ/ | communication | The police checked the CCTV footage. | La police a vérifié les images de vidéosurveillance. | | |
+influencer | noun | influenceur | | | IN-flu-enc-er | /ˈɪnfluənsɚ/ | tech; communication | She's a fashion influencer. | C'est une influenceuse mode. | | |
+podcast | noun | podcast | | | POD-cast | /ˈpɑːdkæst/ | tech; loisirs | I listen to podcasts in the car. | J'écoute des podcasts en voiture. | | |
+press | noun | presse | | media | | /pres/ | communication | The press was waiting outside. | La presse attendait dehors. | | |
+spoiler | noun | divulgâcheur / spoiler | | | SPOIL-er | /ˈspɔɪlɚ/ | loisirs | No spoilers, please! | Pas de spoiler, s'il te plaît ! | | |
+tabloid | noun | presse à scandale | | | TAB-loid | /ˈtæblɔɪd/ | communication | The story was in all the tabloids. | L'histoire était dans tous les tabloïds. | | |
+trailer | noun | bande-annonce / remorque | | | TRAIL-er | /ˈtreɪlɚ/ | loisirs | Have you seen the trailer? | Tu as vu la bande-annonce ? | | |
+viewer | noun | téléspectateur | | | VIEW-er | /ˈvjuːɚ/ | loisirs | Millions of viewers watched the final. | Des millions de téléspectateurs ont regardé la finale. | | |
+applicant | noun | candidat / postulant | | candidate | AP-pli-cant | /ˈæplɪkənt/ | travail | There were 200 applicants for the job. | Il y avait 200 candidats pour le poste. | | |
+promotion | noun | promotion | | | pro-MO-tion | /prəˈmoʊʃən/ | travail | She got a promotion. | Elle a eu une promotion. | | |
+resignation | noun | démission | | | res-ig-NA-tion | /ˌrezɪɡˈneɪʃən/ | travail | He handed in his resignation. | Il a remis sa démission. | | |
+shift | noun | service / poste | horaire de travail | | | /ʃɪft/ | travail | I'm on the night shift. | Je suis de nuit. | | |
+trainee | noun | stagiaire / apprenti | | intern | train-EE | /treɪˈniː/ | travail | We have two new trainees. | Nous avons deux nouveaux stagiaires. | | |

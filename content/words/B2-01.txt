@@ -1,0 +1,156 @@
+# B2 — lot 1 : verbes (a → g)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+abandon | verb | abandonner | | | a-BAN-don | /əˈbændən/ | quotidien | They abandoned the car in the snow. | Ils ont abandonné la voiture dans la neige. | | |
+absorb | verb | absorber | | soak up | ab-SORB | /əbˈzɔːrb/ | nature | Plants absorb water through their roots. | Les plantes absorbent l'eau par leurs racines. | | |
+accelerate | verb | accélérer | | speed up | ac-CEL-er-ate | /əkˈseləreɪt/ | transports | The car accelerated suddenly. | La voiture a brusquement accéléré. | | |
+accompany | verb | accompagner | | | ac-COM-pa-ny | /əˈkʌmpəni/ | personnes | Children must be accompanied by an adult. | Les enfants doivent être accompagnés d'un adulte. | | |
+accumulate | verb | accumuler | | build up | ac-CU-mu-late | /əˈkjuːmjəleɪt/ | argent | Dust accumulates under the bed. | La poussière s'accumule sous le lit. | | |
+acknowledge | verb | reconnaître / admettre | une erreur, un fait | admit | ac-KNOWL-edge | /əkˈnɑːlɪdʒ/ | communication | He acknowledged his mistake. | Il a reconnu son erreur. | | |
+acquire | verb | acquérir | | gain | ac-QUIRE | /əˈkwaɪr/ | travail; école | She acquired new skills. | Elle a acquis de nouvelles compétences. | | |
+adjust | verb | ajuster / régler | | | ad-JUST | /əˈdʒʌst/ | tech | Adjust the seat before driving. | Règle le siège avant de conduire. | | |
+adopt | verb | adopter | | | a-DOPT | /əˈdɑːpt/ | famille | They adopted a little girl. | Ils ont adopté une petite fille. | | |
+alter | verb | modifier / changer | | change | AL-ter | /ˈɑːltɚ/ | quotidien | We had to alter our plans. | Nous avons dû modifier nos projets. | | |
+anticipate | verb | prévoir / anticiper | | expect | an-TIC-i-pate | /ænˈtɪsəpeɪt/ | travail | We didn't anticipate any problems. | Nous n'avions prévu aucun problème. | | |
+appeal | verb | faire appel / plaire | | | ap-PEAL | /əˈpiːl/ | communication | The idea doesn't appeal to me. | L'idée ne me plaît pas. | | |
+appoint | verb | nommer / désigner | à un poste | | ap-POINT | /əˈpɔɪnt/ | travail | She was appointed director. | Elle a été nommée directrice. | | |
+arise | verb | survenir / se présenter | | come up | a-RISE | /əˈraɪz/ | quotidien | Problems may arise later. | Des problèmes peuvent survenir plus tard. | | |
+assemble | verb | assembler / rassembler | | put together | as-SEM-ble | /əˈsembəl/ | maison | It took me hours to assemble the wardrobe. | J'ai mis des heures à monter l'armoire. | | |
+assess | verb | évaluer | | evaluate | as-SESS | /əˈses/ | école; travail | We need to assess the damage. | Nous devons évaluer les dégâts. | | |
+assign | verb | attribuer / confier | | | as-SIGN | /əˈsaɪn/ | travail | I was assigned a new task. | On m'a confié une nouvelle tâche. | | |
+assist | verb | aider / assister | | help | as-SIST | /əˈsɪst/ | travail | Can I assist you? | Puis-je vous aider ? | | ≠ assister à (= attend) |
+assure | verb | assurer / garantir | à quelqu'un | | as-SURE | /əˈʃʊr/ | communication | I can assure you it's true. | Je peux t'assurer que c'est vrai. | | |
+attribute | verb | attribuer | une cause | | at-TRIB-ute | /əˈtrɪbjuːt/ | communication | He attributes his success to hard work. | Il attribue son succès au travail. | | |
+boast | verb | se vanter | | brag | | /boʊst/ | caractère | He's always boasting about his car. | Il se vante toujours de sa voiture. | | |
+bounce | verb | rebondir | | | | /baʊns/ | mouvement; sport | The ball bounced twice. | La balle a rebondi deux fois. | | |
+broadcast | verb | diffuser / retransmettre | | air | BROAD-cast | /ˈbrɑːdkæst/ | communication | The match will be broadcast live. | Le match sera retransmis en direct. | | |
+cease | verb | cesser | | stop | | /siːs/ | quotidien | The factory ceased production. | L'usine a cessé la production. | | |
+clarify | verb | clarifier / préciser | | | CLAR-i-fy | /ˈklerəfaɪ/ | communication | Could you clarify that point? | Pourriez-vous préciser ce point ? | | |
+classify | verb | classer / classifier | | | CLAS-si-fy | /ˈklæsəfaɪ/ | école | Animals are classified into groups. | Les animaux sont classés en groupes. | | |
+cling | verb | s'accrocher / se cramponner | | hold on | | /klɪŋ/ | mouvement | The child clung to her mother. | L'enfant s'accrochait à sa mère. | | |
+coincide | verb | coïncider | | | co-in-CIDE | /ˌkoʊɪnˈsaɪd/ | temps | My holiday coincides with his. | Mes vacances coïncident avec les siennes. | | |
+collapse | verb | s'effondrer | | fall down | col-LAPSE | /kəˈlæps/ | ville; santé | The bridge collapsed. | Le pont s'est effondré. | | |
+commit | verb | commettre / s'engager | | | com-MIT | /kəˈmɪt/ | caractère | He committed a crime. | Il a commis un crime. | | |
+compensate | verb | compenser / indemniser | | make up for | COM-pen-sate | /ˈkɑːmpənseɪt/ | argent | The airline compensated the passengers. | La compagnie a indemnisé les passagers. | | |
+compile | verb | compiler / dresser | une liste | | com-PILE | /kəmˈpaɪl/ | travail | We compiled a list of names. | Nous avons dressé une liste de noms. | | |
+comply | verb | se conformer / respecter | une règle | obey | com-PLY | /kəmˈplaɪ/ | travail | You must comply with the rules. | Vous devez respecter les règles. | | |
+compose | verb | composer | | write | com-POSE | /kəmˈpoʊz/ | loisirs | Mozart composed this piece. | Mozart a composé ce morceau. | | |
+conceal | verb | dissimuler | | hide | con-CEAL | /kənˈsiːl/ | communication | She tried to conceal her feelings. | Elle a essayé de dissimuler ses sentiments. | | |
+condemn | verb | condamner | moralement | | con-DEMN | /kənˈdem/ | communication | Everyone condemned the attack. | Tout le monde a condamné l'attaque. | | |
+conduct | verb | mener / réaliser | une étude | carry out | con-DUCT | /kənˈdʌkt/ | travail | They conducted a survey. | Ils ont mené une enquête. | | |
+confess | verb | avouer | | admit | con-FESS | /kənˈfes/ | communication | He confessed everything. | Il a tout avoué. | | |
+confront | verb | affronter / confronter | | face | con-FRONT | /kənˈfrʌnt/ | émotions | You have to confront your fears. | Tu dois affronter tes peurs. | | |
+consent | verb | consentir | | agree | con-SENT | /kənˈsent/ | communication | Her parents consented to the marriage. | Ses parents ont consenti au mariage. | | |
+consult | verb | consulter | | | con-SULT | /kənˈsʌlt/ | santé; travail | Consult your doctor first. | Consulte d'abord ton médecin. | | |
+consume | verb | consommer | | use | con-SUME | /kənˈsuːm/ | nourriture; argent | This car consumes a lot of fuel. | Cette voiture consomme beaucoup. | | |
+contradict | verb | contredire | | | con-tra-DICT | /ˌkɑːntrəˈdɪkt/ | communication | Don't contradict your father. | Ne contredis pas ton père. | | |
+contribute | verb | contribuer / participer | | | con-TRIB-ute | /kənˈtrɪbjuːt/ | travail; argent | Everyone contributed ten euros. | Chacun a participé à hauteur de dix euros. | | |
+convert | verb | convertir / transformer | | turn into | con-VERT | /kənˈvɝːt/ | maison | They converted the barn into a house. | Ils ont transformé la grange en maison. | | |
+convey | verb | transmettre / exprimer | une idée | | con-VEY | /kənˈveɪ/ | communication | Words can't convey how I feel. | Les mots ne peuvent exprimer ce que je ressens. | | |
+cooperate | verb | coopérer | | work together | co-OP-er-ate | /koʊˈɑːpəreɪt/ | travail | Both sides agreed to cooperate. | Les deux camps ont accepté de coopérer. | | |
+correspond | verb | correspondre | | match | cor-re-SPOND | /ˌkɔːrəˈspɑːnd/ | communication | The figures don't correspond. | Les chiffres ne correspondent pas. | | |
+crawl | verb | ramper / marcher à quatre pattes | | | | /krɑːl/ | mouvement | The baby is starting to crawl. | Le bébé commence à marcher à quatre pattes. | | |
+cultivate | verb | cultiver | | grow | CUL-ti-vate | /ˈkʌltɪveɪt/ | nature | They cultivate rice here. | Ils cultivent du riz ici. | | |
+dare | verb | oser | | | | /der/ | caractère | I didn't dare to ask. | Je n'ai pas osé demander. | | |
+decline | verb | décliner / refuser | | turn down | de-CLINE | /dɪˈklaɪn/ | communication | She declined the invitation. | Elle a décliné l'invitation. | | |
+dedicate | verb | consacrer / dédier | | devote | DED-i-cate | /ˈdedɪkeɪt/ | travail | He dedicated his life to music. | Il a consacré sa vie à la musique. | | |
+defeat | verb | vaincre / battre | | beat | de-FEAT | /dɪˈfiːt/ | sport | They defeated the champions. | Ils ont battu les champions. | | |
+define | verb | définir | | | de-FINE | /dɪˈfaɪn/ | école | How would you define happiness? | Comment définirais-tu le bonheur ? | | |
+demonstrate | verb | démontrer / manifester | | show | DEM-on-strate | /ˈdemənstreɪt/ | école; communication | Let me demonstrate how it works. | Laisse-moi te montrer comment ça marche. | | |
+deprive | verb | priver | | | de-PRIVE | /dɪˈpraɪv/ | quotidien | They were deprived of sleep. | Ils ont été privés de sommeil. | | |
+detect | verb | détecter | | spot | de-TECT | /dɪˈtekt/ | tech; santé | The test can detect the virus. | Le test peut détecter le virus. | | |
+devote | verb | consacrer | du temps | dedicate | de-VOTE | /dɪˈvoʊt/ | temps | She devotes her weekends to her kids. | Elle consacre ses week-ends à ses enfants. | | |
+diagnose | verb | diagnostiquer | | | di-ag-NOSE | /ˌdaɪəɡˈnoʊs/ | santé | He was diagnosed with diabetes. | On lui a diagnostiqué un diabète. | | |
+disappoint | verb | décevoir | | let down | dis-ap-POINT | /ˌdɪsəˈpɔɪnt/ | émotions | I don't want to disappoint you. | Je ne veux pas te décevoir. | | |
+discard | verb | jeter / se débarrasser de | | throw away | dis-CARD | /dɪˈskɑːrd/ | maison | Discard the old batteries safely. | Jette les vieilles piles correctement. | | |
+discourage | verb | décourager / dissuader | | | dis-COUR-age | /dɪˈskɝːɪdʒ/ | communication | Don't let failure discourage you. | Ne te laisse pas décourager par l'échec. | | |
+dismiss | verb | renvoyer / écarter | | fire | dis-MISS | /dɪsˈmɪs/ | travail | He was dismissed for being late. | Il a été renvoyé pour ses retards. | | |
+display | verb | exposer / afficher | | show | dis-PLAY | /dɪˈspleɪ/ | shopping; tech | The results are displayed on screen. | Les résultats s'affichent à l'écran. | | |
+distinguish | verb | distinguer | | tell apart | dis-TIN-guish | /dɪˈstɪŋɡwɪʃ/ | description | I can't distinguish the twins. | Je n'arrive pas à distinguer les jumeaux. | | |
+distract | verb | distraire / déconcentrer | | | dis-TRACT | /dɪˈstrækt/ | école | Don't distract me while I'm driving. | Ne me déconcentre pas quand je conduis. | | |
+distribute | verb | distribuer | | hand out | dis-TRIB-ute | /dɪˈstrɪbjuːt/ | travail | They distributed food to the poor. | Ils ont distribué de la nourriture aux pauvres. | | |
+dominate | verb | dominer | | | DOM-i-nate | /ˈdɑːmɪneɪt/ | sport | They dominated the match. | Ils ont dominé le match. | | |
+drag | verb | traîner / glisser | | pull | | /dræɡ/ | mouvement; tech | Drag the file into the folder. | Fais glisser le fichier dans le dossier. | | |
+drain | verb | égoutter / vider | | | | /dreɪn/ | nourriture; maison | Drain the pasta. | Égoutte les pâtes. | | |
+dread | verb | redouter | | fear | | /dred/ | émotions | I dread going to the dentist. | Je redoute d'aller chez le dentiste. | | |
+drift | verb | dériver | | | | /drɪft/ | mouvement | The boat drifted out to sea. | Le bateau a dérivé vers le large. | | |
+dump | verb | déverser / larguer | | | | /dʌmp/ | maison; personnes | She dumped her boyfriend. | Elle a largué son copain. | | |
+edit | verb | modifier / monter | un texte, une vidéo | | ED-it | /ˈedɪt/ | tech | I need to edit this video. | Je dois monter cette vidéo. | | ≠ éditer (= publish) |
+elect | verb | élire | | vote for | e-LECT | /ɪˈlekt/ | communication | She was elected mayor. | Elle a été élue maire. | | |
+eliminate | verb | éliminer | | remove | e-LIM-i-nate | /ɪˈlɪmɪneɪt/ | sport | Our team was eliminated. | Notre équipe a été éliminée. | | |
+embrace | verb | embrasser / adopter | une idée, serrer dans ses bras | hug | em-BRACE | /ɪmˈbreɪs/ | émotions | They embraced the new technology. | Ils ont adopté la nouvelle technologie. | | ≠ embrasser (= kiss) |
+emerge | verb | émerger / apparaître | | come out | e-MERGE | /ɪˈmɝːdʒ/ | quotidien | New problems emerged. | De nouveaux problèmes sont apparus. | | |
+emphasise | verb | souligner / insister sur | | stress; emphasize | EM-pha-sise | /ˈemfəsaɪz/ | communication | I want to emphasise this point. | Je veux insister sur ce point. | | |
+enable | verb | permettre | | allow | en-A-ble | /ɪˈneɪbəl/ | tech | This app enables you to pay by phone. | Cette appli permet de payer par téléphone. | | |
+endure | verb | endurer / supporter | | bear | en-DURE | /ɪnˈdʊr/ | émotions | They endured years of pain. | Ils ont enduré des années de souffrance. | | |
+engage | verb | engager / impliquer | | involve | en-GAGE | /ɪnˈɡeɪdʒ/ | travail | The teacher engages the students. | Le prof implique les élèves. | | |
+enhance | verb | améliorer / renforcer | | improve | en-HANCE | /ɪnˈhæns/ | travail | Music enhances the film. | La musique renforce le film. | | |
+enrol | verb | s'inscrire | à un cours | enroll; sign up | en-ROL | /ɪnˈroʊl/ | école | I enrolled in a French course. | Je me suis inscrit à un cours de français. | | |
+ensure | verb | garantir / veiller à | | make sure | en-SURE | /ɪnˈʃʊr/ | travail | Please ensure the door is locked. | Veillez à ce que la porte soit fermée. | | |
+entertain | verb | divertir / recevoir | | | en-ter-TAIN | /ˌentɚˈteɪn/ | loisirs | He entertained us with stories. | Il nous a divertis avec ses histoires. | | |
+equip | verb | équiper | | | e-QUIP | /ɪˈkwɪp/ | travail | The room is equipped with a projector. | La salle est équipée d'un projecteur. | | |
+erase | verb | effacer | | delete; rub out | e-RASE | /ɪˈreɪs/ | école; tech | Erase the board, please. | Efface le tableau, s'il te plaît. | | |
+establish | verb | établir / fonder | | set up | es-TAB-lish | /ɪˈstæblɪʃ/ | travail | The company was established in 1990. | L'entreprise a été fondée en 1990. | | |
+evaluate | verb | évaluer | une valeur, un résultat | assess | e-VAL-u-ate | /ɪˈvæljueɪt/ | travail | We'll evaluate the results next week. | Nous évaluerons les résultats la semaine prochaine. | | |
+evolve | verb | évoluer | | develop | e-VOLVE | /ɪˈvɑːlv/ | nature | Languages evolve over time. | Les langues évoluent avec le temps. | | |
+exaggerate | verb | exagérer | | | ex-AG-ger-ate | /ɪɡˈzædʒəreɪt/ | communication | Don't exaggerate! | N'exagère pas ! | | |
+exceed | verb | dépasser / excéder | | go over | ex-CEED | /ɪkˈsiːd/ | transports | Don't exceed the speed limit. | Ne dépasse pas la limite de vitesse. | | |
+exclude | verb | exclure | | leave out | ex-CLUDE | /ɪkˈskluːd/ | personnes | Nobody should feel excluded. | Personne ne devrait se sentir exclu. | | |
+exhaust | verb | épuiser | | wear out | ex-HAUST | /ɪɡˈzɑːst/ | santé | The trip exhausted me. | Le voyage m'a épuisé. | | |
+exhibit | verb | exposer | une œuvre | display | ex-HIB-it | /ɪɡˈzɪbɪt/ | loisirs | Her paintings are exhibited in Paris. | Ses tableaux sont exposés à Paris. | | |
+expand | verb | développer / s'agrandir | | grow | ex-PAND | /ɪkˈspænd/ | travail | The company is expanding fast. | L'entreprise se développe vite. | | |
+exploit | verb | exploiter | | | ex-PLOIT | /ɪkˈsplɔɪt/ | travail | Workers were exploited. | Les ouvriers étaient exploités. | | |
+expose | verb | exposer / révéler | | reveal | ex-POSE | /ɪkˈspoʊz/ | santé; communication | Don't expose your skin to the sun. | N'expose pas ta peau au soleil. | | |
+extend | verb | prolonger / étendre | | | ex-TEND | /ɪkˈstend/ | temps | They extended the deadline. | Ils ont prolongé la date limite. | | |
+extract | verb | extraire | | take out | ex-TRACT | /ɪkˈstrækt/ | santé | The dentist extracted my tooth. | Le dentiste m'a arraché une dent. | | |
+fade | verb | s'estomper / pâlir | | | | /feɪd/ | couleurs | The colours faded in the sun. | Les couleurs ont pâli au soleil. | | |
+fasten | verb | attacher | | | FAS-ten | /ˈfæsən/ | transports | Fasten your seat belt. | Attachez votre ceinture. | | |
+flee | verb | fuir / s'enfuir | | run away | | /fliː/ | mouvement | Thousands fled the war. | Des milliers de personnes ont fui la guerre. | | |
+forbid | verb | interdire | | ban | for-BID | /fɚˈbɪd/ | communication | Smoking is forbidden here. | Il est interdit de fumer ici. | | |
+forecast | verb | prévoir | météo, chiffres | predict | FORE-cast | /ˈfɔːrkæst/ | météo | They forecast rain for tomorrow. | Ils prévoient de la pluie pour demain. | | |
+frown | verb | froncer les sourcils | | | | /fraʊn/ | émotions | Why are you frowning? | Pourquoi tu fronces les sourcils ? | | |
+fulfil | verb | réaliser / remplir | un rêve, une condition | fulfill | ful-FIL | /fʊlˈfɪl/ | émotions | She fulfilled her dream. | Elle a réalisé son rêve. | | |
+generate | verb | générer / produire | | produce | GEN-er-ate | /ˈdʒenəreɪt/ | tech | Wind turbines generate electricity. | Les éoliennes produisent de l'électricité. | | |
+glance | verb | jeter un coup d'œil | | | | /ɡlæns/ | quotidien | She glanced at her watch. | Elle a jeté un coup d'œil à sa montre. | | |
+grasp | verb | saisir / comprendre | | grab | | /ɡræsp/ | mouvement; école | I didn't grasp what he meant. | Je n'ai pas saisi ce qu'il voulait dire. | | |
+guarantee | verb | garantir | | | guar-an-TEE | /ˌɡerənˈtiː/ | shopping | We guarantee the quality. | Nous garantissons la qualité. | | |
+handle | verb | gérer / manier | | deal with | HAN-dle | /ˈhændl̩/ | travail | She handled the situation well. | Elle a bien géré la situation. | | |
+harm | verb | nuire / faire du mal | | hurt | | /hɑːrm/ | santé | Smoking harms your health. | Fumer nuit à la santé. | | |
+heal | verb | guérir / cicatriser | | | | /hiːl/ | santé | The cut healed quickly. | La coupure a vite cicatrisé. | | |
+highlight | verb | souligner / surligner | | | HIGH-light | /ˈhaɪlaɪt/ | école | Highlight the key words. | Surligne les mots-clés. | | |
+illustrate | verb | illustrer | | | IL-lus-trate | /ˈɪləstreɪt/ | école | This example illustrates the problem. | Cet exemple illustre le problème. | | |
+imitate | verb | imiter | | copy | IM-i-tate | /ˈɪmɪteɪt/ | communication | He can imitate his teacher's voice. | Il sait imiter la voix de son prof. | | |
+imply | verb | sous-entendre / impliquer | | suggest | im-PLY | /ɪmˈplaɪ/ | communication | What are you implying? | Qu'est-ce que tu sous-entends ? | | |
+impose | verb | imposer | | | im-POSE | /ɪmˈpoʊz/ | travail | They imposed new rules. | Ils ont imposé de nouvelles règles. | | |
+indicate | verb | indiquer | | show | IN-di-cate | /ˈɪndɪkeɪt/ | communication | The sign indicates the exit. | Le panneau indique la sortie. | | |
+inherit | verb | hériter | | | in-HER-it | /ɪnˈherɪt/ | famille; argent | She inherited a house. | Elle a hérité d'une maison. | | |
+insert | verb | insérer | | put in | in-SERT | /ɪnˈsɝːt/ | tech | Insert your card here. | Insérez votre carte ici. | | |
+inspect | verb | inspecter | | check | in-SPECT | /ɪnˈspekt/ | travail | They inspected the building. | Ils ont inspecté le bâtiment. | | |
+interfere | verb | se mêler / interférer | | | in-ter-FERE | /ˌɪntɚˈfɪr/ | communication | Don't interfere in my life. | Ne te mêle pas de ma vie. | | |
+interpret | verb | interpréter | | | in-TER-pret | /ɪnˈtɝːprɪt/ | communication | How do you interpret this? | Comment interprètes-tu ça ? | | |
+investigate | verb | enquêter | | look into | in-VES-ti-gate | /ɪnˈvestɪɡeɪt/ | travail | The police are investigating. | La police enquête. | | |
+isolate | verb | isoler | | | I-so-late | /ˈaɪsəleɪt/ | santé | The patient was isolated. | Le patient a été isolé. | | |
+justify | verb | justifier | | | JUS-ti-fy | /ˈdʒʌstɪfaɪ/ | communication | How can you justify that? | Comment peux-tu justifier ça ? | | |
+kneel | verb | s'agenouiller | | | | /niːl/ | mouvement; corps | He knelt down to tie his shoe. | Il s'est agenouillé pour lacer sa chaussure. | | |
+launch | verb | lancer | un produit, une fusée | | | /lɑːntʃ/ | travail; tech | They launched a new phone. | Ils ont lancé un nouveau téléphone. | | |
+lean | verb | se pencher / s'appuyer | | | | /liːn/ | mouvement | Don't lean out of the window. | Ne te penche pas par la fenêtre. | | |
+leap | verb | bondir / sauter | | jump | | /liːp/ | mouvement | The cat leapt onto the table. | Le chat a bondi sur la table. | | |
+locate | verb | localiser / situer | | find | LO-cate | /ˈloʊkeɪt/ | tech; ville | The hotel is located near the beach. | L'hôtel est situé près de la plage. | | |
+maintain | verb | maintenir / entretenir | | keep | main-TAIN | /meɪnˈteɪn/ | maison | The garden is well maintained. | Le jardin est bien entretenu. | | |
+merge | verb | fusionner | | combine | | /mɝːdʒ/ | travail; tech | The two companies merged. | Les deux entreprises ont fusionné. | | |
+migrate | verb | migrer | | | MI-grate | /ˈmaɪɡreɪt/ | animaux; voyage | Birds migrate south in winter. | Les oiseaux migrent vers le sud en hiver. | | |
+mislead | verb | induire en erreur / tromper | | | mis-LEAD | /mɪsˈliːd/ | communication | The advert is misleading. | La pub est trompeuse. | | |
+modify | verb | modifier | un objet, un texte | | MOD-i-fy | /ˈmɑːdɪfaɪ/ | tech | You can modify the settings. | Tu peux modifier les réglages. | | |
+monitor | verb | surveiller / suivre | | watch | MON-i-tor | /ˈmɑːnɪtɚ/ | santé; tech | Doctors are monitoring her heart. | Les médecins surveillent son cœur. | | ≠ moniteur (= instructor) |
+motivate | verb | motiver | | | MO-ti-vate | /ˈmoʊtɪveɪt/ | travail; école | What motivates you? | Qu'est-ce qui te motive ? | | |
+multiply | verb | multiplier | | | MUL-ti-ply | /ˈmʌltɪplaɪ/ | nombres | Multiply three by four. | Multiplie trois par quatre. | | |
+neglect | verb | négliger | | | ne-GLECT | /nɪˈɡlekt/ | quotidien | Don't neglect your health. | Ne néglige pas ta santé. | | |
+negotiate | verb | négocier | | | ne-GO-ti-ate | /nɪˈɡoʊʃieɪt/ | travail; argent | We negotiated a better price. | Nous avons négocié un meilleur prix. | | |
+nominate | verb | nommer / sélectionner | pour un prix | | NOM-i-nate | /ˈnɑːmɪneɪt/ | loisirs | The film was nominated for an Oscar. | Le film a été nommé aux Oscars. | | |
+notify | verb | avertir / notifier | | inform | NO-ti-fy | /ˈnoʊtɪfaɪ/ | communication | We'll notify you by email. | Nous vous préviendrons par e-mail. | | |
+occupy | verb | occuper | | | OC-cu-py | /ˈɑːkjəpaɪ/ | quotidien | Is this seat occupied? | Cette place est occupée ? | | |
+offend | verb | offenser / vexer | | upset | of-FEND | /əˈfend/ | émotions | I didn't mean to offend you. | Je ne voulais pas te vexer. | | |
+oppose | verb | s'opposer à | | be against | op-POSE | /əˈpoʊz/ | communication | Many people oppose the plan. | Beaucoup de gens s'opposent au projet. | | |
+outline | verb | exposer dans les grandes lignes | | | OUT-line | /ˈaʊtlaɪn/ | travail | Let me outline the plan. | Laissez-moi présenter le plan dans les grandes lignes. | | |
+overcome | verb | surmonter | | get over | o-ver-COME | /ˌoʊvɚˈkʌm/ | émotions | She overcame her fear of flying. | Elle a surmonté sa peur de l'avion. | | |
+overlook | verb | négliger / donner sur | | | o-ver-LOOK | /ˌoʊvɚˈlʊk/ | maison | The room overlooks the sea. | La chambre donne sur la mer. | | |
+overtake | verb | doubler / dépasser | en voiture | pass | o-ver-TAKE | /ˌoʊvɚˈteɪk/ | transports | Don't overtake on a bend. | Ne double pas dans un virage. | | |

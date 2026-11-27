@@ -1,0 +1,94 @@
+# B2 — lot 9 : noms (ville, logement, voyage, cuisine, sport, justice)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+aisle | noun | allée / couloir | supermarché, avion | | | /aɪl/ | shopping; transports | Can I have an aisle seat? | Je peux avoir une place côté couloir ? | | |
+attic | noun | grenier | | loft | AT-tic | /ˈætɪk/ | maison | The old toys are in the attic. | Les vieux jouets sont au grenier. | | |
+basement | noun | sous-sol | | | BASE-ment | /ˈbeɪsmənt/ | maison | The laundry room is in the basement. | La buanderie est au sous-sol. | | |
+buffet | noun | buffet | repas | | buf-FET | /bəˈfeɪ/ | nourriture | Breakfast is a buffet. | Le petit-déjeuner est sous forme de buffet. | | |
+cashier | noun | caissier | | | cash-IER | /kæˈʃɪr/ | shopping; travail | Pay the cashier. | Payez à la caisse. | | |
+cellar | noun | cave | | | CEL-lar | /ˈselɚ/ | maison | He keeps his wine in the cellar. | Il garde son vin à la cave. | | |
+checkout | noun | caisse | de magasin | till | CHECK-out | /ˈtʃekaʊt/ | shopping | There's a long queue at the checkout. | Il y a une longue file à la caisse. | | |
+chimney | noun | cheminée | le conduit | | CHIM-ney | /ˈtʃɪmni/ | maison | Smoke was coming out of the chimney. | De la fumée sortait de la cheminée. | | |
+commuter | noun | navetteur / banlieusard | | | com-MUT-er | /kəˈmjuːtɚ/ | transports | The train was full of commuters. | Le train était plein de gens qui allaient au travail. | | |
+cottage | noun | petite maison de campagne | | | COT-tage | /ˈkɑːtɪdʒ/ | maison | We rented a cottage in Wales. | Nous avons loué une petite maison au pays de Galles. | | |
+courtyard | noun | cour | intérieure | | COURT-yard | /ˈkɔːrtjɑːrd/ | maison | The hotel has a lovely courtyard. | L'hôtel a une jolie cour intérieure. | | |
+crossroads | noun | carrefour | | intersection | CROSS-roads | /ˈkrɑːsroʊdz/ | transports; ville | Turn left at the crossroads. | Tourne à gauche au carrefour. | | |
+cuisine | noun | cuisine | l'art culinaire | | cui-SINE | /kwɪˈziːn/ | nourriture | I love Japanese cuisine. | J'adore la cuisine japonaise. | | |
+cutlery | noun | couverts | | silverware | CUT-ler-y | /ˈkʌtləri/ | maison; nourriture | Put the cutlery on the table. | Mets les couverts sur la table. | | |
+detour | noun | détour / déviation | | diversion | DE-tour | /ˈdiːtʊr/ | transports | We had to make a detour. | Nous avons dû faire un détour. | | |
+dormitory | noun | dortoir / résidence universitaire | | dorm | DOR-mi-to-ry | /ˈdɔːrmətɔːri/ | école | Students sleep in a dormitory. | Les élèves dorment dans un dortoir. | | |
+driveway | noun | allée | devant une maison | | DRIVE-way | /ˈdraɪvweɪ/ | maison | Park in the driveway. | Gare-toi dans l'allée. | | |
+escalator | noun | escalator / escalier mécanique | | | ES-ca-la-tor | /ˈeskəleɪtɚ/ | ville; shopping | Take the escalator to the first floor. | Prends l'escalator jusqu'au premier étage. | | |
+gutter | noun | gouttière / caniveau | | | GUT-ter | /ˈɡʌtɚ/ | maison; ville | The gutters are full of leaves. | Les gouttières sont pleines de feuilles. | | |
+hedge | noun | haie | | | | /hedʒ/ | maison; nature | He's cutting the hedge. | Il taille la haie. | | |
+hitchhiker | noun | auto-stoppeur | | | HITCH-hik-er | /ˈhɪtʃhaɪkɚ/ | voyage | We picked up a hitchhiker. | Nous avons pris un auto-stoppeur. | | |
+itinerary | noun | itinéraire / programme | d'un voyage | | i-TIN-er-ar-y | /aɪˈtɪnəreri/ | voyage | Here's our itinerary for the trip. | Voici notre programme pour le voyage. | | |
+junction | noun | carrefour / embranchement | | | JUNC-tion | /ˈdʒʌŋkʃən/ | transports | Leave the motorway at junction 5. | Quitte l'autoroute à la sortie 5. | | |
+kerb | noun | bord du trottoir | | curb | | /kɝːb/ | ville | The car hit the kerb. | La voiture a heurté le trottoir. | | |
+lane | noun | voie / ruelle | | | | /leɪn/ | transports; ville | Stay in the left lane. | Reste sur la voie de gauche. | | |
+lawn | noun | pelouse / gazon | | grass | | /lɑːn/ | maison; nature | Keep off the lawn. | Ne marchez pas sur la pelouse. | | |
+layover | noun | escale | | stopover | LAY-o-ver | /ˈleɪoʊvɚ/ | voyage; transports | We have a three-hour layover in Dubai. | Nous avons une escale de trois heures à Dubaï. | | |
+leaflet | noun | prospectus / tract | | flyer | LEAF-let | /ˈliːflət/ | communication | They handed out leaflets in the street. | Ils distribuaient des tracts dans la rue. | | |
+lodge | noun | pavillon / chalet | | | | /lɑːdʒ/ | voyage | We stayed in a ski lodge. | Nous avons séjourné dans un chalet de ski. | | |
+loft | noun | loft / combles | | attic | | /lɑːft/ | maison | They converted the loft into a bedroom. | Ils ont aménagé les combles en chambre. | | |
+mansion | noun | manoir / demeure | | | MAN-sion | /ˈmænʃən/ | maison | He lives in a huge mansion. | Il vit dans un immense manoir. | | |
+motel | noun | motel | | | mo-TEL | /moʊˈtel/ | voyage | We spent the night in a motel. | Nous avons passé la nuit dans un motel. | | |
+outskirts | noun | périphérie / abords | d'une ville | suburbs | OUT-skirts | /ˈaʊtskɝːts/ | ville | They live on the outskirts of Paris. | Ils habitent en périphérie de Paris. | | |
+pedestrian | noun | piéton | | | pe-DES-tri-an | /pəˈdestriən/ | ville; transports | This street is for pedestrians only. | Cette rue est réservée aux piétons. | | |
+porch | noun | porche / véranda | | | | /pɔːrtʃ/ | maison | They were sitting on the porch. | Ils étaient assis sous le porche. | | |
+pothole | noun | nid-de-poule | | | POT-hole | /ˈpɑːthoʊl/ | transports | The road is full of potholes. | La route est pleine de nids-de-poule. | | |
+premises | noun | locaux | | | PREM-is-es | /ˈpremɪsɪz/ | travail | No smoking on the premises. | Interdit de fumer dans les locaux. | | |
+rail | noun | rail / train / rampe | | | | /reɪl/ | transports | Travel by rail is more relaxing. | Voyager en train est plus reposant. | | |
+rehearsal | noun | répétition | théâtre, musique | | re-HEARS-al | /rɪˈhɝːsəl/ | loisirs | We have a rehearsal tonight. | Nous avons une répétition ce soir. | | |
+renovation | noun | rénovation / travaux | | | ren-o-VA-tion | /ˌrenəˈveɪʃən/ | maison | The museum is closed for renovation. | Le musée est fermé pour travaux. | | |
+resort | noun | station / complexe touristique | | | re-SORT | /rɪˈzɔːrt/ | voyage | It's a popular ski resort. | C'est une station de ski très prisée. | | |
+roundabout | noun | rond-point | | traffic circle | ROUND-a-bout | /ˈraʊndəbaʊt/ | transports | Take the second exit at the roundabout. | Prends la deuxième sortie au rond-point. | | |
+shortcut | noun | raccourci | | | SHORT-cut | /ˈʃɔːrtkʌt/ | transports; tech | Let's take a shortcut through the park. | Prenons un raccourci par le parc. | | |
+skyline | noun | silhouette des toits / horizon urbain | | | SKY-line | /ˈskaɪlaɪn/ | ville | The New York skyline at night. | La silhouette de New York la nuit. | | |
+spa | noun | spa / station thermale | | | | /spɑː/ | santé; loisirs | We spent a weekend at a spa. | Nous avons passé un week-end dans un spa. | | |
+stall | noun | stand / étal | | stand | | /stɑːl/ | shopping | She has a fruit stall at the market. | Elle tient un étal de fruits au marché. | | |
+storey | noun | étage | d'un bâtiment | story; floor | STO-rey | /ˈstɔːri/ | ville; maison | It's a ten-storey building. | C'est un immeuble de dix étages. | | |
+terrace | noun | terrasse | | | TER-race | /ˈterəs/ | maison; loisirs | Let's have lunch on the terrace. | Déjeunons en terrasse. | | |
+toll | noun | péage / bilan | | | | /toʊl/ | transports | We paid the toll on the motorway. | Nous avons payé le péage sur l'autoroute. | | |
+voucher | noun | bon / coupon | | coupon | VOUCH-er | /ˈvaʊtʃɚ/ | shopping | I got a gift voucher. | J'ai reçu un bon d'achat. | | |
+wallpaper | noun | papier peint / fond d'écran | | | WALL-pa-per | /ˈwɑːlpeɪpɚ/ | maison; tech | We chose a flowery wallpaper. | Nous avons choisi un papier peint à fleurs. | | |
+warehouse | noun | entrepôt | | | WARE-house | /ˈwerhaʊs/ | travail | The goods are stored in a warehouse. | Les marchandises sont stockées dans un entrepôt. | | |
+yard | noun | cour / jardin | | | | /jɑːrd/ | maison | The kids are playing in the yard. | Les enfants jouent dans la cour. | | |
+appetiser | noun | entrée / amuse-bouche | | appetizer; starter | AP-pe-tis-er | /ˈæpɪtaɪzɚ/ | nourriture | Would you like an appetiser? | Voulez-vous une entrée ? | | |
+batter | noun | pâte | à crêpes, à frire | | BAT-ter | /ˈbætɚ/ | nourriture | Mix the pancake batter. | Mélange la pâte à crêpes. | | |
+broth | noun | bouillon | | stock | | /brɑːθ/ | nourriture | A bowl of chicken broth. | Un bol de bouillon de poulet. | | |
+crumb | noun | miette | | | | /krʌm/ | nourriture | There are crumbs all over the table. | Il y a des miettes partout sur la table. | | |
+dough | noun | pâte | à pain, à pizza | | | /doʊ/ | nourriture | Knead the dough for ten minutes. | Pétris la pâte pendant dix minutes. | | |
+grill | noun | gril / barbecue | | | | /ɡrɪl/ | nourriture | Cook the fish on the grill. | Fais cuire le poisson sur le gril. | | |
+herb | noun | herbe aromatique | | | | /ɝːb/ | nourriture | Add some fresh herbs. | Ajoute des herbes fraîches. | | |
+leftovers | noun | restes | d'un repas | | LEFT-o-vers | /ˈleftoʊvɚz/ | nourriture | We ate the leftovers for lunch. | Nous avons mangé les restes à midi. | | |
+loaf | noun | pain | une miche | | | /loʊf/ | nourriture | Buy a loaf of bread. | Achète un pain. | | |
+pastry | noun | pâtisserie / pâte | | | PAS-try | /ˈpeɪstri/ | nourriture | French pastries are the best. | Les pâtisseries françaises sont les meilleures. | | |
+portion | noun | portion / part | | serving | POR-tion | /ˈpɔːrʃən/ | nourriture | The portions are huge here. | Les portions sont énormes ici. | | |
+seasoning | noun | assaisonnement | | | SEA-son-ing | /ˈsiːzənɪŋ/ | nourriture | Check the seasoning. | Vérifie l'assaisonnement. | | |
+spice | noun | épice | | | | /spaɪs/ | nourriture | Indian food uses a lot of spices. | La cuisine indienne utilise beaucoup d'épices. | | |
+stew | noun | ragoût | | | | /stuː/ | nourriture | Beef stew is perfect in winter. | Le ragoût de bœuf est parfait en hiver. | | |
+vinegar | noun | vinaigre | | | VIN-e-gar | /ˈvɪnɪɡɚ/ | nourriture | Add oil and vinegar. | Ajoute de l'huile et du vinaigre. | | |
+yeast | noun | levure | | | | /jiːst/ | nourriture | You need yeast to make bread. | Il faut de la levure pour faire du pain. | | |
+athlete | noun | athlète / sportif | | | ATH-lete | /ˈæθliːt/ | sport | She's a professional athlete. | C'est une athlète professionnelle. | | |
+defender | noun | défenseur | | | de-FEND-er | /dɪˈfendɚ/ | sport | He plays as a defender. | Il joue en défense. | | |
+goalkeeper | noun | gardien de but | | goalie | GOAL-keep-er | /ˈɡoʊlkiːpɚ/ | sport | The goalkeeper saved a penalty. | Le gardien a arrêté un penalty. | | |
+lap | noun | tour / genoux | piste ; cuisses | | | /læp/ | sport; corps | He ran ten laps of the track. | Il a fait dix tours de piste. | | |
+referee | noun | arbitre | | umpire | ref-er-EE | /ˌrefəˈriː/ | sport | The referee gave a red card. | L'arbitre a donné un carton rouge. | | |
+spectator | noun | spectateur | | | SPEC-ta-tor | /ˈspekteɪtɚ/ | sport; loisirs | 50,000 spectators watched the match. | 50 000 spectateurs ont assisté au match. | | |
+trophy | noun | trophée / coupe | | cup | TRO-phy | /ˈtroʊfi/ | sport | They lifted the trophy. | Ils ont soulevé le trophée. | | |
+workout | noun | séance de sport / entraînement | | | WORK-out | /ˈwɝːkaʊt/ | sport; santé | I do a workout every morning. | Je fais une séance de sport chaque matin. | | |
+arrest | noun | arrestation | | | ar-REST | /əˈrest/ | ville | Police made three arrests. | La police a procédé à trois arrestations. | | |
+bail | noun | caution | judiciaire | | | /beɪl/ | travail | He was released on bail. | Il a été libéré sous caution. | | |
+culprit | noun | coupable / responsable | la personne | | CUL-prit | /ˈkʌlprɪt/ | ville | The police caught the culprit. | La police a attrapé le coupable. | | |
+defendant | noun | accusé / prévenu | | | de-FEND-ant | /dɪˈfendənt/ | travail | The defendant pleaded not guilty. | L'accusé a plaidé non coupable. | | |
+hostage | noun | otage | | | HOS-tage | /ˈhɑːstɪdʒ/ | ville | They took three people hostage. | Ils ont pris trois personnes en otage. | | |
+jury | noun | jury | | | JU-ry | /ˈdʒʊri/ | travail | The jury found him guilty. | Le jury l'a déclaré coupable. | | |
+kidnapping | noun | enlèvement | | abduction | KID-nap-ping | /ˈkɪdnæpɪŋ/ | ville | The kidnapping shocked the country. | L'enlèvement a choqué le pays. | | |
+lawsuit | noun | procès / poursuite judiciaire | | case | LAW-suit | /ˈlɑːsuːt/ | travail | They filed a lawsuit. | Ils ont intenté un procès. | | |
+offender | noun | délinquant / contrevenant | | criminal | of-FEND-er | /əˈfendɚ/ | ville | Young offenders need help. | Les jeunes délinquants ont besoin d'aide. | | |
+prosecutor | noun | procureur | | | PROS-e-cu-tor | /ˈprɑːsɪkjuːtɚ/ | travail | The prosecutor asked for ten years. | Le procureur a requis dix ans. | | |
+ransom | noun | rançon | | | RAN-som | /ˈrænsəm/ | argent | They demanded a ransom. | Ils ont exigé une rançon. | | |
+robbery | noun | vol / braquage | | hold-up | ROB-ber-y | /ˈrɑːbəri/ | ville | There was a bank robbery. | Il y a eu un braquage de banque. | | |
+smuggling | noun | contrebande / trafic | | trafficking | SMUG-gling | /ˈsmʌɡlɪŋ/ | ville; voyage | He was arrested for drug smuggling. | Il a été arrêté pour trafic de drogue. | | |
+verdict | noun | verdict | | | VER-dict | /ˈvɝːdɪkt/ | travail | The jury reached a verdict. | Le jury a rendu son verdict. | | |
+warrant | noun | mandat | d'arrêt, de perquisition | | WAR-rant | /ˈwɔːrənt/ | travail | Police have a warrant for his arrest. | La police a un mandat d'arrêt contre lui. | | |

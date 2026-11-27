@@ -1,0 +1,120 @@
+# B2 — lot 2 : verbes (p → z) et verbes de gestes
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+participate | verb | participer | | take part | par-TIC-i-pate | /pɑːrˈtɪsɪpeɪt/ | loisirs; école | Everyone can participate. | Tout le monde peut participer. | | |
+persist | verb | persister / s'obstiner | | carry on | per-SIST | /pɚˈsɪst/ | caractère | If the pain persists, see a doctor. | Si la douleur persiste, consulte un médecin. | | |
+possess | verb | posséder | une qualité, soutenu | own | pos-SESS | /pəˈzes/ | argent | He possesses great talent. | Il possède un grand talent. | | |
+postpone | verb | reporter / ajourner | | put off | post-PONE | /poʊstˈpoʊn/ | temps | The match was postponed. | Le match a été reporté. | | |
+praise | verb | féliciter / faire l'éloge de | | | | /preɪz/ | communication | The teacher praised her work. | Le prof a félicité son travail. | | |
+proceed | verb | poursuivre / procéder | | go on | pro-CEED | /prəˈsiːd/ | travail | Please proceed to gate 12. | Veuillez vous rendre à la porte 12. | | |
+prohibit | verb | interdire | officiellement | ban | pro-HIB-it | /proʊˈhɪbɪt/ | ville | Parking is prohibited here. | Le stationnement est interdit ici. | | |
+promote | verb | promouvoir | | | pro-MOTE | /prəˈmoʊt/ | travail | She was promoted to manager. | Elle a été promue responsable. | | |
+propose | verb | proposer / demander en mariage | | suggest | pro-POSE | /prəˈpoʊz/ | communication; famille | He proposed to her in Paris. | Il l'a demandée en mariage à Paris. | | |
+provoke | verb | provoquer | | cause | pro-VOKE | /prəˈvoʊk/ | émotions | His words provoked anger. | Ses paroles ont provoqué la colère. | | |
+pursue | verb | poursuivre | un but | follow | pur-SUE | /pɚˈsuː/ | travail | She wants to pursue a career in law. | Elle veut faire carrière dans le droit. | | |
+qualify | verb | se qualifier / obtenir son diplôme | | | QUAL-i-fy | /ˈkwɑːlɪfaɪ/ | sport; école | France qualified for the final. | La France s'est qualifiée pour la finale. | | |
+quote | verb | citer | | cite | | /kwoʊt/ | communication | He quoted Shakespeare. | Il a cité Shakespeare. | | |
+reassure | verb | rassurer | | | re-as-SURE | /ˌriːəˈʃʊr/ | émotions | The doctor reassured me. | Le médecin m'a rassuré. | | |
+recall | verb | se rappeler / rappeler | | remember | re-CALL | /rɪˈkɑːl/ | communication | I can't recall his name. | Je n'arrive pas à me rappeler son nom. | | |
+recruit | verb | recruter | | hire | re-CRUIT | /rɪˈkruːt/ | travail | We're recruiting new staff. | Nous recrutons du personnel. | | |
+refer | verb | faire référence / orienter | | | re-FER | /rɪˈfɝː/ | communication; santé | My doctor referred me to a specialist. | Mon médecin m'a orienté vers un spécialiste. | | |
+reflect | verb | refléter / réfléchir | | | re-FLECT | /rɪˈflekt/ | nature | The lake reflects the mountains. | Le lac reflète les montagnes. | | |
+regain | verb | retrouver / regagner | | get back | re-GAIN | /rɪˈɡeɪn/ | santé | She regained consciousness. | Elle a repris connaissance. | | |
+regulate | verb | réguler / réglementer | | control | REG-u-late | /ˈreɡjəleɪt/ | travail | The law regulates prices. | La loi réglemente les prix. | | |
+reinforce | verb | renforcer | | strengthen | re-in-FORCE | /ˌriːɪnˈfɔːrs/ | maison | They reinforced the walls. | Ils ont renforcé les murs. | | |
+relate | verb | se rapporter / s'identifier | | | re-LATE | /rɪˈleɪt/ | émotions | I can relate to that. | Je comprends tout à fait ce que tu ressens. | | |
+relieve | verb | soulager | | ease | re-LIEVE | /rɪˈliːv/ | santé | This will relieve the pain. | Ça va soulager la douleur. | | |
+renew | verb | renouveler | | | re-NEW | /rɪˈnuː/ | voyage | I need to renew my passport. | Je dois renouveler mon passeport. | | |
+renovate | verb | rénover | | do up | REN-o-vate | /ˈrenəveɪt/ | maison | They renovated an old farm. | Ils ont rénové une vieille ferme. | | |
+repay | verb | rembourser | une dette | pay back | re-PAY | /rɪˈpeɪ/ | argent | I'll repay the loan in two years. | Je rembourserai le prêt en deux ans. | | |
+resemble | verb | ressembler à | | look like | re-SEM-ble | /rɪˈzembəl/ | description | She resembles her grandmother. | Elle ressemble à sa grand-mère. | | |
+resent | verb | en vouloir à / mal supporter | | | re-SENT | /rɪˈzent/ | émotions | He resents his brother's success. | Il en veut à son frère d'avoir réussi. | | ≠ ressentir (= feel) |
+reserve | verb | réserver / garder | | book | re-SERVE | /rɪˈzɝːv/ | voyage | This table is reserved. | Cette table est réservée. | | |
+resist | verb | résister | | | re-SIST | /rɪˈzɪst/ | caractère | I couldn't resist the cake. | Je n'ai pas pu résister au gâteau. | | |
+resolve | verb | résoudre | un conflit | solve; sort out | re-SOLVE | /rɪˈzɑːlv/ | travail | The problem was resolved. | Le problème a été résolu. | | |
+restore | verb | restaurer / rétablir | | | re-STORE | /rɪˈstɔːr/ | maison | They restored the old church. | Ils ont restauré la vieille église. | | |
+restrict | verb | restreindre / limiter | | limit | re-STRICT | /rɪˈstrɪkt/ | quotidien | Access is restricted to staff. | L'accès est réservé au personnel. | | |
+resume | verb | reprendre | après une pause | continue | re-SUME | /rɪˈzuːm/ | travail | The meeting will resume at two. | La réunion reprendra à quatorze heures. | | ≠ résumer (= summarise) |
+retain | verb | conserver / retenir | | keep | re-TAIN | /rɪˈteɪn/ | école | I can't retain all this information. | Je n'arrive pas à retenir toutes ces infos. | | |
+retrieve | verb | récupérer | | get back | re-TRIEVE | /rɪˈtriːv/ | tech | I retrieved the deleted files. | J'ai récupéré les fichiers supprimés. | | |
+reverse | verb | inverser / faire marche arrière | | back up | re-VERSE | /rɪˈvɝːs/ | transports | Reverse into the parking space. | Gare-toi en marche arrière. | | |
+revise | verb | réviser | un examen, un texte | | re-VISE | /rɪˈvaɪz/ | école | I need to revise for my exam. | Je dois réviser pour mon examen. | | |
+reward | verb | récompenser | | | re-WARD | /rɪˈwɔːrd/ | travail | Hard work is always rewarded. | Le travail est toujours récompensé. | | |
+rob | verb | voler / cambrioler | une personne, une banque | | | /rɑːb/ | ville | Two men robbed the bank. | Deux hommes ont braqué la banque. | | |
+sacrifice | verb | sacrifier | | give up | SAC-ri-fice | /ˈsækrɪfaɪs/ | famille | She sacrificed her career for her kids. | Elle a sacrifié sa carrière pour ses enfants. | | |
+scan | verb | scanner / parcourir | | | | /skæn/ | tech | Scan the QR code. | Scanne le QR code. | | |
+scatter | verb | éparpiller / disperser | | spread | SCAT-ter | /ˈskætɚ/ | maison | Toys were scattered on the floor. | Des jouets étaient éparpillés par terre. | | |
+secure | verb | obtenir / sécuriser | | get | se-CURE | /səˈkjʊr/ | travail | She secured a place at Oxford. | Elle a obtenu une place à Oxford. | | |
+seize | verb | saisir / s'emparer de | | grab | | /siːz/ | mouvement | Seize the opportunity! | Saisis l'occasion ! | | |
+shrink | verb | rétrécir | | | | /ʃrɪŋk/ | vêtements | My jumper shrank in the wash. | Mon pull a rétréci au lavage. | | |
+slam | verb | claquer | une porte | bang | | /slæm/ | maison | Don't slam the door! | Ne claque pas la porte ! | | |
+slide | verb | glisser | | slip | | /slaɪd/ | mouvement | The kids slid down the hill. | Les enfants ont glissé en bas de la colline. | | |
+smash | verb | fracasser / briser | | break | | /smæʃ/ | quotidien | He smashed the window. | Il a fracassé la vitre. | | |
+soak | verb | tremper | | | | /soʊk/ | maison; météo | Soak the beans overnight. | Fais tremper les haricots toute la nuit. | | |
+specify | verb | préciser / spécifier | | | SPEC-i-fy | /ˈspesɪfaɪ/ | communication | Please specify the size. | Veuillez préciser la taille. | | |
+spoil | verb | gâcher / gâter | | ruin | | /spɔɪl/ | famille; loisirs | Don't spoil the ending! | Ne gâche pas la fin ! | | |
+sponsor | verb | parrainer / sponsoriser | | | SPON-sor | /ˈspɑːnsɚ/ | sport; argent | A bank sponsors the team. | Une banque sponsorise l'équipe. | | |
+stab | verb | poignarder | | | | /stæb/ | ville | He was stabbed in the street. | Il a été poignardé dans la rue. | | |
+stimulate | verb | stimuler | | | STIM-u-late | /ˈstɪmjəleɪt/ | école; santé | Reading stimulates the brain. | La lecture stimule le cerveau. | | |
+strengthen | verb | renforcer / fortifier | | | STRENGTH-en | /ˈstreŋθən/ | sport; santé | These exercises strengthen your back. | Ces exercices renforcent le dos. | | |
+submit | verb | soumettre / remettre | | hand in | sub-MIT | /səbˈmɪt/ | travail; école | Submit your application by Friday. | Envoyez votre candidature avant vendredi. | | |
+subscribe | verb | s'abonner | | sign up | sub-SCRIBE | /səbˈskraɪb/ | tech | Subscribe to our channel! | Abonnez-vous à notre chaîne ! | | |
+substitute | verb | remplacer / substituer | | replace | SUB-sti-tute | /ˈsʌbstɪtuːt/ | nourriture | You can substitute butter with oil. | Tu peux remplacer le beurre par de l'huile. | | |
+sue | verb | poursuivre en justice | | | | /suː/ | travail | She sued the company. | Elle a poursuivi l'entreprise en justice. | | |
+summarise | verb | résumer | | summarize | SUM-ma-rise | /ˈsʌməraɪz/ | école | Summarise the text in 50 words. | Résume le texte en 50 mots. | | |
+supervise | verb | superviser / surveiller | | oversee | SU-per-vise | /ˈsuːpɚvaɪz/ | travail | She supervises a team of ten. | Elle encadre une équipe de dix personnes. | | |
+surrender | verb | se rendre / capituler | | give up | sur-REN-der | /səˈrendɚ/ | quotidien | The army surrendered. | L'armée a capitulé. | | |
+survey | verb | interroger / sonder | | | sur-VEY | /sɚˈveɪ/ | communication | We surveyed 500 customers. | Nous avons interrogé 500 clients. | | |
+suspend | verb | suspendre | | | sus-PEND | /səˈspend/ | école; sport | He was suspended from school. | Il a été exclu temporairement de l'école. | | |
+sweep | verb | balayer | | | | /swiːp/ | maison | Can you sweep the kitchen floor? | Tu peux balayer la cuisine ? | | |
+swell | verb | gonfler / enfler | | | | /swel/ | santé; corps | My ankle has swollen. | Ma cheville a enflé. | | |
+tackle | verb | s'attaquer à / plaquer | un problème | deal with | TACK-le | /ˈtækəl/ | travail; sport | We must tackle climate change. | Nous devons nous attaquer au changement climatique. | | |
+tease | verb | taquiner | | | | /tiːz/ | personnes | Stop teasing your sister! | Arrête de taquiner ta sœur ! | | |
+tempt | verb | tenter | séduire | | | /tempt/ | émotions | Are you tempted? | Ça te tente ? | | |
+tolerate | verb | tolérer | | put up with | TOL-er-ate | /ˈtɑːləreɪt/ | caractère | I won't tolerate this behaviour. | Je ne tolérerai pas ce comportement. | | |
+trace | verb | retrouver / retracer | | track down | | /treɪs/ | communication | Police traced the call. | La police a localisé l'appel. | | |
+transform | verb | transformer | complètement | change | trans-FORM | /trænsˈfɔːrm/ | quotidien | The new law transformed the city. | La nouvelle loi a transformé la ville. | | |
+transmit | verb | transmettre | un signal, une maladie | pass on | trans-MIT | /trænzˈmɪt/ | tech; santé | Mosquitoes transmit malaria. | Les moustiques transmettent le paludisme. | | |
+tremble | verb | trembler | | shake | TREM-ble | /ˈtrembəl/ | émotions | Her hands were trembling. | Ses mains tremblaient. | | |
+trigger | verb | déclencher | | set off | TRIG-ger | /ˈtrɪɡɚ/ | quotidien | Stress can trigger headaches. | Le stress peut déclencher des maux de tête. | | |
+undergo | verb | subir | une opération | go through | un-der-GO | /ˌʌndɚˈɡoʊ/ | santé | He underwent surgery. | Il a subi une opération. | | |
+unite | verb | unir / s'unir | | join together | u-NITE | /juˈnaɪt/ | personnes | The tragedy united the country. | La tragédie a uni le pays. | | |
+vanish | verb | disparaître | brusquement | disappear | VAN-ish | /ˈvænɪʃ/ | quotidien | The cat vanished. | Le chat a disparu. | | |
+vary | verb | varier | | change | VAR-y | /ˈveri/ | quotidien | Prices vary from shop to shop. | Les prix varient d'un magasin à l'autre. | | |
+verify | verb | vérifier | officiellement | check | VER-i-fy | /ˈverɪfaɪ/ | tech | We need to verify your identity. | Nous devons vérifier votre identité. | | |
+violate | verb | violer / enfreindre | une loi | break | VI-o-late | /ˈvaɪəleɪt/ | travail | They violated the rules. | Ils ont enfreint les règles. | | |
+wander | verb | errer / flâner | | stroll | WAN-der | /ˈwɑːndɚ/ | mouvement; ville | We wandered around the old town. | Nous avons flâné dans la vieille ville. | | |
+weaken | verb | affaiblir | | | WEAK-en | /ˈwiːkən/ | santé | The illness weakened him. | La maladie l'a affaibli. | | |
+withdraw | verb | retirer | de l'argent | take out | with-DRAW | /wɪðˈdrɑː/ | argent | I withdrew 100 euros. | J'ai retiré 100 euros. | | |
+reckon | verb | penser / estimer | | think | RECK-on | /ˈrekən/ | communication | I reckon it'll rain. | Je pense qu'il va pleuvoir. | | |
+regard | verb | considérer | | consider | re-GARD | /rɪˈɡɑːrd/ | communication | I regard him as a friend. | Je le considère comme un ami. | | ≠ regarder (= look) |
+remark | verb | faire remarquer | | comment | re-MARK | /rɪˈmɑːrk/ | communication | She remarked that it was late. | Elle a fait remarquer qu'il était tard. | | |
+revive | verb | ranimer / relancer | | | re-VIVE | /rɪˈvaɪv/ | santé | They tried to revive him. | Ils ont essayé de le ranimer. | | |
+perceive | verb | percevoir | | see | per-CEIVE | /pɚˈsiːv/ | émotions | How do others perceive you? | Comment les autres te perçoivent-ils ? | | |
+bury | verb | enterrer | | | BUR-y | /ˈberi/ | famille; nature | The dog buried a bone. | Le chien a enterré un os. | | |
+chew | verb | mâcher | | | | /tʃuː/ | nourriture; corps | Chew your food slowly. | Mâche lentement. | | |
+grin | verb | sourire jusqu'aux oreilles | | | | /ɡrɪn/ | émotions | He grinned at me. | Il m'a fait un grand sourire. | | |
+lick | verb | lécher | | | | /lɪk/ | corps | The dog licked my hand. | Le chien m'a léché la main. | | |
+rub | verb | frotter | | | | /rʌb/ | corps | Don't rub your eyes. | Ne te frotte pas les yeux. | | |
+shiver | verb | frissonner | | shake | SHIV-er | /ˈʃɪvɚ/ | santé; météo | She was shivering with cold. | Elle frissonnait de froid. | | |
+squeeze | verb | presser / serrer | | | | /skwiːz/ | nourriture | Squeeze a lemon. | Presse un citron. | | |
+sweat | verb | transpirer | | | | /swet/ | santé; sport | I sweat a lot when I run. | Je transpire beaucoup quand je cours. | | |
+tickle | verb | chatouiller | | | TICK-le | /ˈtɪkəl/ | personnes | Stop tickling me! | Arrête de me chatouiller ! | | |
+wink | verb | faire un clin d'œil | | | | /wɪŋk/ | communication | He winked at me. | Il m'a fait un clin d'œil. | | |
+yell | verb | hurler / brailler | | shout | | /jel/ | communication | Stop yelling! | Arrête de hurler ! | | |
+mutter | verb | marmonner | | mumble | MUT-ter | /ˈmʌtɚ/ | communication | What are you muttering? | Qu'est-ce que tu marmonnes ? | | |
+peel | verb | éplucher | | | | /piːl/ | nourriture | Peel the potatoes. | Épluche les pommes de terre. | | |
+pinch | verb | pincer | | | | /pɪntʃ/ | corps | Pinch me, I'm dreaming! | Pince-moi, je rêve ! | | |
+punch | verb | frapper du poing | | hit | | /pʌntʃ/ | corps | He punched the wall. | Il a donné un coup de poing dans le mur. | | |
+rip | verb | déchirer | brusquement | tear | | /rɪp/ | vêtements | I ripped my jeans. | J'ai déchiré mon jean. | | |
+scrub | verb | frotter / récurer | | | | /skrʌb/ | maison | Scrub the pan. | Récure la casserole. | | |
+shrug | verb | hausser les épaules | | | | /ʃrʌɡ/ | communication; corps | He just shrugged. | Il a juste haussé les épaules. | | |
+sip | verb | siroter | | | | /sɪp/ | nourriture | She sipped her coffee. | Elle sirotait son café. | | |
+slap | verb | gifler | | | | /slæp/ | corps | She slapped him. | Elle l'a giflé. | | |
+sniff | verb | renifler | | smell | | /snɪf/ | corps | The dog sniffed my bag. | Le chien a reniflé mon sac. | | |
+spray | verb | vaporiser / pulvériser | | | | /spreɪ/ | maison | Spray water on the plants. | Vaporise de l'eau sur les plantes. | | |
+sprinkle | verb | saupoudrer | | | SPRIN-kle | /ˈsprɪŋkəl/ | nourriture | Sprinkle sugar on the cake. | Saupoudre le gâteau de sucre. | | |
+stain | verb | tacher | | | | /steɪn/ | vêtements | The wine stained my shirt. | Le vin a taché ma chemise. | | |
+stumble | verb | trébucher | | trip | STUM-ble | /ˈstʌmbəl/ | mouvement | I stumbled on the stairs. | J'ai trébuché dans l'escalier. | | |
+swap | verb | échanger | familier | exchange | | /swɑːp/ | quotidien | Can we swap seats? | On peut échanger nos places ? | | |
+tighten | verb | serrer / resserrer | | | TIGHT-en | /ˈtaɪtən/ | maison | Tighten the screw. | Serre la vis. | | |
+twist | verb | tordre / se tordre | | | | /twɪst/ | corps; santé | I twisted my ankle. | Je me suis tordu la cheville. | | |

@@ -1,0 +1,97 @@
+# B2 — lot 4 : noms concrets illustrables
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+flamingo | noun | flamant rose | | | fla-MIN-go | /fləˈmɪŋɡoʊ/ | animaux | Flamingos stand on one leg. | Les flamants roses se tiennent sur une patte. | i | |
+sloth | noun | paresseux | l'animal | | | /slɑːθ/ | animaux | Sloths move very slowly. | Les paresseux se déplacent très lentement. | i | |
+skunk | noun | mouffette | | | | /skʌŋk/ | animaux | That smells like a skunk! | Ça sent la mouffette ! | i | |
+badger | noun | blaireau | | | BADG-er | /ˈbædʒɚ/ | animaux | A badger lives in the woods. | Un blaireau vit dans les bois. | i | |
+leopard | noun | léopard | | | LEOP-ard | /ˈlepɚd/ | animaux | A leopard can climb trees. | Un léopard sait grimper aux arbres. | i | |
+bison | noun | bison | | buffalo | BI-son | /ˈbaɪsən/ | animaux | Bison once lived all over America. | Les bisons vivaient autrefois dans toute l'Amérique. | i | |
+llama | noun | lama | | | LLA-ma | /ˈlɑːmə/ | animaux | We saw llamas in Peru. | Nous avons vu des lamas au Pérou. | i | |
+seal | noun | phoque | | | | /siːl/ | animaux | A seal was lying on the beach. | Un phoque était allongé sur la plage. | i | |
+jellyfish | noun | méduse | | | JEL-ly-fish | /ˈdʒelifɪʃ/ | animaux | I got stung by a jellyfish. | Je me suis fait piquer par une méduse. | i | |
+coral | noun | corail | | | COR-al | /ˈkɔːrəl/ | nature | The coral reef is dying. | Le récif de corail est en train de mourir. | i | |
+scorpion | noun | scorpion | | | SCOR-pi-on | /ˈskɔːrpiən/ | animaux | Check your shoes for scorpions. | Vérifie qu'il n'y a pas de scorpion dans tes chaussures. | i | |
+cockroach | noun | cafard / blatte | | roach | COCK-roach | /ˈkɑːkroʊtʃ/ | animaux | There's a cockroach in the kitchen! | Il y a un cafard dans la cuisine ! | i | |
+cricket [insect] | noun | grillon | | | CRICK-et | /ˈkrɪkɪt/ | animaux | You can hear crickets at night. | On entend les grillons la nuit. | i | |
+caterpillar | noun | chenille | | | CAT-er-pil-lar | /ˈkætɚpɪlɚ/ | animaux | The caterpillar became a butterfly. | La chenille est devenue un papillon. | i | |
+turkey | noun | dinde | | | TUR-key | /ˈtɝːki/ | animaux; nourriture | We eat turkey at Christmas. | Nous mangeons de la dinde à Noël. | i | |
+rooster | noun | coq | | cock | ROOST-er | /ˈruːstɚ/ | animaux | The rooster woke me up. | Le coq m'a réveillé. | i | |
+goose | noun | oie | | | | /ɡuːs/ | animaux | A goose chased the children. | Une oie a poursuivi les enfants. | i | |
+moose | noun | élan / orignal | | elk | | /muːs/ | animaux | We saw a moose in Canada. | Nous avons vu un orignal au Canada. | i | |
+dinosaur | noun | dinosaure | | | DI-no-saur | /ˈdaɪnəsɔːr/ | animaux | Kids love dinosaurs. | Les enfants adorent les dinosaures. | i | |
+pretzel | noun | bretzel | | | PRET-zel | /ˈpretsəl/ | nourriture | A pretzel with mustard, please. | Un bretzel avec de la moutarde, s'il vous plaît. | i | |
+bagel | noun | bagel | | | BA-gel | /ˈbeɪɡəl/ | nourriture | I had a bagel for breakfast. | J'ai mangé un bagel au petit-déjeuner. | i | |
+taco | noun | taco | | | TA-co | /ˈtɑːkoʊ/ | nourriture | Let's have tacos tonight. | On mange des tacos ce soir. | i | |
+burrito | noun | burrito | | | bur-RI-to | /bəˈriːtoʊ/ | nourriture | A chicken burrito, please. | Un burrito au poulet, s'il vous plaît. | i | |
+dumpling | noun | ravioli / boulette | asiatique | | DUMP-ling | /ˈdʌmplɪŋ/ | nourriture | These dumplings are delicious. | Ces raviolis sont délicieux. | i | |
+cupcake | noun | cupcake / petit gâteau | | | CUP-cake | /ˈkʌpkeɪk/ | nourriture | She made cupcakes for the party. | Elle a fait des cupcakes pour la fête. | i | |
+baguette | noun | baguette | le pain | French stick | ba-GUETTE | /bæˈɡet/ | nourriture | A baguette and two croissants, please. | Une baguette et deux croissants, s'il vous plaît. | i | |
+fondue | noun | fondue | | | fon-DUE | /fɑːnˈduː/ | nourriture | We had a cheese fondue in Switzerland. | Nous avons mangé une fondue au fromage en Suisse. | i | |
+sweet potato | noun | patate douce | | | | /ˌswiːt pəˈteɪtoʊ/ | nourriture | Sweet potato fries are tasty. | Les frites de patate douce sont bonnes. | i | |
+peas | noun | petits pois | | | | /piːz/ | nourriture | Eat your peas! | Mange tes petits pois ! | i | |
+chestnut | noun | châtaigne / marron | | | CHEST-nut | /ˈtʃesnʌt/ | nourriture; nature | We roasted chestnuts by the fire. | Nous avons grillé des châtaignes au coin du feu. | i | |
+hot dog | noun | hot-dog | | | | /ˈhɑːt dɑːɡ/ | nourriture | Two hot dogs, please. | Deux hot-dogs, s'il vous plaît. | i | |
+cocktail | noun | cocktail | | | COCK-tail | /ˈkɑːkteɪl/ | nourriture; loisirs | Let's have a cocktail on the terrace. | Prenons un cocktail en terrasse. | i | |
+champagne | noun | champagne | | | cham-PAGNE | /ʃæmˈpeɪn/ | nourriture; loisirs | Let's open the champagne! | Ouvrons le champagne ! | i | |
+mousetrap | noun | tapette à souris | | | MOUSE-trap | /ˈmaʊstræp/ | maison | Put a mousetrap in the attic. | Mets une tapette à souris dans le grenier. | i | |
+fire extinguisher | noun | extincteur | | | | /ˈfaɪr ɪkˌstɪŋɡwɪʃɚ/ | maison | Where's the fire extinguisher? | Où est l'extincteur ? | i | |
+gravestone | noun | pierre tombale | | headstone | GRAVE-stone | /ˈɡreɪvstoʊn/ | famille | We put flowers by the gravestone. | Nous avons mis des fleurs près de la pierre tombale. | i | |
+hook | noun | crochet / hameçon | | | | /hʊk/ | maison; loisirs | Hang your coat on the hook. | Accroche ton manteau au crochet. | i | |
+test tube | noun | éprouvette | | | | /ˈtest tuːb/ | école | Pour the liquid into a test tube. | Verse le liquide dans une éprouvette. | i | |
+stethoscope | noun | stéthoscope | | | STETH-o-scope | /ˈsteθəskoʊp/ | santé | The doctor took out her stethoscope. | La médecin a sorti son stéthoscope. | i | |
+torch | noun | lampe de poche | | flashlight | | /tɔːrtʃ/ | maison | Take a torch, it's dark outside. | Prends une lampe de poche, il fait nuit dehors. | i | |
+lantern | noun | lanterne | | | LAN-tern | /ˈlæntɚn/ | maison | Paper lanterns lit up the garden. | Des lanternes en papier éclairaient le jardin. | i | |
+maracas | noun | maracas | | | ma-RA-cas | /məˈrɑːkəz/ | loisirs | The baby loves shaking the maracas. | Le bébé adore secouer les maracas. | i | |
+flute | noun | flûte | | | | /fluːt/ | loisirs | She plays the flute. | Elle joue de la flûte. | i | |
+scales | noun | balance | pour peser | | | /skeɪlz/ | maison; santé | Put the flour on the scales. | Pose la farine sur la balance. | i | |
+toolbox | noun | boîte à outils | | | TOOL-box | /ˈtuːlbɑːks/ | maison | The hammer is in the toolbox. | Le marteau est dans la boîte à outils. | i | |
+boomerang | noun | boomerang | | | BOO-mer-ang | /ˈbuːməræŋ/ | loisirs | Throw the boomerang and it comes back. | Lance le boomerang et il revient. | i | |
+roller skates | noun | patins à roulettes | | | | /ˈroʊlɚ skeɪts/ | sport; loisirs | She got roller skates for her birthday. | Elle a eu des patins à roulettes pour son anniversaire. | i | |
+yo-yo | noun | yo-yo | | | | /ˈjoʊjoʊ/ | loisirs | He can do tricks with a yo-yo. | Il sait faire des figures au yo-yo. | i | |
+knot | noun | nœud | | | | /nɑːt/ | quotidien | Tie a knot in the rope. | Fais un nœud dans la corde. | i | |
+goggles | noun | lunettes de natation / de protection | | | GOG-gles | /ˈɡɑːɡəlz/ | sport | Wear goggles in the pool. | Porte des lunettes à la piscine. | i | |
+lab coat | noun | blouse | de laboratoire | | | /ˈlæb koʊt/ | vêtements; travail | Scientists wear white lab coats. | Les scientifiques portent des blouses blanches. | i | |
+shorts | noun | short | | | | /ʃɔːrts/ | vêtements | It's hot, I'm wearing shorts. | Il fait chaud, je porte un short. | i | |
+bikini | noun | bikini / maillot deux-pièces | | | bi-KI-ni | /bɪˈkiːni/ | vêtements | She bought a new bikini. | Elle a acheté un nouveau bikini. | i | |
+kimono | noun | kimono | | | ki-MO-no | /kɪˈmoʊnoʊ/ | vêtements | She wore a silk kimono. | Elle portait un kimono en soie. | i | |
+flip-flops | noun | tongs | | thongs | | /ˈflɪpflɑːps/ | vêtements | Don't forget your flip-flops. | N'oublie pas tes tongs. | i | |
+high heels | noun | talons hauts | | heels | | /ˌhaɪ ˈhiːlz/ | vêtements | I can't walk in high heels. | Je n'arrive pas à marcher avec des talons. | i | |
+sandal | noun | sandale | | | SAN-dal | /ˈsændəl/ | vêtements | I lost a sandal at the beach. | J'ai perdu une sandale à la plage. | i | |
+mortarboard | noun | toque | de diplômé | | MOR-tar-board | /ˈmɔːrtɚbɔːrd/ | école | Graduates throw their mortarboards in the air. | Les diplômés lancent leur toque en l'air. | i | |
+hand fan | noun | éventail | | fan | | /ˈhænd fæn/ | maison; météo | She cooled herself with a hand fan. | Elle se rafraîchissait avec un éventail. | i | |
+plunger | noun | ventouse | débouche-évier | | PLUNG-er | /ˈplʌndʒɚ/ | maison | Use the plunger to unblock the sink. | Utilise la ventouse pour déboucher l'évier. | i | |
+filing cabinet | noun | classeur à tiroirs | | | | /ˈfaɪlɪŋ ˌkæbɪnət/ | travail | The documents are in the filing cabinet. | Les documents sont dans le classeur. | i | |
+drawing pin | noun | punaise | | thumbtack | | /ˈdrɑːɪŋ pɪn/ | école; travail | Fix the poster with drawing pins. | Fixe l'affiche avec des punaises. | i | |
+set square | noun | équerre | | triangle | | /ˈset skwer/ | école | Draw a right angle with a set square. | Trace un angle droit avec une équerre. | i | |
+fountain pen | noun | stylo plume | | | | /ˈfaʊntən pen/ | école | He signs with a fountain pen. | Il signe avec un stylo plume. | i | |
+crayon | noun | crayon de couleur / craie grasse | | | CRAY-on | /ˈkreɪɑːn/ | école; loisirs | The kids drew with crayons. | Les enfants ont dessiné aux crayons de couleur. | i | ≠ crayon (= pencil) |
+ballot box | noun | urne | électorale | | | /ˈbælət bɑːks/ | communication | Voters put their papers in the ballot box. | Les électeurs mettent leur bulletin dans l'urne. | i | |
+barrel | noun | tonneau / baril | | | BAR-rel | /ˈberəl/ | nourriture | Wine is aged in oak barrels. | Le vin vieillit en fûts de chêne. | i | |
+campsite | noun | camping | le terrain | campground | CAMP-site | /ˈkæmpsaɪt/ | voyage | The campsite is by the lake. | Le camping est au bord du lac. | i | |
+carousel | noun | manège | de chevaux de bois | merry-go-round | car-ou-SEL | /ˌkerəˈsel/ | loisirs | The kids rode the carousel. | Les enfants sont montés sur le manège. | i | |
+slide [playground] | noun | toboggan | | | | /slaɪd/ | loisirs | The children love the slide. | Les enfants adorent le toboggan. | i | |
+galaxy | noun | galaxie | | | GAL-ax-y | /ˈɡæləksi/ | nature | Our galaxy is the Milky Way. | Notre galaxie est la Voie lactée. | i | |
+shooting star | noun | étoile filante | | | | /ˌʃuːtɪŋ ˈstɑːr/ | nature | Make a wish on a shooting star. | Fais un vœu quand tu vois une étoile filante. | i | |
+hurricane | noun | ouragan | | | HUR-ri-cane | /ˈhɝːəkeɪn/ | météo | The hurricane hit Florida. | L'ouragan a frappé la Floride. | i | |
+lotus | noun | lotus | | | LO-tus | /ˈloʊtəs/ | nature | The lotus grows in water. | Le lotus pousse dans l'eau. | i | |
+daisy | noun | marguerite / pâquerette | | | DAI-sy | /ˈdeɪzi/ | nature | The field was full of daisies. | Le champ était plein de pâquerettes. | i | |
+maple leaf | noun | feuille d'érable | | | | /ˈmeɪpəl liːf/ | nature | The maple leaf is Canada's symbol. | La feuille d'érable est le symbole du Canada. | i | |
+wheat | noun | blé | | | | /wiːt/ | nature; nourriture | Bread is made from wheat. | Le pain est fait avec du blé. | i | |
+clover | noun | trèfle | | shamrock | CLO-ver | /ˈkloʊvɚ/ | nature | A four-leaf clover brings luck. | Un trèfle à quatre feuilles porte bonheur. | i | |
+footprint | noun | empreinte de pas | | | FOOT-print | /ˈfʊtprɪnt/ | nature | There were footprints in the snow. | Il y avait des empreintes de pas dans la neige. | i | |
+speedboat | noun | hors-bord | | | SPEED-boat | /ˈspiːdboʊt/ | transports | We hired a speedboat for the day. | Nous avons loué un hors-bord pour la journée. | i | |
+ferry | noun | ferry | | | FER-ry | /ˈferi/ | transports; voyage | We took the ferry to Dover. | Nous avons pris le ferry pour Douvres. | i | |
+cable car | noun | téléphérique | | | | /ˈkeɪbəl kɑːr/ | transports | Take the cable car to the top. | Prends le téléphérique jusqu'au sommet. | i | |
+minibus | noun | minibus | | | MIN-i-bus | /ˈmɪnibʌs/ | transports | A minibus took us to the hotel. | Un minibus nous a emmenés à l'hôtel. | i | |
+police car | noun | voiture de police | | patrol car | | /pəˈliːs kɑːr/ | transports; ville | A police car stopped outside. | Une voiture de police s'est arrêtée devant. | i | |
+pickup truck | noun | pick-up | | | | /ˈpɪkʌp trʌk/ | transports | He drives a red pickup truck. | Il conduit un pick-up rouge. | i | |
+racing car | noun | voiture de course | | race car | | /ˈreɪsɪŋ kɑːr/ | transports; sport | He collects model racing cars. | Il collectionne des modèles de voitures de course. | i | |
+satellite | noun | satellite | | | SAT-el-lite | /ˈsætəlaɪt/ | tech | The satellite sends pictures to Earth. | Le satellite envoie des images vers la Terre. | i | |
+steam train | noun | train à vapeur | | | | /ˈstiːm treɪn/ | transports | We took an old steam train. | Nous avons pris un vieux train à vapeur. | i | |
+high-speed train | noun | train à grande vitesse / TGV | | bullet train | | /ˌhaɪspiːd ˈtreɪn/ | transports | The high-speed train takes two hours. | Le TGV met deux heures. | i | |
+lighthouse | noun | phare | en mer | | LIGHT-house | /ˈlaɪthaʊs/ | voyage; nature | The lighthouse guides the ships. | Le phare guide les navires. | | |
+magic trick | noun | tour de magie | | | | /ˈmædʒɪk trɪk/ | loisirs | He showed us a magic trick. | Il nous a montré un tour de magie. | | |
+germ | noun | microbe | | bug | | /dʒɝːm/ | santé | Wash your hands to kill germs. | Lave-toi les mains pour tuer les microbes. | i | |
+hiking boots | noun | chaussures de randonnée | | | | /ˈhaɪkɪŋ buːts/ | vêtements; sport | Wear good hiking boots. | Porte de bonnes chaussures de randonnée. | | |
+abacus | noun | boulier | | | AB-a-cus | /ˈæbəkəs/ | école; nombres | Children learn to count with an abacus. | Les enfants apprennent à compter avec un boulier. | i | |
+bubble | noun | bulle | | | BUB-ble | /ˈbʌbəl/ | loisirs | The kids are blowing bubbles. | Les enfants font des bulles. | i | |

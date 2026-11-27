@@ -356,3 +356,189 @@ wedding/noun | 💒
 fire/noun | 🔥
 rainbow/noun | 🌈
 lightning/noun | ⚡
+
+# --- B1 : animaux
+eagle/noun | 🦅
+owl/noun | 🦉
+parrot/noun | 🦜
+penguin/noun | 🐧
+swan/noun | 🦢
+peacock/noun | 🦚
+bat[animal]/noun | 🦇
+deer/noun | 🦌
+squirrel/noun | 🐿️
+hedgehog/noun | 🦔
+kangaroo/noun | 🦘
+koala/noun | 🐨
+panda/noun | 🐼
+gorilla/noun | 🦍
+hippo/noun | 🦛
+rhino/noun | 🦏
+crocodile/noun | 🐊
+turtle/noun | 🐢
+lizard/noun | 🦎
+snail/noun | 🐌
+ant/noun | 🐜
+mosquito/noun | 🦟
+ladybird/noun | 🐞
+worm/noun | 🪱
+octopus/noun | 🐙
+crab/noun | 🦀
+lobster/noun | 🦞
+prawn/noun | 🦐
+oyster/noun | 🦪
+squid/noun | 🦑
+donkey/noun | 🫏
+otter/noun | 🦦
+beaver/noun | 🦫
+
+# --- B1 : nourriture
+avocado/noun | 🥑
+aubergine/noun | 🍆
+broccoli/noun | 🥦
+corn/noun | 🌽
+coconut/noun | 🥥
+kiwi/noun | 🥝
+mango/noun | 🥭
+melon/noun | 🍈
+watermelon/noun | 🍉
+blueberry/noun | 🫐
+olive/noun | 🫒
+chilli/noun | 🌶️
+ginger/noun | 🫚
+bacon/noun | 🥓
+pancake/noun | 🥞
+waffle/noun | 🧇
+croissant/noun | 🥐
+noodles/noun | 🍜
+popcorn/noun | 🍿
+doughnut/noun | 🍩
+pie/noun | 🥧
+lollipop/noun | 🍭
+sushi/noun | 🍣
+tin/noun | 🥫
+
+# --- B1 : objets et outils
+target/noun | 🎯
+tool/noun | 🛠️
+hammer/noun | 🔨
+screwdriver/noun | 🪛
+saw/noun | 🪚
+ladder/noun | 🪜
+magnet/noun | 🧲
+padlock/noun | 🔒
+bell/noun | 🔔
+broom/noun | 🧹
+bucket/noun | 🪣
+basket/noun | 🧺
+sponge/noun | 🧽
+needle/noun | 🪡
+thread/noun | 🧵
+wheel/noun | 🛞
+axe/noun | 🪓
+compass/noun | 🧭
+telescope/noun | 🔭
+microscope/noun | 🔬
+magnifying glass/noun | 🔍
+briefcase/noun | 💼
+paperclip/noun | 📎
+ruler/noun | 📏
+alarm clock/noun | ⏰
+hourglass/noun | ⌛
+label/noun | 🏷️
+ribbon/noun | 🎀
+shield/noun | 🛡️
+chain/noun | ⛓️
+crown/noun | 👑
+diamond/noun | 💎
+helmet/noun | ⛑️
+lipstick/noun | 💄
+purse/noun | 👛
+toilet paper/noun | 🧻
+razor/noun | 🪒
+safety pin/noun | 🧷
+mailbox/noun | 📫
+diary/noun | 📔
+novel/noun | 📖
+poem/noun | 📜
+sunscreen/noun | 🧴
+trolley/noun | 🛒
+
+# --- B1 : transports et voyage
+motorbike/noun | 🏍️
+scooter/noun | 🛵
+tractor/noun | 🚜
+lorry/noun | 🚚
+helicopter/noun | 🚁
+rocket/noun | 🚀
+ship/noun | 🚢
+canoe/noun | 🛶
+anchor/noun | ⚓
+fire engine/noun | 🚒
+tram/noun | 🚊
+sledge/noun | 🛷
+skateboard/noun | 🛹
+parachute/noun | 🪂
+petrol station/noun | ⛽
+coach[bus]/noun | 🚍
+currency/noun | 💱
+customs/noun | 🛃
+lift[elevator]/noun | 🛗
+reception/noun | 🛎️
+seat/noun | 💺
+alarm/noun | 🚨
+
+# --- B1 : sports et loisirs
+medal/noun | 🏅
+basketball/noun | 🏀
+volleyball/noun | 🏐
+rugby/noun | 🏉
+baseball/noun | ⚾
+golf/noun | ⛳
+boxing/noun | 🥊
+archery/noun | 🏹
+surfing/noun | 🏄
+skating/noun | ⛸️
+bowling/noun | 🎳
+dice/noun | 🎲
+puzzle/noun | 🧩
+balloon/noun | 🎈
+kite/noun | 🪁
+trumpet/noun | 🎺
+saxophone/noun | 🎷
+accordion/noun | 🪗
+video game/noun | 🎮
+magic wand/noun | 🪄
+clap/verb | 👏
+
+# --- B1 : lieux et nature
+hut/noun | 🛖
+mosque/noun | 🕌
+temple/noun | 🛕
+fountain/noun | ⛲
+circus/noun | 🎪
+statue/noun | 🗽
+ferris wheel/noun | 🎡
+roller coaster/noun | 🎢
+suburb/noun | 🏘️
+hole/noun | 🕳️
+volcano/noun | 🌋
+cactus/noun | 🌵
+palm tree/noun | 🌴
+sunflower/noun | 🌻
+rose/noun | 🌹
+bouquet/noun | 💐
+shell/noun | 🐚
+feather/noun | 🪶
+nest/noun | 🪺
+tornado/noun | 🌪️
+comet/noun | ☄️
+
+# --- B1 : santé
+lungs/noun | 🫁
+skull/noun | 💀
+bandage/noun | 🩹
+injection/noun | 💉
+crutches/noun | 🩼
+wheelchair/noun | 🦽
+X-ray/noun | 🩻
