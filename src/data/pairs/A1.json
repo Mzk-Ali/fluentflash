@@ -7,12 +7,12 @@
     "a": {
       "word": "ship",
       "ipa": "/ʃɪp/",
-      "audio": "audio/en_US/p_a1_0001_a.m4a"
+      "audio": "audio/en_US/p_a1_0001_a.mp3"
     },
     "b": {
       "word": "sheep",
       "ipa": "/ʃiːp/",
-      "audio": "audio/en_US/p_a1_0001_b.m4a"
+      "audio": "audio/en_US/p_a1_0001_b.mp3"
     }
   },
   {
@@ -23,12 +23,12 @@
     "a": {
       "word": "live",
       "ipa": "/lɪv/",
-      "audio": "audio/en_US/p_a1_0002_a.m4a"
+      "audio": "audio/en_US/p_a1_0002_a.mp3"
     },
     "b": {
       "word": "leave",
       "ipa": "/liːv/",
-      "audio": "audio/en_US/p_a1_0002_b.m4a"
+      "audio": "audio/en_US/p_a1_0002_b.mp3"
     }
   },
   {
@@ -39,12 +39,12 @@
     "a": {
       "word": "sit",
       "ipa": "/sɪt/",
-      "audio": "audio/en_US/p_a1_0003_a.m4a"
+      "audio": "audio/en_US/p_a1_0003_a.mp3"
     },
     "b": {
       "word": "seat",
       "ipa": "/siːt/",
-      "audio": "audio/en_US/p_a1_0003_b.m4a"
+      "audio": "audio/en_US/p_a1_0003_b.mp3"
     }
   },
   {
@@ -55,12 +55,12 @@
     "a": {
       "word": "fill",
       "ipa": "/fɪl/",
-      "audio": "audio/en_US/p_a1_0004_a.m4a"
+      "audio": "audio/en_US/p_a1_0004_a.mp3"
     },
     "b": {
       "word": "feel",
       "ipa": "/fiːl/",
-      "audio": "audio/en_US/p_a1_0004_b.m4a"
+      "audio": "audio/en_US/p_a1_0004_b.mp3"
     }
   },
   {
@@ -71,12 +71,12 @@
     "a": {
       "word": "it",
       "ipa": "/ɪt/",
-      "audio": "audio/en_US/p_a1_0005_a.m4a"
+      "audio": "audio/en_US/p_a1_0005_a.mp3"
     },
     "b": {
       "word": "eat",
       "ipa": "/iːt/",
-      "audio": "audio/en_US/p_a1_0005_b.m4a"
+      "audio": "audio/en_US/p_a1_0005_b.mp3"
     }
   },
   {
@@ -87,12 +87,12 @@
     "a": {
       "word": "bit",
       "ipa": "/bɪt/",
-      "audio": "audio/en_US/p_a1_0006_a.m4a"
+      "audio": "audio/en_US/p_a1_0006_a.mp3"
     },
     "b": {
       "word": "beat",
       "ipa": "/biːt/",
-      "audio": "audio/en_US/p_a1_0006_b.m4a"
+      "audio": "audio/en_US/p_a1_0006_b.mp3"
     }
   },
   {
@@ -103,12 +103,12 @@
     "a": {
       "word": "chip",
       "ipa": "/tʃɪp/",
-      "audio": "audio/en_US/p_a1_0007_a.m4a"
+      "audio": "audio/en_US/p_a1_0007_a.mp3"
     },
     "b": {
       "word": "cheap",
       "ipa": "/tʃiːp/",
-      "audio": "audio/en_US/p_a1_0007_b.m4a"
+      "audio": "audio/en_US/p_a1_0007_b.mp3"
     }
   },
   {
@@ -119,12 +119,12 @@
     "a": {
       "word": "full",
       "ipa": "/fʊl/",
-      "audio": "audio/en_US/p_a1_0008_a.m4a"
+      "audio": "audio/en_US/p_a1_0008_a.mp3"
     },
     "b": {
       "word": "fool",
       "ipa": "/fuːl/",
-      "audio": "audio/en_US/p_a1_0008_b.m4a"
+      "audio": "audio/en_US/p_a1_0008_b.mp3"
     }
   },
   {
@@ -135,12 +135,12 @@
     "a": {
       "word": "pull",
       "ipa": "/pʊl/",
-      "audio": "audio/en_US/p_a1_0009_a.m4a"
+      "audio": "audio/en_US/p_a1_0009_a.mp3"
     },
     "b": {
       "word": "pool",
       "ipa": "/puːl/",
-      "audio": "audio/en_US/p_a1_0009_b.m4a"
+      "audio": "audio/en_US/p_a1_0009_b.mp3"
     }
   },
   {
@@ -151,12 +151,12 @@
     "a": {
       "word": "look",
       "ipa": "/lʊk/",
-      "audio": "audio/en_US/p_a1_0010_a.m4a"
+      "audio": "audio/en_US/p_a1_0010_a.mp3"
     },
     "b": {
       "word": "Luke",
       "ipa": "/luːk/",
-      "audio": "audio/en_US/p_a1_0010_b.m4a"
+      "audio": "audio/en_US/p_a1_0010_b.mp3"
     }
   },
   {
@@ -167,12 +167,12 @@
     "a": {
       "word": "hat",
       "ipa": "/hæt/",
-      "audio": "audio/en_US/p_a1_0011_a.m4a"
+      "audio": "audio/en_US/p_a1_0011_a.mp3"
     },
     "b": {
       "word": "hut",
       "ipa": "/hʌt/",
-      "audio": "audio/en_US/p_a1_0011_b.m4a"
+      "audio": "audio/en_US/p_a1_0011_b.mp3"
     }
   },
   {
@@ -183,12 +183,12 @@
     "a": {
       "word": "cat",
       "ipa": "/kæt/",
-      "audio": "audio/en_US/p_a1_0012_a.m4a"
+      "audio": "audio/en_US/p_a1_0012_a.mp3"
     },
     "b": {
       "word": "cut",
       "ipa": "/kʌt/",
-      "audio": "audio/en_US/p_a1_0012_b.m4a"
+      "audio": "audio/en_US/p_a1_0012_b.mp3"
     }
   },
   {
@@ -199,12 +199,12 @@
     "a": {
       "word": "bag",
       "ipa": "/bæɡ/",
-      "audio": "audio/en_US/p_a1_0013_a.m4a"
+      "audio": "audio/en_US/p_a1_0013_a.mp3"
     },
     "b": {
       "word": "bug",
       "ipa": "/bʌɡ/",
-      "audio": "audio/en_US/p_a1_0013_b.m4a"
+      "audio": "audio/en_US/p_a1_0013_b.mp3"
     }
   },
   {
@@ -215,12 +215,12 @@
     "a": {
       "word": "cap",
       "ipa": "/kæp/",
-      "audio": "audio/en_US/p_a1_0014_a.m4a"
+      "audio": "audio/en_US/p_a1_0014_a.mp3"
     },
     "b": {
       "word": "cup",
       "ipa": "/kʌp/",
-      "audio": "audio/en_US/p_a1_0014_b.m4a"
+      "audio": "audio/en_US/p_a1_0014_b.mp3"
     }
   },
   {
@@ -231,12 +231,12 @@
     "a": {
       "word": "bed",
       "ipa": "/bed/",
-      "audio": "audio/en_US/p_a1_0015_a.m4a"
+      "audio": "audio/en_US/p_a1_0015_a.mp3"
     },
     "b": {
       "word": "bad",
       "ipa": "/bæd/",
-      "audio": "audio/en_US/p_a1_0015_b.m4a"
+      "audio": "audio/en_US/p_a1_0015_b.mp3"
     }
   },
   {
@@ -247,12 +247,12 @@
     "a": {
       "word": "men",
       "ipa": "/men/",
-      "audio": "audio/en_US/p_a1_0016_a.m4a"
+      "audio": "audio/en_US/p_a1_0016_a.mp3"
     },
     "b": {
       "word": "man",
       "ipa": "/mæn/",
-      "audio": "audio/en_US/p_a1_0016_b.m4a"
+      "audio": "audio/en_US/p_a1_0016_b.mp3"
     }
   },
   {
@@ -263,12 +263,12 @@
     "a": {
       "word": "pen",
       "ipa": "/pen/",
-      "audio": "audio/en_US/p_a1_0017_a.m4a"
+      "audio": "audio/en_US/p_a1_0017_a.mp3"
     },
     "b": {
       "word": "pan",
       "ipa": "/pæn/",
-      "audio": "audio/en_US/p_a1_0017_b.m4a"
+      "audio": "audio/en_US/p_a1_0017_b.mp3"
     }
   },
   {
@@ -279,12 +279,12 @@
     "a": {
       "word": "think",
       "ipa": "/θɪŋk/",
-      "audio": "audio/en_US/p_a1_0018_a.m4a"
+      "audio": "audio/en_US/p_a1_0018_a.mp3"
     },
     "b": {
       "word": "sink",
       "ipa": "/sɪŋk/",
-      "audio": "audio/en_US/p_a1_0018_b.m4a"
+      "audio": "audio/en_US/p_a1_0018_b.mp3"
     }
   },
   {
@@ -295,12 +295,12 @@
     "a": {
       "word": "thick",
       "ipa": "/θɪk/",
-      "audio": "audio/en_US/p_a1_0019_a.m4a"
+      "audio": "audio/en_US/p_a1_0019_a.mp3"
     },
     "b": {
       "word": "sick",
       "ipa": "/sɪk/",
-      "audio": "audio/en_US/p_a1_0019_b.m4a"
+      "audio": "audio/en_US/p_a1_0019_b.mp3"
     }
   },
   {
@@ -311,12 +311,12 @@
     "a": {
       "word": "mouth",
       "ipa": "/maʊθ/",
-      "audio": "audio/en_US/p_a1_0020_a.m4a"
+      "audio": "audio/en_US/p_a1_0020_a.mp3"
     },
     "b": {
       "word": "mouse",
       "ipa": "/maʊs/",
-      "audio": "audio/en_US/p_a1_0020_b.m4a"
+      "audio": "audio/en_US/p_a1_0020_b.mp3"
     }
   },
   {
@@ -327,12 +327,12 @@
     "a": {
       "word": "three",
       "ipa": "/θriː/",
-      "audio": "audio/en_US/p_a1_0021_a.m4a"
+      "audio": "audio/en_US/p_a1_0021_a.mp3"
     },
     "b": {
       "word": "tree",
       "ipa": "/triː/",
-      "audio": "audio/en_US/p_a1_0021_b.m4a"
+      "audio": "audio/en_US/p_a1_0021_b.mp3"
     }
   },
   {
@@ -343,12 +343,12 @@
     "a": {
       "word": "they",
       "ipa": "/ðeɪ/",
-      "audio": "audio/en_US/p_a1_0022_a.m4a"
+      "audio": "audio/en_US/p_a1_0022_a.mp3"
     },
     "b": {
       "word": "day",
       "ipa": "/deɪ/",
-      "audio": "audio/en_US/p_a1_0022_b.m4a"
+      "audio": "audio/en_US/p_a1_0022_b.mp3"
     }
   },
   {
@@ -359,12 +359,12 @@
     "a": {
       "word": "then",
       "ipa": "/ðen/",
-      "audio": "audio/en_US/p_a1_0023_a.m4a"
+      "audio": "audio/en_US/p_a1_0023_a.mp3"
     },
     "b": {
       "word": "den",
       "ipa": "/den/",
-      "audio": "audio/en_US/p_a1_0023_b.m4a"
+      "audio": "audio/en_US/p_a1_0023_b.mp3"
     }
   },
   {
@@ -375,12 +375,12 @@
     "a": {
       "word": "hair",
       "ipa": "/her/",
-      "audio": "audio/en_US/p_a1_0024_a.m4a"
+      "audio": "audio/en_US/p_a1_0024_a.mp3"
     },
     "b": {
       "word": "air",
       "ipa": "/er/",
-      "audio": "audio/en_US/p_a1_0024_b.m4a"
+      "audio": "audio/en_US/p_a1_0024_b.mp3"
     }
   },
   {
@@ -391,12 +391,12 @@
     "a": {
       "word": "heat",
       "ipa": "/hiːt/",
-      "audio": "audio/en_US/p_a1_0025_a.m4a"
+      "audio": "audio/en_US/p_a1_0025_a.mp3"
     },
     "b": {
       "word": "eat",
       "ipa": "/iːt/",
-      "audio": "audio/en_US/p_a1_0025_b.m4a"
+      "audio": "audio/en_US/p_a1_0025_b.mp3"
     }
   },
   {
@@ -407,12 +407,12 @@
     "a": {
       "word": "hand",
       "ipa": "/hænd/",
-      "audio": "audio/en_US/p_a1_0026_a.m4a"
+      "audio": "audio/en_US/p_a1_0026_a.mp3"
     },
     "b": {
       "word": "and",
       "ipa": "/ænd/",
-      "audio": "audio/en_US/p_a1_0026_b.m4a"
+      "audio": "audio/en_US/p_a1_0026_b.mp3"
     }
   },
   {
@@ -423,12 +423,12 @@
     "a": {
       "word": "high",
       "ipa": "/haɪ/",
-      "audio": "audio/en_US/p_a1_0027_a.m4a"
+      "audio": "audio/en_US/p_a1_0027_a.mp3"
     },
     "b": {
       "word": "I",
       "ipa": "/aɪ/",
-      "audio": "audio/en_US/p_a1_0027_b.m4a"
+      "audio": "audio/en_US/p_a1_0027_b.mp3"
     }
   },
   {
@@ -439,12 +439,12 @@
     "a": {
       "word": "walk",
       "ipa": "/wɑːk/",
-      "audio": "audio/en_US/p_a1_0028_a.m4a"
+      "audio": "audio/en_US/p_a1_0028_a.mp3"
     },
     "b": {
       "word": "work",
       "ipa": "/wɝːk/",
-      "audio": "audio/en_US/p_a1_0028_b.m4a"
+      "audio": "audio/en_US/p_a1_0028_b.mp3"
     }
   },
   {
@@ -455,12 +455,12 @@
     "a": {
       "word": "wet",
       "ipa": "/wet/",
-      "audio": "audio/en_US/p_a1_0029_a.m4a"
+      "audio": "audio/en_US/p_a1_0029_a.mp3"
     },
     "b": {
       "word": "vet",
       "ipa": "/vet/",
-      "audio": "audio/en_US/p_a1_0029_b.m4a"
+      "audio": "audio/en_US/p_a1_0029_b.mp3"
     }
   },
   {
@@ -471,12 +471,12 @@
     "a": {
       "word": "west",
       "ipa": "/west/",
-      "audio": "audio/en_US/p_a1_0030_a.m4a"
+      "audio": "audio/en_US/p_a1_0030_a.mp3"
     },
     "b": {
       "word": "vest",
       "ipa": "/vest/",
-      "audio": "audio/en_US/p_a1_0030_b.m4a"
+      "audio": "audio/en_US/p_a1_0030_b.mp3"
     }
   }
 ]

@@ -45,7 +45,7 @@ export function prepareSession({ defs, cards, now, onlyKeys }: PrepareInput): Pr
 
   const seen = new Set(cards.map((c) => c.key));
   const fresh = selectNewCandidates(
-    defs.map((d) => ({ ...toItem(d), requires: d.requires })),
+    defs.map((d) => ({ ...toItem(d), requires: d.requires, requiresAnyOf: d.requiresAnyOf })),
     seen,
   ).map((c) => toItem(byKey.get(c.key)!));
 

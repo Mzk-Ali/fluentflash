@@ -9,3 +9,5 @@ dev-dist
 .DS_Store
 .vscode/*
 !.vscode/extensions.json
+
+tools/piper/

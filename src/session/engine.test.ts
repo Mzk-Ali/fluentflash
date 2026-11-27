@@ -2,8 +2,9 @@ import 'fake-indexeddb/auto';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import a1Builders from '../data/builders/A1.json';
 import a1Expressions from '../data/expressions/A1.json';
+import a1Pairs from '../data/pairs/A1.json';
 import a1Words from '../data/words/A1.json';
-import type { Builder, Expression, Word } from '../content/schemas';
+import type { Builder, Expression, Pair, Word } from '../content/schemas';
 import { DEFAULT_SETTINGS, FluentDB, type Settings } from '../db/db';
 import { localDay, reviewsPerDay, streak } from '../db/repo';
 import { createFsrs, type Fsrs } from '../srs/fsrs';
@@ -16,6 +17,7 @@ const content = {
   words: a1Words as Word[],
   expressions: a1Expressions as Expression[],
   builders: a1Builders as Builder[],
+  pairs: a1Pairs as Pair[],
 };
 let fsrs: Fsrs;
 let db: FluentDB;
@@ -43,7 +45,7 @@ async function start(
   module: SessionModule = 'word',
 ) {
   const s = settings(o);
-  const defs = buildDefs(module, content, { direction: s.direction, themeFilter: s.themeFilter });
+  const defs = buildDefs(module, content, s);
   return SessionEngine.start(
     {
       db,
@@ -240,7 +242,13 @@ describe('SessionEngine — Expressions et Sentence builders', () => {
         await e.grade('found', 2000);
       }
     })();
-    expect([...kinds].sort()).toEqual(['drill', 'expression', 'image', 'word']);
+    // + quelques paires minimales ; l'écoute n'entre qu'après les mots vus à l'écrit.
+    expect([...kinds]).toEqual(expect.arrayContaining(['drill', 'expression', 'image', 'word']));
+    expect(
+      [...kinds].every((k) =>
+        ['drill', 'expression', 'image', 'word', 'pair', 'listen'].includes(k),
+      ),
+    ).toBe(true);
     const summary = await e.finish();
     expect(summary.answered).toBeGreaterThan(0);
     expect((await db.sessions.toArray())[0]!.module).toBe('mix');
@@ -272,6 +280,61 @@ describe('SessionEngine — Images', () => {
     expect(first100.filter((k) => k === 'word').length).toBeGreaterThan(
       first100.filter((k) => k === 'image').length,
     );
+  });
+});
+
+describe('SessionEngine — Écoute', () => {
+  it('un mot n’entre en Écoute qu’après avoir été vu à l’écrit', async () => {
+    const first = await start({ listeningSource: 'word' }, undefined, 'listening');
+    expect(first.finished).toBe(true); // rien vu à l'écrit : rien à écouter
+
+    const words = await start({ sessionSize: { kind: 'cards', value: 5 }, newPerSession: 5 });
+    const seenIds: string[] = [];
+    while (!words.finished) {
+      seenIds.push(words.view!.def.entryId);
+      await words.grade('found', 1000);
+    }
+    const e = await start({ listeningSource: 'word' }, undefined, 'listening');
+    const v = e.view!;
+    expect(v.def.kind).toBe('listen');
+    expect(seenIds).toContain(v.def.entryId);
+    expect(v.def.direction).toBe('audio-fr');
+    expect(v.timerMs).toBe(8000);
+  });
+
+  it('« Écoute seule » et dictée : pas de prérequis, chrono de dictée', async () => {
+    const e = await start(
+      { listeningSource: 'example', listeningOnly: true, dictation: true },
+      undefined,
+      'listening',
+    );
+    const v = e.view!;
+    expect(v.def.kind === 'listen' && v.def.source).toBe('example');
+    expect(v.def.direction).toBe('audio-write');
+    expect(v.timerMs).toBe(25_000);
+    expect(v.def.kind === 'listen' && v.def.clip.src).toMatch(/^audio\/en_US\/w_a1_\d{4}_ex\.mp3$/);
+  });
+});
+
+describe('Prononciation — catalogue', () => {
+  it('paires, syllabe accentuée et formes orales', () => {
+    const opts = { direction: 'fr-en' as const, themeFilter: [] };
+    const pairs = buildDefs('pronunciation', content, { ...opts, pronunciationExercise: 'pairs' });
+    expect(pairs).toHaveLength(content.pairs.length);
+    const stress = buildDefs('pronunciation', content, {
+      ...opts,
+      pronunciationExercise: 'stress',
+    });
+    expect(stress.length).toBeGreaterThan(100);
+    for (const d of stress)
+      expect(d.kind === 'stress' && d.word.syllables.length).toBeGreaterThan(1);
+    const spoken = buildDefs('pronunciation', content, {
+      ...opts,
+      pronunciationExercise: 'spoken',
+    });
+    expect(spoken.length).toBeGreaterThan(5);
+    const gonna = spoken.find((d) => d.kind === 'spoken' && d.spoken.includes('gonna'));
+    expect(gonna && defText(gonna).fr).toMatch(/going to/);
   });
 });
 

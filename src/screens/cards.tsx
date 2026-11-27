@@ -1,11 +1,14 @@
 /**
  * Affichage des cartes : question, réponse et fiche découverte, pour chaque
- * type de carte (mot, expression, mini-phrase de builder).
+ * type de carte (mot, image, expression, mini-phrase, écoute, prononciation).
  */
 import type { Builder, Expression, Word } from '../content/schemas';
-import { speak } from '../lib/speech';
-import type { CardDef } from '../session/catalog';
+import { play, type Clip } from '../lib/audio';
+import { audioPath } from '../content/schemas';
+import { defClip, exampleClip, type CardDef } from '../session/catalog';
+import type { DictationResult } from '../session/dictation';
 import type { CardView } from '../session/engine';
+import { interactionOf } from '../session/interaction';
 
 const POS_FR: Record<string, string> = {
   noun: 'nom',
@@ -33,37 +36,69 @@ const REGISTER_FR: Record<Expression['register'], string> = {
   formal: 'soutenu',
 };
 
-export function Speaker({ text, label = 'Écouter' }: { text: string; label?: string }) {
+// ------------------------------------------------------------------ communs
+
+export function Speaker({
+  clip,
+  rate = 1,
+  label = 'Écouter',
+  size = 'md',
+}: {
+  clip: Clip;
+  rate?: number;
+  label?: string;
+  size?: 'md' | 'xl';
+}) {
   return (
     <button
       type="button"
       aria-label={label}
       onClick={(e) => {
         e.stopPropagation();
-        speak(text);
+        void play(clip, rate);
       }}
       onPointerDown={(e) => e.stopPropagation()}
-      className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-slate-100 text-2xl active:bg-slate-200 dark:bg-slate-800 dark:active:bg-slate-700"
+      className={`flex shrink-0 items-center justify-center rounded-full bg-slate-100 active:bg-slate-200 dark:bg-slate-800 dark:active:bg-slate-700 ${
+        size === 'xl' ? 'h-36 w-36 text-7xl' : 'h-12 w-12 text-2xl'
+      }`}
     >
       🔊
     </button>
   );
 }
 
+const LABELS: Record<string, string> = {
+  'fr-en': 'Français → anglais',
+  'en-fr': 'Anglais → français',
+  'img-en': 'Image → anglais',
+  'audio-fr': 'Écoute → sens',
+  'audio-write': 'Dictée',
+};
+
+function labelOf(def: CardDef): string {
+  switch (def.kind) {
+    case 'drill':
+      return 'Sentence builder';
+    case 'pair':
+      return 'Paire minimale';
+    case 'stress':
+      return 'Syllabe accentuée';
+    case 'spoken':
+      return 'Forme orale';
+    default:
+      return LABELS[def.direction] ?? '';
+  }
+}
+
 function Tag({ view }: { view: CardView }) {
   const { def } = view;
-  const LABELS: Record<string, string> = {
-    'fr-en': 'Français → anglais',
-    'en-fr': 'Anglais → français',
-    'img-en': 'Image → anglais',
-  };
-  const label = def.kind === 'drill' ? 'Sentence builder' : (LABELS[def.direction] ?? '');
   return (
     <span className="flex flex-wrap items-center justify-center gap-2 px-3 pt-4 text-xs font-semibold tracking-wide text-slate-400 uppercase">
-      {label}
+      {labelOf(def)}
       {def.kind === 'expression' && (
         <span className="normal-case">· {KIND_FR[def.expression.kind]}</span>
       )}
+      {def.kind === 'pair' && <span className="normal-case">· {def.pair.contrast}</span>}
       {view.isNew && (
         <span className="rounded-full bg-amber-100 px-2 py-0.5 text-amber-800 normal-case dark:bg-amber-500/20 dark:text-amber-300">
           nouveau
@@ -80,8 +115,6 @@ function Big({ children, lang }: { children: React.ReactNode; lang: 'fr' | 'en' 
     </span>
   );
 }
-
-// ------------------------------------------------------------------ questions
 
 /** Image d'un mot (servie depuis public/images, pré-cachée hors ligne). */
 export function WordImage({ src, size }: { src: string; size: 'large' | 'small' }) {
@@ -102,12 +135,14 @@ export function WordImage({ src, size }: { src: string; size: 'large' | 'small' 
   );
 }
 
-function promptOf(def: Exclude<CardDef, { kind: 'image' }>): {
+// ------------------------------------------------------------------ questions
+
+function promptOf(def: CardDef): {
   text: string;
   hint: string | null;
   lang: 'fr' | 'en';
   sub: string | null;
-} {
+} | null {
   const fr = def.direction === 'fr-en';
   switch (def.kind) {
     case 'word':
@@ -131,21 +166,54 @@ function promptOf(def: Exclude<CardDef, { kind: 'image' }>): {
         lang: 'fr',
         sub: `Structure : ${def.builder.fr}`,
       };
+    default:
+      return null;
   }
 }
 
-export function Question({ view }: { view: CardView }) {
-  if (view.def.kind === 'image') {
+/** Corps de la question pour les cartes « Je l'ai » (sans les boutons de choix). */
+export function Question({ view, rate }: { view: CardView; rate: number }) {
+  const { def } = view;
+  if (def.kind === 'image') {
     return (
       <span className="flex flex-1 flex-col">
         <Tag view={view} />
         <span className="flex flex-1 items-center justify-center px-5">
-          <WordImage src={view.def.word.image} size="large" />
+          <WordImage src={def.word.image} size="large" />
         </span>
       </span>
     );
   }
-  const p = promptOf(view.def);
+  if (def.kind === 'listen' || def.kind === 'spoken' || def.kind === 'pair') {
+    return (
+      <span className="flex flex-1 flex-col">
+        <Tag view={view} />
+        <span className="flex flex-1 flex-col items-center justify-center gap-3 px-5">
+          <ListenIcon />
+          <span className="text-sm text-slate-400">
+            {def.kind === 'spoken'
+              ? 'Forme rapide : retrouve la forme écrite complète'
+              : def.kind === 'pair'
+                ? 'Quel mot entends-tu ?'
+                : 'Le son se répète — touche l’icône pour réécouter'}
+          </span>
+          <span className="sr-only">{rate}</span>
+        </span>
+      </span>
+    );
+  }
+  if (def.kind === 'stress') {
+    return (
+      <span className="flex flex-1 flex-col">
+        <Tag view={view} />
+        <span className="flex flex-1 flex-col items-center justify-center gap-2 px-5">
+          <span className="text-sm text-slate-400">Quelle syllabe est accentuée ?</span>
+          <span className="text-sm text-slate-400">({def.word.fr})</span>
+        </span>
+      </span>
+    );
+  }
+  const p = promptOf(def)!;
   return (
     <span className="flex flex-1 flex-col">
       <Tag view={view} />
@@ -153,12 +221,21 @@ export function Question({ view }: { view: CardView }) {
         <Big lang={p.lang}>{p.text}</Big>
         {p.hint && <span className="mt-2 text-lg text-slate-400">({p.hint})</span>}
         {p.sub && <span className="mt-3 text-sm text-slate-400 italic">{p.sub}</span>}
-        {view.def.kind === 'drill' && (
+        {def.kind === 'drill' && (
           <span className="mt-4 rounded-full bg-violet-100 px-3 py-1 text-sm text-violet-800 dark:bg-violet-500/15 dark:text-violet-300">
             🗣️ Dis-le à voix haute avant de toucher
           </span>
         )}
       </span>
+    </span>
+  );
+}
+
+/** Grande icône d'écoute (décorative : le bouton réécouter est à part). */
+function ListenIcon() {
+  return (
+    <span aria-hidden className="text-8xl">
+      🎧
     </span>
   );
 }
@@ -178,7 +255,7 @@ function Extras({
         <div className="text-sm text-slate-500 dark:text-slate-400">
           À l'oral :{' '}
           <span lang="en" className="font-medium text-slate-700 dark:text-slate-200">
-            {spokenForm}
+            {spokenForm.replace(/;/g, ' / ')}
           </span>
         </div>
       )}
@@ -191,20 +268,23 @@ function Extras({
   );
 }
 
-function Example({ en, fr }: { en: string; fr: string }) {
+function Example({ en, fr, clip }: { en: string; fr: string; clip: Clip | null }) {
   return (
-    <div className="mt-1 text-sm">
-      <p lang="en" className="italic">
-        {en}
-      </p>
-      <p lang="fr" className="text-slate-500 dark:text-slate-400">
-        {fr}
-      </p>
+    <div className="mt-1 flex items-center gap-2 text-sm">
+      <div className="flex-1">
+        <p lang="en" className="italic">
+          {en}
+        </p>
+        <p lang="fr" className="text-slate-500 dark:text-slate-400">
+          {fr}
+        </p>
+      </div>
+      {clip && <Speaker clip={clip} label="Écouter l'exemple" />}
     </div>
   );
 }
 
-function Syllables({ word }: { word: Word }) {
+export function Syllables({ word, chosen }: { word: Word; chosen?: number | null }) {
   if (!word.syllables || word.syllables.length < 2 || word.stress === null) return null;
   return (
     <span className="text-slate-500 dark:text-slate-400">
@@ -214,7 +294,7 @@ function Syllables({ word }: { word: Word }) {
           {i === word.stress ? (
             <strong className="text-slate-900 dark:text-white">{s.toUpperCase()}</strong>
           ) : (
-            s
+            <span className={i === chosen ? 'text-red-500 line-through' : undefined}>{s}</span>
           )}
         </span>
       ))}
@@ -226,17 +306,19 @@ function Syllables({ word }: { word: Word }) {
 function EnglishBlock({
   en,
   big,
+  clip,
   children,
 }: {
   en: string[];
   big: boolean;
+  clip: Clip;
   children?: React.ReactNode;
 }) {
   return (
     <div lang="en">
       <div className="flex items-center justify-center gap-2">
         <span className={big ? 'text-4xl font-bold' : 'text-2xl font-bold'}>{en[0]}</span>
-        <Speaker text={en[0]!} />
+        <Speaker clip={clip} />
       </div>
       {en.length > 1 && (
         <div className="mt-1 space-y-0.5 text-lg">
@@ -261,9 +343,9 @@ function FrenchBlock({ fr, hint, big }: { fr: string; hint: string | null; big: 
   );
 }
 
-function WordAnswer({ word, frToEn }: { word: Word; frToEn: boolean }) {
+function WordAnswer({ word, frToEn, def }: { word: Word; frToEn: boolean; def: CardDef }) {
   const english = (
-    <EnglishBlock en={word.en} big>
+    <EnglishBlock en={word.en} big clip={{ src: word.audio, text: word.en[0]! }}>
       {word.enAlt.length > 0 && (
         <div className="mt-1 text-sm text-slate-500 dark:text-slate-400">
           aussi : {word.enAlt.join(', ')}
@@ -281,14 +363,14 @@ function WordAnswer({ word, frToEn }: { word: Word; frToEn: boolean }) {
       {frToEn ? french : english}
       {frToEn ? english : french}
       <Extras spokenForm={word.spokenForm} falseFriend={word.falseFriend} />
-      <Example en={word.exampleEn} fr={word.exampleFr} />
+      <Example en={word.exampleEn} fr={word.exampleFr} clip={exampleClip(def)} />
     </>
   );
 }
 
-function ExpressionAnswer({ x, frToEn }: { x: Expression; frToEn: boolean }) {
+function ExpressionAnswer({ x, frToEn, def }: { x: Expression; frToEn: boolean; def: CardDef }) {
   const english = (
-    <EnglishBlock en={x.en} big={frToEn}>
+    <EnglishBlock en={x.en} big={frToEn} clip={{ src: x.audio, text: x.en[0]! }}>
       <div className="mt-1 text-xs text-slate-500 dark:text-slate-400">
         registre {REGISTER_FR[x.register]}
       </div>
@@ -300,17 +382,17 @@ function ExpressionAnswer({ x, frToEn }: { x: Expression; frToEn: boolean }) {
       {frToEn ? french : english}
       {frToEn ? english : french}
       <Extras spokenForm={x.spokenForm} falseFriend={x.falseFriend} />
-      <Example en={x.exampleEn} fr={x.exampleFr} />
+      <Example en={x.exampleEn} fr={x.exampleFr} clip={exampleClip(def)} />
     </>
   );
 }
 
-function DrillAnswer({ builder, index }: { builder: Builder; index: number }) {
+function DrillAnswer({ builder, index, clip }: { builder: Builder; index: number; clip: Clip }) {
   const drill = builder.drills[index]!;
   return (
     <>
       <FrenchBlock fr={drill.fr} hint={null} big={false} />
-      <EnglishBlock en={drill.en} big={false} />
+      <EnglishBlock en={drill.en} big={false} clip={clip} />
       <div className="rounded-xl bg-slate-100 px-3 py-2 text-sm dark:bg-slate-800">
         <span lang="en" className="font-semibold">
           {builder.en.join(' / ')}
@@ -322,27 +404,176 @@ function DrillAnswer({ builder, index }: { builder: Builder; index: number }) {
   );
 }
 
-export function Answer({ view, latency }: { view: CardView; latency: number | null }) {
+function ReplayButtons({ clip, rate }: { clip: Clip; rate: number }) {
+  const btn =
+    'min-h-11 rounded-full bg-slate-100 px-4 text-sm font-medium active:bg-slate-200 dark:bg-slate-800 dark:active:bg-slate-700';
+  return (
+    <div className="flex gap-2">
+      <button
+        type="button"
+        className={btn}
+        onPointerDown={(e) => e.stopPropagation()}
+        onClick={() => void play(clip, rate)}
+      >
+        🔊 Réécouter
+      </button>
+      <button
+        type="button"
+        className={btn}
+        onPointerDown={(e) => e.stopPropagation()}
+        onClick={() => void play(clip, 0.7)}
+      >
+        🐢 Lent 0,7×
+      </button>
+    </div>
+  );
+}
+
+function Verdict({ ok, children }: { ok: boolean; children?: React.ReactNode }) {
+  return (
+    <div
+      className={`rounded-xl px-3 py-2 text-sm font-semibold ${
+        ok
+          ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-500/15 dark:text-emerald-300'
+          : 'bg-red-100 text-red-900 dark:bg-red-500/15 dark:text-red-300'
+      }`}
+    >
+      {ok ? '✓ ' : '✗ '}
+      {children}
+    </div>
+  );
+}
+
+export interface AnswerExtra {
+  /** Dictée : texte tapé et correction. */
+  typed?: { text: string; result: DictationResult };
+  /** Paire minimale : mot entendu (a/b) et mot choisi. */
+  pair?: { heard: 'a' | 'b'; chosen: 'a' | 'b' };
+  /** Syllabe accentuée : index choisi. */
+  stressChoice?: number;
+}
+
+export function Answer({
+  view,
+  latency,
+  rate,
+  extra,
+}: {
+  view: CardView;
+  latency: number | null;
+  rate: number;
+  extra: AnswerExtra;
+}) {
   const { def } = view;
-  const frToEn = def.direction === 'fr-en';
+  const frToEn = def.direction === 'fr-en' || def.direction === 'img-en';
   return (
     <div className="flex h-full flex-col">
       <Tag view={view} />
       <div className="flex flex-1 flex-col items-center justify-center gap-3 overflow-y-auto px-5 py-3 text-center">
-        {def.kind === 'word' && <WordAnswer word={def.word} frToEn={frToEn} />}
+        {def.kind === 'word' && <WordAnswer word={def.word} frToEn={frToEn} def={def} />}
         {def.kind === 'image' && (
           <>
             <WordImage src={def.word.image} size="small" />
-            {/* Mot anglais en grand, traduction française en petit. */}
-            <WordAnswer word={def.word} frToEn />
+            <WordAnswer word={def.word} frToEn def={def} />
           </>
         )}
-        {def.kind === 'expression' && <ExpressionAnswer x={def.expression} frToEn={frToEn} />}
-        {def.kind === 'drill' && <DrillAnswer builder={def.builder} index={def.index} />}
+        {def.kind === 'expression' && (
+          <ExpressionAnswer x={def.expression} frToEn={frToEn} def={def} />
+        )}
+        {def.kind === 'drill' && (
+          <DrillAnswer builder={def.builder} index={def.index} clip={defClip(def)} />
+        )}
+        {def.kind === 'listen' && (
+          <>
+            {extra.typed && (
+              <Verdict ok={extra.typed.result.ok}>
+                {extra.typed.text || '(rien)'}
+                {extra.typed.result.ok &&
+                  !extra.typed.result.exact &&
+                  ' — une faute de frappe tolérée'}
+              </Verdict>
+            )}
+            <Big lang="en">{def.en}</Big>
+            {def.word && (
+              <div className="flex flex-wrap items-center justify-center gap-x-3 text-sm">
+                <span className="text-slate-500 dark:text-slate-400">{def.word.ipa}</span>
+                <Syllables word={def.word} />
+              </div>
+            )}
+            <FrenchBlock fr={def.fr} hint={null} big={false} />
+            <ReplayButtons clip={def.clip} rate={rate} />
+          </>
+        )}
+        {def.kind === 'spoken' && (
+          <>
+            <div lang="en" className="text-lg text-slate-500 dark:text-slate-400">
+              Entendu :{' '}
+              <span className="font-semibold text-slate-800 dark:text-slate-100">{def.spoken}</span>
+            </div>
+            <EnglishBlock en={[def.full]} big clip={def.fullClip} />
+            <FrenchBlock fr={def.fr} hint={null} big={false} />
+            <ReplayButtons clip={def.clip} rate={rate} />
+          </>
+        )}
+        {def.kind === 'pair' && extra.pair && (
+          <>
+            <Verdict ok={extra.pair.heard === extra.pair.chosen}>
+              {extra.pair.chosen === null
+                ? 'Pas de réponse'
+                : extra.pair.heard === extra.pair.chosen
+                  ? 'Bien entendu'
+                  : 'Ce n’était pas ce mot'}
+            </Verdict>
+            {(['a', 'b'] as const).map((side) => {
+              const w = def.pair[side];
+              return (
+                <div
+                  key={side}
+                  className={`flex w-full items-center justify-between gap-3 rounded-xl px-4 py-2 ${
+                    extra.pair!.heard === side
+                      ? 'bg-blue-50 ring-2 ring-blue-500 dark:bg-blue-500/10'
+                      : 'bg-slate-100 dark:bg-slate-800'
+                  }`}
+                >
+                  <span lang="en" className="text-2xl font-bold">
+                    {w.word}
+                  </span>
+                  <span className="text-slate-500 dark:text-slate-400">{w.ipa}</span>
+                  <Speaker clip={{ src: w.audio, text: w.word }} rate={rate} />
+                </div>
+              );
+            })}
+            <p className="text-sm text-slate-500 dark:text-slate-400">Entendu : le mot encadré.</p>
+          </>
+        )}
+        {def.kind === 'stress' && (
+          <>
+            <Verdict ok={extra.stressChoice === def.word.stress}>
+              {extra.stressChoice === def.word.stress
+                ? 'Bonne syllabe'
+                : extra.stressChoice === -1
+                  ? 'Pas de réponse'
+                  : 'Accent ailleurs'}
+            </Verdict>
+            <div className="text-3xl">
+              <Syllables word={def.word} chosen={extra.stressChoice} />
+            </div>
+            <EnglishBlock
+              en={[def.word.en[0]!]}
+              big={false}
+              clip={{ src: def.word.audio, text: def.word.en[0]! }}
+            >
+              <div className="mt-1 text-sm text-slate-500 dark:text-slate-400">{def.word.ipa}</div>
+            </EnglishBlock>
+            <FrenchBlock fr={def.word.fr} hint={def.word.frHint} big={false} />
+          </>
+        )}
       </div>
       <div className="pb-3 text-center text-xs text-slate-400 tabular-nums">
         {latency === null ? 'Temps écoulé' : `${(latency / 1000).toFixed(1).replace('.', ',')} s`}
-        {' · glisse ← raté, → trouvé'}
+        {interactionOf(def) === 'tap' || interactionOf(def) === 'dictation'
+          ? ' · glisse ← raté, → trouvé'
+          : ''}
       </div>
     </div>
   );
@@ -363,16 +594,16 @@ export function Discovery({ builder, onContinue }: { builder: Builder; onContinu
         </span>
         <div lang="en" className="flex items-center gap-2">
           <span className="text-3xl font-bold">{builder.en.join(' / ')}</span>
-          <Speaker text={builder.en[0]!.replace('…', '')} />
+          <Speaker clip={{ src: builder.audio, text: builder.en[0]! }} />
         </div>
         <p className="text-base">{builder.note}</p>
         {builder.spokenForm && (
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            À l'oral : <span lang="en">{builder.spokenForm}</span>
+            À l'oral : <span lang="en">{builder.spokenForm.replace(/;/g, ' / ')}</span>
           </p>
         )}
         <ul className="w-full space-y-2 text-left">
-          {builder.drills.slice(0, 2).map((d) => (
+          {builder.drills.slice(0, 2).map((d, i) => (
             <li
               key={d.fr}
               className="flex items-center gap-3 rounded-xl bg-slate-100 px-3 py-2 dark:bg-slate-800"
@@ -385,7 +616,7 @@ export function Discovery({ builder, onContinue }: { builder: Builder; onContinu
                   {d.fr}
                 </span>
               </span>
-              <Speaker text={d.en[0]!} />
+              <Speaker clip={{ src: audioPath(`${builder.id}#${i}`), text: d.en[0]! }} />
             </li>
           ))}
         </ul>

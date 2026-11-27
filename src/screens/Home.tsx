@@ -1,4 +1,6 @@
+import { levelsFor, WORD_LEVELS } from '../content/load';
 import { LEVELS, type Level } from '../content/schemas';
+import { AudioPacks } from '../ui/AudioPacks';
 import type { Settings } from '../db/db';
 import type { Overview } from '../hooks/useOverview';
 import { card, primaryButton, Ring, Screen, secondaryButton, Toggle } from '../ui/common';
@@ -95,6 +97,12 @@ export function Home({ settings, overview, onSettings, onDailySession, onModules
           />
         </div>
       </section>
+
+      <AudioPacks
+        levels={levelsFor(settings.level, settings.includeLowerLevels).filter((l) =>
+          WORD_LEVELS.includes(l),
+        )}
+      />
 
       <div className="mt-auto flex flex-col gap-3 pt-6">
         <button

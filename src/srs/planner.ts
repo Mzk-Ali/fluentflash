@@ -24,6 +24,8 @@ export interface NewCandidate extends QueueItem {
    * fiche découverte de sa règle.
    */
   requires?: readonly string[];
+  /** Au moins une de ces cartes doit avoir été vue (ex. le mot, dans n'importe quel sens). */
+  requiresAnyOf?: readonly string[];
 }
 
 /**
@@ -35,7 +37,12 @@ export function selectNewCandidates(
   seenKeys: ReadonlySet<string>,
 ): QueueItem[] {
   return ordered
-    .filter((c) => !seenKeys.has(c.key) && (c.requires ?? []).every((k) => seenKeys.has(k)))
+    .filter(
+      (c) =>
+        !seenKeys.has(c.key) &&
+        (c.requires ?? []).every((k) => seenKeys.has(k)) &&
+        (!c.requiresAnyOf?.length || c.requiresAnyOf.some((k) => seenKeys.has(k))),
+    )
     .map(({ key, entryId }) => ({ key, entryId }));
 }
 

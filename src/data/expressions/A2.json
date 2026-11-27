@@ -17,7 +17,7 @@
       "quotidien"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0001.m4a",
+    "audio": "audio/en_US/x_a2_0001.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -38,7 +38,7 @@
       "quotidien"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0002.m4a",
+    "audio": "audio/en_US/x_a2_0002.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -59,7 +59,7 @@
       "quotidien"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0003.m4a",
+    "audio": "audio/en_US/x_a2_0003.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -80,7 +80,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0004.m4a",
+    "audio": "audio/en_US/x_a2_0004.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -102,7 +102,7 @@
       "famille"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0005.m4a",
+    "audio": "audio/en_US/x_a2_0005.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -123,7 +123,7 @@
       "émotions"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0006.m4a",
+    "audio": "audio/en_US/x_a2_0006.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -144,7 +144,7 @@
       "école"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0007.m4a",
+    "audio": "audio/en_US/x_a2_0007.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -165,7 +165,7 @@
       "loisirs"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0008.m4a",
+    "audio": "audio/en_US/x_a2_0008.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -186,7 +186,7 @@
       "mouvement"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0009.m4a",
+    "audio": "audio/en_US/x_a2_0009.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -207,7 +207,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0010.m4a",
+    "audio": "audio/en_US/x_a2_0010.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -228,7 +228,7 @@
       "transports"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0011.m4a",
+    "audio": "audio/en_US/x_a2_0011.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -249,7 +249,7 @@
       "transports"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0012.m4a",
+    "audio": "audio/en_US/x_a2_0012.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -271,7 +271,7 @@
       "transports"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0013.m4a",
+    "audio": "audio/en_US/x_a2_0013.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -293,7 +293,7 @@
       "travail"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0014.m4a",
+    "audio": "audio/en_US/x_a2_0014.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -314,7 +314,7 @@
       "shopping"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0015.m4a",
+    "audio": "audio/en_US/x_a2_0015.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -335,7 +335,7 @@
       "loisirs"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0016.m4a",
+    "audio": "audio/en_US/x_a2_0016.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -356,7 +356,7 @@
       "loisirs"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0017.m4a",
+    "audio": "audio/en_US/x_a2_0017.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -377,7 +377,7 @@
       "maison"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0018.m4a",
+    "audio": "audio/en_US/x_a2_0018.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -398,7 +398,7 @@
       "famille"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0019.m4a",
+    "audio": "audio/en_US/x_a2_0019.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -419,7 +419,7 @@
       "transports"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0020.m4a",
+    "audio": "audio/en_US/x_a2_0020.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -440,7 +440,7 @@
       "émotions"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0021.m4a",
+    "audio": "audio/en_US/x_a2_0021.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -461,7 +461,7 @@
       "santé"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0022.m4a",
+    "audio": "audio/en_US/x_a2_0022.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -482,7 +482,7 @@
       "quotidien"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0023.m4a",
+    "audio": "audio/en_US/x_a2_0023.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -503,7 +503,7 @@
       "transports"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0024.m4a",
+    "audio": "audio/en_US/x_a2_0024.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -524,7 +524,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0025.m4a",
+    "audio": "audio/en_US/x_a2_0025.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -545,7 +545,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0026.m4a",
+    "audio": "audio/en_US/x_a2_0026.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -567,7 +567,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0027.m4a",
+    "audio": "audio/en_US/x_a2_0027.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -588,7 +588,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0028.m4a",
+    "audio": "audio/en_US/x_a2_0028.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -609,7 +609,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0029.m4a",
+    "audio": "audio/en_US/x_a2_0029.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -631,7 +631,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0030.m4a",
+    "audio": "audio/en_US/x_a2_0030.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -653,7 +653,7 @@
       "sport"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0031.m4a",
+    "audio": "audio/en_US/x_a2_0031.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -676,7 +676,7 @@
       "personnes"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0032.m4a",
+    "audio": "audio/en_US/x_a2_0032.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -697,7 +697,7 @@
       "quotidien"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0033.m4a",
+    "audio": "audio/en_US/x_a2_0033.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -718,7 +718,7 @@
       "vêtements"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0034.m4a",
+    "audio": "audio/en_US/x_a2_0034.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -739,7 +739,7 @@
       "famille"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0035.m4a",
+    "audio": "audio/en_US/x_a2_0035.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -760,7 +760,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0036.m4a",
+    "audio": "audio/en_US/x_a2_0036.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -781,7 +781,7 @@
       "santé"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0037.m4a",
+    "audio": "audio/en_US/x_a2_0037.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -803,7 +803,7 @@
       "travail"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0038.m4a",
+    "audio": "audio/en_US/x_a2_0038.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -824,7 +824,7 @@
       "école"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0039.m4a",
+    "audio": "audio/en_US/x_a2_0039.mp3",
     "falseFriend": "≠ do a mistake",
     "spokenForm": null
   },
@@ -845,7 +845,7 @@
       "travail"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0040.m4a",
+    "audio": "audio/en_US/x_a2_0040.mp3",
     "falseFriend": "≠ take a decision",
     "spokenForm": null
   },
@@ -866,7 +866,7 @@
       "personnes"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0041.m4a",
+    "audio": "audio/en_US/x_a2_0041.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -887,7 +887,7 @@
       "maison"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0042.m4a",
+    "audio": "audio/en_US/x_a2_0042.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -909,7 +909,7 @@
       "argent"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0043.m4a",
+    "audio": "audio/en_US/x_a2_0043.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -931,7 +931,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0044.m4a",
+    "audio": "audio/en_US/x_a2_0044.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -954,7 +954,7 @@
       "maison"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0045.m4a",
+    "audio": "audio/en_US/x_a2_0045.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -976,7 +976,7 @@
       "maison"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0046.m4a",
+    "audio": "audio/en_US/x_a2_0046.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -998,7 +998,7 @@
       "travail"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0047.m4a",
+    "audio": "audio/en_US/x_a2_0047.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1020,7 +1020,7 @@
       "loisirs"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0048.m4a",
+    "audio": "audio/en_US/x_a2_0048.mp3",
     "falseFriend": "≠ make a photo",
     "spokenForm": null
   },
@@ -1042,7 +1042,7 @@
       "travail"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0049.m4a",
+    "audio": "audio/en_US/x_a2_0049.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1064,7 +1064,7 @@
       "école"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0050.m4a",
+    "audio": "audio/en_US/x_a2_0050.mp3",
     "falseFriend": "≠ pass an exam (= réussir)",
     "spokenForm": null
   },
@@ -1086,7 +1086,7 @@
       "loisirs"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0051.m4a",
+    "audio": "audio/en_US/x_a2_0051.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1108,7 +1108,7 @@
       "loisirs"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0052.m4a",
+    "audio": "audio/en_US/x_a2_0052.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1129,7 +1129,7 @@
       "école"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0053.m4a",
+    "audio": "audio/en_US/x_a2_0053.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1151,7 +1151,7 @@
       "loisirs"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0054.m4a",
+    "audio": "audio/en_US/x_a2_0054.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1173,7 +1173,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0055.m4a",
+    "audio": "audio/en_US/x_a2_0055.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1194,7 +1194,7 @@
       "santé"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0056.m4a",
+    "audio": "audio/en_US/x_a2_0056.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1216,7 +1216,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0057.m4a",
+    "audio": "audio/en_US/x_a2_0057.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1237,7 +1237,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0058.m4a",
+    "audio": "audio/en_US/x_a2_0058.mp3",
     "falseFriend": "≠ say the truth",
     "spokenForm": null
   },
@@ -1258,7 +1258,7 @@
       "temps"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0059.m4a",
+    "audio": "audio/en_US/x_a2_0059.mp3",
     "falseFriend": "≠ win time",
     "spokenForm": null
   },
@@ -1279,7 +1279,7 @@
       "temps"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0060.m4a",
+    "audio": "audio/en_US/x_a2_0060.mp3",
     "falseFriend": "≠ lose time",
     "spokenForm": null
   },
@@ -1300,7 +1300,7 @@
       "temps"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0061.m4a",
+    "audio": "audio/en_US/x_a2_0061.mp3",
     "falseFriend": "≠ pass time",
     "spokenForm": null
   },
@@ -1321,7 +1321,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0062.m4a",
+    "audio": "audio/en_US/x_a2_0062.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1343,7 +1343,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0063.m4a",
+    "audio": "audio/en_US/x_a2_0063.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1365,7 +1365,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0064.m4a",
+    "audio": "audio/en_US/x_a2_0064.mp3",
     "falseFriend": null,
     "spokenForm": "Wassup?"
   },
@@ -1386,7 +1386,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0065.m4a",
+    "audio": "audio/en_US/x_a2_0065.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1408,7 +1408,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0066.m4a",
+    "audio": "audio/en_US/x_a2_0066.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1430,7 +1430,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0067.m4a",
+    "audio": "audio/en_US/x_a2_0067.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1453,7 +1453,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0068.m4a",
+    "audio": "audio/en_US/x_a2_0068.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1475,7 +1475,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0069.m4a",
+    "audio": "audio/en_US/x_a2_0069.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1497,7 +1497,7 @@
       "émotions"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0070.m4a",
+    "audio": "audio/en_US/x_a2_0070.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1518,7 +1518,7 @@
       "émotions"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0071.m4a",
+    "audio": "audio/en_US/x_a2_0071.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1539,7 +1539,7 @@
       "temps"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0072.m4a",
+    "audio": "audio/en_US/x_a2_0072.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1560,7 +1560,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0073.m4a",
+    "audio": "audio/en_US/x_a2_0073.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1583,7 +1583,7 @@
       "temps"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0074.m4a",
+    "audio": "audio/en_US/x_a2_0074.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1605,7 +1605,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0075.m4a",
+    "audio": "audio/en_US/x_a2_0075.mp3",
     "falseFriend": "≠ At my opinion",
     "spokenForm": null
   },
@@ -1627,7 +1627,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0076.m4a",
+    "audio": "audio/en_US/x_a2_0076.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1648,7 +1648,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0077.m4a",
+    "audio": "audio/en_US/x_a2_0077.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1671,7 +1671,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0078.m4a",
+    "audio": "audio/en_US/x_a2_0078.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1692,7 +1692,7 @@
       "émotions"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0079.m4a",
+    "audio": "audio/en_US/x_a2_0079.mp3",
     "falseFriend": "≠ You miss me (= je te manque)",
     "spokenForm": null
   },
@@ -1714,7 +1714,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0080.m4a",
+    "audio": "audio/en_US/x_a2_0080.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1735,7 +1735,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0081.m4a",
+    "audio": "audio/en_US/x_a2_0081.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1758,7 +1758,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0082.m4a",
+    "audio": "audio/en_US/x_a2_0082.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1779,7 +1779,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0083.m4a",
+    "audio": "audio/en_US/x_a2_0083.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1801,7 +1801,7 @@
       "nourriture"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0084.m4a",
+    "audio": "audio/en_US/x_a2_0084.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1823,7 +1823,7 @@
       "vêtements"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0085.m4a",
+    "audio": "audio/en_US/x_a2_0085.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1844,7 +1844,7 @@
       "temps"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0086.m4a",
+    "audio": "audio/en_US/x_a2_0086.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1866,7 +1866,7 @@
       "santé"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0087.m4a",
+    "audio": "audio/en_US/x_a2_0087.mp3",
     "falseFriend": "≠ I have bad at the head",
     "spokenForm": null
   },
@@ -1888,7 +1888,7 @@
       "santé"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0088.m4a",
+    "audio": "audio/en_US/x_a2_0088.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1910,7 +1910,7 @@
       "ville"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0089.m4a",
+    "audio": "audio/en_US/x_a2_0089.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1932,7 +1932,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0090.m4a",
+    "audio": "audio/en_US/x_a2_0090.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1954,7 +1954,7 @@
       "météo"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0091.m4a",
+    "audio": "audio/en_US/x_a2_0091.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1975,7 +1975,7 @@
       "météo"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0092.m4a",
+    "audio": "audio/en_US/x_a2_0092.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1997,7 +1997,7 @@
       "nourriture"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0093.m4a",
+    "audio": "audio/en_US/x_a2_0093.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2018,7 +2018,7 @@
       "temps"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0094.m4a",
+    "audio": "audio/en_US/x_a2_0094.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2040,7 +2040,7 @@
       "transports"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0095.m4a",
+    "audio": "audio/en_US/x_a2_0095.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2061,7 +2061,7 @@
       "voyage"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0096.m4a",
+    "audio": "audio/en_US/x_a2_0096.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2084,7 +2084,7 @@
       "mouvement"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0097.m4a",
+    "audio": "audio/en_US/x_a2_0097.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2105,7 +2105,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0098.m4a",
+    "audio": "audio/en_US/x_a2_0098.mp3",
     "falseFriend": null,
     "spokenForm": "Whaddya want?"
   },
@@ -2126,7 +2126,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0099.m4a",
+    "audio": "audio/en_US/x_a2_0099.mp3",
     "falseFriend": null,
     "spokenForm": "Gimme that."
   },
@@ -2147,7 +2147,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0100.m4a",
+    "audio": "audio/en_US/x_a2_0100.mp3",
     "falseFriend": null,
     "spokenForm": "Lemme see."
   },
@@ -2169,7 +2169,7 @@
       "communication"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0101.m4a",
+    "audio": "audio/en_US/x_a2_0101.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2191,7 +2191,7 @@
       "émotions"
     ],
     "ipa": null,
-    "audio": "audio/en_US/x_a2_0102.m4a",
+    "audio": "audio/en_US/x_a2_0102.mp3",
     "falseFriend": null,
     "spokenForm": null
   }

@@ -29,7 +29,22 @@ export interface Settings {
   direction: DirectionSetting;
   sessionSize: SessionSize;
   themeFilter: string[];
+  // Module Écoute (section 3).
+  listeningSource: ListeningSource;
+  dictation: boolean;
+  /** Intervalle de répétition du son, 1 500 à 5 000 ms. */
+  repeatMs: number;
+  /** Vitesse de lecture : 0,7 / 1 / 1,2. */
+  playbackRate: number;
+  /** « Écoute seule » : ne pas attendre d'avoir vu la carte à l'écrit. */
+  listeningOnly: boolean;
+  listeningTimerMs: number;
+  // Module Prononciation.
+  pronunciationExercise: PronunciationExercise;
 }
+
+export type ListeningSource = 'word' | 'expression' | 'builder' | 'example' | 'mix';
+export type PronunciationExercise = 'pairs' | 'stress' | 'spoken' | 'mix';
 
 export const DEFAULT_SETTINGS: Settings = {
   id: 'me',
@@ -46,6 +61,13 @@ export const DEFAULT_SETTINGS: Settings = {
   direction: 'fr-en',
   sessionSize: { kind: 'cards', value: 50 },
   themeFilter: [],
+  listeningSource: 'mix',
+  dictation: false,
+  repeatMs: 2500,
+  playbackRate: 1,
+  listeningOnly: false,
+  listeningTimerMs: 8000,
+  pronunciationExercise: 'mix',
 };
 
 export interface SessionRecord {
@@ -67,12 +89,20 @@ export interface Discovery {
   ts: string;
 }
 
+/** Écoute passive (Baladeur) : une carte entendue, sans note FSRS. */
+export interface Exposure {
+  id?: number;
+  key: string;
+  ts: string;
+}
+
 export class FluentDB extends Dexie {
   cards!: Table<CardState, string>;
   reviews!: Table<ReviewLog, number>;
   sessions!: Table<SessionRecord, string>;
   settings!: Table<Settings, string>;
   discovered!: Table<Discovery, string>;
+  exposures!: Table<Exposure, number>;
 
   constructor(name = 'fluentflash') {
     super(name);
@@ -84,6 +114,8 @@ export class FluentDB extends Dexie {
     });
     // v2 (phase 4) : fiches découverte des builders. Les tables existantes sont conservées.
     this.version(2).stores({ discovered: 'id' });
+    // v3 (phase 5.1) : expositions du mode Baladeur (comptées à part des révisions).
+    this.version(3).stores({ exposures: '++id, key, ts' });
   }
 }
 

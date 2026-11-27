@@ -15,7 +15,8 @@
     "icons": "tsx scripts/generate-icons.ts",
     "content": "tsx scripts/build-content.ts && tsx scripts/validate-content.ts",
     "validate": "tsx scripts/validate-content.ts",
-    "images": "tsx scripts/build-images.ts && npm run content"
+    "images": "tsx scripts/build-images.ts && npm run content",
+    "audio": "tsx scripts/generate-audio.ts"
   },
   "dependencies": {
     "dexie": "^4.4.7",
@@ -25,6 +26,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^8.0.0",

@@ -1,7 +1,7 @@
 /**
  * Chargement du contenu embarqué, un niveau à la fois (import dynamique).
  */
-import { LEVELS, type Builder, type Expression, type Level, type Word } from './schemas';
+import { LEVELS, type Builder, type Expression, type Level, type Pair, type Word } from './schemas';
 
 type Files<T> = Record<string, () => Promise<{ default: T[] }>>;
 
@@ -11,13 +11,16 @@ const FILES = {
     '../data/expressions/*.json',
   ) as Files<Expression>,
   builders: import.meta.glob<{ default: Builder[] }>('../data/builders/*.json') as Files<Builder>,
+  pairs: import.meta.glob<{ default: Pair[] }>('../data/pairs/*.json') as Files<Pair>,
 };
 type Kind = keyof typeof FILES;
 type ItemOf<K extends Kind> = K extends 'words'
   ? Word
   : K extends 'expressions'
     ? Expression
-    : Builder;
+    : K extends 'builders'
+      ? Builder
+      : Pair;
 
 const levelOf = (path: string) => path.split('/').pop()!.replace('.json', '') as Level;
 
@@ -44,6 +47,7 @@ function load<K extends Kind>(kind: K, level: Level): Promise<ItemOf<K>[]> {
 export const loadWords = (level: Level) => load('words', level);
 export const loadExpressions = (level: Level) => load('expressions', level);
 export const loadBuilders = (level: Level) => load('builders', level);
+export const loadPairs = (level: Level) => load('pairs', level);
 
 /** Niveaux pris en compte : le niveau choisi, et les inférieurs si demandé. */
 export function levelsFor(level: Level, includeLower: boolean): Level[] {
@@ -59,3 +63,4 @@ const many =
 export const loadWordsFor = many(loadWords);
 export const loadExpressionsFor = many(loadExpressions);
 export const loadBuildersFor = many(loadBuilders);
+export const loadPairsFor = many(loadPairs);

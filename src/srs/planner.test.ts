@@ -49,6 +49,21 @@ describe('selectNewCandidates', () => {
   });
 });
 
+describe('selectNewCandidates — requiresAnyOf', () => {
+  it('une carte d’écoute entre dès que le mot a été vu dans un sens quelconque', () => {
+    const ordered = [
+      { key: 'w1|audio-fr', entryId: 'w1', requiresAnyOf: ['w1|fr-en', 'w1|en-fr'] },
+      { key: 'w2|audio-fr', entryId: 'w2', requiresAnyOf: ['w2|fr-en', 'w2|en-fr'] },
+      { key: 'w3|audio-fr', entryId: 'w3', requiresAnyOf: [] },
+    ];
+    const seen = new Set(['w1|en-fr']);
+    expect(selectNewCandidates(ordered, seen).map((c) => c.key)).toEqual([
+      'w1|audio-fr',
+      'w3|audio-fr',
+    ]);
+  });
+});
+
 describe('countNewToday', () => {
   it('compte les cartes vues pour la première fois aujourd’hui', () => {
     const now = at('2026-01-10T15:00:00');

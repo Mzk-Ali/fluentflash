@@ -190,7 +190,21 @@ export const TARGETS: Record<Level, Record<ContentKind, number> & { images: numb
   C2: { words: 800, expressions: 80, builders: 15, grammar: 12, pairs: 0, images: 0 },
 };
 
-/** Chemin du fichier audio d'une entrée (fichiers générés en phase 5.1). */
+/**
+ * Chemin du fichier audio d'un clip (généré par scripts/generate-audio.ts).
+ * Identifiants de clip : id de l'entrée ; `${id}#ex` (phrase d'exemple) ;
+ * `${builderId}#2` (mini-phrase) ; `${id}#sf` (forme orale) ;
+ * `${grammarId}#ex0` (exemple de grammaire) ; `${pairId}#a` / `#b`.
+ */
 export function audioPath(id: string, accent: 'en_US' | 'en_GB' = 'en_US'): string {
-  return `audio/${accent}/${id.replace('#', '_')}.m4a`;
+  return `audio/${accent}/${id.replace('#', '_')}.mp3`;
+}
+
+/** Texte prononçable : retire les points de suspension et les notations (+ -ing). */
+export function speakable(text: string): string {
+  return text
+    .replace(/\s*\+\s*-ing/g, '')
+    .replace(/…|\.\.\./g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 }

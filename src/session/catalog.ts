@@ -1,25 +1,40 @@
 /**
- * Catalogue des cartes jouables : transforme le contenu (mots, expressions,
- * mini-phrases de builders) en définitions de cartes pour la file de séance.
+ * Catalogue des cartes jouables : transforme le contenu en définitions de cartes
+ * pour la file de séance.
  */
-import { loadBuildersFor, loadExpressionsFor, loadWordsFor } from '../content/load';
-import type { Builder, Expression, Level, Word } from '../content/schemas';
-import type { DirectionSetting } from '../db/db';
+import { loadBuildersFor, loadExpressionsFor, loadPairsFor, loadWordsFor } from '../content/load';
+import {
+  audioPath,
+  type Builder,
+  type Expression,
+  type Level,
+  type Pair,
+  type Word,
+} from '../content/schemas';
+import type { DirectionSetting, ListeningSource, PronunciationExercise } from '../db/db';
+import type { Clip } from '../lib/audio';
 import type { Direction, Module } from '../srs/types';
 import { cardKey } from '../srs/types';
 
-export type SessionModule = 'word' | 'image' | 'expression' | 'builder' | 'mix';
+export type SessionModule =
+  'word' | 'image' | 'expression' | 'builder' | 'listening' | 'pronunciation' | 'mix';
 
 export const MODULE_NAMES: Record<SessionModule, string> = {
   word: 'Mots',
   image: 'Images',
   expression: 'Expressions',
   builder: 'Sentence builders',
+  listening: 'Écoute',
+  pronunciation: 'Prononciation',
   mix: 'Séance du jour',
 };
 
 /** Bonus de chrono des cartes longues (expressions, mini-phrases), section 3. */
 export const LONG_CARD_BONUS_MS = 3000;
+/** Chrono d'une dictée (le temps de taper). */
+export const DICTATION_TIMER_MS = 25_000;
+/** Nombre de mini-phrases montrées en exemple sur la fiche découverte. */
+export const DISCOVERY_EXAMPLES = 2;
 
 interface DefBase {
   key: string;
@@ -29,19 +44,55 @@ interface DefBase {
   direction: Direction;
   level: Level;
   module: Module;
-  /** Prérequis (clés) avant qu'elle puisse entrer comme nouvelle carte. */
+  /** Prérequis : toutes ces cartes doivent avoir été vues. */
   requires?: string[];
+  /** Prérequis : au moins une de ces cartes doit avoir été vue. */
+  requiresAnyOf?: string[];
+  /** Chrono de base propre au type de carte (sinon : réglage « chrono »). */
+  timerBaseMs?: number;
   timerBonusMs: number;
 }
+
+export type ListenSourceKind = Exclude<ListeningSource, 'mix'>;
 
 export type CardDef =
   | (DefBase & { kind: 'word'; word: Word })
   | (DefBase & { kind: 'image'; word: Word & { image: string } })
   | (DefBase & { kind: 'expression'; expression: Expression })
-  | (DefBase & { kind: 'drill'; builder: Builder; index: number });
+  | (DefBase & { kind: 'drill'; builder: Builder; index: number })
+  | (DefBase & {
+      kind: 'listen';
+      source: ListenSourceKind;
+      dictation: boolean;
+      clip: Clip;
+      /** Texte entendu (réponse de la dictée). */
+      en: string;
+      fr: string;
+      word: Word | null;
+    })
+  | (DefBase & { kind: 'pair'; pair: Pair })
+  | (DefBase & { kind: 'stress'; word: Word & { syllables: string[]; stress: number } })
+  | (DefBase & {
+      kind: 'spoken';
+      /** Forme orale entendue (gonna). */
+      spoken: string;
+      /** Forme écrite complète (going to). */
+      full: string;
+      fr: string;
+      clip: Clip;
+      fullClip: Clip;
+    });
 
 export const directionsFor = (d: DirectionSetting): Direction[] =>
   d === 'mixed' ? ['fr-en', 'en-fr'] : [d];
+
+const wordSeen = (id: string) => [
+  cardKey(id, 'fr-en'),
+  cardKey(id, 'en-fr'),
+  cardKey(id, 'img-en'),
+];
+
+// --------------------------------------------------------- lecture / production
 
 /** Les deux sens d'une entrée ; en mode mixte, EN→FR seulement après FR→EN. */
 function withDirections<T extends Omit<DefBase, 'key' | 'direction' | 'requires'>>(
@@ -59,23 +110,23 @@ function withDirections<T extends Omit<DefBase, 'key' | 'direction' | 'requires'
   }));
 }
 
+const byFrequency = (words: readonly Word[]) => [...words].sort((a, b) => a.freqRank - b.freqRank);
+
 export function wordDefs(words: readonly Word[], dirs: Direction[]): CardDef[] {
-  return [...words]
-    .sort((a, b) => a.freqRank - b.freqRank)
-    .flatMap((word) =>
-      withDirections(
-        {
-          kind: 'word' as const,
-          entryId: word.id,
-          group: word.id,
-          level: word.level,
-          module: 'word' as const,
-          timerBonusMs: 0,
-          word,
-        },
-        dirs,
-      ),
-    );
+  return byFrequency(words).flatMap((word) =>
+    withDirections(
+      {
+        kind: 'word' as const,
+        entryId: word.id,
+        group: word.id,
+        level: word.level,
+        module: 'word' as const,
+        timerBonusMs: 0,
+        word,
+      },
+      dirs,
+    ),
+  );
 }
 
 /**
@@ -83,9 +134,8 @@ export function wordDefs(words: readonly Word[], dirs: Direction[]): CardDef[] {
  * Même groupe que le mot : la carte image ne suit jamais la carte du mot.
  */
 export function imageDefs(words: readonly Word[]): CardDef[] {
-  return [...words]
+  return byFrequency(words)
     .filter((w): w is Word & { image: string } => w.image !== null)
-    .sort((a, b) => a.freqRank - b.freqRank)
     .map((word) => ({
       kind: 'image' as const,
       key: cardKey(word.id, 'img-en'),
@@ -116,19 +166,16 @@ export function expressionDefs(expressions: readonly Expression[], dirs: Directi
   );
 }
 
-/** Nombre de mini-phrases montrées en exemple sur la fiche découverte. */
-export const DISCOVERY_EXAMPLES = 2;
+/** Ordre des mini-phrases : les exemples de la fiche découverte en dernier. */
+const drillOrder = (b: Builder) => {
+  const order = b.drills.map((_, i) => i);
+  return [...order.slice(DISCOVERY_EXAMPLES), ...order.slice(0, DISCOVERY_EXAMPLES)];
+};
 
-/**
- * Mini-phrases des builders (FR→EN, la production), groupées par builder.
- * Les exemples de la fiche découverte passent en dernier : juste après la
- * fiche, ils seraient trop faciles.
- */
+/** Mini-phrases des builders (FR→EN, la production), groupées par builder. */
 export function drillDefs(builders: readonly Builder[]): CardDef[] {
-  return builders.flatMap((builder) => {
-    const order = builder.drills.map((_, i) => i);
-    const sorted = [...order.slice(DISCOVERY_EXAMPLES), ...order.slice(0, DISCOVERY_EXAMPLES)];
-    return sorted.map((index) => {
+  return builders.flatMap((builder) =>
+    drillOrder(builder).map((index) => {
       const entryId = `${builder.id}#${index}`;
       return {
         kind: 'drill' as const,
@@ -142,13 +189,238 @@ export function drillDefs(builders: readonly Builder[]): CardDef[] {
         builder,
         index,
       };
-    });
-  });
+    }),
+  );
 }
 
+// ------------------------------------------------------------------- écoute
+
+interface ListenOptions {
+  dictation: boolean;
+  /** « Écoute seule » : pas besoin d'avoir vu la carte à l'écrit. */
+  listeningOnly: boolean;
+  listeningTimerMs: number;
+}
+
+export function listenDefs(
+  content: {
+    words: readonly Word[];
+    expressions: readonly Expression[];
+    builders: readonly Builder[];
+  },
+  source: ListeningSource,
+  opts: ListenOptions,
+): CardDef[] {
+  const direction: Direction = opts.dictation ? 'audio-write' : 'audio-fr';
+  const make = (
+    s: ListenSourceKind,
+    entryId: string,
+    group: string,
+    level: Level,
+    en: string,
+    fr: string,
+    clip: Clip,
+    seen: string[],
+    word: Word | null,
+  ): CardDef => ({
+    kind: 'listen',
+    source: s,
+    dictation: opts.dictation,
+    key: cardKey(entryId, direction),
+    entryId,
+    group,
+    direction,
+    level,
+    module: 'listening',
+    requiresAnyOf: opts.listeningOnly ? undefined : seen,
+    timerBaseMs: opts.dictation ? DICTATION_TIMER_MS : opts.listeningTimerMs,
+    timerBonusMs: 0,
+    clip,
+    en,
+    fr,
+    word,
+  });
+
+  const words = () =>
+    byFrequency(content.words).map((w) =>
+      make(
+        'word',
+        w.id,
+        w.id,
+        w.level,
+        w.en[0]!,
+        w.fr,
+        { src: w.audio, text: w.en[0]! },
+        wordSeen(w.id),
+        w,
+      ),
+    );
+  const expressions = () =>
+    content.expressions.map((x) =>
+      make(
+        'expression',
+        x.id,
+        x.id,
+        x.level,
+        x.en[0]!,
+        x.fr,
+        { src: x.audio, text: x.en[0]! },
+        [cardKey(x.id, 'fr-en'), cardKey(x.id, 'en-fr')],
+        null,
+      ),
+    );
+  const drills = () =>
+    content.builders.flatMap((b) =>
+      drillOrder(b).map((i) => {
+        const id = `${b.id}#${i}`;
+        const d = b.drills[i]!;
+        return make(
+          'builder',
+          id,
+          b.id,
+          b.level,
+          d.en[0]!,
+          d.fr,
+          { src: audioPath(id), text: d.en[0]! },
+          [cardKey(id, 'fr-en')],
+          null,
+        );
+      }),
+    );
+  const examples = () =>
+    byFrequency(content.words).map((w) => {
+      const id = `${w.id}#ex`;
+      return make(
+        'example',
+        id,
+        w.id,
+        w.level,
+        w.exampleEn,
+        w.exampleFr,
+        { src: audioPath(id), text: w.exampleEn },
+        wordSeen(w.id),
+        null,
+      );
+    });
+
+  switch (source) {
+    case 'word':
+      return words();
+    case 'expression':
+      return expressions();
+    case 'builder':
+      return drills();
+    case 'example':
+      return examples();
+    case 'mix':
+      return interleave([
+        { items: words(), weight: 2 },
+        { items: expressions(), weight: 1 },
+        { items: drills(), weight: 1 },
+        { items: examples(), weight: 1 },
+      ]);
+  }
+}
+
+// ------------------------------------------------------------ prononciation
+
+export function pairDefs(pairs: readonly Pair[]): CardDef[] {
+  return pairs.map((pair) => ({
+    kind: 'pair' as const,
+    key: cardKey(pair.id, 'single'),
+    entryId: pair.id,
+    group: pair.id,
+    direction: 'single' as const,
+    level: pair.level,
+    module: 'pronunciation' as const,
+    timerBonusMs: 0,
+    pair,
+  }));
+}
+
+/** Syllabe accentuée : mots de 2 syllabes ou plus, déjà vus à l'écrit. */
+export function stressDefs(words: readonly Word[]): CardDef[] {
+  return byFrequency(words)
+    .filter(
+      (w): w is Word & { syllables: string[]; stress: number } =>
+        !!w.syllables && w.syllables.length > 1 && w.stress !== null,
+    )
+    .map((word) => {
+      const entryId = `${word.id}#stress`;
+      return {
+        kind: 'stress' as const,
+        key: cardKey(entryId, 'single'),
+        entryId,
+        group: word.id,
+        direction: 'single' as const,
+        level: word.level,
+        module: 'pronunciation' as const,
+        requiresAnyOf: wordSeen(word.id),
+        timerBonusMs: 0,
+        word,
+      };
+    });
+}
+
+/** Formes orales (gonna, wanna, gimme…) : on entend la forme rapide, on retrouve l'écrit. */
+export function spokenDefs(content: {
+  words: readonly Word[];
+  expressions: readonly Expression[];
+  builders: readonly Builder[];
+}): CardDef[] {
+  const tidy = (s: string) => s.replace(/;/g, ' / ');
+  const entries = [
+    ...content.words.map((w) => ({
+      id: w.id,
+      level: w.level,
+      sf: w.spokenForm,
+      full: w.en[0]!,
+      fr: w.fr,
+      audio: w.audio,
+    })),
+    ...content.expressions.map((x) => ({
+      id: x.id,
+      level: x.level,
+      sf: x.spokenForm,
+      full: x.en[0]!,
+      fr: x.fr,
+      audio: x.audio,
+    })),
+    ...content.builders.map((b) => ({
+      id: b.id,
+      level: b.level,
+      sf: b.spokenForm,
+      full: b.en.join(' / '),
+      fr: b.fr,
+      audio: b.audio,
+    })),
+  ];
+  return entries
+    .filter((e): e is typeof e & { sf: string } => !!e.sf)
+    .map((e) => {
+      const entryId = `${e.id}#sf`;
+      return {
+        kind: 'spoken' as const,
+        key: cardKey(entryId, 'single'),
+        entryId,
+        group: e.id,
+        direction: 'single' as const,
+        level: e.level,
+        module: 'pronunciation' as const,
+        timerBonusMs: LONG_CARD_BONUS_MS,
+        spoken: tidy(e.sf),
+        full: e.full,
+        fr: e.fr,
+        clip: { src: audioPath(entryId), text: e.sf },
+        fullClip: { src: e.audio, text: e.full },
+      };
+    });
+}
+
+// ---------------------------------------------------------------- assemblage
+
 /**
- * Fusion pondérée de listes ordonnées : pour la Séance du jour, environ 2 mots
- * pour 1 expression et 1 mini-phrase (l'équilibre fin arrive en phase 5.2).
+ * Fusion pondérée de listes ordonnées : chaque liste avance à proportion de son poids.
  */
 export function interleave<T>(lists: { items: readonly T[]; weight: number }[]): T[] {
   const out: T[] = [];
@@ -167,10 +439,21 @@ export function interleave<T>(lists: { items: readonly T[]; weight: number }[]):
   return out;
 }
 
-export interface CatalogOptions {
-  levels: readonly Level[];
+export interface Content {
+  words: readonly Word[];
+  expressions: readonly Expression[];
+  builders: readonly Builder[];
+  pairs: readonly Pair[];
+}
+
+export interface BuildOptions {
   direction: DirectionSetting;
   themeFilter: readonly string[];
+  listeningSource?: ListeningSource;
+  dictation?: boolean;
+  listeningOnly?: boolean;
+  listeningTimerMs?: number;
+  pronunciationExercise?: PronunciationExercise;
 }
 
 const themed =
@@ -179,22 +462,40 @@ const themed =
     filter.length === 0 || x.themes.some((t) => filter.includes(t));
 
 /** Construit les cartes d'un module, dans l'ordre d'introduction. */
-export function buildDefs(
-  module: SessionModule,
-  content: {
-    words: readonly Word[];
-    expressions: readonly Expression[];
-    builders: readonly Builder[];
-  },
-  { direction, themeFilter }: Omit<CatalogOptions, 'levels'>,
-): CardDef[] {
-  const dirs = directionsFor(direction);
-  const inTheme = themed(themeFilter);
-  const words = () => wordDefs(content.words.filter(inTheme), dirs);
-  const expressions = () => expressionDefs(content.expressions.filter(inTheme), dirs);
-  // Les builders n'ont pas de thème : le filtre ne s'applique pas.
+export function buildDefs(module: SessionModule, content: Content, opts: BuildOptions): CardDef[] {
+  const dirs = directionsFor(opts.direction);
+  const inTheme = themed(opts.themeFilter);
+  const themedContent = {
+    words: content.words.filter(inTheme),
+    expressions: content.expressions.filter(inTheme),
+    // Les builders n'ont pas de thème : le filtre ne s'applique pas.
+    builders: content.builders,
+  };
+  const listenOpts = {
+    dictation: opts.dictation ?? false,
+    listeningOnly: opts.listeningOnly ?? false,
+    listeningTimerMs: opts.listeningTimerMs ?? 8000,
+  };
+  const words = () => wordDefs(themedContent.words, dirs);
+  const images = () => imageDefs(themedContent.words);
+  const expressions = () => expressionDefs(themedContent.expressions, dirs);
   const drills = () => drillDefs(content.builders);
-  const images = () => imageDefs(content.words.filter(inTheme));
+  const pronunciation = (ex: PronunciationExercise) => {
+    switch (ex) {
+      case 'pairs':
+        return pairDefs(content.pairs);
+      case 'stress':
+        return stressDefs(themedContent.words);
+      case 'spoken':
+        return spokenDefs(themedContent);
+      case 'mix':
+        return interleave([
+          { items: pairDefs(content.pairs), weight: 1 },
+          { items: stressDefs(themedContent.words), weight: 1 },
+          { items: spokenDefs(themedContent), weight: 1 },
+        ]);
+    }
+  };
   switch (module) {
     case 'word':
       return words();
@@ -204,25 +505,35 @@ export function buildDefs(
       return expressions();
     case 'builder':
       return drills();
+    case 'listening':
+      return listenDefs(themedContent, opts.listeningSource ?? 'mix', listenOpts);
+    case 'pronunciation':
+      return pronunciation(opts.pronunciationExercise ?? 'mix');
     case 'mix':
-      // Environ 40 % mots et images, le reste en expressions et mini-phrases.
+      // Équilibre provisoire (l'équilibre fin de la section 4 arrive en phase 5.2).
       return interleave([
         { items: words(), weight: 1.5 },
         { items: images(), weight: 0.5 },
         { items: expressions(), weight: 1 },
         { items: drills(), weight: 1 },
+        { items: listenDefs(themedContent, 'mix', { ...listenOpts, dictation: false }), weight: 1 },
+        { items: pairDefs(content.pairs), weight: 0.25 },
       ]);
   }
 }
 
+export interface CatalogOptions extends BuildOptions {
+  levels: readonly Level[];
+}
+
 export async function loadDefs(module: SessionModule, opts: CatalogOptions): Promise<CardDef[]> {
-  const need = (m: SessionModule) => module === m || module === 'mix';
-  const [words, expressions, builders] = await Promise.all([
-    need('word') || need('image') ? loadWordsFor(opts.levels) : [],
-    need('expression') ? loadExpressionsFor(opts.levels) : [],
-    need('builder') ? loadBuildersFor(opts.levels) : [],
+  const [words, expressions, builders, pairs] = await Promise.all([
+    loadWordsFor(opts.levels),
+    loadExpressionsFor(opts.levels),
+    loadBuildersFor(opts.levels),
+    loadPairsFor(opts.levels),
   ]);
-  return buildDefs(module, { words, expressions, builders }, opts);
+  return buildDefs(module, { words, expressions, builders, pairs }, opts);
 }
 
 /** Texte court d'une carte, pour les listes (résumé, points faibles). */
@@ -230,6 +541,7 @@ export function defText(def: CardDef): { fr: string; en: string } {
   switch (def.kind) {
     case 'word':
     case 'image':
+    case 'stress':
       return { fr: def.word.fr, en: def.word.en[0]! };
     case 'expression':
       return { fr: def.expression.fr, en: def.expression.en[0]! };
@@ -237,8 +549,41 @@ export function defText(def: CardDef): { fr: string; en: string } {
       const d = def.builder.drills[def.index]!;
       return { fr: d.fr, en: d.en[0]! };
     }
+    case 'listen':
+      return { fr: def.fr, en: def.en };
+    case 'pair':
+      return { fr: def.pair.contrast, en: `${def.pair.a.word} / ${def.pair.b.word}` };
+    case 'spoken':
+      return { fr: def.full, en: def.spoken };
   }
 }
 
-/** Texte anglais à lire à voix haute. */
-export const defSpeech = (def: CardDef): string => defText(def).en;
+/** Clip audio de la réponse anglaise d'une carte. */
+export function defClip(def: CardDef): Clip {
+  switch (def.kind) {
+    case 'word':
+    case 'image':
+    case 'stress':
+      return { src: def.word.audio, text: def.word.en[0]! };
+    case 'expression':
+      return { src: def.expression.audio, text: def.expression.en[0]! };
+    case 'drill': {
+      const d = def.builder.drills[def.index]!;
+      return { src: audioPath(`${def.builder.id}#${def.index}`), text: d.en[0]! };
+    }
+    case 'listen':
+    case 'spoken':
+      return def.clip;
+    case 'pair':
+      return { src: def.pair.a.audio, text: def.pair.a.word };
+  }
+}
+
+/** Clip de la phrase d'exemple d'un mot ou d'une expression. */
+export function exampleClip(def: CardDef): Clip | null {
+  if (def.kind === 'word' || def.kind === 'image')
+    return { src: audioPath(`${def.word.id}#ex`), text: def.word.exampleEn };
+  if (def.kind === 'expression')
+    return { src: audioPath(`${def.expression.id}#ex`), text: def.expression.exampleEn };
+  return null;
+}

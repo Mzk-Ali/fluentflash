@@ -24,7 +24,7 @@
       "I"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0001.m4a",
+    "audio": "audio/en_US/w_a1_0001.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -53,7 +53,7 @@
       "you"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0002.m4a",
+    "audio": "audio/en_US/w_a1_0002.mp3",
     "falseFriend": null,
     "spokenForm": "ya"
   },
@@ -82,7 +82,7 @@
       "he"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0003.m4a",
+    "audio": "audio/en_US/w_a1_0003.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -111,7 +111,7 @@
       "she"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0004.m4a",
+    "audio": "audio/en_US/w_a1_0004.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -140,7 +140,7 @@
       "it"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0005.m4a",
+    "audio": "audio/en_US/w_a1_0005.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -169,7 +169,7 @@
       "we"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0006.m4a",
+    "audio": "audio/en_US/w_a1_0006.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -198,7 +198,7 @@
       "they"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0007.m4a",
+    "audio": "audio/en_US/w_a1_0007.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -227,7 +227,7 @@
       "my"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0008.m4a",
+    "audio": "audio/en_US/w_a1_0008.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -256,7 +256,7 @@
       "your"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0009.m4a",
+    "audio": "audio/en_US/w_a1_0009.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -285,7 +285,7 @@
       "his"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0010.m4a",
+    "audio": "audio/en_US/w_a1_0010.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -314,7 +314,7 @@
       "her"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0011.m4a",
+    "audio": "audio/en_US/w_a1_0011.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -343,7 +343,7 @@
       "our"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0012.m4a",
+    "audio": "audio/en_US/w_a1_0012.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -372,7 +372,7 @@
       "their"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0013.m4a",
+    "audio": "audio/en_US/w_a1_0013.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -401,7 +401,7 @@
       "be"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0014.m4a",
+    "audio": "audio/en_US/w_a1_0014.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -430,7 +430,7 @@
       "have"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0015.m4a",
+    "audio": "audio/en_US/w_a1_0015.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -459,7 +459,7 @@
       "do"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0016.m4a",
+    "audio": "audio/en_US/w_a1_0016.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -488,7 +488,7 @@
       "make"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0017.m4a",
+    "audio": "audio/en_US/w_a1_0017.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -517,7 +517,7 @@
       "say"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0018.m4a",
+    "audio": "audio/en_US/w_a1_0018.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -546,7 +546,7 @@
       "tell"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0019.m4a",
+    "audio": "audio/en_US/w_a1_0019.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -575,7 +575,7 @@
       "go"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0020.m4a",
+    "audio": "audio/en_US/w_a1_0020.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -604,7 +604,7 @@
       "get"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0021.m4a",
+    "audio": "audio/en_US/w_a1_0021.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -633,7 +633,7 @@
       "know"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0022.m4a",
+    "audio": "audio/en_US/w_a1_0022.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -662,7 +662,7 @@
       "think"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0023.m4a",
+    "audio": "audio/en_US/w_a1_0023.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -691,7 +691,7 @@
       "take"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0024.m4a",
+    "audio": "audio/en_US/w_a1_0024.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -720,7 +720,7 @@
       "see"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0025.m4a",
+    "audio": "audio/en_US/w_a1_0025.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -749,7 +749,7 @@
       "come"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0026.m4a",
+    "audio": "audio/en_US/w_a1_0026.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -778,7 +778,7 @@
       "want"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0027.m4a",
+    "audio": "audio/en_US/w_a1_0027.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -807,7 +807,7 @@
       "look"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0028.m4a",
+    "audio": "audio/en_US/w_a1_0028.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -836,7 +836,7 @@
       "watch"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0029.m4a",
+    "audio": "audio/en_US/w_a1_0029.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -865,7 +865,7 @@
       "use"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0030.m4a",
+    "audio": "audio/en_US/w_a1_0030.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -894,7 +894,7 @@
       "find"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0031.m4a",
+    "audio": "audio/en_US/w_a1_0031.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -923,7 +923,7 @@
       "give"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0032.m4a",
+    "audio": "audio/en_US/w_a1_0032.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -952,7 +952,7 @@
       "work"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0033.m4a",
+    "audio": "audio/en_US/w_a1_0033.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -981,7 +981,7 @@
       "call"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0034.m4a",
+    "audio": "audio/en_US/w_a1_0034.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1010,7 +1010,7 @@
       "try"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0035.m4a",
+    "audio": "audio/en_US/w_a1_0035.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1039,7 +1039,7 @@
       "ask"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0036.m4a",
+    "audio": "audio/en_US/w_a1_0036.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1068,7 +1068,7 @@
       "need"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0037.m4a",
+    "audio": "audio/en_US/w_a1_0037.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1097,7 +1097,7 @@
       "feel"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0038.m4a",
+    "audio": "audio/en_US/w_a1_0038.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1126,7 +1126,7 @@
       "leave"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0039.m4a",
+    "audio": "audio/en_US/w_a1_0039.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1155,7 +1155,7 @@
       "put"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0040.m4a",
+    "audio": "audio/en_US/w_a1_0040.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1184,7 +1184,7 @@
       "mean"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0041.m4a",
+    "audio": "audio/en_US/w_a1_0041.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1213,7 +1213,7 @@
       "keep"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0042.m4a",
+    "audio": "audio/en_US/w_a1_0042.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1242,7 +1242,7 @@
       "let"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0043.m4a",
+    "audio": "audio/en_US/w_a1_0043.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1273,7 +1273,7 @@
       "start"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0044.m4a",
+    "audio": "audio/en_US/w_a1_0044.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1302,7 +1302,7 @@
       "help"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0045.m4a",
+    "audio": "audio/en_US/w_a1_0045.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1331,7 +1331,7 @@
       "speak"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0046.m4a",
+    "audio": "audio/en_US/w_a1_0046.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1360,7 +1360,7 @@
       "talk"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0047.m4a",
+    "audio": "audio/en_US/w_a1_0047.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1389,7 +1389,7 @@
       "turn"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0048.m4a",
+    "audio": "audio/en_US/w_a1_0048.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1418,7 +1418,7 @@
       "show"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0049.m4a",
+    "audio": "audio/en_US/w_a1_0049.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1447,7 +1447,7 @@
       "hear"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0050.m4a",
+    "audio": "audio/en_US/w_a1_0050.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1477,7 +1477,7 @@
       "ten"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0051.m4a",
+    "audio": "audio/en_US/w_a1_0051.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1506,7 +1506,7 @@
       "play"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0052.m4a",
+    "audio": "audio/en_US/w_a1_0052.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1535,7 +1535,7 @@
       "run"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0053.m4a",
+    "audio": "audio/en_US/w_a1_0053.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1564,7 +1564,7 @@
       "walk"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0054.m4a",
+    "audio": "audio/en_US/w_a1_0054.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1593,7 +1593,7 @@
       "move"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0055.m4a",
+    "audio": "audio/en_US/w_a1_0055.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1622,7 +1622,7 @@
       "like"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0056.m4a",
+    "audio": "audio/en_US/w_a1_0056.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1651,7 +1651,7 @@
       "love"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0057.m4a",
+    "audio": "audio/en_US/w_a1_0057.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1680,7 +1680,7 @@
       "live"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0058.m4a",
+    "audio": "audio/en_US/w_a1_0058.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1710,7 +1710,7 @@
       "lieve"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0059.m4a",
+    "audio": "audio/en_US/w_a1_0059.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1739,7 +1739,7 @@
       "bring"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0060.m4a",
+    "audio": "audio/en_US/w_a1_0060.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1769,7 +1769,7 @@
       "pen"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0061.m4a",
+    "audio": "audio/en_US/w_a1_0061.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1798,7 +1798,7 @@
       "write"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0062.m4a",
+    "audio": "audio/en_US/w_a1_0062.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1827,7 +1827,7 @@
       "read"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0063.m4a",
+    "audio": "audio/en_US/w_a1_0063.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1858,7 +1858,7 @@
       "sit"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0064.m4a",
+    "audio": "audio/en_US/w_a1_0064.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1887,7 +1887,7 @@
       "stand"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0065.m4a",
+    "audio": "audio/en_US/w_a1_0065.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1916,7 +1916,7 @@
       "lose"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0066.m4a",
+    "audio": "audio/en_US/w_a1_0066.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1945,7 +1945,7 @@
       "win"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0067.m4a",
+    "audio": "audio/en_US/w_a1_0067.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -1974,7 +1974,7 @@
       "pay"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0068.m4a",
+    "audio": "audio/en_US/w_a1_0068.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2003,7 +2003,7 @@
       "meet"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0069.m4a",
+    "audio": "audio/en_US/w_a1_0069.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2032,7 +2032,7 @@
       "learn"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0070.m4a",
+    "audio": "audio/en_US/w_a1_0070.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2062,7 +2062,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0071.m4a",
+    "audio": "audio/en_US/w_a1_0071.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2093,7 +2093,7 @@
       "stand"
     ],
     "stress": 2,
-    "audio": "audio/en_US/w_a1_0072.m4a",
+    "audio": "audio/en_US/w_a1_0072.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2122,7 +2122,7 @@
       "change"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0073.m4a",
+    "audio": "audio/en_US/w_a1_0073.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2152,7 +2152,7 @@
       "low"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0074.m4a",
+    "audio": "audio/en_US/w_a1_0074.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2181,7 +2181,7 @@
       "stop"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0075.m4a",
+    "audio": "audio/en_US/w_a1_0075.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2211,7 +2211,7 @@
       "pen"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0076.m4a",
+    "audio": "audio/en_US/w_a1_0076.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2242,7 +2242,7 @@
       "close"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0077.m4a",
+    "audio": "audio/en_US/w_a1_0077.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2274,7 +2274,7 @@
       "ish"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0078.m4a",
+    "audio": "audio/en_US/w_a1_0078.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2303,7 +2303,7 @@
       "wait"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0079.m4a",
+    "audio": "audio/en_US/w_a1_0079.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2332,7 +2332,7 @@
       "stay"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0080.m4a",
+    "audio": "audio/en_US/w_a1_0080.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2362,7 +2362,7 @@
       "rive"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0081.m4a",
+    "audio": "audio/en_US/w_a1_0081.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2391,7 +2391,7 @@
       "eat"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0082.m4a",
+    "audio": "audio/en_US/w_a1_0082.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2420,7 +2420,7 @@
       "drink"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0083.m4a",
+    "audio": "audio/en_US/w_a1_0083.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2449,7 +2449,7 @@
       "sleep"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0084.m4a",
+    "audio": "audio/en_US/w_a1_0084.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2478,7 +2478,7 @@
       "cook"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0085.m4a",
+    "audio": "audio/en_US/w_a1_0085.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2507,7 +2507,7 @@
       "buy"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0086.m4a",
+    "audio": "audio/en_US/w_a1_0086.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2536,7 +2536,7 @@
       "sell"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0087.m4a",
+    "audio": "audio/en_US/w_a1_0087.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2566,7 +2566,7 @@
       "el"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0088.m4a",
+    "audio": "audio/en_US/w_a1_0088.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2595,7 +2595,7 @@
       "wash"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0089.m4a",
+    "audio": "audio/en_US/w_a1_0089.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2624,7 +2624,7 @@
       "clean"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0090.m4a",
+    "audio": "audio/en_US/w_a1_0090.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2656,7 +2656,7 @@
       "swer"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0091.m4a",
+    "audio": "audio/en_US/w_a1_0091.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2685,7 +2685,7 @@
       "swim"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0092.m4a",
+    "audio": "audio/en_US/w_a1_0092.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2714,7 +2714,7 @@
       "dance"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0093.m4a",
+    "audio": "audio/en_US/w_a1_0093.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2743,7 +2743,7 @@
       "sing"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0094.m4a",
+    "audio": "audio/en_US/w_a1_0094.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2772,7 +2772,7 @@
       "drive"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0095.m4a",
+    "audio": "audio/en_US/w_a1_0095.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2801,7 +2801,7 @@
       "fly"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0096.m4a",
+    "audio": "audio/en_US/w_a1_0096.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2831,7 +2831,7 @@
       "ry"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0097.m4a",
+    "audio": "audio/en_US/w_a1_0097.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2860,7 +2860,7 @@
       "wear"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0098.m4a",
+    "audio": "audio/en_US/w_a1_0098.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2889,7 +2889,7 @@
       "choose"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0099.m4a",
+    "audio": "audio/en_US/w_a1_0099.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2919,7 +2919,7 @@
       "get"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0100.m4a",
+    "audio": "audio/en_US/w_a1_0100.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2950,7 +2950,7 @@
       "ber"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0101.m4a",
+    "audio": "audio/en_US/w_a1_0101.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -2979,7 +2979,7 @@
       "send"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0102.m4a",
+    "audio": "audio/en_US/w_a1_0102.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3009,7 +3009,7 @@
       "it"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0103.m4a",
+    "audio": "audio/en_US/w_a1_0103.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3038,7 +3038,7 @@
       "laugh"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0104.m4a",
+    "audio": "audio/en_US/w_a1_0104.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3067,7 +3067,7 @@
       "cry"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0105.m4a",
+    "audio": "audio/en_US/w_a1_0105.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3096,7 +3096,7 @@
       "smile"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0106.m4a",
+    "audio": "audio/en_US/w_a1_0106.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3125,7 +3125,7 @@
       "can"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0107.m4a",
+    "audio": "audio/en_US/w_a1_0107.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3154,7 +3154,7 @@
       "and"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0108.m4a",
+    "audio": "audio/en_US/w_a1_0108.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3183,7 +3183,7 @@
       "but"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0109.m4a",
+    "audio": "audio/en_US/w_a1_0109.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3212,7 +3212,7 @@
       "or"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0110.m4a",
+    "audio": "audio/en_US/w_a1_0110.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3242,7 +3242,7 @@
       "cause"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0111.m4a",
+    "audio": "audio/en_US/w_a1_0111.mp3",
     "falseFriend": null,
     "spokenForm": "'cause"
   },
@@ -3271,7 +3271,7 @@
       "if"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0112.m4a",
+    "audio": "audio/en_US/w_a1_0112.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3300,7 +3300,7 @@
       "with"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0113.m4a",
+    "audio": "audio/en_US/w_a1_0113.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3330,7 +3330,7 @@
       "out"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0114.m4a",
+    "audio": "audio/en_US/w_a1_0114.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3359,7 +3359,7 @@
       "for"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0115.m4a",
+    "audio": "audio/en_US/w_a1_0115.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3388,7 +3388,7 @@
       "in"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0116.m4a",
+    "audio": "audio/en_US/w_a1_0116.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3417,7 +3417,7 @@
       "on"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0117.m4a",
+    "audio": "audio/en_US/w_a1_0117.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3447,7 +3447,7 @@
       "der"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0118.m4a",
+    "audio": "audio/en_US/w_a1_0118.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3476,7 +3476,7 @@
       "from"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0119.m4a",
+    "audio": "audio/en_US/w_a1_0119.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3506,7 +3506,7 @@
       "bout"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0120.m4a",
+    "audio": "audio/en_US/w_a1_0120.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3536,7 +3536,7 @@
       "ter"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0121.m4a",
+    "audio": "audio/en_US/w_a1_0121.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3566,7 +3566,7 @@
       "fore"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0122.m4a",
+    "audio": "audio/en_US/w_a1_0122.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3595,7 +3595,7 @@
       "here"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0123.m4a",
+    "audio": "audio/en_US/w_a1_0123.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3624,7 +3624,7 @@
       "there"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0124.m4a",
+    "audio": "audio/en_US/w_a1_0124.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3653,7 +3653,7 @@
       "now"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0125.m4a",
+    "audio": "audio/en_US/w_a1_0125.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3683,7 +3683,7 @@
       "day"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0126.m4a",
+    "audio": "audio/en_US/w_a1_0126.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3714,7 +3714,7 @@
       "row"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0127.m4a",
+    "audio": "audio/en_US/w_a1_0127.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3745,7 +3745,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0128.m4a",
+    "audio": "audio/en_US/w_a1_0128.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3775,7 +3775,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0129.m4a",
+    "audio": "audio/en_US/w_a1_0129.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3807,7 +3807,7 @@
       "so"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0130.m4a",
+    "audio": "audio/en_US/w_a1_0130.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3837,7 +3837,7 @@
       "gain"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0131.m4a",
+    "audio": "audio/en_US/w_a1_0131.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3867,7 +3867,7 @@
       "ways"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0132.m4a",
+    "audio": "audio/en_US/w_a1_0132.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3897,7 +3897,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0133.m4a",
+    "audio": "audio/en_US/w_a1_0133.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3927,7 +3927,7 @@
       "ten"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0134.m4a",
+    "audio": "audio/en_US/w_a1_0134.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3957,7 +3957,7 @@
       "times"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0135.m4a",
+    "audio": "audio/en_US/w_a1_0135.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -3986,7 +3986,7 @@
       "not"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0136.m4a",
+    "audio": "audio/en_US/w_a1_0136.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4015,7 +4015,7 @@
       "yes"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0137.m4a",
+    "audio": "audio/en_US/w_a1_0137.mp3",
     "falseFriend": null,
     "spokenForm": "yeah"
   },
@@ -4044,7 +4044,7 @@
       "no"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0138.m4a",
+    "audio": "audio/en_US/w_a1_0138.mp3",
     "falseFriend": null,
     "spokenForm": "nope"
   },
@@ -4073,7 +4073,7 @@
       "what"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0139.m4a",
+    "audio": "audio/en_US/w_a1_0139.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4102,7 +4102,7 @@
       "who"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0140.m4a",
+    "audio": "audio/en_US/w_a1_0140.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4131,7 +4131,7 @@
       "where"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0141.m4a",
+    "audio": "audio/en_US/w_a1_0141.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4160,7 +4160,7 @@
       "when"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0142.m4a",
+    "audio": "audio/en_US/w_a1_0142.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4189,7 +4189,7 @@
       "why"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0143.m4a",
+    "audio": "audio/en_US/w_a1_0143.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4218,7 +4218,7 @@
       "how"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0144.m4a",
+    "audio": "audio/en_US/w_a1_0144.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4247,7 +4247,7 @@
       "all"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0145.m4a",
+    "audio": "audio/en_US/w_a1_0145.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4279,7 +4279,7 @@
       "ly"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0146.m4a",
+    "audio": "audio/en_US/w_a1_0146.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4308,7 +4308,7 @@
       "more"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0147.m4a",
+    "audio": "audio/en_US/w_a1_0147.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4337,7 +4337,7 @@
       "man"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0148.m4a",
+    "audio": "audio/en_US/w_a1_0148.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4367,7 +4367,7 @@
       "an"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0149.m4a",
+    "audio": "audio/en_US/w_a1_0149.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4399,7 +4399,7 @@
       "child"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0150.m4a",
+    "audio": "audio/en_US/w_a1_0150.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4428,7 +4428,7 @@
       "boy"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0151.m4a",
+    "audio": "audio/en_US/w_a1_0151.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4457,7 +4457,7 @@
       "girl"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0152.m4a",
+    "audio": "audio/en_US/w_a1_0152.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4488,7 +4488,7 @@
       "by"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0153.m4a",
+    "audio": "audio/en_US/w_a1_0153.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4517,7 +4517,7 @@
       "friend"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0154.m4a",
+    "audio": "audio/en_US/w_a1_0154.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4550,7 +4550,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0155.m4a",
+    "audio": "audio/en_US/w_a1_0155.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4582,7 +4582,7 @@
       "ther"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0156.m4a",
+    "audio": "audio/en_US/w_a1_0156.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4612,7 +4612,7 @@
       "ents"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0157.m4a",
+    "audio": "audio/en_US/w_a1_0157.mp3",
     "falseFriend": "≠ la famille au sens large (= relatives)",
     "spokenForm": null
   },
@@ -4642,7 +4642,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0158.m4a",
+    "audio": "audio/en_US/w_a1_0158.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4672,7 +4672,7 @@
       "ter"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0159.m4a",
+    "audio": "audio/en_US/w_a1_0159.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4701,7 +4701,7 @@
       "son"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0160.m4a",
+    "audio": "audio/en_US/w_a1_0160.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4731,7 +4731,7 @@
       "ter"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0161.m4a",
+    "audio": "audio/en_US/w_a1_0161.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4761,7 +4761,7 @@
       "band"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0162.m4a",
+    "audio": "audio/en_US/w_a1_0162.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4790,7 +4790,7 @@
       "wife"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0163.m4a",
+    "audio": "audio/en_US/w_a1_0163.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4821,7 +4821,7 @@
       "ly"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0164.m4a",
+    "audio": "audio/en_US/w_a1_0164.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4854,7 +4854,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0165.m4a",
+    "audio": "audio/en_US/w_a1_0165.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4887,7 +4887,7 @@
       "ther"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0166.m4a",
+    "audio": "audio/en_US/w_a1_0166.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4917,7 +4917,7 @@
       "ple"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0167.m4a",
+    "audio": "audio/en_US/w_a1_0167.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4947,7 +4947,7 @@
       "son"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0168.m4a",
+    "audio": "audio/en_US/w_a1_0168.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -4978,7 +4978,7 @@
       "name"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0169.m4a",
+    "audio": "audio/en_US/w_a1_0169.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5009,7 +5009,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0170.m4a",
+    "audio": "audio/en_US/w_a1_0170.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5041,7 +5041,7 @@
       "dent"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0171.m4a",
+    "audio": "audio/en_US/w_a1_0171.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5072,7 +5072,7 @@
       "tor"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0172.m4a",
+    "audio": "audio/en_US/w_a1_0172.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5101,7 +5101,7 @@
       "head"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0173.m4a",
+    "audio": "audio/en_US/w_a1_0173.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5130,7 +5130,7 @@
       "hand"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0174.m4a",
+    "audio": "audio/en_US/w_a1_0174.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5159,7 +5159,7 @@
       "eye"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0175.m4a",
+    "audio": "audio/en_US/w_a1_0175.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5188,7 +5188,7 @@
       "face"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0176.m4a",
+    "audio": "audio/en_US/w_a1_0176.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5217,7 +5217,7 @@
       "hair"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0177.m4a",
+    "audio": "audio/en_US/w_a1_0177.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5246,7 +5246,7 @@
       "mouth"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0178.m4a",
+    "audio": "audio/en_US/w_a1_0178.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5275,7 +5275,7 @@
       "nose"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0179.m4a",
+    "audio": "audio/en_US/w_a1_0179.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5304,7 +5304,7 @@
       "ear"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0180.m4a",
+    "audio": "audio/en_US/w_a1_0180.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5333,7 +5333,7 @@
       "arm"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0181.m4a",
+    "audio": "audio/en_US/w_a1_0181.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5362,7 +5362,7 @@
       "leg"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0182.m4a",
+    "audio": "audio/en_US/w_a1_0182.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5391,7 +5391,7 @@
       "foot"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0183.m4a",
+    "audio": "audio/en_US/w_a1_0183.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5421,7 +5421,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0184.m4a",
+    "audio": "audio/en_US/w_a1_0184.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5450,7 +5450,7 @@
       "back"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0185.m4a",
+    "audio": "audio/en_US/w_a1_0185.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5479,7 +5479,7 @@
       "heart"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0186.m4a",
+    "audio": "audio/en_US/w_a1_0186.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5509,7 +5509,7 @@
       "tooth"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0187.m4a",
+    "audio": "audio/en_US/w_a1_0187.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5539,7 +5539,7 @@
       "ger"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0188.m4a",
+    "audio": "audio/en_US/w_a1_0188.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5568,7 +5568,7 @@
       "house"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0189.m4a",
+    "audio": "audio/en_US/w_a1_0189.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5597,7 +5597,7 @@
       "home"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0190.m4a",
+    "audio": "audio/en_US/w_a1_0190.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5626,7 +5626,7 @@
       "room"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0191.m4a",
+    "audio": "audio/en_US/w_a1_0191.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5656,7 +5656,7 @@
       "room"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0192.m4a",
+    "audio": "audio/en_US/w_a1_0192.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5686,7 +5686,7 @@
       "en"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0193.m4a",
+    "audio": "audio/en_US/w_a1_0193.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5716,7 +5716,7 @@
       "room"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0194.m4a",
+    "audio": "audio/en_US/w_a1_0194.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5743,7 +5743,7 @@
     "ipa": "/ˈlɪvɪŋ ruːm/",
     "syllables": null,
     "stress": null,
-    "audio": "audio/en_US/w_a1_0195.m4a",
+    "audio": "audio/en_US/w_a1_0195.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5772,7 +5772,7 @@
       "door"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0196.m4a",
+    "audio": "audio/en_US/w_a1_0196.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5802,7 +5802,7 @@
       "dow"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0197.m4a",
+    "audio": "audio/en_US/w_a1_0197.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5832,7 +5832,7 @@
       "ble"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0198.m4a",
+    "audio": "audio/en_US/w_a1_0198.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5861,7 +5861,7 @@
       "chair"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0199.m4a",
+    "audio": "audio/en_US/w_a1_0199.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5890,7 +5890,7 @@
       "bed"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0200.m4a",
+    "audio": "audio/en_US/w_a1_0200.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5919,7 +5919,7 @@
       "wall"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0201.m4a",
+    "audio": "audio/en_US/w_a1_0201.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5948,7 +5948,7 @@
       "floor"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0202.m4a",
+    "audio": "audio/en_US/w_a1_0202.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -5981,7 +5981,7 @@
       "den"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0203.m4a",
+    "audio": "audio/en_US/w_a1_0203.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6010,7 +6010,7 @@
       "key"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0204.m4a",
+    "audio": "audio/en_US/w_a1_0204.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6043,7 +6043,7 @@
       "ment"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0205.m4a",
+    "audio": "audio/en_US/w_a1_0205.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6075,7 +6075,7 @@
       "fa"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0206.m4a",
+    "audio": "audio/en_US/w_a1_0206.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6104,7 +6104,7 @@
       "lamp"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0207.m4a",
+    "audio": "audio/en_US/w_a1_0207.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6134,7 +6134,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0208.m4a",
+    "audio": "audio/en_US/w_a1_0208.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6169,7 +6169,7 @@
       "sion"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0209.m4a",
+    "audio": "audio/en_US/w_a1_0209.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6198,7 +6198,7 @@
       "food"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0210.m4a",
+    "audio": "audio/en_US/w_a1_0210.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6228,7 +6228,7 @@
       "ter"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0211.m4a",
+    "audio": "audio/en_US/w_a1_0211.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6257,7 +6257,7 @@
       "bread"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0212.m4a",
+    "audio": "audio/en_US/w_a1_0212.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6286,7 +6286,7 @@
       "milk"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0213.m4a",
+    "audio": "audio/en_US/w_a1_0213.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6316,7 +6316,7 @@
       "fee"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0214.m4a",
+    "audio": "audio/en_US/w_a1_0214.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6345,7 +6345,7 @@
       "tea"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0215.m4a",
+    "audio": "audio/en_US/w_a1_0215.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6374,7 +6374,7 @@
       "egg"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0216.m4a",
+    "audio": "audio/en_US/w_a1_0216.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6404,7 +6404,7 @@
       "ple"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0217.m4a",
+    "audio": "audio/en_US/w_a1_0217.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6433,7 +6433,7 @@
       "meat"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0218.m4a",
+    "audio": "audio/en_US/w_a1_0218.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6463,7 +6463,7 @@
       "fish"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0219.m4a",
+    "audio": "audio/en_US/w_a1_0219.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6493,7 +6493,7 @@
       "en"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0220.m4a",
+    "audio": "audio/en_US/w_a1_0220.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6522,7 +6522,7 @@
       "rice"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0221.m4a",
+    "audio": "audio/en_US/w_a1_0221.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6551,7 +6551,7 @@
       "cheese"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0222.m4a",
+    "audio": "audio/en_US/w_a1_0222.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6580,7 +6580,7 @@
       "fruit"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0223.m4a",
+    "audio": "audio/en_US/w_a1_0223.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6612,7 +6612,7 @@
       "ble"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0224.m4a",
+    "audio": "audio/en_US/w_a1_0224.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6643,7 +6643,7 @@
       "to"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0225.m4a",
+    "audio": "audio/en_US/w_a1_0225.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6674,7 +6674,7 @@
       "to"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0226.m4a",
+    "audio": "audio/en_US/w_a1_0226.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6704,7 +6704,7 @@
       "ange"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0227.m4a",
+    "audio": "audio/en_US/w_a1_0227.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6735,7 +6735,7 @@
       "a"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0228.m4a",
+    "audio": "audio/en_US/w_a1_0228.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6765,7 +6765,7 @@
       "ar"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0229.m4a",
+    "audio": "audio/en_US/w_a1_0229.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6794,7 +6794,7 @@
       "salt"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0230.m4a",
+    "audio": "audio/en_US/w_a1_0230.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6823,7 +6823,7 @@
       "juice"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0231.m4a",
+    "audio": "audio/en_US/w_a1_0231.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6852,7 +6852,7 @@
       "wine"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0232.m4a",
+    "audio": "audio/en_US/w_a1_0232.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6881,7 +6881,7 @@
       "beer"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0233.m4a",
+    "audio": "audio/en_US/w_a1_0233.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6910,7 +6910,7 @@
       "soup"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0234.m4a",
+    "audio": "audio/en_US/w_a1_0234.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6939,7 +6939,7 @@
       "cake"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0235.m4a",
+    "audio": "audio/en_US/w_a1_0235.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -6970,7 +6970,7 @@
       "late"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0236.m4a",
+    "audio": "audio/en_US/w_a1_0236.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7000,7 +7000,7 @@
       "fast"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0237.m4a",
+    "audio": "audio/en_US/w_a1_0237.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7029,7 +7029,7 @@
       "lunch"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0238.m4a",
+    "audio": "audio/en_US/w_a1_0238.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7059,7 +7059,7 @@
       "ner"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0239.m4a",
+    "audio": "audio/en_US/w_a1_0239.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7091,7 +7091,7 @@
       "rant"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0240.m4a",
+    "audio": "audio/en_US/w_a1_0240.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7121,7 +7121,7 @@
       "wich"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0241.m4a",
+    "audio": "audio/en_US/w_a1_0241.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7151,7 +7151,7 @@
       "za"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0242.m4a",
+    "audio": "audio/en_US/w_a1_0242.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7181,7 +7181,7 @@
       "ter"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0243.m4a",
+    "audio": "audio/en_US/w_a1_0243.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7211,7 +7211,7 @@
       "ta"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0244.m4a",
+    "audio": "audio/en_US/w_a1_0244.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7241,7 +7241,7 @@
       "ad"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0245.m4a",
+    "audio": "audio/en_US/w_a1_0245.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7268,7 +7268,7 @@
     "ipa": "/ˈaɪs kriːm/",
     "syllables": null,
     "stress": null,
-    "audio": "audio/en_US/w_a1_0246.m4a",
+    "audio": "audio/en_US/w_a1_0246.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7298,7 +7298,7 @@
       "glass"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0247.m4a",
+    "audio": "audio/en_US/w_a1_0247.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7328,7 +7328,7 @@
       "cup"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0248.m4a",
+    "audio": "audio/en_US/w_a1_0248.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7358,7 +7358,7 @@
       "plate"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0249.m4a",
+    "audio": "audio/en_US/w_a1_0249.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7388,7 +7388,7 @@
       "tle"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0250.m4a",
+    "audio": "audio/en_US/w_a1_0250.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7418,7 +7418,7 @@
       "knife"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0251.m4a",
+    "audio": "audio/en_US/w_a1_0251.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7448,7 +7448,7 @@
       "fork"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0252.m4a",
+    "audio": "audio/en_US/w_a1_0252.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7478,7 +7478,7 @@
       "spoon"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0253.m4a",
+    "audio": "audio/en_US/w_a1_0253.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7508,7 +7508,7 @@
       "u"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0254.m4a",
+    "audio": "audio/en_US/w_a1_0254.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7538,7 +7538,7 @@
       "ro"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0255.m4a",
+    "audio": "audio/en_US/w_a1_0255.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7567,7 +7567,7 @@
       "one"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0256.m4a",
+    "audio": "audio/en_US/w_a1_0256.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7596,7 +7596,7 @@
       "two"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0257.m4a",
+    "audio": "audio/en_US/w_a1_0257.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7625,7 +7625,7 @@
       "three"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0258.m4a",
+    "audio": "audio/en_US/w_a1_0258.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7654,7 +7654,7 @@
       "four"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0259.m4a",
+    "audio": "audio/en_US/w_a1_0259.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7683,7 +7683,7 @@
       "five"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0260.m4a",
+    "audio": "audio/en_US/w_a1_0260.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7712,7 +7712,7 @@
       "six"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0261.m4a",
+    "audio": "audio/en_US/w_a1_0261.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7742,7 +7742,7 @@
       "en"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0262.m4a",
+    "audio": "audio/en_US/w_a1_0262.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7771,7 +7771,7 @@
       "eight"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0263.m4a",
+    "audio": "audio/en_US/w_a1_0263.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7800,7 +7800,7 @@
       "nine"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0264.m4a",
+    "audio": "audio/en_US/w_a1_0264.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7829,7 +7829,7 @@
       "ten"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0265.m4a",
+    "audio": "audio/en_US/w_a1_0265.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7860,7 +7860,7 @@
       "en"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0266.m4a",
+    "audio": "audio/en_US/w_a1_0266.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7889,7 +7889,7 @@
       "twelve"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0267.m4a",
+    "audio": "audio/en_US/w_a1_0267.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7919,7 +7919,7 @@
       "ty"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0268.m4a",
+    "audio": "audio/en_US/w_a1_0268.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7949,7 +7949,7 @@
       "ty"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0269.m4a",
+    "audio": "audio/en_US/w_a1_0269.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -7979,7 +7979,7 @@
       "dred"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0270.m4a",
+    "audio": "audio/en_US/w_a1_0270.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8009,7 +8009,7 @@
       "sand"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0271.m4a",
+    "audio": "audio/en_US/w_a1_0271.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8038,7 +8038,7 @@
       "first"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0272.m4a",
+    "audio": "audio/en_US/w_a1_0272.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8067,7 +8067,7 @@
       "red"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0273.m4a",
+    "audio": "audio/en_US/w_a1_0273.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8096,7 +8096,7 @@
       "blue"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0274.m4a",
+    "audio": "audio/en_US/w_a1_0274.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8125,7 +8125,7 @@
       "green"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0275.m4a",
+    "audio": "audio/en_US/w_a1_0275.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8155,7 +8155,7 @@
       "low"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0276.m4a",
+    "audio": "audio/en_US/w_a1_0276.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8184,7 +8184,7 @@
       "black"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0277.m4a",
+    "audio": "audio/en_US/w_a1_0277.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8213,7 +8213,7 @@
       "white"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0278.m4a",
+    "audio": "audio/en_US/w_a1_0278.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8242,7 +8242,7 @@
       "brown"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0279.m4a",
+    "audio": "audio/en_US/w_a1_0279.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8273,7 +8273,7 @@
       "grey"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0280.m4a",
+    "audio": "audio/en_US/w_a1_0280.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8302,7 +8302,7 @@
       "pink"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0281.m4a",
+    "audio": "audio/en_US/w_a1_0281.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8332,7 +8332,7 @@
       "ange"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0282.m4a",
+    "audio": "audio/en_US/w_a1_0282.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8362,7 +8362,7 @@
       "ple"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0283.m4a",
+    "audio": "audio/en_US/w_a1_0283.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8391,7 +8391,7 @@
       "time"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0284.m4a",
+    "audio": "audio/en_US/w_a1_0284.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8420,7 +8420,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0285.m4a",
+    "audio": "audio/en_US/w_a1_0285.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8449,7 +8449,7 @@
       "week"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0286.m4a",
+    "audio": "audio/en_US/w_a1_0286.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8478,7 +8478,7 @@
       "month"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0287.m4a",
+    "audio": "audio/en_US/w_a1_0287.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8507,7 +8507,7 @@
       "year"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0288.m4a",
+    "audio": "audio/en_US/w_a1_0288.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8536,7 +8536,7 @@
       "hour"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0289.m4a",
+    "audio": "audio/en_US/w_a1_0289.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8566,7 +8566,7 @@
       "ute"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0290.m4a",
+    "audio": "audio/en_US/w_a1_0290.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8596,7 +8596,7 @@
       "ing"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0291.m4a",
+    "audio": "audio/en_US/w_a1_0291.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8627,7 +8627,7 @@
       "noon"
     ],
     "stress": 2,
-    "audio": "audio/en_US/w_a1_0292.m4a",
+    "audio": "audio/en_US/w_a1_0292.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8657,7 +8657,7 @@
       "ning"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0293.m4a",
+    "audio": "audio/en_US/w_a1_0293.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8686,7 +8686,7 @@
       "night"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0294.m4a",
+    "audio": "audio/en_US/w_a1_0294.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8716,7 +8716,7 @@
       "end"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0295.m4a",
+    "audio": "audio/en_US/w_a1_0295.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8747,7 +8747,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0296.m4a",
+    "audio": "audio/en_US/w_a1_0296.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8777,7 +8777,7 @@
       "clock"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0297.m4a",
+    "audio": "audio/en_US/w_a1_0297.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8806,7 +8806,7 @@
       "watch"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0298.m4a",
+    "audio": "audio/en_US/w_a1_0298.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8836,7 +8836,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0299.m4a",
+    "audio": "audio/en_US/w_a1_0299.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8866,7 +8866,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0300.m4a",
+    "audio": "audio/en_US/w_a1_0300.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8896,7 +8896,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0301.m4a",
+    "audio": "audio/en_US/w_a1_0301.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8926,7 +8926,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0302.m4a",
+    "audio": "audio/en_US/w_a1_0302.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8956,7 +8956,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0303.m4a",
+    "audio": "audio/en_US/w_a1_0303.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -8987,7 +8987,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0304.m4a",
+    "audio": "audio/en_US/w_a1_0304.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9017,7 +9017,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0305.m4a",
+    "audio": "audio/en_US/w_a1_0305.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9049,7 +9049,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0306.m4a",
+    "audio": "audio/en_US/w_a1_0306.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9081,7 +9081,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0307.m4a",
+    "audio": "audio/en_US/w_a1_0307.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9110,7 +9110,7 @@
       "March"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0308.m4a",
+    "audio": "audio/en_US/w_a1_0308.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9140,7 +9140,7 @@
       "pril"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0309.m4a",
+    "audio": "audio/en_US/w_a1_0309.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9169,7 +9169,7 @@
       "May"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0310.m4a",
+    "audio": "audio/en_US/w_a1_0310.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9198,7 +9198,7 @@
       "June"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0311.m4a",
+    "audio": "audio/en_US/w_a1_0311.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9228,7 +9228,7 @@
       "ly"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0312.m4a",
+    "audio": "audio/en_US/w_a1_0312.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9258,7 +9258,7 @@
       "gust"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0313.m4a",
+    "audio": "audio/en_US/w_a1_0313.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9289,7 +9289,7 @@
       "ber"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0314.m4a",
+    "audio": "audio/en_US/w_a1_0314.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9320,7 +9320,7 @@
       "ber"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0315.m4a",
+    "audio": "audio/en_US/w_a1_0315.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9351,7 +9351,7 @@
       "ber"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0316.m4a",
+    "audio": "audio/en_US/w_a1_0316.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9382,7 +9382,7 @@
       "ber"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0317.m4a",
+    "audio": "audio/en_US/w_a1_0317.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9412,7 +9412,7 @@
       "spring"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0318.m4a",
+    "audio": "audio/en_US/w_a1_0318.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9442,7 +9442,7 @@
       "mer"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0319.m4a",
+    "audio": "audio/en_US/w_a1_0319.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9475,7 +9475,7 @@
       "tumn"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0320.m4a",
+    "audio": "audio/en_US/w_a1_0320.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9505,7 +9505,7 @@
       "ter"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0321.m4a",
+    "audio": "audio/en_US/w_a1_0321.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9535,7 +9535,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0322.m4a",
+    "audio": "audio/en_US/w_a1_0322.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9565,7 +9565,7 @@
       "sun"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0323.m4a",
+    "audio": "audio/en_US/w_a1_0323.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9594,7 +9594,7 @@
       "rain"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0324.m4a",
+    "audio": "audio/en_US/w_a1_0324.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9623,7 +9623,7 @@
       "snow"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0325.m4a",
+    "audio": "audio/en_US/w_a1_0325.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9652,7 +9652,7 @@
       "wind"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0326.m4a",
+    "audio": "audio/en_US/w_a1_0326.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9681,7 +9681,7 @@
       "cloud"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0327.m4a",
+    "audio": "audio/en_US/w_a1_0327.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9711,7 +9711,7 @@
       "sky"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0328.m4a",
+    "audio": "audio/en_US/w_a1_0328.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9740,7 +9740,7 @@
       "hot"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0329.m4a",
+    "audio": "audio/en_US/w_a1_0329.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9769,7 +9769,7 @@
       "warm"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0330.m4a",
+    "audio": "audio/en_US/w_a1_0330.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9798,7 +9798,7 @@
       "cold"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0331.m4a",
+    "audio": "audio/en_US/w_a1_0331.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9828,7 +9828,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0332.m4a",
+    "audio": "audio/en_US/w_a1_0332.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9857,7 +9857,7 @@
       "town"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0333.m4a",
+    "audio": "audio/en_US/w_a1_0333.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9886,7 +9886,7 @@
       "street"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0334.m4a",
+    "audio": "audio/en_US/w_a1_0334.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9918,7 +9918,7 @@
       "shop"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0335.m4a",
+    "audio": "audio/en_US/w_a1_0335.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9948,7 +9948,7 @@
       "school"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0336.m4a",
+    "audio": "audio/en_US/w_a1_0336.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -9980,7 +9980,7 @@
       "tal"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0337.m4a",
+    "audio": "audio/en_US/w_a1_0337.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10013,7 +10013,7 @@
       "tion"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0338.m4a",
+    "audio": "audio/en_US/w_a1_0338.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10044,7 +10044,7 @@
       "port"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0339.m4a",
+    "audio": "audio/en_US/w_a1_0339.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10074,7 +10074,7 @@
       "bank"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0340.m4a",
+    "audio": "audio/en_US/w_a1_0340.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10104,7 +10104,7 @@
       "tel"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0341.m4a",
+    "audio": "audio/en_US/w_a1_0341.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10134,7 +10134,7 @@
       "park"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0342.m4a",
+    "audio": "audio/en_US/w_a1_0342.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10166,7 +10166,7 @@
       "um"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0343.m4a",
+    "audio": "audio/en_US/w_a1_0343.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10198,7 +10198,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0344.m4a",
+    "audio": "audio/en_US/w_a1_0344.mp3",
     "falseFriend": "≠ librairie (= bookshop)",
     "spokenForm": null
   },
@@ -10231,7 +10231,7 @@
       "ket"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0345.m4a",
+    "audio": "audio/en_US/w_a1_0345.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10262,7 +10262,7 @@
       "ket"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0346.m4a",
+    "audio": "audio/en_US/w_a1_0346.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10291,7 +10291,7 @@
       "church"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0347.m4a",
+    "audio": "audio/en_US/w_a1_0347.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10325,7 +10325,7 @@
       "ma"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0348.m4a",
+    "audio": "audio/en_US/w_a1_0348.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10354,7 +10354,7 @@
       "car"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0349.m4a",
+    "audio": "audio/en_US/w_a1_0349.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10383,7 +10383,7 @@
       "bus"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0350.m4a",
+    "audio": "audio/en_US/w_a1_0350.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10412,7 +10412,7 @@
       "train"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0351.m4a",
+    "audio": "audio/en_US/w_a1_0351.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10444,7 +10444,7 @@
       "plane"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0352.m4a",
+    "audio": "audio/en_US/w_a1_0352.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10476,7 +10476,7 @@
       "bike"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0353.m4a",
+    "audio": "audio/en_US/w_a1_0353.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10508,7 +10508,7 @@
       "i"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0354.m4a",
+    "audio": "audio/en_US/w_a1_0354.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10537,7 +10537,7 @@
       "boat"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0355.m4a",
+    "audio": "audio/en_US/w_a1_0355.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10566,7 +10566,7 @@
       "road"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0356.m4a",
+    "audio": "audio/en_US/w_a1_0356.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10597,7 +10597,7 @@
       "et"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0357.m4a",
+    "audio": "audio/en_US/w_a1_0357.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10626,7 +10626,7 @@
       "map"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0358.m4a",
+    "audio": "audio/en_US/w_a1_0358.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10655,7 +10655,7 @@
       "clothes"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0359.m4a",
+    "audio": "audio/en_US/w_a1_0359.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10684,7 +10684,7 @@
       "shirt"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0360.m4a",
+    "audio": "audio/en_US/w_a1_0360.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10711,7 +10711,7 @@
     "ipa": "/ˈtiː ʃɝːt/",
     "syllables": null,
     "stress": null,
-    "audio": "audio/en_US/w_a1_0361.m4a",
+    "audio": "audio/en_US/w_a1_0361.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10740,7 +10740,7 @@
       "dress"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0362.m4a",
+    "audio": "audio/en_US/w_a1_0362.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10769,7 +10769,7 @@
       "shoe"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0363.m4a",
+    "audio": "audio/en_US/w_a1_0363.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10801,7 +10801,7 @@
       "sers"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0364.m4a",
+    "audio": "audio/en_US/w_a1_0364.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10830,7 +10830,7 @@
       "jeans"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0365.m4a",
+    "audio": "audio/en_US/w_a1_0365.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10860,7 +10860,7 @@
       "et"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0366.m4a",
+    "audio": "audio/en_US/w_a1_0366.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10889,7 +10889,7 @@
       "coat"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0367.m4a",
+    "audio": "audio/en_US/w_a1_0367.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10918,7 +10918,7 @@
       "hat"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0368.m4a",
+    "audio": "audio/en_US/w_a1_0368.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10947,7 +10947,7 @@
       "skirt"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0369.m4a",
+    "audio": "audio/en_US/w_a1_0369.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -10976,7 +10976,7 @@
       "sock"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0370.m4a",
+    "audio": "audio/en_US/w_a1_0370.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11008,7 +11008,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0371.m4a",
+    "audio": "audio/en_US/w_a1_0371.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11038,7 +11038,7 @@
       "bag"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0372.m4a",
+    "audio": "audio/en_US/w_a1_0372.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11069,7 +11069,7 @@
       "es"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0373.m4a",
+    "audio": "audio/en_US/w_a1_0373.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11100,7 +11100,7 @@
       "mal"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0374.m4a",
+    "audio": "audio/en_US/w_a1_0374.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11129,7 +11129,7 @@
       "dog"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0375.m4a",
+    "audio": "audio/en_US/w_a1_0375.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11158,7 +11158,7 @@
       "cat"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0376.m4a",
+    "audio": "audio/en_US/w_a1_0376.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11187,7 +11187,7 @@
       "bird"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0377.m4a",
+    "audio": "audio/en_US/w_a1_0377.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11216,7 +11216,7 @@
       "horse"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0378.m4a",
+    "audio": "audio/en_US/w_a1_0378.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11245,7 +11245,7 @@
       "cow"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0379.m4a",
+    "audio": "audio/en_US/w_a1_0379.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11274,7 +11274,7 @@
       "pig"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0380.m4a",
+    "audio": "audio/en_US/w_a1_0380.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11303,7 +11303,7 @@
       "sheep"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0381.m4a",
+    "audio": "audio/en_US/w_a1_0381.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11332,7 +11332,7 @@
       "mouse"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0382.m4a",
+    "audio": "audio/en_US/w_a1_0382.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11362,7 +11362,7 @@
       "bit"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0383.m4a",
+    "audio": "audio/en_US/w_a1_0383.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11391,7 +11391,7 @@
       "duck"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0384.m4a",
+    "audio": "audio/en_US/w_a1_0384.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11420,7 +11420,7 @@
       "job"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0385.m4a",
+    "audio": "audio/en_US/w_a1_0385.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11449,7 +11449,7 @@
       "work"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0386.m4a",
+    "audio": "audio/en_US/w_a1_0386.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11479,7 +11479,7 @@
       "fice"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0387.m4a",
+    "audio": "audio/en_US/w_a1_0387.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11509,7 +11509,7 @@
       "desk"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0388.m4a",
+    "audio": "audio/en_US/w_a1_0388.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11539,7 +11539,7 @@
       "book"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0389.m4a",
+    "audio": "audio/en_US/w_a1_0389.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11568,7 +11568,7 @@
       "pen"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0390.m4a",
+    "audio": "audio/en_US/w_a1_0390.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11598,7 +11598,7 @@
       "cil"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0391.m4a",
+    "audio": "audio/en_US/w_a1_0391.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11629,7 +11629,7 @@
       "per"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0392.m4a",
+    "audio": "audio/en_US/w_a1_0392.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11660,7 +11660,7 @@
       "ter"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0393.m4a",
+    "audio": "audio/en_US/w_a1_0393.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11693,7 +11693,7 @@
       "phone"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0394.m4a",
+    "audio": "audio/en_US/w_a1_0394.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11722,7 +11722,7 @@
       "class"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0395.m4a",
+    "audio": "audio/en_US/w_a1_0395.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11752,7 +11752,7 @@
       "son"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0396.m4a",
+    "audio": "audio/en_US/w_a1_0396.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11782,7 +11782,7 @@
       "work"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0397.m4a",
+    "audio": "audio/en_US/w_a1_0397.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11812,7 +11812,7 @@
       "word"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0398.m4a",
+    "audio": "audio/en_US/w_a1_0398.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11843,7 +11843,7 @@
       "tion"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0399.m4a",
+    "audio": "audio/en_US/w_a1_0399.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11873,7 +11873,7 @@
       "lish"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0400.m4a",
+    "audio": "audio/en_US/w_a1_0400.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11902,7 +11902,7 @@
       "French"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0401.m4a",
+    "audio": "audio/en_US/w_a1_0401.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11932,7 +11932,7 @@
       "guage"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0402.m4a",
+    "audio": "audio/en_US/w_a1_0402.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11962,7 +11962,7 @@
       "ey"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0403.m4a",
+    "audio": "audio/en_US/w_a1_0403.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -11992,7 +11992,7 @@
       "price"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0404.m4a",
+    "audio": "audio/en_US/w_a1_0404.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12022,7 +12022,7 @@
       "ter"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0405.m4a",
+    "audio": "audio/en_US/w_a1_0405.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12055,7 +12055,7 @@
       "sage"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0406.m4a",
+    "audio": "audio/en_US/w_a1_0406.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12085,7 +12085,7 @@
       "sic"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0407.m4a",
+    "audio": "audio/en_US/w_a1_0407.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12116,7 +12116,7 @@
       "film"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0408.m4a",
+    "audio": "audio/en_US/w_a1_0408.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12145,7 +12145,7 @@
       "game"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0409.m4a",
+    "audio": "audio/en_US/w_a1_0409.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12174,7 +12174,7 @@
       "sport"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0410.m4a",
+    "audio": "audio/en_US/w_a1_0410.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12206,7 +12206,7 @@
       "ball"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0411.m4a",
+    "audio": "audio/en_US/w_a1_0411.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12236,7 +12236,7 @@
       "ball"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0412.m4a",
+    "audio": "audio/en_US/w_a1_0412.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12266,7 +12266,7 @@
       "ty"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0413.m4a",
+    "audio": "audio/en_US/w_a1_0413.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12300,7 +12300,7 @@
       "day"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0414.m4a",
+    "audio": "audio/en_US/w_a1_0414.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12330,7 +12330,7 @@
       "beach"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0415.m4a",
+    "audio": "audio/en_US/w_a1_0415.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12360,7 +12360,7 @@
       "sea"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0416.m4a",
+    "audio": "audio/en_US/w_a1_0416.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12391,7 +12391,7 @@
       "tain"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0417.m4a",
+    "audio": "audio/en_US/w_a1_0417.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12421,7 +12421,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0418.m4a",
+    "audio": "audio/en_US/w_a1_0418.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12450,7 +12450,7 @@
       "tree"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0419.m4a",
+    "audio": "audio/en_US/w_a1_0419.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12480,7 +12480,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0420.m4a",
+    "audio": "audio/en_US/w_a1_0420.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12510,7 +12510,7 @@
       "try"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0421.m4a",
+    "audio": "audio/en_US/w_a1_0421.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12539,7 +12539,7 @@
       "world"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0422.m4a",
+    "audio": "audio/en_US/w_a1_0422.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12568,7 +12568,7 @@
       "song"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0423.m4a",
+    "audio": "audio/en_US/w_a1_0423.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12601,7 +12601,7 @@
       "to"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0424.m4a",
+    "audio": "audio/en_US/w_a1_0424.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12631,7 +12631,7 @@
       "tar"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0425.m4a",
+    "audio": "audio/en_US/w_a1_0425.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12660,7 +12660,7 @@
       "good"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0426.m4a",
+    "audio": "audio/en_US/w_a1_0426.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12689,7 +12689,7 @@
       "bad"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0427.m4a",
+    "audio": "audio/en_US/w_a1_0427.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12720,7 +12720,7 @@
       "big"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0428.m4a",
+    "audio": "audio/en_US/w_a1_0428.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12751,7 +12751,7 @@
       "small"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0429.m4a",
+    "audio": "audio/en_US/w_a1_0429.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12780,7 +12780,7 @@
       "new"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0430.m4a",
+    "audio": "audio/en_US/w_a1_0430.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12809,7 +12809,7 @@
       "old"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0431.m4a",
+    "audio": "audio/en_US/w_a1_0431.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12839,7 +12839,7 @@
       "young"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0432.m4a",
+    "audio": "audio/en_US/w_a1_0432.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12868,7 +12868,7 @@
       "long"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0433.m4a",
+    "audio": "audio/en_US/w_a1_0433.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12897,7 +12897,7 @@
       "short"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0434.m4a",
+    "audio": "audio/en_US/w_a1_0434.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12927,7 +12927,7 @@
       "tall"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0435.m4a",
+    "audio": "audio/en_US/w_a1_0435.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12957,7 +12957,7 @@
       "py"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0436.m4a",
+    "audio": "audio/en_US/w_a1_0436.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -12986,7 +12986,7 @@
       "sad"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0437.m4a",
+    "audio": "audio/en_US/w_a1_0437.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13016,7 +13016,7 @@
       "tired"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0438.m4a",
+    "audio": "audio/en_US/w_a1_0438.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13046,7 +13046,7 @@
       "gry"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0439.m4a",
+    "audio": "audio/en_US/w_a1_0439.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13076,7 +13076,7 @@
       "ty"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0440.m4a",
+    "audio": "audio/en_US/w_a1_0440.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13109,7 +13109,7 @@
       "ful"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0441.m4a",
+    "audio": "audio/en_US/w_a1_0441.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13140,7 +13140,7 @@
       "nice"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0442.m4a",
+    "audio": "audio/en_US/w_a1_0442.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13170,7 +13170,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0443.m4a",
+    "audio": "audio/en_US/w_a1_0443.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13203,7 +13203,7 @@
       "cult"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0444.m4a",
+    "audio": "audio/en_US/w_a1_0444.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13233,7 +13233,7 @@
       "cheap"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0445.m4a",
+    "audio": "audio/en_US/w_a1_0445.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13265,7 +13265,7 @@
       "sive"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0446.m4a",
+    "audio": "audio/en_US/w_a1_0446.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13296,7 +13296,7 @@
       "fast"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0447.m4a",
+    "audio": "audio/en_US/w_a1_0447.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13325,7 +13325,7 @@
       "slow"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0448.m4a",
+    "audio": "audio/en_US/w_a1_0448.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13355,7 +13355,7 @@
       "pen"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0449.m4a",
+    "audio": "audio/en_US/w_a1_0449.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13386,7 +13386,7 @@
       "closed"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0450.m4a",
+    "audio": "audio/en_US/w_a1_0450.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13415,7 +13415,7 @@
       "full"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0451.m4a",
+    "audio": "audio/en_US/w_a1_0451.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13445,7 +13445,7 @@
       "ty"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0452.m4a",
+    "audio": "audio/en_US/w_a1_0452.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13476,7 +13476,7 @@
       "right"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0453.m4a",
+    "audio": "audio/en_US/w_a1_0453.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13505,7 +13505,7 @@
       "wrong"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0454.m4a",
+    "audio": "audio/en_US/w_a1_0454.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13534,7 +13534,7 @@
       "rich"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0455.m4a",
+    "audio": "audio/en_US/w_a1_0455.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13563,7 +13563,7 @@
       "poor"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0456.m4a",
+    "audio": "audio/en_US/w_a1_0456.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13594,7 +13594,7 @@
       "ty"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0457.m4a",
+    "audio": "audio/en_US/w_a1_0457.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13624,7 +13624,7 @@
       "clean"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0458.m4a",
+    "audio": "audio/en_US/w_a1_0458.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13654,7 +13654,7 @@
       "ly"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0459.m4a",
+    "audio": "audio/en_US/w_a1_0459.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13683,7 +13683,7 @@
       "late"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0460.m4a",
+    "audio": "audio/en_US/w_a1_0460.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13712,7 +13712,7 @@
       "same"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0461.m4a",
+    "audio": "audio/en_US/w_a1_0461.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13743,7 +13743,7 @@
       "ent"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0462.m4a",
+    "audio": "audio/en_US/w_a1_0462.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13774,7 +13774,7 @@
       "tant"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0463.m4a",
+    "audio": "audio/en_US/w_a1_0463.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13807,7 +13807,7 @@
       "ite"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0464.m4a",
+    "audio": "audio/en_US/w_a1_0464.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13837,7 +13837,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0465.m4a",
+    "audio": "audio/en_US/w_a1_0465.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13867,7 +13867,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0466.m4a",
+    "audio": "audio/en_US/w_a1_0466.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13897,7 +13897,7 @@
       "free"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0467.m4a",
+    "audio": "audio/en_US/w_a1_0467.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13928,7 +13928,7 @@
       "sick"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0468.m4a",
+    "audio": "audio/en_US/w_a1_0468.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13957,7 +13957,7 @@
       "fine"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0469.m4a",
+    "audio": "audio/en_US/w_a1_0469.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -13986,7 +13986,7 @@
       "great"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0470.m4a",
+    "audio": "audio/en_US/w_a1_0470.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14016,7 +14016,7 @@
       "ny"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0471.m4a",
+    "audio": "audio/en_US/w_a1_0471.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14048,7 +14048,7 @@
       "ing"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0472.m4a",
+    "audio": "audio/en_US/w_a1_0472.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14078,7 +14078,7 @@
       "ing"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0473.m4a",
+    "audio": "audio/en_US/w_a1_0473.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14108,7 +14108,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0474.m4a",
+    "audio": "audio/en_US/w_a1_0474.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14137,7 +14137,7 @@
       "strong"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0475.m4a",
+    "audio": "audio/en_US/w_a1_0475.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14167,7 +14167,7 @@
       "et"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0476.m4a",
+    "audio": "audio/en_US/w_a1_0476.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14198,7 +14198,7 @@
       "cious"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0477.m4a",
+    "audio": "audio/en_US/w_a1_0477.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14228,7 +14228,7 @@
       "ried"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0478.m4a",
+    "audio": "audio/en_US/w_a1_0478.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14258,7 +14258,7 @@
       "gry"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0479.m4a",
+    "audio": "audio/en_US/w_a1_0479.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14289,7 +14289,7 @@
       "ry"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0480.m4a",
+    "audio": "audio/en_US/w_a1_0480.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14318,7 +14318,7 @@
       "much"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0481.m4a",
+    "audio": "audio/en_US/w_a1_0481.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14348,7 +14348,7 @@
       "y"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0482.m4a",
+    "audio": "audio/en_US/w_a1_0482.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14377,7 +14377,7 @@
       "some"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0483.m4a",
+    "audio": "audio/en_US/w_a1_0483.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14407,7 +14407,7 @@
       "ery"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0484.m4a",
+    "audio": "audio/en_US/w_a1_0484.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14437,7 +14437,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0485.m4a",
+    "audio": "audio/en_US/w_a1_0485.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14466,7 +14466,7 @@
       "this"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0486.m4a",
+    "audio": "audio/en_US/w_a1_0486.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14495,7 +14495,7 @@
       "too"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0487.m4a",
+    "audio": "audio/en_US/w_a1_0487.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14524,7 +14524,7 @@
       "well"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0488.m4a",
+    "audio": "audio/en_US/w_a1_0488.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14553,7 +14553,7 @@
       "soon"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0489.m4a",
+    "audio": "audio/en_US/w_a1_0489.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14583,7 +14583,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0490.m4a",
+    "audio": "audio/en_US/w_a1_0490.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14614,7 +14614,7 @@
       "er"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0491.m4a",
+    "audio": "audio/en_US/w_a1_0491.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14645,7 +14645,7 @@
       "near"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0492.m4a",
+    "audio": "audio/en_US/w_a1_0492.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14674,7 +14674,7 @@
       "far"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0493.m4a",
+    "audio": "audio/en_US/w_a1_0493.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14704,7 +14704,7 @@
       "hind"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0494.m4a",
+    "audio": "audio/en_US/w_a1_0494.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14734,7 +14734,7 @@
       "tween"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0495.m4a",
+    "audio": "audio/en_US/w_a1_0495.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14764,7 +14764,7 @@
       "side"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0496.m4a",
+    "audio": "audio/en_US/w_a1_0496.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14794,7 +14794,7 @@
       "side"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0497.m4a",
+    "audio": "audio/en_US/w_a1_0497.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14824,7 +14824,7 @@
       "right"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0498.m4a",
+    "audio": "audio/en_US/w_a1_0498.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14854,7 +14854,7 @@
       "left"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0499.m4a",
+    "audio": "audio/en_US/w_a1_0499.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14886,7 +14886,7 @@
       "lo"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0500.m4a",
+    "audio": "audio/en_US/w_a1_0500.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14918,7 +14918,7 @@
       "bye"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0501.m4a",
+    "audio": "audio/en_US/w_a1_0501.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14947,7 +14947,7 @@
       "please"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0502.m4a",
+    "audio": "audio/en_US/w_a1_0502.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -14978,7 +14978,7 @@
       "thanks"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0503.m4a",
+    "audio": "audio/en_US/w_a1_0503.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15007,7 +15007,7 @@
       "draw"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0504.m4a",
+    "audio": "audio/en_US/w_a1_0504.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15037,7 +15037,7 @@
       "paint"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0505.m4a",
+    "audio": "audio/en_US/w_a1_0505.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15067,7 +15067,7 @@
       "jump"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0506.m4a",
+    "audio": "audio/en_US/w_a1_0506.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15096,7 +15096,7 @@
       "fall"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0507.m4a",
+    "audio": "audio/en_US/w_a1_0507.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15125,7 +15125,7 @@
       "kiss"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0508.m4a",
+    "audio": "audio/en_US/w_a1_0508.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15154,7 +15154,7 @@
       "hate"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0509.m4a",
+    "audio": "audio/en_US/w_a1_0509.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15184,7 +15184,7 @@
       "cost"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0510.m4a",
+    "audio": "audio/en_US/w_a1_0510.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15213,7 +15213,7 @@
       "count"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0511.m4a",
+    "audio": "audio/en_US/w_a1_0511.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15242,7 +15242,7 @@
       "spell"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0512.m4a",
+    "audio": "audio/en_US/w_a1_0512.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15272,7 +15272,7 @@
       "peat"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0513.m4a",
+    "audio": "audio/en_US/w_a1_0513.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15301,7 +15301,7 @@
       "teach"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0514.m4a",
+    "audio": "audio/en_US/w_a1_0514.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15330,7 +15330,7 @@
       "brush"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0515.m4a",
+    "audio": "audio/en_US/w_a1_0515.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15359,7 +15359,7 @@
       "hurt"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0516.m4a",
+    "audio": "audio/en_US/w_a1_0516.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15388,7 +15388,7 @@
       "rain"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0517.m4a",
+    "audio": "audio/en_US/w_a1_0517.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15419,7 +15419,7 @@
       "la"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0518.m4a",
+    "audio": "audio/en_US/w_a1_0518.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15448,7 +15448,7 @@
       "box"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0519.m4a",
+    "audio": "audio/en_US/w_a1_0519.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15479,7 +15479,7 @@
       "gift"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0520.m4a",
+    "audio": "audio/en_US/w_a1_0520.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15511,7 +15511,7 @@
       "a"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0521.m4a",
+    "audio": "audio/en_US/w_a1_0521.mp3",
     "falseFriend": "≠ caméra (= video camera)",
     "spokenForm": null
   },
@@ -15541,7 +15541,7 @@
       "let"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0522.m4a",
+    "audio": "audio/en_US/w_a1_0522.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15570,7 +15570,7 @@
       "card"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0523.m4a",
+    "audio": "audio/en_US/w_a1_0523.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15600,7 +15600,7 @@
       "ror"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0524.m4a",
+    "audio": "audio/en_US/w_a1_0524.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15630,7 +15630,7 @@
       "el"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0525.m4a",
+    "audio": "audio/en_US/w_a1_0525.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15659,7 +15659,7 @@
       "soap"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0526.m4a",
+    "audio": "audio/en_US/w_a1_0526.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15690,7 +15690,7 @@
       "fridge"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0527.m4a",
+    "audio": "audio/en_US/w_a1_0527.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15720,7 +15720,7 @@
       "en"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0528.m4a",
+    "audio": "audio/en_US/w_a1_0528.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15749,7 +15749,7 @@
       "grass"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0529.m4a",
+    "audio": "audio/en_US/w_a1_0529.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15778,7 +15778,7 @@
       "leaf"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0530.m4a",
+    "audio": "audio/en_US/w_a1_0530.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15807,7 +15807,7 @@
       "star"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0531.m4a",
+    "audio": "audio/en_US/w_a1_0531.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15836,7 +15836,7 @@
       "moon"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0532.m4a",
+    "audio": "audio/en_US/w_a1_0532.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15865,7 +15865,7 @@
       "lake"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0533.m4a",
+    "audio": "audio/en_US/w_a1_0533.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15896,7 +15896,7 @@
       "land"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0534.m4a",
+    "audio": "audio/en_US/w_a1_0534.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15928,7 +15928,7 @@
       "est"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0535.m4a",
+    "audio": "audio/en_US/w_a1_0535.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15957,7 +15957,7 @@
       "field"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0536.m4a",
+    "audio": "audio/en_US/w_a1_0536.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -15987,7 +15987,7 @@
       "farm"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0537.m4a",
+    "audio": "audio/en_US/w_a1_0537.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16017,7 +16017,7 @@
       "lage"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0538.m4a",
+    "audio": "audio/en_US/w_a1_0538.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16046,7 +16046,7 @@
       "bridge"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0539.m4a",
+    "audio": "audio/en_US/w_a1_0539.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16076,7 +16076,7 @@
       "ing"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0540.m4a",
+    "audio": "audio/en_US/w_a1_0540.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16106,7 +16106,7 @@
       "lice"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0541.m4a",
+    "audio": "audio/en_US/w_a1_0541.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16136,7 +16136,7 @@
       "nurse"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0542.m4a",
+    "audio": "audio/en_US/w_a1_0542.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16169,7 +16169,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0543.m4a",
+    "audio": "audio/en_US/w_a1_0543.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16200,7 +16200,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0544.m4a",
+    "audio": "audio/en_US/w_a1_0544.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16231,7 +16231,7 @@
       "er"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0545.m4a",
+    "audio": "audio/en_US/w_a1_0545.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16262,7 +16262,7 @@
       "phant"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0546.m4a",
+    "audio": "audio/en_US/w_a1_0546.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16292,7 +16292,7 @@
       "on"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0547.m4a",
+    "audio": "audio/en_US/w_a1_0547.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16322,7 +16322,7 @@
       "key"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0548.m4a",
+    "audio": "audio/en_US/w_a1_0548.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16351,7 +16351,7 @@
       "bear"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0549.m4a",
+    "audio": "audio/en_US/w_a1_0549.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16380,7 +16380,7 @@
       "snake"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0550.m4a",
+    "audio": "audio/en_US/w_a1_0550.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16410,7 +16410,7 @@
       "rot"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0551.m4a",
+    "audio": "audio/en_US/w_a1_0551.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16440,7 +16440,7 @@
       "ion"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0552.m4a",
+    "audio": "audio/en_US/w_a1_0552.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16470,7 +16470,7 @@
       "on"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0553.m4a",
+    "audio": "audio/en_US/w_a1_0553.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16501,7 +16501,7 @@
       "ry"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0554.m4a",
+    "audio": "audio/en_US/w_a1_0554.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16533,7 +16533,7 @@
       "cuit"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0555.m4a",
+    "audio": "audio/en_US/w_a1_0555.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16562,7 +16562,7 @@
       "ham"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0556.m4a",
+    "audio": "audio/en_US/w_a1_0556.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16594,7 +16594,7 @@
       "ger"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0557.m4a",
+    "audio": "audio/en_US/w_a1_0557.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16624,7 +16624,7 @@
       "ey"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0558.m4a",
+    "audio": "audio/en_US/w_a1_0558.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16654,7 +16654,7 @@
       "bowl"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0559.m4a",
+    "audio": "audio/en_US/w_a1_0559.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16683,7 +16683,7 @@
       "toy"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0560.m4a",
+    "audio": "audio/en_US/w_a1_0560.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16712,7 +16712,7 @@
       "boot"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0561.m4a",
+    "audio": "audio/en_US/w_a1_0561.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16741,7 +16741,7 @@
       "scarf"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0562.m4a",
+    "audio": "audio/en_US/w_a1_0562.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16770,7 +16770,7 @@
       "glove"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0563.m4a",
+    "audio": "audio/en_US/w_a1_0563.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16799,7 +16799,7 @@
       "neck"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0564.m4a",
+    "audio": "audio/en_US/w_a1_0564.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16828,7 +16828,7 @@
       "knee"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0565.m4a",
+    "audio": "audio/en_US/w_a1_0565.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16857,7 +16857,7 @@
       "lip"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0566.m4a",
+    "audio": "audio/en_US/w_a1_0566.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16887,7 +16887,7 @@
       "nis"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0567.m4a",
+    "audio": "audio/en_US/w_a1_0567.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16917,7 +16917,7 @@
     "ipa": "/ˈswɪmɪŋ puːl/",
     "syllables": null,
     "stress": null,
-    "audio": "audio/en_US/w_a1_0568.m4a",
+    "audio": "audio/en_US/w_a1_0568.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16947,7 +16947,7 @@
       "team"
     ],
     "stress": 0,
-    "audio": "audio/en_US/w_a1_0569.m4a",
+    "audio": "audio/en_US/w_a1_0569.mp3",
     "falseFriend": null,
     "spokenForm": null
   },
@@ -16978,7 +16978,7 @@
       "o"
     ],
     "stress": 1,
-    "audio": "audio/en_US/w_a1_0570.m4a",
+    "audio": "audio/en_US/w_a1_0570.mp3",
     "falseFriend": null,
     "spokenForm": null
   }

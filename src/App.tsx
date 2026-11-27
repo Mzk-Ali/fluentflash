@@ -2,7 +2,10 @@ import { useEffect, useState } from 'react';
 import { db, type Settings } from './db/db';
 import { loadSettings, saveSettings } from './db/repo';
 import { useOverview } from './hooks/useOverview';
+import { unlockAudio } from './lib/audio';
 import { requestPersistentStorage } from './lib/storage';
+import { Baladeur } from './screens/Baladeur';
+import { Shadowing } from './screens/Shadowing';
 import { applyTheme } from './lib/theme';
 import { Home } from './screens/Home';
 import { ImageReview } from './screens/ImageReview';
@@ -18,6 +21,8 @@ type Route =
   | { name: 'home' }
   | { name: 'image-review' }
   | { name: 'modules' }
+  | { name: 'baladeur' }
+  | { name: 'shadowing' }
   | { name: 'session'; module: SessionModule; onlyKeys?: string[]; id: number }
   | { name: 'summary'; module: SessionModule; summary: SessionSummary };
 
@@ -38,6 +43,10 @@ export default function App() {
     void requestPersistentStorage();
     void loadSettings(db).then(setSettings);
     void createFsrs().then(setFsrs);
+    // iOS : l'audio n'est autorisé qu'après un geste ; on le débloque au premier toucher.
+    const unlock = () => unlockAudio();
+    document.addEventListener('pointerdown', unlock, { capture: true });
+    return () => document.removeEventListener('pointerdown', unlock, { capture: true });
   }, []);
 
   useEffect(() => applyTheme(settings?.theme ?? 'system'), [settings?.theme]);
@@ -70,6 +79,10 @@ export default function App() {
   switch (route.name) {
     case 'image-review':
       return <ImageReview onBack={() => setRoute({ name: 'home' })} />;
+    case 'baladeur':
+      return <Baladeur settings={settings} onBack={() => setRoute({ name: 'modules' })} />;
+    case 'shadowing':
+      return <Shadowing settings={settings} onBack={() => setRoute({ name: 'modules' })} />;
     case 'session':
       return (
         <SessionScreen
@@ -97,6 +110,9 @@ export default function App() {
             overview={overview}
             onBack={() => setRoute({ name: 'home' })}
             onPick={(module) => setSheet(module)}
+            onOpen={(screen) =>
+              setRoute(screen === 'baladeur' ? { name: 'baladeur' } : { name: 'shadowing' })
+            }
           />
           {sheet && (
             <SessionSheet

@@ -1,6 +1,12 @@
 import { useState } from 'react';
 import { THEMES } from '../content/schemas';
-import type { DirectionSetting, SessionSize, Settings } from '../db/db';
+import type {
+  DirectionSetting,
+  ListeningSource,
+  PronunciationExercise,
+  SessionSize,
+  Settings,
+} from '../db/db';
 import { MODULE_NAMES, type SessionModule } from '../session/catalog';
 import { Chip, primaryButton, Toggle } from '../ui/common';
 
@@ -21,6 +27,19 @@ const SIZES: SessionSize[] = [
   { kind: 'minutes', value: 15 },
 ];
 const NEW_PER_SESSION = [0, 5, 10, 15, 20];
+const LISTEN_SOURCES: { id: ListeningSource; label: string }[] = [
+  { id: 'word', label: 'Mots' },
+  { id: 'expression', label: 'Expressions' },
+  { id: 'builder', label: 'Mini-phrases' },
+  { id: 'example', label: "Phrases d'exemple" },
+  { id: 'mix', label: 'Mix' },
+];
+const EXERCISES: { id: PronunciationExercise; label: string }[] = [
+  { id: 'pairs', label: 'Paires minimales' },
+  { id: 'stress', label: 'Syllabe accentuée' },
+  { id: 'spoken', label: 'Formes orales' },
+  { id: 'mix', label: 'Mix' },
+];
 const DIRECTIONS: { id: DirectionSetting; label: string }[] = [
   { id: 'fr-en', label: 'FR → EN' },
   { id: 'en-fr', label: 'EN → FR' },
@@ -68,7 +87,99 @@ export function SessionSheet({ settings, module, onClose, onStart }: Props) {
           </p>
         )}
 
-        {module !== 'builder' && module !== 'image' && (
+        {module === 'listening' && (
+          <>
+            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+              Aucun texte : le son se répète jusqu'à ce que tu trouves. Un mot n'arrive ici qu'après
+              l'avoir vu à l'écrit.
+            </p>
+            <Section title="Source">
+              <div className="flex flex-wrap gap-2">
+                {LISTEN_SOURCES.map((o) => (
+                  <Chip
+                    key={o.id}
+                    selected={s.listeningSource === o.id}
+                    onClick={() => set({ listeningSource: o.id })}
+                  >
+                    {o.label}
+                  </Chip>
+                ))}
+              </div>
+              <Toggle
+                label="Variante Dictée"
+                hint="Écrire ce que tu entends (une faute de frappe tolérée)."
+                checked={s.dictation}
+                onChange={(dictation) => set({ dictation })}
+              />
+              <Toggle
+                label="Écoute seule"
+                hint="Ne pas attendre d'avoir vu le mot à l'écrit."
+                checked={s.listeningOnly}
+                onChange={(listeningOnly) => set({ listeningOnly })}
+              />
+            </Section>
+            <Section
+              title={`Répéter le son toutes les ${(s.repeatMs / 1000).toString().replace('.', ',')} s`}
+            >
+              <div className="flex flex-wrap gap-2">
+                {[1500, 2500, 3500, 5000].map((ms) => (
+                  <Chip key={ms} selected={s.repeatMs === ms} onClick={() => set({ repeatMs: ms })}>
+                    {(ms / 1000).toString().replace('.', ',')} s
+                  </Chip>
+                ))}
+              </div>
+            </Section>
+            {!s.dictation && (
+              <Section title={`Chrono d'écoute : ${s.listeningTimerMs / 1000} s`}>
+                <div className="flex flex-wrap gap-2">
+                  {[5000, 8000, 10000, 15000].map((ms) => (
+                    <Chip
+                      key={ms}
+                      selected={s.listeningTimerMs === ms}
+                      onClick={() => set({ listeningTimerMs: ms })}
+                    >
+                      {ms / 1000} s
+                    </Chip>
+                  ))}
+                </div>
+              </Section>
+            )}
+          </>
+        )}
+
+        {module === 'pronunciation' && (
+          <Section title="Exercice">
+            <div className="flex flex-wrap gap-2">
+              {EXERCISES.map((o) => (
+                <Chip
+                  key={o.id}
+                  selected={s.pronunciationExercise === o.id}
+                  onClick={() => set({ pronunciationExercise: o.id })}
+                >
+                  {o.label}
+                </Chip>
+              ))}
+            </div>
+          </Section>
+        )}
+
+        {(module === 'listening' || module === 'pronunciation' || module === 'mix') && (
+          <Section title="Vitesse de la voix">
+            <div className="flex flex-wrap gap-2">
+              {[0.7, 1, 1.2].map((r) => (
+                <Chip
+                  key={r}
+                  selected={s.playbackRate === r}
+                  onClick={() => set({ playbackRate: r })}
+                >
+                  {r.toString().replace('.', ',')}×
+                </Chip>
+              ))}
+            </div>
+          </Section>
+        )}
+
+        {!['builder', 'image', 'listening', 'pronunciation'].includes(module) && (
           <Section title="Sens">
             <div className="flex flex-wrap gap-2">
               {DIRECTIONS.map((d) => (
@@ -84,32 +195,34 @@ export function SessionSheet({ settings, module, onClose, onStart }: Props) {
           </Section>
         )}
 
-        <Section
-          title={`Chrono : ${timerS} s${module === 'word' || module === 'image' ? '' : ' (+3 s pour expressions et phrases)'}`}
-        >
-          <div className="flex flex-wrap gap-2">
-            {TIMERS.map((t) => (
-              <Chip key={t} selected={timerS === t} onClick={() => set({ timerMs: t * 1000 })}>
-                {t} s
-              </Chip>
-            ))}
-          </div>
-          <input
-            type="range"
-            min={1}
-            max={20}
-            value={timerS}
-            onChange={(e) => set({ timerMs: Number(e.target.value) * 1000 })}
-            aria-label="Durée du chrono en secondes"
-            className="mt-3 w-full accent-blue-600"
-          />
-          <Toggle
-            label="Mode Fluidité"
-            hint="Le chrono raccourcit pour les cartes que tu trouves vite (jusqu'à 2 s)."
-            checked={s.fluencyMode}
-            onChange={(fluencyMode) => set({ fluencyMode })}
-          />
-        </Section>
+        {module !== 'listening' && (
+          <Section
+            title={`Chrono : ${timerS} s${module === 'word' || module === 'image' ? '' : ' (+3 s pour expressions et phrases)'}`}
+          >
+            <div className="flex flex-wrap gap-2">
+              {TIMERS.map((t) => (
+                <Chip key={t} selected={timerS === t} onClick={() => set({ timerMs: t * 1000 })}>
+                  {t} s
+                </Chip>
+              ))}
+            </div>
+            <input
+              type="range"
+              min={1}
+              max={20}
+              value={timerS}
+              onChange={(e) => set({ timerMs: Number(e.target.value) * 1000 })}
+              aria-label="Durée du chrono en secondes"
+              className="mt-3 w-full accent-blue-600"
+            />
+            <Toggle
+              label="Mode Fluidité"
+              hint="Le chrono raccourcit pour les cartes que tu trouves vite (jusqu'à 2 s)."
+              checked={s.fluencyMode}
+              onChange={(fluencyMode) => set({ fluencyMode })}
+            />
+          </Section>
+        )}
 
         <Section title="Taille de séance">
           <div className="flex flex-wrap gap-2">
@@ -174,6 +287,13 @@ export function SessionSheet({ settings, module, onClose, onStart }: Props) {
                 sessionSize: s.sessionSize,
                 newPerSession: s.newPerSession,
                 themeFilter: s.themeFilter,
+                listeningSource: s.listeningSource,
+                dictation: s.dictation,
+                listeningOnly: s.listeningOnly,
+                repeatMs: s.repeatMs,
+                listeningTimerMs: s.listeningTimerMs,
+                playbackRate: s.playbackRate,
+                pronunciationExercise: s.pronunciationExercise,
               })
             }
           >

@@ -7,12 +7,12 @@
     "a": {
       "word": "still",
       "ipa": "/stɪl/",
-      "audio": "audio/en_US/p_a2_0001_a.m4a"
+      "audio": "audio/en_US/p_a2_0001_a.mp3"
     },
     "b": {
       "word": "steal",
       "ipa": "/stiːl/",
-      "audio": "audio/en_US/p_a2_0001_b.m4a"
+      "audio": "audio/en_US/p_a2_0001_b.mp3"
     }
   },
   {
@@ -23,12 +23,12 @@
     "a": {
       "word": "slip",
       "ipa": "/slɪp/",
-      "audio": "audio/en_US/p_a2_0002_a.m4a"
+      "audio": "audio/en_US/p_a2_0002_a.mp3"
     },
     "b": {
       "word": "sleep",
       "ipa": "/sliːp/",
-      "audio": "audio/en_US/p_a2_0002_b.m4a"
+      "audio": "audio/en_US/p_a2_0002_b.mp3"
     }
   },
   {
@@ -39,12 +39,12 @@
     "a": {
       "word": "rich",
       "ipa": "/rɪtʃ/",
-      "audio": "audio/en_US/p_a2_0003_a.m4a"
+      "audio": "audio/en_US/p_a2_0003_a.mp3"
     },
     "b": {
       "word": "reach",
       "ipa": "/riːtʃ/",
-      "audio": "audio/en_US/p_a2_0003_b.m4a"
+      "audio": "audio/en_US/p_a2_0003_b.mp3"
     }
   },
   {
@@ -55,12 +55,12 @@
     "a": {
       "word": "fit",
       "ipa": "/fɪt/",
-      "audio": "audio/en_US/p_a2_0004_a.m4a"
+      "audio": "audio/en_US/p_a2_0004_a.mp3"
     },
     "b": {
       "word": "feet",
       "ipa": "/fiːt/",
-      "audio": "audio/en_US/p_a2_0004_b.m4a"
+      "audio": "audio/en_US/p_a2_0004_b.mp3"
     }
   },
   {
@@ -71,12 +71,12 @@
     "a": {
       "word": "not",
       "ipa": "/nɑːt/",
-      "audio": "audio/en_US/p_a2_0005_a.m4a"
+      "audio": "audio/en_US/p_a2_0005_a.mp3"
     },
     "b": {
       "word": "nut",
       "ipa": "/nʌt/",
-      "audio": "audio/en_US/p_a2_0005_b.m4a"
+      "audio": "audio/en_US/p_a2_0005_b.mp3"
     }
   },
   {
@@ -87,12 +87,12 @@
     "a": {
       "word": "shot",
       "ipa": "/ʃɑːt/",
-      "audio": "audio/en_US/p_a2_0006_a.m4a"
+      "audio": "audio/en_US/p_a2_0006_a.mp3"
     },
     "b": {
       "word": "shut",
       "ipa": "/ʃʌt/",
-      "audio": "audio/en_US/p_a2_0006_b.m4a"
+      "audio": "audio/en_US/p_a2_0006_b.mp3"
     }
   },
   {
@@ -103,12 +103,12 @@
     "a": {
       "word": "lock",
       "ipa": "/lɑːk/",
-      "audio": "audio/en_US/p_a2_0007_a.m4a"
+      "audio": "audio/en_US/p_a2_0007_a.mp3"
     },
     "b": {
       "word": "luck",
       "ipa": "/lʌk/",
-      "audio": "audio/en_US/p_a2_0007_b.m4a"
+      "audio": "audio/en_US/p_a2_0007_b.mp3"
     }
   },
   {
@@ -119,12 +119,12 @@
     "a": {
       "word": "boss",
       "ipa": "/bɑːs/",
-      "audio": "audio/en_US/p_a2_0008_a.m4a"
+      "audio": "audio/en_US/p_a2_0008_a.mp3"
     },
     "b": {
       "word": "bus",
       "ipa": "/bʌs/",
-      "audio": "audio/en_US/p_a2_0008_b.m4a"
+      "audio": "audio/en_US/p_a2_0008_b.mp3"
     }
   },
   {
@@ -135,12 +135,12 @@
     "a": {
       "word": "boat",
       "ipa": "/boʊt/",
-      "audio": "audio/en_US/p_a2_0009_a.m4a"
+      "audio": "audio/en_US/p_a2_0009_a.mp3"
     },
     "b": {
       "word": "bought",
       "ipa": "/bɑːt/",
-      "audio": "audio/en_US/p_a2_0009_b.m4a"
+      "audio": "audio/en_US/p_a2_0009_b.mp3"
     }
   },
   {
@@ -151,12 +151,12 @@
     "a": {
       "word": "note",
       "ipa": "/noʊt/",
-      "audio": "audio/en_US/p_a2_0010_a.m4a"
+      "audio": "audio/en_US/p_a2_0010_a.mp3"
     },
     "b": {
       "word": "not",
       "ipa": "/nɑːt/",
-      "audio": "audio/en_US/p_a2_0010_b.m4a"
+      "audio": "audio/en_US/p_a2_0010_b.mp3"
     }
   },
   {
@@ -167,12 +167,12 @@
     "a": {
       "word": "low",
       "ipa": "/loʊ/",
-      "audio": "audio/en_US/p_a2_0011_a.m4a"
+      "audio": "audio/en_US/p_a2_0011_a.mp3"
     },
     "b": {
       "word": "law",
       "ipa": "/lɑː/",
-      "audio": "audio/en_US/p_a2_0011_b.m4a"
+      "audio": "audio/en_US/p_a2_0011_b.mp3"
     }
   },
   {
@@ -183,12 +183,12 @@
     "a": {
       "word": "late",
       "ipa": "/leɪt/",
-      "audio": "audio/en_US/p_a2_0012_a.m4a"
+      "audio": "audio/en_US/p_a2_0012_a.mp3"
     },
     "b": {
       "word": "let",
       "ipa": "/let/",
-      "audio": "audio/en_US/p_a2_0012_b.m4a"
+      "audio": "audio/en_US/p_a2_0012_b.mp3"
     }
   },
   {
@@ -199,12 +199,12 @@
     "a": {
       "word": "pain",
       "ipa": "/peɪn/",
-      "audio": "audio/en_US/p_a2_0013_a.m4a"
+      "audio": "audio/en_US/p_a2_0013_a.mp3"
     },
     "b": {
       "word": "pen",
       "ipa": "/pen/",
-      "audio": "audio/en_US/p_a2_0013_b.m4a"
+      "audio": "audio/en_US/p_a2_0013_b.mp3"
     }
   },
   {
@@ -215,12 +215,12 @@
     "a": {
       "word": "sale",
       "ipa": "/seɪl/",
-      "audio": "audio/en_US/p_a2_0014_a.m4a"
+      "audio": "audio/en_US/p_a2_0014_a.mp3"
     },
     "b": {
       "word": "sell",
       "ipa": "/sel/",
-      "audio": "audio/en_US/p_a2_0014_b.m4a"
+      "audio": "audio/en_US/p_a2_0014_b.mp3"
     }
   },
   {
@@ -231,12 +231,12 @@
     "a": {
       "word": "taste",
       "ipa": "/teɪst/",
-      "audio": "audio/en_US/p_a2_0015_a.m4a"
+      "audio": "audio/en_US/p_a2_0015_a.mp3"
     },
     "b": {
       "word": "test",
       "ipa": "/test/",
-      "audio": "audio/en_US/p_a2_0015_b.m4a"
+      "audio": "audio/en_US/p_a2_0015_b.mp3"
     }
   },
   {
@@ -247,12 +247,12 @@
     "a": {
       "word": "price",
       "ipa": "/praɪs/",
-      "audio": "audio/en_US/p_a2_0016_a.m4a"
+      "audio": "audio/en_US/p_a2_0016_a.mp3"
     },
     "b": {
       "word": "prize",
       "ipa": "/praɪz/",
-      "audio": "audio/en_US/p_a2_0016_b.m4a"
+      "audio": "audio/en_US/p_a2_0016_b.mp3"
     }
   },
   {
@@ -263,12 +263,12 @@
     "a": {
       "word": "rice",
       "ipa": "/raɪs/",
-      "audio": "audio/en_US/p_a2_0017_a.m4a"
+      "audio": "audio/en_US/p_a2_0017_a.mp3"
     },
     "b": {
       "word": "rise",
       "ipa": "/raɪz/",
-      "audio": "audio/en_US/p_a2_0017_b.m4a"
+      "audio": "audio/en_US/p_a2_0017_b.mp3"
     }
   },
   {
@@ -279,12 +279,12 @@
     "a": {
       "word": "bus",
       "ipa": "/bʌs/",
-      "audio": "audio/en_US/p_a2_0018_a.m4a"
+      "audio": "audio/en_US/p_a2_0018_a.mp3"
     },
     "b": {
       "word": "buzz",
       "ipa": "/bʌz/",
-      "audio": "audio/en_US/p_a2_0018_b.m4a"
+      "audio": "audio/en_US/p_a2_0018_b.mp3"
     }
   },
   {
@@ -295,12 +295,12 @@
     "a": {
       "word": "three",
       "ipa": "/θriː/",
-      "audio": "audio/en_US/p_a2_0019_a.m4a"
+      "audio": "audio/en_US/p_a2_0019_a.mp3"
     },
     "b": {
       "word": "free",
       "ipa": "/friː/",
-      "audio": "audio/en_US/p_a2_0019_b.m4a"
+      "audio": "audio/en_US/p_a2_0019_b.mp3"
     }
   },
   {
@@ -311,12 +311,12 @@
     "a": {
       "word": "thin",
       "ipa": "/θɪn/",
-      "audio": "audio/en_US/p_a2_0020_a.m4a"
+      "audio": "audio/en_US/p_a2_0020_a.mp3"
     },
     "b": {
       "word": "fin",
       "ipa": "/fɪn/",
-      "audio": "audio/en_US/p_a2_0020_b.m4a"
+      "audio": "audio/en_US/p_a2_0020_b.mp3"
     }
   },
   {
@@ -327,12 +327,12 @@
     "a": {
       "word": "thought",
       "ipa": "/θɑːt/",
-      "audio": "audio/en_US/p_a2_0021_a.m4a"
+      "audio": "audio/en_US/p_a2_0021_a.mp3"
     },
     "b": {
       "word": "fought",
       "ipa": "/fɑːt/",
-      "audio": "audio/en_US/p_a2_0021_b.m4a"
+      "audio": "audio/en_US/p_a2_0021_b.mp3"
     }
   },
   {
@@ -343,12 +343,12 @@
     "a": {
       "word": "breathe",
       "ipa": "/briːð/",
-      "audio": "audio/en_US/p_a2_0022_a.m4a"
+      "audio": "audio/en_US/p_a2_0022_a.mp3"
     },
     "b": {
       "word": "breeze",
       "ipa": "/briːz/",
-      "audio": "audio/en_US/p_a2_0022_b.m4a"
+      "audio": "audio/en_US/p_a2_0022_b.mp3"
     }
   },
   {
@@ -359,12 +359,12 @@
     "a": {
       "word": "clothe",
       "ipa": "/kloʊð/",
-      "audio": "audio/en_US/p_a2_0023_a.m4a"
+      "audio": "audio/en_US/p_a2_0023_a.mp3"
     },
     "b": {
       "word": "close",
       "ipa": "/kloʊz/",
-      "audio": "audio/en_US/p_a2_0023_b.m4a"
+      "audio": "audio/en_US/p_a2_0023_b.mp3"
     }
   },
   {
@@ -375,12 +375,12 @@
     "a": {
       "word": "right",
       "ipa": "/raɪt/",
-      "audio": "audio/en_US/p_a2_0024_a.m4a"
+      "audio": "audio/en_US/p_a2_0024_a.mp3"
     },
     "b": {
       "word": "light",
       "ipa": "/laɪt/",
-      "audio": "audio/en_US/p_a2_0024_b.m4a"
+      "audio": "audio/en_US/p_a2_0024_b.mp3"
     }
   },
   {
@@ -391,12 +391,12 @@
     "a": {
       "word": "road",
       "ipa": "/roʊd/",
-      "audio": "audio/en_US/p_a2_0025_a.m4a"
+      "audio": "audio/en_US/p_a2_0025_a.mp3"
     },
     "b": {
       "word": "load",
       "ipa": "/loʊd/",
-      "audio": "audio/en_US/p_a2_0025_b.m4a"
+      "audio": "audio/en_US/p_a2_0025_b.mp3"
     }
   },
   {
@@ -407,12 +407,12 @@
     "a": {
       "word": "shoes",
       "ipa": "/ʃuːz/",
-      "audio": "audio/en_US/p_a2_0026_a.m4a"
+      "audio": "audio/en_US/p_a2_0026_a.mp3"
     },
     "b": {
       "word": "choose",
       "ipa": "/tʃuːz/",
-      "audio": "audio/en_US/p_a2_0026_b.m4a"
+      "audio": "audio/en_US/p_a2_0026_b.mp3"
     }
   },
   {
@@ -423,12 +423,12 @@
     "a": {
       "word": "share",
       "ipa": "/ʃer/",
-      "audio": "audio/en_US/p_a2_0027_a.m4a"
+      "audio": "audio/en_US/p_a2_0027_a.mp3"
     },
     "b": {
       "word": "chair",
       "ipa": "/tʃer/",
-      "audio": "audio/en_US/p_a2_0027_b.m4a"
+      "audio": "audio/en_US/p_a2_0027_b.mp3"
     }
   },
   {
@@ -439,12 +439,12 @@
     "a": {
       "word": "wash",
       "ipa": "/wɑːʃ/",
-      "audio": "audio/en_US/p_a2_0028_a.m4a"
+      "audio": "audio/en_US/p_a2_0028_a.mp3"
     },
     "b": {
       "word": "watch",
       "ipa": "/wɑːtʃ/",
-      "audio": "audio/en_US/p_a2_0028_b.m4a"
+      "audio": "audio/en_US/p_a2_0028_b.mp3"
     }
   },
   {
@@ -455,12 +455,12 @@
     "a": {
       "word": "thin",
       "ipa": "/θɪn/",
-      "audio": "audio/en_US/p_a2_0029_a.m4a"
+      "audio": "audio/en_US/p_a2_0029_a.mp3"
     },
     "b": {
       "word": "thing",
       "ipa": "/θɪŋ/",
-      "audio": "audio/en_US/p_a2_0029_b.m4a"
+      "audio": "audio/en_US/p_a2_0029_b.mp3"
     }
   },
   {
@@ -471,12 +471,12 @@
     "a": {
       "word": "ran",
       "ipa": "/ræn/",
-      "audio": "audio/en_US/p_a2_0030_a.m4a"
+      "audio": "audio/en_US/p_a2_0030_a.mp3"
     },
     "b": {
       "word": "rang",
       "ipa": "/ræŋ/",
-      "audio": "audio/en_US/p_a2_0030_b.m4a"
+      "audio": "audio/en_US/p_a2_0030_b.mp3"
     }
   },
   {
@@ -487,12 +487,12 @@
     "a": {
       "word": "write",
       "ipa": "/raɪt/",
-      "audio": "audio/en_US/p_a2_0031_a.m4a"
+      "audio": "audio/en_US/p_a2_0031_a.mp3"
     },
     "b": {
       "word": "ride",
       "ipa": "/raɪd/",
-      "audio": "audio/en_US/p_a2_0031_b.m4a"
+      "audio": "audio/en_US/p_a2_0031_b.mp3"
     }
   },
   {
@@ -503,12 +503,12 @@
     "a": {
       "word": "white",
       "ipa": "/waɪt/",
-      "audio": "audio/en_US/p_a2_0032_a.m4a"
+      "audio": "audio/en_US/p_a2_0032_a.mp3"
     },
     "b": {
       "word": "wide",
       "ipa": "/waɪd/",
-      "audio": "audio/en_US/p_a2_0032_b.m4a"
+      "audio": "audio/en_US/p_a2_0032_b.mp3"
     }
   },
   {
@@ -519,12 +519,12 @@
     "a": {
       "word": "very",
       "ipa": "/ˈveri/",
-      "audio": "audio/en_US/p_a2_0033_a.m4a"
+      "audio": "audio/en_US/p_a2_0033_a.mp3"
     },
     "b": {
       "word": "berry",
       "ipa": "/ˈberi/",
-      "audio": "audio/en_US/p_a2_0033_b.m4a"
+      "audio": "audio/en_US/p_a2_0033_b.mp3"
     }
   },
   {
@@ -535,12 +535,12 @@
     "a": {
       "word": "vote",
       "ipa": "/voʊt/",
-      "audio": "audio/en_US/p_a2_0034_a.m4a"
+      "audio": "audio/en_US/p_a2_0034_a.mp3"
     },
     "b": {
       "word": "boat",
       "ipa": "/boʊt/",
-      "audio": "audio/en_US/p_a2_0034_b.m4a"
+      "audio": "audio/en_US/p_a2_0034_b.mp3"
     }
   }
 ]

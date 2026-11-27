@@ -40,6 +40,8 @@ export interface CardView {
   def: CardDef;
   isNew: boolean;
   timerMs: number;
+  /** Carte maîtrisée : en mode Fluidité, l'écoute passe à 1,2×. */
+  mastered: boolean;
 }
 
 export interface SessionSummary {
@@ -159,13 +161,13 @@ export class SessionEngine {
     if (!cur) return null;
     const def = this.defByKey.get(cur.key);
     if (!def) return null;
-    const base = this.deps.settings.timerMs + def.timerBonusMs;
+    const base = (def.timerBaseMs ?? this.deps.settings.timerMs) + def.timerBonusMs;
     const card = this.cards.get(cur.key);
     const timerMs =
       this.deps.settings.fluencyMode && card
         ? fluencyTimerMs(base, fastSuccesses(card, base))
         : base;
-    return { key: cur.key, def, isNew: cur.isNew, timerMs };
+    return { key: cur.key, def, isNew: cur.isNew, timerMs, mastered: !!card && isMastered(card) };
   }
 
   get finished(): boolean {

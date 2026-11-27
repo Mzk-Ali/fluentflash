@@ -15,15 +15,24 @@ async function nextQuestion() {
 }
 
 describe('App — parcours', () => {
-  it('accueil → séance → réponses → annuler → terminer → résumé', async () => {
-    render(<App />);
-
-    // Accueil
+  it('Séance du jour : démarre sur une carte', async () => {
+    const { unmount } = render(<App />);
     const start = await screen.findByRole('button', { name: /Séance du jour/ });
     await waitFor(() => expect(start).toBeEnabled());
     expect(screen.getByRole('button', { name: /A1/ })).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByRole('button', { name: /C2/ })).toBeDisabled();
+    expect(screen.getByRole('region', { name: 'Audio hors ligne' })).toBeInTheDocument();
     fireEvent.click(start);
+    expect(await screen.findByRole('button', { name: /Terminer/ })).toBeInTheDocument();
+    unmount();
+  });
+
+  it('Mots : séance → réponses → annuler → terminer → résumé', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Choisir un module/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /^Mots/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'FR → EN' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
 
     // 1re carte, puis « Je l'ai »
     fireEvent.click(await nextQuestion());
@@ -76,6 +85,39 @@ describe('App — parcours', () => {
     expect(img).not.toBeNull();
     fireEvent.click(screen.getByRole('button', { name: /Je l'ai/ }));
     expect(await screen.findByRole('button', { name: /Trouvé/ })).toBeInTheDocument();
+  });
+
+  it('Prononciation : paire minimale, choix, verdict, Suivant', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Choisir un module/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Prononciation/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Paires minimales' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
+    expect(await screen.findByText(/Quel mot entends-tu/)).toBeInTheDocument();
+    const reviews = await db.reviews.count();
+    // Les deux mots de la paire sont des boutons en anglais ; on choisit le premier.
+    fireEvent.click(document.querySelector('button[lang="en"]')!);
+    expect(await screen.findByText(/Bien entendu|Ce n’était pas ce mot/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Suivant' }));
+    await waitFor(async () => expect(await db.reviews.count()).toBe(reviews + 1));
+  });
+
+  it('Écoute : dictée avec tolérance', async () => {
+    await db.settings.update('me', {
+      listeningOnly: true,
+      dictation: true,
+      listeningSource: 'word',
+    });
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Choisir un module/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /^Écoute/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }));
+    const input = await screen.findByRole('textbox', { name: 'Ce que tu entends' });
+    fireEvent.change(input, { target: { value: 'zzz' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
+    expect(await screen.findByText(/zzz/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Réécouter/ })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Raté/ })).toBeInTheDocument();
   });
 
   it('Sentence builders : fiche découverte puis mini-phrase', async () => {
