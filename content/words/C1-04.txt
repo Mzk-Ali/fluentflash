@@ -1,0 +1,146 @@
+# C1 — lot 4 : noms (illustrables, société, savoirs)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+dodo | noun | dodo | l'oiseau disparu | | DO-do | /ˈdoʊdoʊ/ | animaux | The dodo is extinct. | Le dodo a disparu. | i | |
+mammoth | noun | mammouth | | | MAM-moth | /ˈmæməθ/ | animaux | Mammoths lived during the Ice Age. | Les mammouths vivaient à l'ère glaciaire. | i | |
+pufferfish | noun | poisson-globe | | blowfish | PUF-fer-fish | /ˈpʌfɚfɪʃ/ | animaux | A pufferfish can be poisonous. | Un poisson-globe peut être toxique. | i | |
+dragon | noun | dragon | | | DRAG-on | /ˈdræɡən/ | loisirs | The knight killed the dragon. | Le chevalier a tué le dragon. | i | |
+unicorn | noun | licorne | | | U-ni-corn | /ˈjuːnɪkɔːrn/ | loisirs; travail | The start-up became a unicorn. | La start-up est devenue une licorne. | i | |
+mermaid | noun | sirène | | | MER-maid | /ˈmɝːmeɪd/ | loisirs | The Little Mermaid. | La Petite Sirène. | i | |
+vampire | noun | vampire | | | VAM-pire | /ˈvæmpaɪr/ | loisirs | Vampires are afraid of garlic. | Les vampires ont peur de l'ail. | i | |
+ghost | noun | fantôme | | spirit | | /ɡoʊst/ | loisirs | Do you believe in ghosts? | Tu crois aux fantômes ? | i | |
+alien | noun | extraterrestre / étranger | | | A-li-en | /ˈeɪliən/ | loisirs; voyage | A film about aliens. | Un film sur des extraterrestres. | i | |
+robot | noun | robot | | | RO-bot | /ˈroʊbɑːt/ | tech | Robots build the cars. | Ce sont des robots qui construisent les voitures. | i | |
+urn | noun | urne | funéraire | | | /ɝːn/ | famille | His ashes are in an urn. | Ses cendres sont dans une urne. | i | |
+amulet | noun | amulette / talisman | | charm | AM-u-let | /ˈæmjəlɪt/ | loisirs | She wears an amulet for luck. | Elle porte une amulette porte-bonheur. | i | |
+amphora | noun | amphore | | | AM-pho-ra | /ˈæmfərə/ | loisirs | A Greek amphora. | Une amphore grecque. | i | |
+dagger | noun | poignard / dague | | | DAG-ger | /ˈdæɡɚ/ | loisirs | He was killed with a dagger. | Il a été tué d'un coup de poignard. | i | |
+sword | noun | épée | | | | /sɔːrd/ | loisirs | The knight drew his sword. | Le chevalier a tiré son épée. | i | |
+trident | noun | trident | | | TRI-dent | /ˈtraɪdənt/ | loisirs | Neptune holds a trident. | Neptune tient un trident. | i | |
+prosthesis | noun | prothèse | | artificial limb | pros-THE-sis | /prɑːsˈθiːsɪs/ | santé | He walks with a prosthesis. | Il marche avec une prothèse. | i | |
+cobweb | noun | toile d'araignée | | spider's web | COB-web | /ˈkɑːbweb/ | maison | The attic is full of cobwebs. | Le grenier est plein de toiles d'araignée. | i | |
+ruins | noun | ruines | | | RU-ins | /ˈruːɪnz/ | voyage | We visited the ruins of the castle. | Nous avons visité les ruines du château. | i | |
+banjo | noun | banjo | | | BAN-jo | /ˈbændʒoʊ/ | loisirs | He plays the banjo. | Il joue du banjo. | i | |
+wizard | noun | sorcier / magicien | | sorcerer | WIZ-ard | /ˈwɪzɚd/ | loisirs | Merlin was a wizard. | Merlin était un magicien. | i | |
+elf | noun | elfe / lutin | | | | /elf/ | loisirs | Santa's elves make toys. | Les lutins du père Noël fabriquent des jouets. | i | |
+genie | noun | génie | de la lampe | | GE-nie | /ˈdʒiːni/ | loisirs | The genie granted three wishes. | Le génie a exaucé trois vœux. | i | |
+superhero | noun | super-héros | | | SU-per-he-ro | /ˈsuːpɚhɪroʊ/ | loisirs | My son loves superheroes. | Mon fils adore les super-héros. | i | |
+ninja | noun | ninja | | | NIN-ja | /ˈnɪndʒə/ | loisirs; sport | He dressed up as a ninja. | Il s'est déguisé en ninja. | i | |
+fencing | noun | escrime | | | FENC-ing | /ˈfensɪŋ/ | sport | She does fencing twice a week. | Elle fait de l'escrime deux fois par semaine. | i | |
+badminton | noun | badminton | | | BAD-min-ton | /ˈbædmɪntən/ | sport | Let's play badminton. | Jouons au badminton. | i | |
+curling | noun | curling | | | CURL-ing | /ˈkɝːlɪŋ/ | sport | Curling is popular in Canada. | Le curling est populaire au Canada. | i | |
+skis | noun | skis | | | | /skiːz/ | sport | I rented skis for the week. | J'ai loué des skis pour la semaine. | i | |
+snorkel | noun | tuba | de plongée | | SNOR-kel | /ˈsnɔːrkəl/ | sport; voyage | Bring a mask and snorkel. | Apporte un masque et un tuba. | i | |
+crystal ball | noun | boule de cristal | | | | /ˌkrɪstəl ˈbɑːl/ | loisirs | I don't have a crystal ball! | Je ne lis pas l'avenir ! | i | |
+satellite dish | noun | antenne parabolique | | dish | | /ˈsætəlaɪt dɪʃ/ | tech | There's a satellite dish on the roof. | Il y a une parabole sur le toit. | i | |
+petri dish | noun | boîte de Petri | | | | /ˈpiːtri dɪʃ/ | école; santé | Bacteria grow in a petri dish. | Les bactéries poussent dans une boîte de Petri. | i | |
+abstraction | noun | abstraction | | | ab-STRAC-tion | /æbˈstrækʃən/ | école | Freedom is an abstraction. | La liberté est une abstraction. | | |
+acquisition | noun | acquisition / rachat | | purchase | ac-qui-SI-tion | /ˌækwɪˈzɪʃən/ | travail; argent | The acquisition of a rival company. | Le rachat d'un concurrent. | | |
+adaptation | noun | adaptation | | | ad-ap-TA-tion | /ˌædæpˈteɪʃən/ | loisirs | A film adaptation of the novel. | Une adaptation cinématographique du roman. | | |
+advent | noun | avènement / arrivée | | arrival | AD-vent | /ˈædvent/ | tech | The advent of the internet. | L'avènement d'internet. | | |
+aftermath | noun | lendemain / suites | d'une catastrophe | | AF-ter-math | /ˈæftɚmæθ/ | temps | In the aftermath of the war. | Au lendemain de la guerre. | | |
+anecdote | noun | anecdote | | story | AN-ec-dote | /ˈænɪkdoʊt/ | communication | He told a funny anecdote. | Il a raconté une anecdote amusante. | | |
+antidote | noun | antidote | | remedy | AN-ti-dote | /ˈæntidoʊt/ | santé | Laughter is the best antidote to stress. | Le rire est le meilleur antidote au stress. | | |
+apprenticeship | noun | apprentissage | en alternance | | ap-PREN-tice-ship | /əˈprentɪsʃɪp/ | travail | He's doing an apprenticeship. | Il fait un apprentissage. | | |
+archive | noun | archives | | records | AR-chive | /ˈɑːrkaɪv/ | travail | The national archives. | Les archives nationales. | | |
+arena | noun | arène / scène | | | a-RE-na | /əˈriːnə/ | sport; communication | The political arena. | La scène politique. | | |
+array | noun | éventail / ensemble | | range | ar-RAY | /əˈreɪ/ | description | A wide array of options. | Un large éventail d'options. | | |
+assertion | noun | affirmation | | claim | as-SER-tion | /əˈsɝːʃən/ | communication | I disagree with that assertion. | Je ne suis pas d'accord avec cette affirmation. | | |
+attribute | noun | attribut / qualité | | quality | AT-tri-bute | /ˈætrɪbjuːt/ | caractère | Patience is a key attribute. | La patience est une qualité essentielle. | | |
+aura | noun | aura | | air | AU-ra | /ˈɔːrə/ | description | She has an aura of mystery. | Elle a une aura de mystère. | | |
+backbone | noun | colonne vertébrale / pilier | | spine | BACK-bone | /ˈbækboʊn/ | corps; travail | Small firms are the backbone of the economy. | Les PME sont le pilier de l'économie. | | |
+ballot | noun | scrutin / bulletin de vote | | vote | BAL-lot | /ˈbælət/ | communication | A secret ballot. | Un scrutin secret. | | |
+bankruptcy | noun | faillite | | | BANK-rupt-cy | /ˈbæŋkrʌptsi/ | argent | The company filed for bankruptcy. | L'entreprise s'est déclarée en faillite. | | |
+barrier | noun | barrière / obstacle | | obstacle | BAR-ri-er | /ˈberiɚ/ | communication | The language barrier. | La barrière de la langue. | | |
+beneficiary | noun | bénéficiaire | | | ben-e-FI-ci-ar-y | /ˌbenəˈfɪʃieri/ | argent | She's the sole beneficiary of the will. | Elle est l'unique bénéficiaire du testament. | | |
+blueprint | noun | plan / modèle | | plan | BLUE-print | /ˈbluːprɪnt/ | travail | A blueprint for reform. | Un plan de réforme. | | |
+bloodshed | noun | effusion de sang / carnage | | violence | BLOOD-shed | /ˈblʌdʃed/ | communication | We want to avoid bloodshed. | Nous voulons éviter un bain de sang. | | |
+boycott | noun | boycott | | | BOY-cott | /ˈbɔɪkɑːt/ | communication | A boycott of their products. | Un boycott de leurs produits. | | |
+breach | noun | violation / manquement | | violation | | /briːtʃ/ | travail | A breach of contract. | Une rupture de contrat. | | |
+brink | noun | bord / seuil | | edge | | /brɪŋk/ | description | On the brink of war. | Au bord de la guerre. | | |
+bulk | noun | majeure partie / gros | | majority | | /bʌlk/ | nombres; shopping | We buy rice in bulk. | Nous achetons le riz en gros. | | |
+by-product | noun | sous-produit / effet secondaire | | side effect | | /ˈbaɪprɑːdʌkt/ | travail | Pollution is a by-product of industry. | La pollution est un sous-produit de l'industrie. | | |
+cabinet | noun | gouvernement / conseil des ministres | | | CAB-i-net | /ˈkæbɪnət/ | communication | The cabinet met this morning. | Le conseil des ministres s'est réuni ce matin. | | ≠ cabinet (= office) |
+capitalism | noun | capitalisme | | | CAP-i-tal-i-sm | /ˈkæpɪtəlɪzəm/ | argent | The rise of capitalism. | L'essor du capitalisme. | | |
+caricature | noun | caricature | | | CAR-i-ca-ture | /ˈkerəkətʃɚ/ | loisirs | A caricature of the president. | Une caricature du président. | | |
+casualty | noun | victime / blessé | d'un accident, d'une guerre | victim | CAS-u-al-ty | /ˈkæʒuəlti/ | santé | There were no casualties. | Il n'y a pas eu de victimes. | | |
+chaos | noun | chaos / pagaille | | disorder | CHA-os | /ˈkeɪɑːs/ | description | The strike caused chaos. | La grève a semé la pagaille. | | |
+characteristic | noun | caractéristique / trait | | feature | char-ac-ter-IS-tic | /ˌkerəktəˈrɪstɪk/ | description | A typical characteristic of the region. | Une caractéristique typique de la région. | | |
+chronicle | noun | chronique / récit | | account | CHRON-i-cle | /ˈkrɑːnɪkəl/ | communication | A chronicle of the war. | Une chronique de la guerre. | | |
+civilian | noun | civil | | | ci-VIL-ian | /səˈvɪljən/ | personnes | Many civilians were killed. | De nombreux civils ont été tués. | | |
+clause | noun | clause / proposition | | | | /klɑːz/ | travail; grammaire | A clause in the contract. | Une clause du contrat. | | |
+clientele | noun | clientèle | | customers | cli-en-TELE | /ˌklaɪənˈtel/ | travail | A wealthy clientele. | Une clientèle aisée. | | |
+commodity | noun | produit de base / marchandise | | goods | com-MOD-i-ty | /kəˈmɑːdəti/ | argent | Oil is a valuable commodity. | Le pétrole est une matière première précieuse. | | ≠ commodité (= convenience) |
+compound | noun | composé / enceinte | | | COM-pound | /ˈkɑːmpaʊnd/ | école | A chemical compound. | Un composé chimique. | | |
+concession | noun | concession | | | con-CES-sion | /kənˈseʃən/ | travail | Both sides made concessions. | Les deux parties ont fait des concessions. | | |
+consortium | noun | consortium | | | con-SOR-ti-um | /kənˈsɔːrʃiəm/ | travail | A consortium of banks. | Un consortium de banques. | | |
+cornerstone | noun | pierre angulaire | | foundation | COR-ner-stone | /ˈkɔːrnɚstoʊn/ | description | Trust is the cornerstone of our work. | La confiance est la pierre angulaire de notre travail. | | |
+coup | noun | coup d'État / beau coup | | | | /kuː/ | communication | A military coup. | Un coup d'État militaire. | | |
+crusade | noun | croisade / campagne | | campaign | cru-SADE | /kruːˈseɪd/ | communication | A crusade against poverty. | Une croisade contre la pauvreté. | | |
+cue | noun | signal / réplique | | signal | | /kjuː/ | loisirs | That's my cue to leave. | C'est le signal pour que je parte. | | |
+cult | noun | secte / culte | | | | /kʌlt/ | loisirs | A cult film. | Un film culte. | | |
+custody | noun | garde / détention | | | CUS-to-dy | /ˈkʌstədi/ | famille; travail | She has custody of the children. | Elle a la garde des enfants. | | |
+dedication | noun | dévouement / dédicace | | commitment | ded-i-CA-tion | /ˌdedɪˈkeɪʃən/ | caractère | Thanks for your dedication. | Merci pour votre dévouement. | | |
+defect | noun | défaut / vice | de fabrication | flaw | DE-fect | /ˈdiːfekt/ | shopping | A manufacturing defect. | Un défaut de fabrication. | | |
+deficiency | noun | carence / insuffisance | | lack | de-FI-cien-cy | /dɪˈfɪʃənsi/ | santé | A vitamin deficiency. | Une carence en vitamines. | | |
+degradation | noun | dégradation | | decline | deg-ra-DA-tion | /ˌdeɡrəˈdeɪʃən/ | nature | Environmental degradation. | La dégradation de l'environnement. | | |
+delegation | noun | délégation | | | del-e-GA-tion | /ˌdelɪˈɡeɪʃən/ | travail | A French delegation. | Une délégation française. | | |
+denial | noun | déni / démenti | | | de-NI-al | /dɪˈnaɪəl/ | émotions | He's in denial. | Il est dans le déni. | | |
+depression | noun | dépression | | | de-PRES-sion | /dɪˈpreʃən/ | santé; argent | She suffers from depression. | Elle souffre de dépression. | | |
+descendant | noun | descendant | | | de-SCEND-ant | /dɪˈsendənt/ | famille | A descendant of Napoleon. | Un descendant de Napoléon. | | |
+detention | noun | détention / retenue | | | de-TEN-tion | /dɪˈtenʃən/ | école; travail | He got detention for being late. | Il a eu une retenue pour son retard. | | |
+dialect | noun | dialecte / patois | | | DI-a-lect | /ˈdaɪəlekt/ | communication | They speak a local dialect. | Ils parlent un dialecte local. | | |
+dictatorship | noun | dictature | | | dic-TA-tor-ship | /dɪkˈteɪtɚʃɪp/ | communication | They fled the dictatorship. | Ils ont fui la dictature. | | |
+discretion | noun | discrétion / jugement | | | dis-CRE-tion | /dɪˈskreʃən/ | caractère | Use your discretion. | À vous de juger. | | |
+dissertation | noun | mémoire / thèse | universitaire | thesis | dis-ser-TA-tion | /ˌdɪsɚˈteɪʃən/ | école | I'm writing my dissertation. | Je rédige mon mémoire. | | ≠ dissertation (= essay) |
+doctrine | noun | doctrine | | | DOC-trine | /ˈdɑːktrɪn/ | communication | A military doctrine. | Une doctrine militaire. | | |
+domain | noun | domaine | | field | do-MAIN | /doʊˈmeɪn/ | travail; tech | It's in the public domain. | C'est dans le domaine public. | | |
+dominance | noun | domination / suprématie | | | DOM-i-nance | /ˈdɑːmɪnəns/ | sport | Their dominance of the league. | Leur domination du championnat. | | |
+downturn | noun | ralentissement / baisse | économique | decline | DOWN-turn | /ˈdaʊntɝːn/ | argent | An economic downturn. | Un ralentissement économique. | | |
+embargo | noun | embargo | | ban | em-BAR-go | /ɪmˈbɑːrɡoʊ/ | argent | An oil embargo. | Un embargo pétrolier. | | |
+embassy | noun | ambassade | | | EM-bas-sy | /ˈembəsi/ | voyage | Go to the French embassy. | Va à l'ambassade de France. | | |
+emigrant | noun | émigré | | | EM-i-grant | /ˈemɪɡrənt/ | voyage | Irish emigrants went to America. | Les émigrés irlandais sont partis en Amérique. | | |
+enquiry | noun | demande de renseignements / enquête | | inquiry | en-QUIR-y | /ɪnˈkwaɪri/ | communication | Thank you for your enquiry. | Merci pour votre demande. | | |
+enterprise | noun | entreprise / esprit d'initiative | | business | EN-ter-prise | /ˈentɚpraɪz/ | travail | A small enterprise. | Une petite entreprise. | | |
+envoy | noun | envoyé / émissaire | | | EN-voy | /ˈenvɔɪ/ | communication | A peace envoy. | Un émissaire de paix. | | |
+epitome | noun | quintessence / incarnation | | essence | e-PIT-o-me | /ɪˈpɪtəmi/ | description | She's the epitome of elegance. | Elle est l'élégance incarnée. | | |
+ethos | noun | philosophie / éthique | d'une organisation | | E-thos | /ˈiːθɑːs/ | travail | The company's ethos. | La philosophie de l'entreprise. | | |
+euphemism | noun | euphémisme | | | EU-phe-mi-sm | /ˈjuːfəmɪzəm/ | communication | It's a euphemism for "fired". | C'est un euphémisme pour « viré ». | | |
+excerpt | noun | extrait | | extract | EX-cerpt | /ˈeksɝːpt/ | loisirs | An excerpt from the book. | Un extrait du livre. | | |
+extremist | noun | extrémiste | | radical | ex-TREM-ist | /ɪkˈstriːmɪst/ | communication | Political extremists. | Des extrémistes politiques. | | |
+faction | noun | faction / clan | | | FAC-tion | /ˈfækʃən/ | communication | Rival factions within the party. | Des factions rivales au sein du parti. | | |
+fallacy | noun | idée fausse / sophisme | | myth | FAL-la-cy | /ˈfæləsi/ | communication | That's a common fallacy. | C'est une idée fausse répandue. | | |
+famine | noun | famine | | starvation | FAM-ine | /ˈfæmɪn/ | nourriture | Millions died in the famine. | Des millions de personnes sont mortes pendant la famine. | | |
+fanatic | noun | fanatique / mordu | | fan | fa-NAT-ic | /fəˈnætɪk/ | loisirs | A football fanatic. | Un mordu de foot. | | |
+federation | noun | fédération | | | fed-er-A-tion | /ˌfedəˈreɪʃən/ | sport; communication | The football federation. | La fédération de football. | | |
+feud | noun | querelle / conflit | de longue date | quarrel | | /fjuːd/ | personnes | A family feud. | Une querelle de famille. | | |
+fiasco | noun | fiasco | | disaster | fi-AS-co | /fiˈæskoʊ/ | description | The party was a fiasco. | La fête a été un fiasco. | | |
+flaw | noun | défaut / faille | | weakness | | /flɑː/ | caractère; description | His only flaw is pride. | Son seul défaut, c'est l'orgueil. | | |
+folklore | noun | folklore | | | FOLK-lore | /ˈfoʊklɔːr/ | loisirs | Irish folklore. | Le folklore irlandais. | | |
+fraction | noun | fraction / infime partie | | | FRAC-tion | /ˈfrækʃən/ | nombres | At a fraction of the price. | Pour une fraction du prix. | | |
+frontier | noun | frontière / limite | | border | fron-TIER | /frʌnˈtɪr/ | voyage | The frontiers of science. | Les frontières de la science. | | |
+genocide | noun | génocide | | | GEN-o-cide | /ˈdʒenəsaɪd/ | communication | The Rwandan genocide. | Le génocide rwandais. | | |
+governance | noun | gouvernance | | | GOV-er-nance | /ˈɡʌvɚnəns/ | travail | Corporate governance. | La gouvernance d'entreprise. | | |
+guideline | noun | directive / consigne | | rule | GUIDE-line | /ˈɡaɪdlaɪn/ | travail | Follow the safety guidelines. | Suivez les consignes de sécurité. | | |
+hallmark | noun | marque / signe distinctif | | trademark | HALL-mark | /ˈhɑːlmɑːrk/ | description | It has all the hallmarks of a classic. | Il a toutes les caractéristiques d'un classique. | | |
+haven | noun | refuge / havre | | refuge | HA-ven | /ˈheɪvən/ | voyage | A tax haven. | Un paradis fiscal. | | |
+heir | noun | héritier | | | | /er/ | famille | The heir to the throne. | L'héritier du trône. | | |
+icon | noun | icône / symbole | | symbol | I-con | /ˈaɪkɑːn/ | tech; loisirs | A fashion icon. | Une icône de la mode. | | |
+idiom | noun | expression idiomatique | | expression | ID-i-om | /ˈɪdiəm/ | communication | English idioms are tricky. | Les expressions idiomatiques anglaises sont difficiles. | | |
+impasse | noun | impasse / blocage | sans issue | deadlock | IM-passe | /ˈɪmpæs/ | travail | The talks reached an impasse. | Les négociations sont dans l'impasse. | | |
+incumbent | noun | titulaire / sortant | d'un poste | | in-CUM-bent | /ɪnˈkʌmbənt/ | communication | The incumbent won again. | Le sortant a été réélu. | | |
+infancy | noun | petite enfance / débuts | | | IN-fan-cy | /ˈɪnfənsi/ | famille; tech | The technology is in its infancy. | La technologie en est à ses débuts. | | |
+inheritance | noun | héritage | d'argent | legacy | in-HER-it-ance | /ɪnˈherɪtəns/ | argent; famille | She spent her inheritance. | Elle a dépensé son héritage. | | |
+inmate | noun | détenu / pensionnaire | | prisoner | IN-mate | /ˈɪnmeɪt/ | ville | The prison has 500 inmates. | La prison compte 500 détenus. | | |
+interim | noun | intérim | | | IN-ter-im | /ˈɪntɚɪm/ | travail | In the interim, he'll manage the team. | Dans l'intervalle, il dirigera l'équipe. | | |
+interval | noun | intervalle / entracte | | break | IN-ter-val | /ˈɪntɚvəl/ | loisirs; temps | We had a drink in the interval. | Nous avons pris un verre pendant l'entracte. | | |
+irrigation | noun | irrigation | | | ir-ri-GA-tion | /ˌɪrɪˈɡeɪʃən/ | nature | An irrigation system. | Un système d'irrigation. | | |
+jargon | noun | jargon | | | JAR-gon | /ˈdʒɑːrɡən/ | communication | Legal jargon. | Le jargon juridique. | | |
+landmark | noun | monument / point de repère | | | LAND-mark | /ˈlændmɑːrk/ | voyage; ville | Big Ben is a famous landmark. | Big Ben est un monument célèbre. | | |
+lapse | noun | défaillance / trou | | slip | | /læps/ | santé | A memory lapse. | Un trou de mémoire. | | |
+layman | noun | profane / non-spécialiste | | non-expert | LAY-man | /ˈleɪmən/ | communication | In layman's terms. | En termes simples. | | |
+literacy | noun | alphabétisation / maîtrise | | | LIT-er-a-cy | /ˈlɪtɚəsi/ | école | Computer literacy. | La maîtrise de l'informatique. | | |
+litigation | noun | procès / contentieux | | lawsuit | lit-i-GA-tion | /ˌlɪtɪˈɡeɪʃən/ | travail | The case is in litigation. | L'affaire est en contentieux. | | |
+livelihood | noun | gagne-pain / moyens d'existence | | living | LIVE-li-hood | /ˈlaɪvlihʊd/ | travail; argent | Fishing is their livelihood. | La pêche est leur gagne-pain. | | |
+lobby | noun | groupe de pression / hall | | | LOB-by | /ˈlɑːbi/ | communication; voyage | The gun lobby. | Le lobby des armes. | | |
+longevity | noun | longévité | | | lon-GEV-i-ty | /lɑːnˈdʒevəti/ | santé | The secret of longevity. | Le secret de la longévité. | | |
+loophole | noun | faille / vide juridique | | | LOOP-hole | /ˈluːphoʊl/ | travail | A tax loophole. | Une niche fiscale. | | |

@@ -1,0 +1,143 @@
+# C1 — lot 2 : noms abstraits
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+accountability | noun | responsabilité / obligation de rendre des comptes | | | ac-count-a-BIL-i-ty | /əˌkaʊntəˈbɪləti/ | travail | There's no accountability in this system. | Personne n'a de comptes à rendre dans ce système. | | |
+adversity | noun | adversité | | hardship | ad-VER-si-ty | /ədˈvɝːsəti/ | émotions | She showed courage in adversity. | Elle a fait preuve de courage face à l'adversité. | | |
+affluence | noun | richesse / aisance | | wealth | AF-flu-ence | /ˈæfluəns/ | argent | A period of growing affluence. | Une période d'aisance croissante. | | |
+allegation | noun | allégation / accusation | | claim | al-le-GA-tion | /ˌæləˈɡeɪʃən/ | communication | He denies the allegations. | Il nie les accusations. | | |
+allegiance | noun | allégeance / loyauté | | loyalty | al-LE-giance | /əˈliːdʒəns/ | communication | They swore allegiance to the king. | Ils ont prêté allégeance au roi. | | |
+ambiguity | noun | ambiguïté | | | am-bi-GU-i-ty | /ˌæmbɪˈɡjuːəti/ | communication | There's no ambiguity in the law. | La loi ne laisse aucune ambiguïté. | | |
+amendment | noun | amendement / modification | | | a-MEND-ment | /əˈmendmənt/ | travail | They voted on the amendment. | Ils ont voté l'amendement. | | |
+analogy | noun | analogie | | comparison | a-NAL-o-gy | /əˈnælədʒi/ | école | He drew an analogy between the two cases. | Il a fait une analogie entre les deux cas. | | |
+anomaly | noun | anomalie | | | a-NOM-a-ly | /əˈnɑːməli/ | tech | The test revealed an anomaly. | Le test a révélé une anomalie. | | |
+apathy | noun | apathie / indifférence | | indifference | AP-a-thy | /ˈæpəθi/ | émotions | Voter apathy is a big problem. | L'abstention est un gros problème. | | |
+appraisal | noun | évaluation / entretien annuel | | assessment | ap-PRAIS-al | /əˈpreɪzəl/ | travail | I have my annual appraisal next week. | J'ai mon entretien annuel la semaine prochaine. | | |
+aptitude | noun | aptitude / don | | talent | AP-ti-tude | /ˈæptɪtuːd/ | école | He has an aptitude for languages. | Il a un don pour les langues. | | |
+arbitration | noun | arbitrage | d'un conflit | | ar-bi-TRA-tion | /ˌɑːrbɪˈtreɪʃən/ | travail | The dispute went to arbitration. | Le litige a été soumis à l'arbitrage. | | |
+aspiration | noun | aspiration / ambition | | ambition | as-pi-RA-tion | /ˌæspəˈreɪʃən/ | travail | She has political aspirations. | Elle a des ambitions politiques. | | |
+austerity | noun | austérité / rigueur | | | aus-TER-i-ty | /ɑːˈsterəti/ | argent | Years of austerity hit the poor. | Des années de rigueur ont frappé les pauvres. | | |
+autonomy | noun | autonomie | | independence | au-TON-o-my | /ɑːˈtɑːnəmi/ | travail | Teachers want more autonomy. | Les enseignants veulent plus d'autonomie. | | |
+backlash | noun | levée de boucliers / contrecoup | | reaction | BACK-lash | /ˈbæklæʃ/ | communication | The decision caused a backlash. | La décision a provoqué une levée de boucliers. | | |
+benchmark | noun | référence / point de comparaison | | standard | BENCH-mark | /ˈbentʃmɑːrk/ | travail | It's the benchmark for quality. | C'est la référence en matière de qualité. | | |
+blunder | noun | bévue / gaffe | | mistake | BLUN-der | /ˈblʌndɚ/ | communication | It was a terrible blunder. | C'était une bévue terrible. | | |
+calibre | noun | calibre / envergure | | caliber | CAL-i-bre | /ˈkælɪbɚ/ | travail | We need people of her calibre. | Il nous faut des gens de sa trempe. | | |
+catalyst | noun | catalyseur / déclencheur | | trigger | CAT-a-lyst | /ˈkætəlɪst/ | communication | The crisis was a catalyst for change. | La crise a été un catalyseur du changement. | | |
+cohesion | noun | cohésion | | unity | co-HE-sion | /koʊˈhiːʒən/ | personnes | Social cohesion is important. | La cohésion sociale est importante. | | |
+complacency | noun | autosatisfaction / relâchement | | | com-PLA-cen-cy | /kəmˈpleɪsənsi/ | caractère | There's no room for complacency. | Ce n'est pas le moment de se relâcher. | | ≠ complaisance (= obligingness) |
+complexity | noun | complexité | | | com-PLEX-i-ty | /kəmˈpleksəti/ | description | The complexity of the task is huge. | La complexité de la tâche est énorme. | | |
+compliance | noun | conformité / respect | des règles | | com-PLI-ance | /kəmˈplaɪəns/ | travail | We check compliance with the rules. | Nous vérifions le respect des règles. | | |
+confrontation | noun | affrontement / confrontation | | clash | con-fron-TA-tion | /ˌkɑːnfrənˈteɪʃən/ | communication | He wants to avoid confrontation. | Il veut éviter l'affrontement. | | |
+conjecture | noun | conjecture / supposition | | speculation | con-JEC-ture | /kənˈdʒektʃɚ/ | communication | That's pure conjecture. | C'est une pure supposition. | | |
+connotation | noun | connotation | | | con-no-TA-tion | /ˌkɑːnəˈteɪʃən/ | communication | The word has a negative connotation. | Le mot a une connotation négative. | | |
+constraint | noun | contrainte | | limit | con-STRAINT | /kənˈstreɪnt/ | travail | We work under time constraints. | Nous travaillons avec des contraintes de temps. | | |
+contention | noun | désaccord / affirmation | | dispute | con-TEN-tion | /kənˈtenʃən/ | communication | It's a point of contention. | C'est un point de désaccord. | | |
+contingency | noun | éventualité / imprévu | | | con-TIN-gen-cy | /kənˈtɪndʒənsi/ | travail | We have a contingency plan. | Nous avons un plan de secours. | | |
+conviction | noun | conviction / condamnation | | belief | con-VIC-tion | /kənˈvɪkʃən/ | caractère; travail | She spoke with great conviction. | Elle a parlé avec une grande conviction. | | |
+credibility | noun | crédibilité | | | cred-i-BIL-i-ty | /ˌkredəˈbɪləti/ | communication | He lost all credibility. | Il a perdu toute crédibilité. | | |
+deadlock | noun | impasse | | stalemate | DEAD-lock | /ˈdedlɑːk/ | travail | The talks ended in deadlock. | Les négociations ont abouti à une impasse. | | |
+demise | noun | disparition / fin | soutenu | death | de-MISE | /dɪˈmaɪz/ | travail | The demise of the high street. | La disparition des commerces de centre-ville. | | |
+deterrent | noun | moyen de dissuasion | | | de-TER-rent | /dɪˈtɝːənt/ | communication | Prison is not always a deterrent. | La prison n'est pas toujours dissuasive. | | |
+deviation | noun | écart / déviation | | | de-vi-A-tion | /ˌdiːviˈeɪʃən/ | description | Any deviation from the plan is risky. | Tout écart par rapport au plan est risqué. | | |
+discourse | noun | discours / débat | public | | DIS-course | /ˈdɪskɔːrs/ | communication | Political discourse has become violent. | Le débat politique est devenu violent. | | |
+discrepancy | noun | écart / divergence | | difference | dis-CREP-an-cy | /dɪˈskrepənsi/ | nombres | There's a discrepancy in the figures. | Il y a un écart dans les chiffres. | | |
+disparity | noun | disparité / inégalité | | gap | dis-PAR-i-ty | /dɪˈsperəti/ | argent | There's a huge disparity in wages. | Il y a une énorme disparité de salaires. | | |
+disposition | noun | tempérament / disposition | | temperament | dis-po-SI-tion | /ˌdɪspəˈzɪʃən/ | caractère | She has a cheerful disposition. | Elle est d'un tempérament joyeux. | | |
+dissent | noun | désaccord / dissidence | | disagreement | dis-SENT | /dɪˈsent/ | communication | There was little dissent. | Il y a eu peu de désaccord. | | |
+drawback | noun | inconvénient / point faible | | disadvantage | DRAW-back | /ˈdrɑːbæk/ | description | The main drawback is the price. | Le principal inconvénient, c'est le prix. | | |
+dynamics | noun | dynamique | | | dy-NAM-ics | /daɪˈnæmɪks/ | personnes | Family dynamics are complex. | Les dynamiques familiales sont complexes. | | |
+endeavour | noun | effort / entreprise | soutenu | endeavor; effort | en-DEAV-our | /ɪnˈdevɚ/ | travail | Good luck in your future endeavours. | Bonne chance dans vos projets futurs. | | |
+endorsement | noun | soutien / approbation | | support | en-DORSE-ment | /ɪnˈdɔːrsmənt/ | communication | The plan won the endorsement of the board. | Le projet a reçu l'approbation du conseil. | | |
+entity | noun | entité | | | EN-ti-ty | /ˈentəti/ | travail | The two companies are separate entities. | Les deux sociétés sont des entités distinctes. | | |
+epidemic | noun | épidémie | | outbreak | ep-i-DEM-ic | /ˌepɪˈdemɪk/ | santé | An epidemic of obesity. | Une épidémie d'obésité. | | |
+equilibrium | noun | équilibre | | balance | e-qui-LIB-ri-um | /ˌiːkwəˈlɪbriəm/ | description | The market reached equilibrium. | Le marché a atteint l'équilibre. | | |
+escalation | noun | escalade / intensification | | | es-ca-LA-tion | /ˌeskəˈleɪʃən/ | communication | We fear an escalation of violence. | Nous craignons une escalade de la violence. | | |
+essence | noun | essence / essentiel | | core | ES-sence | /ˈesəns/ | description | Time is of the essence. | Le temps presse. | | |
+exemption | noun | exonération / dispense | | | ex-EMP-tion | /ɪɡˈzempʃən/ | argent | They got a tax exemption. | Ils ont obtenu une exonération fiscale. | | |
+exodus | noun | exode | | | EX-o-dus | /ˈeksədəs/ | voyage | A mass exodus from the cities. | Un exode massif des villes. | | |
+exposure | noun | exposition / révélation | | | ex-PO-sure | /ɪkˈspoʊʒɚ/ | santé; communication | Avoid exposure to the sun. | Évitez l'exposition au soleil. | | |
+facet | noun | facette / aspect | | aspect | FAC-et | /ˈfæsɪt/ | description | Every facet of the problem. | Chaque facette du problème. | | |
+feasibility | noun | faisabilité | | | fea-si-BIL-i-ty | /ˌfiːzəˈbɪləti/ | travail | We did a feasibility study. | Nous avons fait une étude de faisabilité. | | |
+fluctuation | noun | fluctuation / variation | | | fluc-tu-A-tion | /ˌflʌktʃuˈeɪʃən/ | argent | Currency fluctuations affect prices. | Les fluctuations monétaires influent sur les prix. | | |
+framework | noun | cadre / structure | | structure | FRAME-work | /ˈfreɪmwɝːk/ | travail | A legal framework. | Un cadre juridique. | | |
+gist | noun | essentiel / idée générale | | main point | | /dʒɪst/ | communication | I got the gist of it. | J'en ai compris l'essentiel. | | |
+grievance | noun | grief / doléance | | complaint | GRIEV-ance | /ˈɡriːvəns/ | travail | Workers aired their grievances. | Les ouvriers ont exprimé leurs doléances. | | |
+havoc | noun | ravages / chaos | | chaos | HAV-oc | /ˈhævək/ | nature | The storm caused havoc. | La tempête a semé le chaos. | | |
+hindsight | noun | recul / avec le recul | | | HIND-sight | /ˈhaɪndsaɪt/ | temps | With hindsight, it was a mistake. | Avec le recul, c'était une erreur. | | |
+hypothesis | noun | hypothèse | | theory | hy-POTH-e-sis | /haɪˈpɑːθəsɪs/ | école | We tested the hypothesis. | Nous avons testé l'hypothèse. | | |
+impetus | noun | élan / impulsion | | boost | IM-pe-tus | /ˈɪmpɪtəs/ | travail | The deal gave new impetus to the economy. | L'accord a donné un nouvel élan à l'économie. | | |
+incentive | noun | incitation / motivation | | motivation | in-CEN-tive | /ɪnˈsentɪv/ | travail; argent | Tax incentives for green cars. | Des incitations fiscales pour les voitures propres. | | |
+inception | noun | création / début | soutenu | start | in-CEP-tion | /ɪnˈsepʃən/ | temps | Since its inception in 1990. | Depuis sa création en 1990. | | |
+incidence | noun | fréquence / taux | d'une maladie | rate | IN-ci-dence | /ˈɪnsɪdəns/ | santé | A high incidence of cancer. | Un taux élevé de cancers. | | ≠ incidence (= impact) |
+inclination | noun | penchant / envie | | tendency | in-cli-NA-tion | /ˌɪnklɪˈneɪʃən/ | caractère | I have no inclination to go. | Je n'ai aucune envie d'y aller. | | |
+inertia | noun | inertie | | | in-ER-tia | /ɪˈnɝːʃə/ | travail | Bureaucratic inertia. | L'inertie bureaucratique. | | |
+influx | noun | afflux | | | IN-flux | /ˈɪnflʌks/ | voyage | An influx of tourists. | Un afflux de touristes. | | |
+ingenuity | noun | ingéniosité | | | in-ge-NU-i-ty | /ˌɪndʒəˈnuːəti/ | caractère | Human ingenuity has no limits. | L'ingéniosité humaine n'a pas de limites. | | |
+inhibition | noun | inhibition / complexe | | | in-hi-BI-tion | /ˌɪnhɪˈbɪʃən/ | émotions | She lost her inhibitions. | Elle a perdu ses complexes. | | |
+intervention | noun | intervention | | | in-ter-VEN-tion | /ˌɪntɚˈvenʃən/ | communication | Military intervention. | Une intervention militaire. | | |
+irony | noun | ironie | | | I-ro-ny | /ˈaɪrəni/ | communication | The irony is that he hates cars. | L'ironie, c'est qu'il déteste les voitures. | | |
+jurisdiction | noun | juridiction / compétence | | | ju-ris-DIC-tion | /ˌdʒʊrɪsˈdɪkʃən/ | travail | It's outside our jurisdiction. | Ça ne relève pas de notre compétence. | | |
+legacy | noun | héritage / legs | | heritage | LEG-a-cy | /ˈleɡəsi/ | famille; communication | His legacy lives on. | Son héritage perdure. | | |
+leverage | noun | moyen de pression / effet de levier | | | LEV-er-age | /ˈlevɚɪdʒ/ | travail; argent | We have no leverage in the negotiations. | Nous n'avons aucun moyen de pression dans les négociations. | | |
+liability | noun | responsabilité / boulet | | | li-a-BIL-i-ty | /ˌlaɪəˈbɪləti/ | travail; argent | He's become a liability to the team. | Il est devenu un boulet pour l'équipe. | | |
+likelihood | noun | probabilité | | probability | LIKE-li-hood | /ˈlaɪklihʊd/ | nombres | In all likelihood, he'll win. | Selon toute probabilité, il va gagner. | | |
+magnitude | noun | ampleur / magnitude | | scale | MAG-ni-tude | /ˈmæɡnɪtuːd/ | description | We underestimated the magnitude of the problem. | Nous avons sous-estimé l'ampleur du problème. | | |
+mandate | noun | mandat | | | MAN-date | /ˈmændeɪt/ | communication | The government has a clear mandate. | Le gouvernement a un mandat clair. | | |
+misconception | noun | idée fausse / préjugé | | myth | mis-con-CEP-tion | /ˌmɪskənˈsepʃən/ | communication | It's a common misconception. | C'est une idée reçue répandue. | | |
+momentum | noun | dynamique / élan | | impetus | mo-MEN-tum | /moʊˈmentəm/ | sport; travail | The campaign is gaining momentum. | La campagne prend de l'ampleur. | | |
+monopoly | noun | monopole | | | mo-NOP-o-ly | /məˈnɑːpəli/ | argent | The company has a monopoly. | L'entreprise a le monopole. | | |
+morale | noun | moral | d'un groupe | spirit | mo-RALE | /məˈræl/ | travail | Staff morale is low. | Le moral du personnel est bas. | | ≠ morale (= morals) |
+narrative | noun | récit / discours | | story | NAR-ra-tive | /ˈnerətɪv/ | communication | The official narrative. | Le récit officiel. | | |
+nuance | noun | nuance | | subtlety | NU-ance | /ˈnuːɑːns/ | communication | He missed the nuance. | La nuance lui a échappé. | | |
+onset | noun | début / apparition | | start | ON-set | /ˈɑːnset/ | santé; temps | The onset of winter. | L'arrivée de l'hiver. | | |
+outlook | noun | perspective / vision | | view | OUT-look | /ˈaʊtlʊk/ | communication | She has a positive outlook on life. | Elle a une vision positive de la vie. | | |
+overview | noun | vue d'ensemble / aperçu | | summary | O-ver-view | /ˈoʊvɚvjuː/ | travail | Give me a quick overview. | Donne-moi un rapide aperçu. | | |
+paradigm | noun | paradigme / modèle | | model | PAR-a-digm | /ˈperədaɪm/ | école | A paradigm shift. | Un changement de paradigme. | | |
+paradox | noun | paradoxe | | | PAR-a-dox | /ˈperədɑːks/ | communication | It's a strange paradox. | C'est un étrange paradoxe. | | |
+parameter | noun | paramètre | | limit | pa-RAM-e-ter | /pəˈræmɪtɚ/ | tech | Within these parameters. | Dans ces limites. | | |
+perseverance | noun | persévérance | | persistence | per-se-VER-ance | /ˌpɝːsəˈvɪrəns/ | caractère | Success requires perseverance. | Le succès exige de la persévérance. | | |
+pitfall | noun | écueil / piège | | trap | PIT-fall | /ˈpɪtfɑːl/ | travail | Avoid the common pitfalls. | Évitez les pièges classiques. | | |
+plight | noun | sort / détresse | | | | /plaɪt/ | émotions | The plight of refugees. | Le sort des réfugiés. | | |
+precedent | noun | précédent | un cas qui fait jurisprudence | | PREC-e-dent | /ˈpresɪdənt/ | travail | It sets a dangerous precedent. | Cela crée un dangereux précédent. | | |
+predicament | noun | situation difficile / impasse | | dilemma | pre-DIC-a-ment | /prɪˈdɪkəmənt/ | émotions | I'm in a bit of a predicament. | Je suis dans une situation délicate. | | |
+premise | noun | prémisse / postulat | | assumption | PREM-ise | /ˈpremɪs/ | communication | The premise of the film is simple. | Le postulat du film est simple. | | |
+prerequisite | noun | condition préalable / prérequis | | requirement | pre-REQ-ui-site | /priˈrekwəzɪt/ | école | English is a prerequisite for the job. | L'anglais est un prérequis pour le poste. | | |
+prevalence | noun | prévalence / fréquence | | | PREV-a-lence | /ˈprevələns/ | santé | The prevalence of diabetes. | La prévalence du diabète. | | |
+proficiency | noun | maîtrise / compétence | | skill | pro-FI-cien-cy | /prəˈfɪʃənsi/ | école | A certificate of proficiency in English. | Un certificat de maîtrise de l'anglais. | | |
+prognosis | noun | pronostic | médical | | prog-NO-sis | /prɑːɡˈnoʊsɪs/ | santé | The prognosis is good. | Le pronostic est bon. | | |
+proponent | noun | partisan / défenseur | | supporter | pro-PO-nent | /prəˈpoʊnənt/ | communication | A leading proponent of reform. | Un ardent défenseur de la réforme. | | |
+proposition | noun | proposition / affaire | | proposal | prop-o-SI-tion | /ˌprɑːpəˈzɪʃən/ | travail | It's an attractive proposition. | C'est une proposition intéressante. | | |
+prospect | noun | perspective / chance | | chance | PROS-pect | /ˈprɑːspekt/ | travail | The prospect of a new job excites me. | La perspective d'un nouveau travail m'enthousiasme. | | |
+proximity | noun | proximité | | closeness | prox-IM-i-ty | /prɑːkˈsɪməti/ | ville | The hotel's proximity to the beach. | La proximité de l'hôtel avec la plage. | | |
+ramification | noun | ramification / conséquence | | consequence | ram-i-fi-CA-tion | /ˌræməfɪˈkeɪʃən/ | communication | The ramifications are enormous. | Les conséquences sont énormes. | | |
+rationale | noun | raisonnement / justification | | reasoning | ra-tion-ALE | /ˌræʃəˈnæl/ | communication | What's the rationale behind it? | Quelle est la logique derrière ça ? | | |
+realm | noun | domaine / royaume | | field | | /relm/ | description | It's within the realm of possibility. | C'est dans le domaine du possible. | | |
+rebellion | noun | rébellion / révolte | | revolt | re-BEL-lion | /rɪˈbeljən/ | communication | The army crushed the rebellion. | L'armée a écrasé la rébellion. | | |
+reconciliation | noun | réconciliation | | | rec-on-cil-i-A-tion | /ˌrekənsɪliˈeɪʃən/ | personnes | A spirit of reconciliation. | Un esprit de réconciliation. | | |
+referendum | noun | référendum | | | ref-er-EN-dum | /ˌrefəˈrendəm/ | communication | They held a referendum. | Ils ont organisé un référendum. | | |
+rehabilitation | noun | réadaptation / réinsertion | | rehab | re-ha-bil-i-TA-tion | /ˌriːhəˌbɪlɪˈteɪʃən/ | santé | He's in rehabilitation after the accident. | Il est en rééducation après l'accident. | | |
+reluctance | noun | réticence | | unwillingness | re-LUC-tance | /rɪˈlʌktəns/ | émotions | She agreed with some reluctance. | Elle a accepté avec une certaine réticence. | | |
+remedy | noun | remède | | cure | REM-e-dy | /ˈremədi/ | santé | A home remedy for colds. | Un remède de grand-mère contre le rhume. | | |
+repercussion | noun | répercussion | | consequence | re-per-CUS-sion | /ˌriːpɚˈkʌʃən/ | communication | The decision had serious repercussions. | La décision a eu de graves répercussions. | | |
+resilience | noun | résilience / capacité de rebond | | | re-SIL-ience | /rɪˈzɪljəns/ | caractère | Children show remarkable resilience. | Les enfants font preuve d'une résilience remarquable. | | |
+retrospect | noun | rétrospective | in retrospect | hindsight | RET-ro-spect | /ˈretrəspekt/ | temps | In retrospect, I was wrong. | Rétrospectivement, j'avais tort. | | |
+sanction | noun | sanction | | penalty | SANC-tion | /ˈsæŋkʃən/ | communication | Economic sanctions were imposed. | Des sanctions économiques ont été imposées. | | |
+scenario | noun | scénario / hypothèse | | situation | sce-NAR-i-o | /səˈnerioʊ/ | communication | In the worst-case scenario… | Dans le pire des cas… | | |
+scope | noun | portée / étendue | | range | | /skoʊp/ | travail | It's beyond the scope of this report. | Cela dépasse le cadre de ce rapport. | | |
+scrutiny | noun | examen minutieux / surveillance | | examination | SCRU-ti-ny | /ˈskruːtəni/ | communication | The company is under scrutiny. | L'entreprise est sous surveillance. | | |
+setback | noun | revers / contretemps | | | SET-back | /ˈsetbæk/ | travail | It's only a temporary setback. | Ce n'est qu'un revers passager. | | |
+spectrum | noun | spectre / éventail | | range | SPEC-trum | /ˈspektrəm/ | description | The whole political spectrum. | Tout l'éventail politique. | | |
+speculation | noun | spéculation / conjectures | | guesswork | spec-u-LA-tion | /ˌspekjəˈleɪʃən/ | communication | There's a lot of speculation about it. | Ça fait l'objet de nombreuses spéculations. | | |
+stance | noun | position / prise de position | | position | | /stæns/ | communication | What's your stance on this? | Quelle est ta position là-dessus ? | | |
+stereotype | noun | stéréotype / cliché | | cliché | STER-e-o-type | /ˈsteriətaɪp/ | personnes | It's a stereotype. | C'est un cliché. | | |
+stigma | noun | stigmate / honte | | shame | STIG-ma | /ˈstɪɡmə/ | santé; personnes | The stigma of mental illness. | La stigmatisation des maladies mentales. | | |
+testimony | noun | témoignage | | evidence | TES-ti-mo-ny | /ˈtestɪmoʊni/ | travail | Her testimony was crucial. | Son témoignage a été crucial. | | |
+threshold | noun | seuil | | limit | THRESH-old | /ˈθreʃhoʊld/ | nombres; maison | The pain threshold. | Le seuil de douleur. | | |
+trajectory | noun | trajectoire | | path | tra-JEC-to-ry | /trəˈdʒektəri/ | travail | Her career trajectory. | Sa trajectoire professionnelle. | | |
+turmoil | noun | tourmente / agitation | | chaos | TUR-moil | /ˈtɝːmɔɪl/ | émotions | The country is in turmoil. | Le pays est en pleine tourmente. | | |
+turnover | noun | chiffre d'affaires / rotation | du personnel | | TURN-o-ver | /ˈtɝːnoʊvɚ/ | travail; argent | Staff turnover is high. | La rotation du personnel est élevée. | | |
+upheaval | noun | bouleversement | | disruption | up-HEAV-al | /ʌpˈhiːvəl/ | émotions | Moving house is a big upheaval. | Déménager est un grand bouleversement. | | |
+validity | noun | validité / bien-fondé | | | va-LID-i-ty | /vəˈlɪdəti/ | travail | I question the validity of the study. | Je doute de la validité de l'étude. | | |
+venture | noun | entreprise / projet risqué | | | VEN-ture | /ˈventʃɚ/ | travail; argent | A new business venture. | Une nouvelle aventure entrepreneuriale. | | |
+viability | noun | viabilité | | feasibility | vi-a-BIL-i-ty | /ˌvaɪəˈbɪləti/ | travail | The viability of the project. | La viabilité du projet. | | |
+vicinity | noun | environs / alentours | | area | vi-CIN-i-ty | /vəˈsɪnəti/ | ville | Is there a hotel in the vicinity? | Y a-t-il un hôtel dans les environs ? | | |
+virtue | noun | vertu / qualité | | quality | VIR-tue | /ˈvɝːtʃuː/ | caractère | Patience is a virtue. | La patience est une vertu. | | |
+whereabouts | noun | lieu où se trouve quelqu'un | | location | WHERE-a-bouts | /ˈwerəbaʊts/ | communication | His whereabouts are unknown. | On ignore où il se trouve. | | |

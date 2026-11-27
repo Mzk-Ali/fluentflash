@@ -1,0 +1,107 @@
+# C1 — lot 5 : noms (m → z)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+malnutrition | noun | malnutrition | | | mal-nu-TRI-tion | /ˌmælnuˈtrɪʃən/ | santé | Children suffering from malnutrition. | Des enfants souffrant de malnutrition. | | |
+manifesto | noun | manifeste / programme | électoral | | man-i-FES-to | /ˌmænɪˈfestoʊ/ | communication | The party published its manifesto. | Le parti a publié son programme. | | |
+martyr | noun | martyr | | | MAR-tyr | /ˈmɑːrtɚ/ | communication | He died a martyr. | Il est mort en martyr. | | |
+maturity | noun | maturité / échéance | | | ma-TU-ri-ty | /məˈtʊrəti/ | caractère | She shows great maturity. | Elle fait preuve d'une grande maturité. | | |
+memoir | noun | mémoires | autobiographie | autobiography | MEM-oir | /ˈmemwɑːr/ | loisirs | She's writing her memoirs. | Elle écrit ses mémoires. | | |
+merger | noun | fusion | d'entreprises | | MERG-er | /ˈmɝːdʒɚ/ | travail | The merger created a giant. | La fusion a donné naissance à un géant. | | |
+metaphor | noun | métaphore | | | MET-a-phor | /ˈmetəfɔːr/ | école | Life is a journey: it's a metaphor. | La vie est un voyage : c'est une métaphore. | | |
+methodology | noun | méthodologie | | method | meth-od-OL-o-gy | /ˌmeθəˈdɑːlədʒi/ | école | The study's methodology is weak. | La méthodologie de l'étude est faible. | | |
+milestone | noun | étape importante / jalon | | landmark | MILE-stone | /ˈmaɪlstoʊn/ | temps | A milestone in her career. | Une étape importante de sa carrière. | | |
+militant | noun | militant / activiste | | activist | MIL-i-tant | /ˈmɪlɪtənt/ | communication | Armed militants. | Des militants armés. | | |
+ministry | noun | ministère | | department | MIN-is-try | /ˈmɪnɪstri/ | travail | The Ministry of Health. | Le ministère de la Santé. | | |
+mishap | noun | mésaventure / incident | | accident | MIS-hap | /ˈmɪshæp/ | quotidien | We arrived without mishap. | Nous sommes arrivés sans encombre. | | |
+mob | noun | foule / mafia | | crowd | | /mɑːb/ | ville | An angry mob. | Une foule en colère. | | |
+motif | noun | motif / thème | | pattern | mo-TIF | /moʊˈtiːf/ | loisirs | A floral motif. | Un motif floral. | | |
+mutation | noun | mutation | génétique | | mu-TA-tion | /mjuːˈteɪʃən/ | santé; école | A genetic mutation. | Une mutation génétique. | | ≠ mutation (= transfer) |
+myth | noun | mythe / idée reçue | | misconception | | /mɪθ/ | communication | It's a myth that cats hate water. | C'est une idée reçue que les chats détestent l'eau. | | |
+nationalism | noun | nationalisme | | | NA-tion-al-i-sm | /ˈnæʃənəlɪzəm/ | communication | The rise of nationalism. | La montée du nationalisme. | | |
+negligence | noun | négligence | | carelessness | NEG-li-gence | /ˈneɡlɪdʒəns/ | travail | Medical negligence. | Une négligence médicale. | | |
+niche | noun | créneau / niche | | | | /niːʃ/ | travail | A niche market. | Un marché de niche. | | |
+nomad | noun | nomade | | | NO-mad | /ˈnoʊmæd/ | voyage | A digital nomad. | Un nomade numérique. | | |
+notion | noun | notion / idée | | idea | NO-tion | /ˈnoʊʃən/ | communication | I have no notion of what he means. | Je n'ai aucune idée de ce qu'il veut dire. | | |
+novice | noun | novice / débutant | | beginner | NOV-ice | /ˈnɑːvɪs/ | école; sport | A novice skier. | Un skieur débutant. | | |
+oath | noun | serment | | vow | | /oʊθ/ | communication | He took an oath. | Il a prêté serment. | | |
+ordeal | noun | épreuve / calvaire | | | or-DEAL | /ɔːrˈdiːl/ | émotions | The hostages' ordeal. | Le calvaire des otages. | | |
+outlet | noun | débouché / exutoire / point de vente | | | OUT-let | /ˈaʊtlet/ | émotions; shopping | Sport is an outlet for stress. | Le sport est un exutoire au stress. | | |
+outset | noun | début / départ | | start | OUT-set | /ˈaʊtset/ | temps | From the outset. | Dès le départ. | | |
+oversight | noun | oubli / supervision | | | O-ver-sight | /ˈoʊvɚsaɪt/ | travail | It was an oversight. | C'était un oubli. | | |
+pact | noun | pacte | | agreement | | /pækt/ | communication | A non-aggression pact. | Un pacte de non-agression. | | |
+pamphlet | noun | brochure / tract | | leaflet | PAM-phlet | /ˈpæmflət/ | communication | An information pamphlet. | Une brochure d'information. | | ≠ pamphlet (= lampoon) |
+pandemic | noun | pandémie | | | pan-DEM-ic | /pænˈdemɪk/ | santé | The global pandemic. | La pandémie mondiale. | | |
+paranoia | noun | paranoïa | | | par-a-NOI-a | /ˌperəˈnɔɪə/ | santé; émotions | A climate of paranoia. | Un climat de paranoïa. | | |
+patron | noun | mécène / client | | sponsor | PA-tron | /ˈpeɪtrən/ | loisirs | A patron of the arts. | Un mécène. | | ≠ patron (= boss) |
+pension | noun | retraite / pension | l'argent | | PEN-sion | /ˈpenʃən/ | argent | He lives on his pension. | Il vit de sa retraite. | | |
+perimeter | noun | périmètre | | boundary | pe-RIM-e-ter | /pəˈrɪmɪtɚ/ | ville | The security perimeter. | Le périmètre de sécurité. | | |
+pilgrimage | noun | pèlerinage | | | PIL-grim-age | /ˈpɪlɡrɪmɪdʒ/ | voyage | A pilgrimage to Mecca. | Un pèlerinage à La Mecque. | | |
+pioneer | noun | pionnier | | | pi-o-NEER | /ˌpaɪəˈnɪr/ | travail | A pioneer of aviation. | Un pionnier de l'aviation. | | |
+plague | noun | peste / fléau | | | | /pleɪɡ/ | santé | A plague of locusts. | Une invasion de criquets. | | |
+plaintiff | noun | plaignant | | | PLAIN-tiff | /ˈpleɪntɪf/ | travail | The plaintiff won the case. | Le plaignant a gagné le procès. | | |
+plea | noun | appel / plaidoyer | | appeal | | /pliː/ | communication | A plea for help. | Un appel à l'aide. | | |
+predator | noun | prédateur | | | PRED-a-tor | /ˈpredətɚ/ | animaux | Lions are predators. | Les lions sont des prédateurs. | | |
+predecessor | noun | prédécesseur | | | PRED-e-ces-sor | /ˈpredəsesɚ/ | travail | My predecessor left a mess. | Mon prédécesseur a laissé le chaos. | | |
+premium | noun | prime / supplément | | | PRE-mi-um | /ˈpriːmiəm/ | argent | An insurance premium. | Une prime d'assurance. | | |
+prestige | noun | prestige | | status | pres-TIGE | /preˈstiːʒ/ | travail | The prestige of the job. | Le prestige du poste. | | |
+prey | noun | proie | | | | /preɪ/ | animaux | The lion caught its prey. | Le lion a attrapé sa proie. | | |
+propaganda | noun | propagande | | | prop-a-GAN-da | /ˌprɑːpəˈɡændə/ | communication | War propaganda. | La propagande de guerre. | | |
+protagonist | noun | protagoniste / personnage principal | | hero | pro-TAG-o-nist | /proʊˈtæɡənɪst/ | loisirs | The protagonist of the novel. | Le personnage principal du roman. | | |
+protocol | noun | protocole | | procedure | PRO-to-col | /ˈproʊtəkɑːl/ | travail | Follow the safety protocol. | Suivez le protocole de sécurité. | | |
+quarantine | noun | quarantaine | | isolation | QUAR-an-tine | /ˈkwɔːrəntiːn/ | santé | The dog was put in quarantine. | Le chien a été mis en quarantaine. | | |
+quota | noun | quota | | | QUO-ta | /ˈkwoʊtə/ | travail | Fishing quotas. | Les quotas de pêche. | | |
+rally | noun | rassemblement / meeting | | | RAL-ly | /ˈræli/ | communication | A political rally. | Un meeting politique. | | |
+rapport | noun | entente / relation | | relationship | rap-PORT | /ræˈpɔːr/ | personnes | She has a good rapport with her students. | Elle a une bonne relation avec ses élèves. | | ≠ rapport (= report) |
+ratio | noun | rapport / proportion | | proportion | RA-ti-o | /ˈreɪʃioʊ/ | nombres | The student-teacher ratio. | Le taux d'encadrement. | | |
+rebate | noun | remise / remboursement | | refund | RE-bate | /ˈriːbeɪt/ | argent | A tax rebate. | Un remboursement d'impôt. | | |
+recipient | noun | destinataire / lauréat | | | re-CIP-i-ent | /rɪˈsɪpiənt/ | communication | The recipient of the award. | Le lauréat du prix. | | |
+regime | noun | régime | politique | | re-GIME | /reɪˈʒiːm/ | communication | A military regime. | Un régime militaire. | | ≠ régime (= diet) |
+renaissance | noun | renaissance / renouveau | | revival | REN-ais-sance | /ˈrenəsɑːns/ | loisirs | The city is enjoying a renaissance. | La ville connaît un renouveau. | | |
+residue | noun | résidu / reste | | | RES-i-due | /ˈrezɪduː/ | nature | Chemical residue. | Des résidus chimiques. | | |
+rhetoric | noun | rhétorique / discours | | | RHET-o-ric | /ˈretərɪk/ | communication | Empty rhetoric. | Des discours creux. | | |
+riot | noun | émeute | | | RI-ot | /ˈraɪət/ | ville | Riots broke out in the city. | Des émeutes ont éclaté dans la ville. | | |
+rite | noun | rite | | ritual | | /raɪt/ | loisirs | A rite of passage. | Un rite de passage. | | |
+sabotage | noun | sabotage | | | SAB-o-tage | /ˈsæbətɑːʒ/ | travail | An act of sabotage. | Un acte de sabotage. | | |
+sanctuary | noun | sanctuaire / refuge | | refuge | SANC-tu-ar-y | /ˈsæŋktʃueri/ | animaux; voyage | A bird sanctuary. | Une réserve d'oiseaux. | | |
+satire | noun | satire | | | SAT-ire | /ˈsætaɪr/ | loisirs | Political satire. | La satire politique. | | |
+sect | noun | secte | religieuse | | | /sekt/ | communication | A religious sect. | Une secte religieuse. | | |
+segment | noun | segment / tranche | | part | SEG-ment | /ˈseɡmənt/ | nombres | A large segment of the population. | Une grande partie de la population. | | |
+sentiment | noun | sentiment / opinion | | feeling | SEN-ti-ment | /ˈsentɪmənt/ | émotions | Public sentiment is against it. | L'opinion publique y est opposée. | | |
+sequence | noun | séquence / suite | | order | SE-quence | /ˈsiːkwəns/ | description | In chronological sequence. | Dans l'ordre chronologique. | | |
+siege | noun | siège | militaire | | | /siːdʒ/ | communication | The city was under siege. | La ville était assiégée. | | |
+slogan | noun | slogan | | motto | SLO-gan | /ˈsloʊɡən/ | communication | An advertising slogan. | Un slogan publicitaire. | | |
+sovereignty | noun | souveraineté | | | SOV-ereign-ty | /ˈsɑːvrənti/ | communication | National sovereignty. | La souveraineté nationale. | | |
+sphere | noun | sphère / domaine | | field | | /sfɪr/ | description | In the political sphere. | Dans la sphère politique. | | |
+spokesperson | noun | porte-parole | | spokesman | SPOKES-per-son | /ˈspoʊkspɝːsən/ | communication | A government spokesperson. | Un porte-parole du gouvernement. | | |
+stakeholder | noun | partie prenante | | | STAKE-hold-er | /ˈsteɪkhoʊldɚ/ | travail | We consulted all stakeholders. | Nous avons consulté toutes les parties prenantes. | | |
+statute | noun | loi / statut | | law | STAT-ute | /ˈstætʃuːt/ | travail | By statute. | Selon la loi. | | |
+stimulus | noun | stimulant / relance | | boost | STIM-u-lus | /ˈstɪmjələs/ | argent | An economic stimulus package. | Un plan de relance économique. | | |
+successor | noun | successeur | | | suc-CES-sor | /səkˈsesɚ/ | travail | She named her successor. | Elle a désigné son successeur. | | |
+supremacy | noun | suprématie | | dominance | su-PREM-a-cy | /suˈpreməsi/ | communication | Naval supremacy. | La suprématie navale. | | |
+surge | noun | flambée / poussée | | rise | | /sɝːdʒ/ | nombres | A surge in demand. | Une flambée de la demande. | | |
+symposium | noun | colloque / symposium | | conference | sym-PO-si-um | /sɪmˈpoʊziəm/ | école | An international symposium. | Un colloque international. | | |
+syndrome | noun | syndrome | | | SYN-drome | /ˈsɪndroʊm/ | santé | Down syndrome. | La trisomie 21. | | |
+tactic | noun | tactique | | strategy | TAC-tic | /ˈtæktɪk/ | sport; travail | A clever tactic. | Une tactique habile. | | |
+tariff | noun | tarif douanier / barème | | duty | TAR-iff | /ˈterɪf/ | argent | Import tariffs. | Les droits de douane. | | |
+tenure | noun | mandat / titularisation | | term | TEN-ure | /ˈtenjɚ/ | travail | During his tenure as mayor. | Pendant son mandat de maire. | | |
+terrain | noun | terrain / relief | | ground | ter-RAIN | /təˈreɪn/ | nature | Rough terrain. | Un terrain accidenté. | | |
+thesis | noun | thèse | | dissertation | THE-sis | /ˈθiːsɪs/ | école | A doctoral thesis. | Une thèse de doctorat. | | |
+tier | noun | niveau / échelon | | level | | /tɪr/ | travail | A two-tier system. | Un système à deux vitesses. | | |
+token | noun | jeton / marque / symbole | | sign | TO-ken | /ˈtoʊkən/ | communication | A token of my gratitude. | Un témoignage de ma gratitude. | | |
+toxin | noun | toxine | | poison | TOX-in | /ˈtɑːksɪn/ | santé | The body eliminates toxins. | Le corps élimine les toxines. | | |
+transition | noun | transition | | change | tran-SI-tion | /trænˈzɪʃən/ | temps | A smooth transition. | Une transition en douceur. | | |
+treaty | noun | traité | | agreement | TREA-ty | /ˈtriːti/ | communication | A peace treaty. | Un traité de paix. | | |
+tribunal | noun | tribunal | | court | tri-BU-nal | /traɪˈbjuːnəl/ | travail | An employment tribunal. | Un conseil de prud'hommes. | | |
+truce | noun | trêve | | ceasefire | | /truːs/ | communication | They agreed a truce. | Ils ont conclu une trêve. | | |
+tuition | noun | frais de scolarité / cours | | fees | tu-I-tion | /tuˈɪʃən/ | école; argent | Tuition fees are rising. | Les frais de scolarité augmentent. | | |
+tycoon | noun | magnat | | mogul | ty-COON | /taɪˈkuːn/ | argent | A media tycoon. | Un magnat des médias. | | |
+tyranny | noun | tyrannie | | oppression | TYR-an-ny | /ˈtɪrəni/ | communication | They fought against tyranny. | Ils ont combattu la tyrannie. | | |
+utopia | noun | utopie | | | u-TO-pi-a | /juˈtoʊpiə/ | communication | It's a utopia. | C'est une utopie. | | |
+veteran | noun | ancien combattant / vétéran | | | VET-er-an | /ˈvetɚən/ | personnes | A war veteran. | Un ancien combattant. | | |
+veto | noun | veto | | | VE-to | /ˈviːtoʊ/ | communication | The president used his veto. | Le président a opposé son veto. | | |
+villain | noun | méchant / scélérat | | bad guy | VIL-lain | /ˈvɪlən/ | loisirs | The villain of the film. | Le méchant du film. | | |
+vocation | noun | vocation | | calling | vo-CA-tion | /voʊˈkeɪʃən/ | travail | Teaching is her vocation. | L'enseignement est sa vocation. | | |
+warfare | noun | guerre / conflit | | war | WAR-fare | /ˈwɔːrfer/ | communication | Modern warfare. | La guerre moderne. | | |
+watershed | noun | tournant décisif | | turning point | WA-ter-shed | /ˈwɑːtɚʃed/ | temps | A watershed moment. | Un moment charnière. | | |
+wilderness | noun | nature sauvage / désert | | wild | WIL-der-ness | /ˈwɪldɚnəs/ | nature | Alaska's wilderness. | Les étendues sauvages de l'Alaska. | | |
+windfall | noun | aubaine / manne | | | WIND-fall | /ˈwɪndfɑːl/ | argent | A financial windfall. | Une aubaine financière. | | |
+zeal | noun | zèle / ferveur | | enthusiasm | | /ziːl/ | caractère | Religious zeal. | La ferveur religieuse. | | |

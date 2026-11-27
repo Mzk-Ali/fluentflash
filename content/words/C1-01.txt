@@ -1,0 +1,140 @@
+# C1 — lot 1 : verbes soutenus
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+abolish | verb | abolir / supprimer | | do away with | a-BOL-ish | /əˈbɑːlɪʃ/ | communication | Slavery was abolished in 1848. | L'esclavage a été aboli en 1848. | | |
+accommodate | verb | loger / s'adapter à | | | ac-COM-mo-date | /əˈkɑːmədeɪt/ | voyage; travail | The hotel can accommodate 200 guests. | L'hôtel peut accueillir 200 clients. | | |
+adhere | verb | adhérer / respecter | à une règle | stick to | ad-HERE | /ədˈhɪr/ | travail | You must adhere to the guidelines. | Vous devez respecter les consignes. | | |
+advocate | verb | prôner / défendre | | support | AD-vo-cate | /ˈædvəkeɪt/ | communication | She advocates equal pay. | Elle prône l'égalité salariale. | | ≠ avocat (= lawyer) |
+alleviate | verb | atténuer / soulager | | ease | al-LE-vi-ate | /əˈliːvieɪt/ | santé | The drug alleviates pain. | Le médicament atténue la douleur. | | |
+allege | verb | prétendre / alléguer | | claim | al-LEGE | /əˈledʒ/ | communication | He alleges that he was attacked. | Il affirme avoir été agressé. | | |
+amend | verb | modifier / amender | un texte, une loi | | a-MEND | /əˈmend/ | travail | The law was amended last year. | La loi a été modifiée l'an dernier. | | |
+aspire | verb | aspirer à | | aim | as-PIRE | /əˈspaɪr/ | travail | She aspires to become a judge. | Elle aspire à devenir juge. | | |
+attain | verb | atteindre / parvenir à | soutenu | reach | at-TAIN | /əˈteɪn/ | travail | He attained his goal. | Il a atteint son objectif. | | |
+bolster | verb | renforcer / soutenir | | boost | BOL-ster | /ˈboʊlstɚ/ | argent; émotions | The win bolstered their confidence. | La victoire a renforcé leur confiance. | | |
+collaborate | verb | collaborer | | work together | col-LAB-o-rate | /kəˈlæbəreɪt/ | travail | The two labs collaborated on the study. | Les deux labos ont collaboré à l'étude. | | |
+commence | verb | commencer | soutenu | begin | com-MENCE | /kəˈmens/ | temps | The ceremony will commence at noon. | La cérémonie débutera à midi. | | |
+compel | verb | contraindre / obliger | | force | com-PEL | /kəmˈpel/ | travail | I felt compelled to speak. | Je me suis senti obligé de parler. | | |
+complement | verb | compléter / aller bien avec | | | COM-ple-ment | /ˈkɑːmpləment/ | description | The wine complements the meal. | Le vin accompagne bien le repas. | | |
+comprehend | verb | comprendre / saisir | soutenu | understand | com-pre-HEND | /ˌkɑːmprɪˈhend/ | école | I can't comprehend why he did it. | Je n'arrive pas à comprendre pourquoi il l'a fait. | | |
+concede | verb | concéder / admettre | | admit | con-CEDE | /kənˈsiːd/ | communication | He conceded defeat. | Il a reconnu sa défaite. | | |
+conceive | verb | concevoir / imaginer | | imagine | con-CEIVE | /kənˈsiːv/ | communication | I can't conceive of a world without music. | Je ne peux pas imaginer un monde sans musique. | | |
+condone | verb | tolérer / cautionner | | excuse | con-DONE | /kənˈdoʊn/ | caractère | We cannot condone violence. | Nous ne pouvons pas cautionner la violence. | | |
+consolidate | verb | consolider | | strengthen | con-SOL-i-date | /kənˈsɑːlɪdeɪt/ | travail | They consolidated their position. | Ils ont consolidé leur position. | | |
+constitute | verb | constituer / représenter | | make up | CON-sti-tute | /ˈkɑːnstɪtuːt/ | description | Women constitute half the workforce. | Les femmes représentent la moitié des effectifs. | | |
+contemplate | verb | envisager / contempler | | consider | CON-tem-plate | /ˈkɑːntəmpleɪt/ | communication | He contemplated leaving his job. | Il a envisagé de quitter son emploi. | | |
+contend | verb | soutenir / affronter | | argue | con-TEND | /kənˈtend/ | communication | He contends that he is innocent. | Il soutient qu'il est innocent. | | |
+curb | verb | freiner / limiter | | restrain | | /kɝːb/ | argent | The government wants to curb inflation. | Le gouvernement veut freiner l'inflation. | | |
+deem | verb | juger / estimer | soutenu | consider | | /diːm/ | communication | The film was deemed unsuitable for children. | Le film a été jugé inadapté aux enfants. | | |
+defer | verb | reporter / s'en remettre à | | postpone | de-FER | /dɪˈfɝː/ | temps | They deferred the decision. | Ils ont reporté la décision. | | |
+delegate | verb | déléguer | | | DEL-e-gate | /ˈdelɪɡeɪt/ | travail | A good manager knows how to delegate. | Un bon manager sait déléguer. | | |
+denounce | verb | dénoncer / condamner | publiquement | condemn | de-NOUNCE | /dɪˈnaʊns/ | communication | They denounced the attack. | Ils ont condamné l'attaque. | | |
+deploy | verb | déployer | | | de-PLOY | /dɪˈplɔɪ/ | tech; travail | Troops were deployed to the area. | Des troupes ont été déployées dans la région. | | |
+deter | verb | dissuader | | discourage | de-TER | /dɪˈtɝː/ | quotidien | Cameras deter thieves. | Les caméras dissuadent les voleurs. | | |
+deteriorate | verb | se détériorer / s'aggraver | | worsen | de-TE-ri-o-rate | /dɪˈtɪriəreɪt/ | santé | His health deteriorated quickly. | Sa santé s'est vite dégradée. | | |
+devise | verb | concevoir / élaborer | un plan | come up with | de-VISE | /dɪˈvaɪz/ | travail | They devised a new system. | Ils ont conçu un nouveau système. | | |
+diminish | verb | diminuer / s'amoindrir | | decrease | di-MIN-ish | /dɪˈmɪnɪʃ/ | nombres | The pain diminished over time. | La douleur a diminué avec le temps. | | |
+discern | verb | discerner / distinguer | | make out | dis-CERN | /dɪˈsɝːn/ | description | I could discern a figure in the dark. | Je distinguais une silhouette dans le noir. | | |
+disrupt | verb | perturber | | disturb | dis-RUPT | /dɪsˈrʌpt/ | transports | The strike disrupted train services. | La grève a perturbé le trafic ferroviaire. | | |
+divert | verb | détourner / dévier | | redirect | di-VERT | /daɪˈvɝːt/ | transports | Traffic was diverted. | La circulation a été déviée. | | |
+embark | verb | embarquer / se lancer dans | | | em-BARK | /ɪmˈbɑːrk/ | voyage; travail | She embarked on a new career. | Elle s'est lancée dans une nouvelle carrière. | | |
+embody | verb | incarner | | represent | em-BOD-y | /ɪmˈbɑːdi/ | description | He embodies the spirit of the team. | Il incarne l'esprit de l'équipe. | | |
+encompass | verb | englober / comprendre | | include | en-COM-pass | /ɪnˈkʌmpəs/ | description | The course encompasses many topics. | Le cours englobe de nombreux sujets. | | |
+endorse | verb | approuver / soutenir | | back | en-DORSE | /ɪnˈdɔːrs/ | communication | The party endorsed her candidacy. | Le parti a soutenu sa candidature. | | |
+entail | verb | impliquer / entraîner | | involve | en-TAIL | /ɪnˈteɪl/ | travail | What does the job entail? | En quoi consiste le poste ? | | |
+envisage | verb | envisager / prévoir | | foresee | en-VIS-age | /ɪnˈvɪzɪdʒ/ | temps | I don't envisage any problems. | Je ne prévois aucun problème. | | |
+eradicate | verb | éradiquer | | wipe out | e-RAD-i-cate | /ɪˈrædɪkeɪt/ | santé | The disease has been eradicated. | La maladie a été éradiquée. | | |
+evoke | verb | évoquer / susciter | | | e-VOKE | /ɪˈvoʊk/ | émotions | The song evokes happy memories. | La chanson évoque des souvenirs heureux. | | |
+exacerbate | verb | aggraver / exacerber | | worsen | ex-AC-er-bate | /ɪɡˈzæsɚbeɪt/ | santé; communication | Stress exacerbates the symptoms. | Le stress aggrave les symptômes. | | |
+exert | verb | exercer | une pression, une influence | | ex-ERT | /ɪɡˈzɝːt/ | travail | They exerted pressure on him. | Ils ont exercé une pression sur lui. | | |
+expel | verb | expulser / renvoyer | | throw out | ex-PEL | /ɪkˈspel/ | école | He was expelled from school. | Il a été renvoyé de l'école. | | |
+facilitate | verb | faciliter | | ease | fa-CIL-i-tate | /fəˈsɪlɪteɪt/ | travail | The new system facilitates communication. | Le nouveau système facilite la communication. | | |
+flourish | verb | fleurir / être florissant | | thrive | FLOUR-ish | /ˈflɝːɪʃ/ | nature; travail | Tourism flourished in the region. | Le tourisme a prospéré dans la région. | | |
+formulate | verb | formuler / élaborer | | | FOR-mu-late | /ˈfɔːrmjəleɪt/ | communication | We need to formulate a strategy. | Nous devons élaborer une stratégie. | | |
+foster | verb | favoriser / accueillir | un enfant | encourage | FOS-ter | /ˈfɑːstɚ/ | famille; travail | We want to foster team spirit. | Nous voulons favoriser l'esprit d'équipe. | | |
+hamper | verb | entraver / gêner | | hinder | HAM-per | /ˈhæmpɚ/ | travail | Bad weather hampered the rescue. | Le mauvais temps a entravé les secours. | | |
+harness | verb | exploiter / maîtriser | une énergie | | HAR-ness | /ˈhɑːrnɪs/ | nature; tech | We must harness solar energy. | Nous devons exploiter l'énergie solaire. | | |
+hinder | verb | gêner / freiner | | hamper | HIN-der | /ˈhɪndɚ/ | travail | Lack of money hindered progress. | Le manque d'argent a freiné les progrès. | | |
+implement | verb | mettre en œuvre / appliquer | | carry out | IM-ple-ment | /ˈɪmpləment/ | travail | The plan was implemented last year. | Le plan a été mis en œuvre l'an dernier. | | |
+incorporate | verb | intégrer / incorporer | | include | in-COR-po-rate | /ɪnˈkɔːrpəreɪt/ | travail | We incorporated your ideas. | Nous avons intégré vos idées. | | |
+induce | verb | provoquer / inciter | | cause | in-DUCE | /ɪnˈduːs/ | santé | The drug may induce sleep. | Le médicament peut provoquer le sommeil. | | ≠ induire en erreur (= mislead) |
+infer | verb | déduire | | deduce | in-FER | /ɪnˈfɝː/ | communication | What can we infer from this? | Que peut-on en déduire ? | | |
+inflict | verb | infliger | | cause | in-FLICT | /ɪnˈflɪkt/ | santé | The storm inflicted heavy damage. | La tempête a causé de gros dégâts. | | |
+initiate | verb | lancer / amorcer | | start | i-NI-ti-ate | /ɪˈnɪʃieɪt/ | travail | They initiated talks. | Ils ont engagé des pourparlers. | | |
+intensify | verb | intensifier / s'intensifier | | increase | in-TEN-si-fy | /ɪnˈtensɪfaɪ/ | description | The storm intensified overnight. | La tempête s'est intensifiée pendant la nuit. | | |
+jeopardise | verb | compromettre / mettre en péril | | jeopardize; risk | JEOP-ar-dise | /ˈdʒepɚdaɪz/ | travail | Don't jeopardise your career. | Ne mets pas ta carrière en péril. | | |
+manipulate | verb | manipuler | | | ma-NIP-u-late | /məˈnɪpjəleɪt/ | caractère | He manipulates people. | Il manipule les gens. | | |
+mediate | verb | servir de médiateur | | | ME-di-ate | /ˈmiːdieɪt/ | communication | The UN mediated between the two sides. | L'ONU a servi de médiateur entre les deux camps. | | |
+mitigate | verb | atténuer / limiter | les effets | reduce | MIT-i-gate | /ˈmɪtɪɡeɪt/ | nature; travail | Measures to mitigate climate change. | Des mesures pour atténuer le changement climatique. | | |
+mobilise | verb | mobiliser | | mobilize | MO-bi-lise | /ˈmoʊbəlaɪz/ | communication | They mobilised thousands of volunteers. | Ils ont mobilisé des milliers de bénévoles. | | |
+nurture | verb | nourrir / cultiver / élever | un talent, un enfant | | NUR-ture | /ˈnɝːtʃɚ/ | famille | Teachers nurture talent. | Les professeurs cultivent le talent. | | |
+obstruct | verb | obstruer / entraver | | block | ob-STRUCT | /əbˈstrʌkt/ | transports | A truck obstructed the road. | Un camion bloquait la route. | | |
+offset | verb | compenser | | make up for | off-SET | /ˌɑːfˈset/ | argent | Higher prices offset the losses. | Des prix plus élevés compensent les pertes. | | |
+outweigh | verb | l'emporter sur | | | out-WEIGH | /ˌaʊtˈweɪ/ | communication | The benefits outweigh the risks. | Les avantages l'emportent sur les risques. | | |
+overhaul | verb | réviser / remanier | complètement | | o-ver-HAUL | /ˌoʊvɚˈhɑːl/ | travail; tech | They overhauled the tax system. | Ils ont remanié le système fiscal. | | |
+override | verb | passer outre / l'emporter sur | | overrule | o-ver-RIDE | /ˌoʊvɚˈraɪd/ | travail | Safety overrides all other concerns. | La sécurité prime sur tout le reste. | | |
+oversee | verb | chapeauter / superviser | | supervise | o-ver-SEE | /ˌoʊvɚˈsiː/ | travail | She oversees the whole project. | Elle supervise l'ensemble du projet. | | |
+perpetuate | verb | perpétuer | | | per-PET-u-ate | /pɚˈpetʃueɪt/ | communication | The media perpetuate stereotypes. | Les médias perpétuent des stéréotypes. | | |
+pledge | verb | promettre / s'engager | solennellement | promise | | /pledʒ/ | communication | They pledged to cut emissions. | Ils se sont engagés à réduire les émissions. | | |
+ponder | verb | réfléchir / méditer | | consider | PON-der | /ˈpɑːndɚ/ | communication | She pondered the question. | Elle a médité la question. | | |
+prescribe | verb | prescrire | | | pre-SCRIBE | /prɪˈskraɪb/ | santé | The doctor prescribed antibiotics. | Le médecin a prescrit des antibiotiques. | | |
+presume | verb | présumer / supposer | | assume | pre-SUME | /prɪˈzuːm/ | communication | I presume you're tired. | Je suppose que tu es fatigué. | | |
+prevail | verb | l'emporter / prévaloir | | win | pre-VAIL | /prɪˈveɪl/ | communication | Common sense prevailed. | Le bon sens l'a emporté. | | |
+proclaim | verb | proclamer | | declare | pro-CLAIM | /proʊˈkleɪm/ | communication | They proclaimed independence. | Ils ont proclamé l'indépendance. | | |
+refute | verb | réfuter | | disprove | re-FUTE | /rɪˈfjuːt/ | communication | She refuted the allegations. | Elle a réfuté les accusations. | | |
+reiterate | verb | réitérer / répéter | | repeat | re-IT-er-ate | /riˈɪtəreɪt/ | communication | Let me reiterate my point. | Permettez-moi de répéter mon propos. | | |
+render | verb | rendre | + adjectif | make | REN-der | /ˈrendɚ/ | description | The news rendered him speechless. | La nouvelle l'a laissé sans voix. | | |
+reside | verb | résider | | live | re-SIDE | /rɪˈzaɪd/ | maison | He resides in Geneva. | Il réside à Genève. | | |
+restrain | verb | retenir / maîtriser | | hold back | re-STRAIN | /rɪˈstreɪn/ | émotions | She restrained her anger. | Elle a contenu sa colère. | | |
+retaliate | verb | riposter / se venger | | hit back | re-TAL-i-ate | /rɪˈtælieɪt/ | communication | They retaliated with sanctions. | Ils ont riposté par des sanctions. | | |
+safeguard | verb | protéger / sauvegarder | | protect | SAFE-guard | /ˈseɪfɡɑːrd/ | travail | We must safeguard our children. | Nous devons protéger nos enfants. | | |
+scrutinise | verb | examiner minutieusement | | scrutinize | SCRU-ti-nise | /ˈskruːtənaɪz/ | travail | The data was scrutinised. | Les données ont été examinées à la loupe. | | |
+simulate | verb | simuler | | imitate | SIM-u-late | /ˈsɪmjəleɪt/ | tech | The software simulates a flight. | Le logiciel simule un vol. | | |
+stipulate | verb | stipuler | | specify | STIP-u-late | /ˈstɪpjəleɪt/ | travail | The contract stipulates a deadline. | Le contrat stipule une date limite. | | |
+streamline | verb | rationaliser / simplifier | | simplify | STREAM-line | /ˈstriːmlaɪn/ | travail | We streamlined the process. | Nous avons simplifié le processus. | | |
+subside | verb | se calmer / baisser | | die down | sub-SIDE | /səbˈsaɪd/ | météo; santé | The pain gradually subsided. | La douleur s'est peu à peu calmée. | | |
+suppress | verb | réprimer / étouffer | | hold back | sup-PRESS | /səˈpres/ | émotions | She suppressed a smile. | Elle a réprimé un sourire. | | |
+surpass | verb | surpasser / dépasser | | exceed | sur-PASS | /sɚˈpæs/ | description | The results surpassed our expectations. | Les résultats ont dépassé nos attentes. | | |
+undermine | verb | saper / affaiblir | | weaken | un-der-MINE | /ˌʌndɚˈmaɪn/ | émotions; travail | Criticism undermined her confidence. | Les critiques ont sapé sa confiance. | | |
+undertake | verb | entreprendre | | take on | un-der-TAKE | /ˌʌndɚˈteɪk/ | travail | They undertook a huge project. | Ils ont entrepris un énorme projet. | | |
+uphold | verb | maintenir / faire respecter | | maintain | up-HOLD | /ʌpˈhoʊld/ | travail | The court upheld the decision. | Le tribunal a confirmé la décision. | | |
+validate | verb | valider / confirmer | | confirm | VAL-i-date | /ˈvælɪdeɪt/ | tech | Validate your ticket before boarding. | Compostez votre billet avant de monter. | | |
+withstand | verb | résister à | | resist | with-STAND | /wɪðˈstænd/ | description | The building can withstand earthquakes. | Le bâtiment peut résister aux séismes. | | |
+yield | verb | produire / céder | | produce | | /jiːld/ | nature; argent | The investment yielded a good return. | L'investissement a rapporté un bon rendement. | | |
+assert | verb | affirmer / faire valoir | | claim | as-SERT | /əˈsɝːt/ | communication | He asserted his innocence. | Il a affirmé son innocence. | | |
+characterise | verb | caractériser | | characterize | CHAR-ac-ter-ise | /ˈkerəktəraɪz/ | description | The period was characterised by growth. | La période a été marquée par la croissance. | | |
+dictate | verb | dicter / imposer | | | DIC-tate | /ˈdɪkteɪt/ | communication | You can't dictate what I do. | Tu ne peux pas m'imposer ce que je fais. | | |
+enclose | verb | joindre / entourer | à un courrier | attach | en-CLOSE | /ɪnˈkloʊz/ | communication | Please find enclosed my CV. | Veuillez trouver ci-joint mon CV. | | |
+ascertain | verb | établir / s'assurer de | soutenu | find out | as-cer-TAIN | /ˌæsɚˈteɪn/ | travail | We need to ascertain the facts. | Nous devons établir les faits. | | |
+augment | verb | augmenter / accroître | soutenu | increase | aug-MENT | /ɑːɡˈment/ | argent | He augmented his income with a second job. | Il a complété ses revenus avec un second emploi. | | |
+circumvent | verb | contourner | une règle | get around | cir-cum-VENT | /ˌsɝːkəmˈvent/ | travail | They found a way to circumvent the law. | Ils ont trouvé un moyen de contourner la loi. | | |
+coerce | verb | contraindre / forcer | | force | co-ERCE | /koʊˈɝːs/ | communication | He was coerced into signing. | On l'a forcé à signer. | | |
+concur | verb | être d'accord | soutenu | agree | con-CUR | /kənˈkɝː/ | communication | I concur with your view. | Je partage votre avis. | | |
+confer | verb | conférer / s'entretenir | | consult | con-FER | /kənˈfɝː/ | communication | The judges conferred briefly. | Les juges se sont brièvement consultés. | | |
+convene | verb | convoquer / se réunir | | | con-VENE | /kənˈviːn/ | travail | The committee will convene next week. | Le comité se réunira la semaine prochaine. | | |
+culminate | verb | culminer / aboutir | | | CUL-mi-nate | /ˈkʌlmɪneɪt/ | temps | The protests culminated in a general strike. | Les manifestations ont abouti à une grève générale. | | |
+deplete | verb | épuiser / réduire | des ressources | use up | de-PLETE | /dɪˈpliːt/ | nature | Fish stocks are depleted. | Les stocks de poissons sont épuisés. | | |
+dispel | verb | dissiper | un doute, un mythe | | dis-PEL | /dɪˈspel/ | communication | The report dispelled the rumours. | Le rapport a dissipé les rumeurs. | | |
+emulate | verb | imiter / égaler | | imitate | EM-u-late | /ˈemjəleɪt/ | caractère | He tries to emulate his father. | Il essaie d'égaler son père. | | |
+fabricate | verb | fabriquer / inventer | de fausses preuves | make up | FAB-ri-cate | /ˈfæbrɪkeɪt/ | communication | The evidence was fabricated. | Les preuves ont été inventées. | | |
+falter | verb | vaciller / faiblir | | waver | FAL-ter | /ˈfɑːltɚ/ | émotions | Her voice faltered. | Sa voix a faibli. | | |
+forge | verb | forger / contrefaire | | | | /fɔːrdʒ/ | travail | They forged a strong alliance. | Ils ont forgé une solide alliance. | | |
+impair | verb | altérer / diminuer | une fonction | damage | im-PAIR | /ɪmˈper/ | santé | Alcohol impairs your judgement. | L'alcool altère le jugement. | | |
+impede | verb | faire obstacle à / ralentir | | hinder | im-PEDE | /ɪmˈpiːd/ | travail | Bureaucracy impedes progress. | La bureaucratie entrave le progrès. | | |
+infringe | verb | enfreindre / porter atteinte à | | violate | in-FRINGE | /ɪnˈfrɪndʒ/ | travail | It infringes our privacy. | Cela porte atteinte à notre vie privée. | | |
+instigate | verb | provoquer / être à l'origine de | | initiate | IN-sti-gate | /ˈɪnstɪɡeɪt/ | communication | He instigated the fight. | Il a provoqué la bagarre. | | |
+invoke | verb | invoquer | | cite | in-VOKE | /ɪnˈvoʊk/ | communication | He invoked his right to remain silent. | Il a invoqué son droit au silence. | | |
+necessitate | verb | nécessiter | soutenu | require | ne-CES-si-tate | /nəˈsesɪteɪt/ | travail | The work necessitates travel. | Le poste nécessite des déplacements. | | |
+permeate | verb | imprégner / se répandre dans | | spread through | PER-me-ate | /ˈpɝːmieɪt/ | description | A smell of coffee permeated the house. | Une odeur de café envahissait la maison. | | |
+preclude | verb | exclure / empêcher | soutenu | prevent | pre-CLUDE | /prɪˈkluːd/ | travail | His age precludes him from applying. | Son âge l'empêche de postuler. | | |
+procure | verb | se procurer / obtenir | soutenu | obtain | pro-CURE | /proʊˈkjʊr/ | travail | They procured weapons illegally. | Ils se sont procuré des armes illégalement. | | |
+propel | verb | propulser | | drive | pro-PEL | /prəˈpel/ | mouvement | The song propelled her to fame. | La chanson l'a propulsée vers la célébrité. | | |
+rectify | verb | rectifier / corriger | | correct | REC-ti-fy | /ˈrektɪfaɪ/ | travail | We will rectify the error. | Nous allons corriger l'erreur. | | |
+relinquish | verb | renoncer à / céder | | give up | re-LIN-quish | /rɪˈlɪŋkwɪʃ/ | travail | He relinquished control of the company. | Il a cédé le contrôle de l'entreprise. | | |
+revoke | verb | révoquer / annuler | | cancel | re-VOKE | /rɪˈvoʊk/ | travail | His licence was revoked. | Son permis lui a été retiré. | | |
+shun | verb | fuir / éviter | | avoid | | /ʃʌn/ | personnes | He shuns publicity. | Il fuit la publicité. | | |
+solicit | verb | solliciter | | ask for | so-LIC-it | /səˈlɪsɪt/ | communication | They solicited donations. | Ils ont sollicité des dons. | | |
+substantiate | verb | étayer / justifier | | prove | sub-STAN-ti-ate | /səbˈstænʃieɪt/ | communication | Can you substantiate your claims? | Pouvez-vous étayer vos affirmations ? | | |
+supersede | verb | remplacer / supplanter | | replace | su-per-SEDE | /ˌsuːpɚˈsiːd/ | tech | DVDs were superseded by streaming. | Les DVD ont été supplantés par le streaming. | | |
+tamper | verb | trafiquer / altérer | tamper with | | TAM-per | /ˈtæmpɚ/ | tech | Someone tampered with the lock. | Quelqu'un a trafiqué la serrure. | | |
+vindicate | verb | justifier / donner raison | | prove right | VIN-di-cate | /ˈvɪndɪkeɪt/ | communication | The results vindicated our decision. | Les résultats ont donné raison à notre décision. | | |
+waive | verb | renoncer à / exonérer | un droit, des frais | | | /weɪv/ | argent | The bank waived the fee. | La banque a renoncé aux frais. | | |
+wield | verb | exercer / manier | un pouvoir, une arme | | | /wiːld/ | travail | She wields enormous power. | Elle exerce un pouvoir énorme. | | |

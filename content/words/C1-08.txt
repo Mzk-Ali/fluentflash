@@ -1,0 +1,103 @@
+# C1 — lot 8 : adjectifs (h → z)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+hereditary | adj | héréditaire | | inherited | he-RED-i-tar-y | /həˈredɪteri/ | santé; famille | A hereditary disease. | Une maladie héréditaire. | | |
+hideous | adj | hideux / affreux | | ugly | HID-e-ous | /ˈhɪdiəs/ | description | A hideous building. | Un bâtiment hideux. | | |
+idle | adj | oisif / inactif | | inactive | I-dle | /ˈaɪdəl/ | travail | Machines lying idle. | Des machines à l'arrêt. | | |
+illicit | adj | illicite / illégal | | illegal | il-LIC-it | /ɪˈlɪsɪt/ | ville | Illicit drugs. | Les drogues illicites. | | |
+illiterate | adj | analphabète / illettré | | | il-LIT-er-ate | /ɪˈlɪtɚət/ | école | He was illiterate until 30. | Il était analphabète jusqu'à 30 ans. | | |
+immaculate | adj | impeccable / immaculé | | spotless | im-MAC-u-late | /ɪˈmækjələt/ | maison | An immaculate kitchen. | Une cuisine impeccable. | | |
+imminent | adj | imminent | | impending | IM-mi-nent | /ˈɪmɪnənt/ | temps | An imminent danger. | Un danger imminent. | | |
+immune | adj | immunisé / à l'abri de | | resistant | im-MUNE | /ɪˈmjuːn/ | santé | Nobody is immune to criticism. | Personne n'est à l'abri des critiques. | | |
+impending | adj | imminent / qui menace | soutenu | approaching | im-PEND-ing | /ɪmˈpendɪŋ/ | temps | A sense of impending doom. | Un sentiment de catastrophe imminente. | | |
+imperial | adj | impérial | | | im-PE-ri-al | /ɪmˈpɪriəl/ | communication | Imperial Rome. | La Rome impériale. | | |
+impoverished | adj | appauvri / pauvre | | poor | im-POV-er-ished | /ɪmˈpɑːvɚɪʃt/ | argent | An impoverished region. | Une région appauvrie. | | |
+inadvertent | adj | involontaire / par inadvertance | | accidental | in-ad-VER-tent | /ˌɪnədˈvɝːtənt/ | communication | An inadvertent error. | Une erreur involontaire. | | |
+incoherent | adj | incohérent / décousu | | | in-co-HER-ent | /ˌɪnkoʊˈhɪrənt/ | communication | His speech was incoherent. | Son discours était décousu. | | |
+indignant | adj | indigné | | outraged | in-DIG-nant | /ɪnˈdɪɡnənt/ | émotions | She was indignant. | Elle était indignée. | | |
+indigenous | adj | autochtone / indigène | | native | in-DIG-e-nous | /ɪnˈdɪdʒənəs/ | personnes; nature | Indigenous peoples. | Les peuples autochtones. | | |
+infamous | adj | tristement célèbre / infâme | | notorious | IN-fa-mous | /ˈɪnfəməs/ | description | An infamous dictator. | Un dictateur tristement célèbre. | | |
+ingenious | adj | ingénieux | | clever | in-GE-ni-ous | /ɪnˈdʒiːniəs/ | caractère | An ingenious idea. | Une idée ingénieuse. | | |
+inquisitive | adj | curieux / inquisiteur | | curious | in-QUIS-i-tive | /ɪnˈkwɪzətɪv/ | caractère | An inquisitive child. | Un enfant curieux. | | |
+irate | adj | furieux / en colère | | furious | i-RATE | /aɪˈreɪt/ | émotions | An irate customer. | Un client furieux. | | |
+irrational | adj | irrationnel | | | ir-RA-tion-al | /ɪˈræʃənəl/ | émotions | An irrational fear. | Une peur irrationnelle. | | |
+irreversible | adj | irréversible | | permanent | ir-re-VERS-i-ble | /ˌɪrɪˈvɝːsəbəl/ | description | Irreversible damage. | Des dégâts irréversibles. | | |
+lavish | adj | somptueux / généreux | | luxurious | LAV-ish | /ˈlævɪʃ/ | argent | A lavish party. | Une fête somptueuse. | | |
+lethargic | adj | léthargique / amorphe | | sluggish | le-THAR-gic | /ləˈθɑːrdʒɪk/ | santé | I feel lethargic. | Je me sens amorphe. | | |
+ludicrous | adj | ridicule / grotesque | | absurd | LU-di-crous | /ˈluːdɪkrəs/ | description | A ludicrous idea. | Une idée grotesque. | | |
+lush | adj | luxuriant / verdoyant | | green | | /lʌʃ/ | nature | Lush vegetation. | Une végétation luxuriante. | | |
+malicious | adj | malveillant | | spiteful | ma-LI-cious | /məˈlɪʃəs/ | caractère | Malicious gossip. | Des ragots malveillants. | | |
+mischievous | adj | espiègle / malicieux | | naughty | MIS-chie-vous | /ˈmɪstʃɪvəs/ | caractère | A mischievous grin. | Un sourire espiègle. | | |
+mutual | adj | mutuel / commun | | shared | MU-tu-al | /ˈmjuːtʃuəl/ | personnes | A mutual friend. | Un ami commun. | | |
+nimble | adj | agile / leste | | agile | NIM-ble | /ˈnɪmbəl/ | sport | Nimble fingers. | Des doigts agiles. | | |
+nocturnal | adj | nocturne | | | noc-TUR-nal | /nɑːkˈtɝːnəl/ | animaux | Owls are nocturnal. | Les hiboux sont nocturnes. | | |
+obstinate | adj | obstiné / entêté | | stubborn | OB-sti-nate | /ˈɑːbstɪnət/ | caractère | An obstinate refusal. | Un refus obstiné. | | |
+outspoken | adj | franc / qui a son franc-parler | | frank | out-SPO-ken | /aʊtˈspoʊkən/ | caractère | An outspoken critic. | Un critique qui ne mâche pas ses mots. | | |
+overbearing | adj | autoritaire / dominateur | | bossy | o-ver-BEAR-ing | /ˌoʊvɚˈberɪŋ/ | caractère | An overbearing mother. | Une mère autoritaire. | | |
+painstaking | adj | minutieux / méticuleux | | meticulous | PAINS-tak-ing | /ˈpeɪnzteɪkɪŋ/ | travail | Painstaking research. | Des recherches minutieuses. | | |
+partisan | adj | partisan / partial | | biased | PAR-ti-san | /ˈpɑːrtɪzən/ | communication | Partisan politics. | La politique partisane. | | |
+peripheral | adj | périphérique / secondaire | | minor | pe-RIPH-er-al | /pəˈrɪfɚəl/ | description | A peripheral issue. | Une question secondaire. | | |
+perpetual | adj | perpétuel / continuel | | constant | per-PET-u-al | /pɚˈpetʃuəl/ | temps | Perpetual noise. | Un bruit continuel. | | |
+persistent | adj | persistant / tenace | | | per-SIST-ent | /pɚˈsɪstənt/ | santé; caractère | A persistent cough. | Une toux persistante. | | |
+pervasive | adj | omniprésent / envahissant | | widespread | per-VA-sive | /pɚˈveɪsɪv/ | description | A pervasive smell. | Une odeur envahissante. | | |
+petty | adj | mesquin / insignifiant | | trivial | PET-ty | /ˈpeti/ | caractère | Petty arguments. | Des disputes mesquines. | | |
+poignant | adj | poignant / émouvant | | moving | POIG-nant | /ˈpɔɪnjənt/ | émotions | A poignant moment. | Un moment poignant. | | |
+potent | adj | puissant / fort | | powerful | PO-tent | /ˈpoʊtənt/ | santé | A potent drug. | Un médicament puissant. | | |
+proficient | adj | compétent / qui maîtrise | | skilled | pro-FI-cient | /prəˈfɪʃənt/ | école | Proficient in three languages. | Il maîtrise trois langues. | | |
+prolonged | adj | prolongé | | lengthy | pro-LONGED | /prəˈlɑːŋd/ | temps | A prolonged absence. | Une absence prolongée. | | |
+provisional | adj | provisoire | | temporary | pro-VI-sion-al | /prəˈvɪʒənəl/ | temps | A provisional licence. | Un permis provisoire. | | |
+quaint | adj | pittoresque / désuet | charmant et ancien | | | /kweɪnt/ | voyage | A quaint little village. | Un petit village pittoresque. | | |
+radiant | adj | radieux / rayonnant | | glowing | RA-di-ant | /ˈreɪdiənt/ | émotions | A radiant smile. | Un sourire radieux. | | |
+receptive | adj | réceptif / ouvert | | open | re-CEP-tive | /rɪˈseptɪv/ | caractère | Receptive to new ideas. | Ouvert aux idées nouvelles. | | |
+redundant | adj | licencié / superflu | | | re-DUN-dant | /rɪˈdʌndənt/ | travail | He was made redundant. | Il a été licencié économique. | | |
+relentless | adj | implacable / incessant | | unrelenting | re-LENT-less | /rɪˈlentləs/ | description | Relentless pressure. | Une pression incessante. | | |
+remorseful | adj | plein de remords | | sorry | re-MORSE-ful | /rɪˈmɔːrsfəl/ | émotions | He seemed remorseful. | Il semblait plein de remords. | | |
+repulsive | adj | repoussant / répugnant | | disgusting | re-PUL-sive | /rɪˈpʌlsɪv/ | description | A repulsive smell. | Une odeur répugnante. | | |
+reticent | adj | réservé / réticent | à parler | reserved | RET-i-cent | /ˈretɪsənt/ | caractère | He's reticent about his past. | Il est discret sur son passé. | | |
+rudimentary | adj | rudimentaire | | basic | ru-di-MEN-ta-ry | /ˌruːdɪˈmentəri/ | description | Rudimentary equipment. | Un équipement rudimentaire. | | |
+rustic | adj | rustique / champêtre | | rural | RUS-tic | /ˈrʌstɪk/ | maison | A rustic kitchen. | Une cuisine rustique. | | |
+sarcastic | adj | sarcastique | | ironic | sar-CAS-tic | /sɑːrˈkæstɪk/ | communication | A sarcastic remark. | Une remarque sarcastique. | | |
+savvy | adj | calé / avisé | | shrewd | SAV-vy | /ˈsævi/ | caractère; tech | Tech-savvy teenagers. | Des ados calés en technologie. | | |
+scathing | adj | cinglant / acerbe | | harsh | SCATH-ing | /ˈskeɪðɪŋ/ | communication | A scathing review. | Une critique cinglante. | | |
+scenic | adj | pittoresque / panoramique | | picturesque | SCE-nic | /ˈsiːnɪk/ | voyage | A scenic route. | Une route panoramique. | | |
+secluded | adj | retiré / isolé | | isolated | se-CLUD-ed | /sɪˈkluːdɪd/ | voyage | A secluded beach. | Une plage isolée. | | |
+sedentary | adj | sédentaire | | inactive | SED-en-tar-y | /ˈsedənteri/ | santé | A sedentary lifestyle. | Un mode de vie sédentaire. | | |
+serene | adj | serein / paisible | | calm | se-RENE | /səˈriːn/ | émotions | A serene expression. | Une expression sereine. | | |
+simultaneous | adj | simultané | | | si-mul-TA-ne-ous | /ˌsaɪməlˈteɪniəs/ | temps | Simultaneous translation. | La traduction simultanée. | | |
+sinister | adj | sinistre / inquiétant | menaçant | ominous | SIN-is-ter | /ˈsɪnɪstɚ/ | description | A sinister laugh. | Un rire inquiétant. | | |
+sleek | adj | élégant / lisse | | smooth | | /sliːk/ | description | A sleek design. | Un design épuré. | | |
+sly | adj | rusé / sournois | | cunning | | /slaɪ/ | caractère | A sly smile. | Un sourire narquois. | | |
+smug | adj | suffisant / content de soi | | self-satisfied | | /smʌɡ/ | caractère | A smug look. | Un air suffisant. | | |
+solemn | adj | solennel / grave | | serious | SOL-emn | /ˈsɑːləm/ | émotions | A solemn promise. | Une promesse solennelle. | | |
+solitary | adj | solitaire | | lone | SOL-i-tar-y | /ˈsɑːləteri/ | personnes | A solitary walk. | Une promenade solitaire. | | |
+stark | adj | austère / frappant | | harsh | | /stɑːrk/ | description | A stark contrast. | Un contraste frappant. | | |
+static | adj | statique / stable | | stable | STAT-ic | /ˈstætɪk/ | description | Prices have remained static. | Les prix sont restés stables. | | |
+strenuous | adj | ardu / épuisant | | demanding | STREN-u-ous | /ˈstrenjuəs/ | sport | Strenuous exercise. | Un exercice intense. | | |
+subordinate | adj | subordonné / secondaire | | | sub-OR-di-nate | /səˈbɔːrdɪnət/ | travail | A subordinate role. | Un rôle secondaire. | | |
+subsequent | adj | ultérieur / suivant | | later | SUB-se-quent | /ˈsʌbsɪkwənt/ | temps | In subsequent years. | Les années suivantes. | | |
+superb | adj | superbe / excellent | | excellent | su-PERB | /sʊˈpɝːb/ | description | A superb performance. | Une prestation superbe. | | |
+surreal | adj | surréaliste | | bizarre | sur-RE-al | /səˈriːəl/ | description | It was a surreal experience. | Ce fut une expérience surréaliste. | | |
+synthetic | adj | synthétique | | artificial | syn-THET-ic | /sɪnˈθetɪk/ | vêtements | Synthetic fibres. | Des fibres synthétiques. | | |
+taboo | adj | tabou | | forbidden | ta-BOO | /təˈbuː/ | communication | A taboo subject. | Un sujet tabou. | | |
+tactful | adj | plein de tact / diplomate | | diplomatic | TACT-ful | /ˈtæktfəl/ | caractère | A tactful reply. | Une réponse pleine de tact. | | |
+tepid | adj | tiède / peu enthousiaste | | lukewarm | TEP-id | /ˈtepɪd/ | émotions | A tepid response. | Un accueil tiède. | | |
+thriving | adj | florissant / prospère | | flourishing | THRIV-ing | /ˈθraɪvɪŋ/ | argent | A thriving business. | Une entreprise florissante. | | |
+timely | adj | opportun / qui tombe à point | | well-timed | TIME-ly | /ˈtaɪmli/ | temps | A timely reminder. | Un rappel opportun. | | |
+tranquil | adj | tranquille / paisible | | peaceful | TRAN-quil | /ˈtræŋkwɪl/ | nature | A tranquil lake. | Un lac paisible. | | |
+transient | adj | passager / éphémère | | temporary | TRAN-si-ent | /ˈtrænziənt/ | temps | Transient pain. | Une douleur passagère. | | |
+trustworthy | adj | digne de confiance / fiable | | reliable | TRUST-wor-thy | /ˈtrʌstwɝːði/ | caractère | A trustworthy friend. | Un ami digne de confiance. | | |
+unbiased | adj | impartial / objectif | | neutral | un-BI-ased | /ʌnˈbaɪəst/ | communication | Unbiased information. | Une information objective. | | |
+uncanny | adj | troublant / étrange | | eerie | un-CAN-ny | /ʌnˈkæni/ | description | An uncanny resemblance. | Une ressemblance troublante. | | |
+unruly | adj | indiscipliné / turbulent | | wild | un-RU-ly | /ʌnˈruːli/ | caractère | An unruly crowd. | Une foule indisciplinée. | | |
+unscathed | adj | indemne | | unharmed | un-SCATHED | /ʌnˈskeɪðd/ | santé | He escaped unscathed. | Il s'en est sorti indemne. | | |
+upbeat | adj | optimiste / enjoué | | positive | UP-beat | /ˈʌpbiːt/ | émotions | An upbeat mood. | Une humeur enjouée. | | |
+uptight | adj | coincé / tendu | | tense | up-TIGHT | /ʌpˈtaɪt/ | caractère | Don't be so uptight! | Ne sois pas si coincé ! | | |
+vain | adj | vaniteux / vain | | conceited | | /veɪn/ | caractère | A vain young man. | Un jeune homme vaniteux. | | |
+vicious | adj | violent / féroce / méchant | | brutal | VI-cious | /ˈvɪʃəs/ | caractère | A vicious attack. | Une attaque violente. | | ≠ vicieux (= depraved) |
+vocal | adj | qui se fait entendre / vocal | | outspoken | VO-cal | /ˈvoʊkəl/ | communication | A vocal critic. | Un critique virulent. | | |
+vulgar | adj | vulgaire / grossier | | rude | VUL-gar | /ˈvʌlɡɚ/ | communication | Vulgar language. | Un langage vulgaire. | | |
+weary | adj | las / fatigué | soutenu | tired | WEA-ry | /ˈwɪri/ | santé | Weary travellers. | Des voyageurs las. | | |
+wholesome | adj | sain / bon pour la santé | | healthy | WHOLE-some | /ˈhoʊlsəm/ | santé; nourriture | Wholesome food. | Une nourriture saine. | | |
+zealous | adj | zélé / fervent | | enthusiastic | ZEAL-ous | /ˈzeləs/ | caractère | A zealous supporter. | Un partisan zélé. | | |
+groundbreaking | adj | révolutionnaire / novateur | | innovative | GROUND-break-ing | /ˈɡraʊndbreɪkɪŋ/ | tech | Groundbreaking research. | Des recherches novatrices. | | |
+far-reaching | adj | de grande portée / considérable | | | | /ˌfɑːrˈriːtʃɪŋ/ | description | Far-reaching consequences. | Des conséquences considérables. | | |
+long-standing | adj | de longue date / ancien | | | | /ˌlɑːŋˈstændɪŋ/ | temps | A long-standing tradition. | Une tradition de longue date. | | |

@@ -1,0 +1,99 @@
+# C1 — lot 7 : adjectifs (a → g)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+acute | adj | aigu / vif | | severe | a-CUTE | /əˈkjuːt/ | santé | Acute pain. | Une douleur aiguë. | | |
+adjacent | adj | adjacent / voisin | | next to | ad-JA-cent | /əˈdʒeɪsənt/ | ville | The adjacent room. | La pièce voisine. | | |
+admirable | adj | admirable | | | AD-mir-a-ble | /ˈædmɚəbəl/ | caractère | Her courage is admirable. | Son courage est admirable. | | |
+aesthetic | adj | esthétique | | | aes-THET-ic | /esˈθetɪk/ | loisirs | Purely aesthetic reasons. | Des raisons purement esthétiques. | | |
+ailing | adj | en difficulté / souffrant | | struggling | AIL-ing | /ˈeɪlɪŋ/ | argent; santé | The ailing economy. | L'économie en difficulté. | | |
+appalling | adj | épouvantable / consternant | | dreadful | ap-PALL-ing | /əˈpɑːlɪŋ/ | description | The conditions were appalling. | Les conditions étaient épouvantables. | | |
+apprehensive | adj | inquiet / appréhensif | | worried | ap-pre-HEN-sive | /ˌæprɪˈhensɪv/ | émotions | I'm a bit apprehensive about it. | J'appréhende un peu. | | |
+archaic | adj | archaïque / désuet | | outdated | ar-CHA-ic | /ɑːrˈkeɪɪk/ | description | An archaic law. | Une loi désuète. | | |
+ardent | adj | ardent / fervent | | passionate | AR-dent | /ˈɑːrdənt/ | émotions | An ardent supporter. | Un partisan fervent. | | |
+atrocious | adj | atroce / exécrable | | terrible | a-TRO-cious | /əˈtroʊʃəs/ | description | The food was atrocious. | La nourriture était exécrable. | | |
+authoritative | adj | qui fait autorité / autoritaire | | | au-THOR-i-ta-tive | /əˈθɔːrəteɪtɪv/ | communication | An authoritative source. | Une source qui fait autorité. | | |
+autonomous | adj | autonome | | independent | au-TON-o-mous | /ɑːˈtɑːnəməs/ | tech | Autonomous vehicles. | Les véhicules autonomes. | | |
+belated | adj | tardif | | late | be-LAT-ed | /bɪˈleɪtɪd/ | temps | Happy belated birthday! | Joyeux anniversaire avec un peu de retard ! | | |
+bland | adj | fade / insipide | | tasteless | | /blænd/ | nourriture | The soup is bland. | La soupe est fade. | | |
+bleak | adj | morne / sombre | | grim | | /bliːk/ | émotions; nature | The future looks bleak. | L'avenir s'annonce sombre. | | |
+boisterous | adj | turbulent / bruyant | | rowdy | BOIS-ter-ous | /ˈbɔɪstɚəs/ | caractère | Boisterous children. | Des enfants turbulents. | | |
+brisk | adj | vif / rapide | | quick | | /brɪsk/ | mouvement; météo | A brisk walk. | Une marche rapide. | | |
+buoyant | adj | dynamique / qui flotte | | | BUOY-ant | /ˈbɔɪənt/ | argent; émotions | A buoyant market. | Un marché dynamique. | | |
+callous | adj | insensible / dur | | heartless | CAL-lous | /ˈkæləs/ | caractère | A callous remark. | Une remarque insensible. | | |
+chaotic | adj | chaotique | | | cha-OT-ic | /keɪˈɑːtɪk/ | description | A chaotic morning. | Une matinée chaotique. | | |
+charismatic | adj | charismatique | | | char-is-MAT-ic | /ˌkerɪzˈmætɪk/ | caractère | A charismatic leader. | Un dirigeant charismatique. | | |
+civic | adj | civique / municipal | | | CIV-ic | /ˈsɪvɪk/ | ville | Civic duty. | Le devoir civique. | | |
+clandestine | adj | clandestin | | secret | clan-DES-tine | /klænˈdestɪn/ | communication | A clandestine meeting. | Une réunion clandestine. | | |
+coarse | adj | grossier / rêche | | rough | | /kɔːrs/ | description | Coarse sand. | Du sable grossier. | | |
+cohesive | adj | soudé / cohérent | | united | co-HE-sive | /koʊˈhiːsɪv/ | personnes | A cohesive team. | Une équipe soudée. | | |
+colossal | adj | colossal | | huge | co-LOS-sal | /kəˈlɑːsəl/ | description | A colossal mistake. | Une erreur colossale. | | |
+commonplace | adj | banal / courant | | common | COM-mon-place | /ˈkɑːmənpleɪs/ | description | Smartphones are now commonplace. | Les smartphones sont désormais banals. | | |
+compelling | adj | convaincant / captivant | | convincing | com-PEL-ling | /kəmˈpelɪŋ/ | communication | A compelling argument. | Un argument convaincant. | | |
+compulsive | adj | compulsif / irrésistible | | | com-PUL-sive | /kəmˈpʌlsɪv/ | santé | A compulsive liar. | Un menteur compulsif. | | |
+conceited | adj | vaniteux / prétentieux | | vain | con-CEIT-ed | /kənˈsiːtɪd/ | caractère | He's so conceited. | Il est tellement prétentieux. | | |
+concerted | adj | concerté / collectif | | joint | con-CERT-ed | /kənˈsɝːtɪd/ | travail | A concerted effort. | Un effort concerté. | | |
+conservative | adj | conservateur / prudent | | traditional | con-SER-va-tive | /kənˈsɝːvətɪv/ | communication | A conservative estimate. | Une estimation prudente. | | |
+considerate | adj | attentionné / prévenant | | thoughtful | con-SID-er-ate | /kənˈsɪdɚət/ | caractère | He's very considerate. | Il est très prévenant. | | |
+conspicuous | adj | voyant / remarquable | | noticeable | con-SPIC-u-ous | /kənˈspɪkjuəs/ | description | A conspicuous red hat. | Un chapeau rouge très voyant. | | |
+contrary | adj | contraire / opposé | | opposite | CON-trar-y | /ˈkɑːntreri/ | communication | Contrary to popular belief… | Contrairement aux idées reçues… | | |
+cordial | adj | cordial | | friendly | COR-dial | /ˈkɔːrdʒəl/ | personnes | A cordial welcome. | Un accueil cordial. | | |
+corporate | adj | d'entreprise / institutionnel | | | COR-po-rate | /ˈkɔːrpɚət/ | travail | Corporate culture. | La culture d'entreprise. | | |
+covert | adj | secret / clandestin | | hidden | CO-vert | /ˈkoʊvɝːt/ | communication | A covert operation. | Une opération secrète. | | |
+cosmopolitan | adj | cosmopolite | | | cos-mo-POL-i-tan | /ˌkɑːzməˈpɑːlɪtən/ | ville | A cosmopolitan city. | Une ville cosmopolite. | | |
+crude | adj | rudimentaire / grossier / brut | | rough | | /kruːd/ | description | Crude oil. | Le pétrole brut. | | |
+cryptic | adj | énigmatique / sibyllin | | mysterious | CRYP-tic | /ˈkrɪptɪk/ | communication | A cryptic message. | Un message énigmatique. | | |
+culinary | adj | culinaire | | | CU-li-nar-y | /ˈkʌlɪneri/ | nourriture | Culinary skills. | Des talents culinaires. | | |
+cumulative | adj | cumulatif / cumulé | | | CU-mu-la-tive | /ˈkjuːmjələtɪv/ | nombres | The cumulative effect. | L'effet cumulé. | | |
+customary | adj | habituel / d'usage | | usual | CUS-tom-ar-y | /ˈkʌstəmeri/ | quotidien | It's customary to tip. | Il est d'usage de laisser un pourboire. | | |
+deceased | adj | décédé / défunt | | dead | de-CEASED | /dɪˈsiːst/ | famille | Her deceased husband. | Son défunt mari. | | |
+defective | adj | défectueux | soutenu | faulty | de-FEC-tive | /dɪˈfektɪv/ | shopping | Defective goods. | Des marchandises défectueuses. | | |
+deficient | adj | déficient / carencé | | lacking | de-FI-cient | /dɪˈfɪʃənt/ | santé | A diet deficient in iron. | Une alimentation carencée en fer. | | |
+deft | adj | adroit / habile | | skilful | | /deft/ | caractère | Deft fingers. | Des doigts habiles. | | |
+degrading | adj | dégradant / humiliant | | humiliating | de-GRAD-ing | /dɪˈɡreɪdɪŋ/ | émotions | Degrading treatment. | Un traitement dégradant. | | |
+dejected | adj | abattu / découragé | | downcast | de-JECT-ed | /dɪˈdʒektɪd/ | émotions | He looked dejected. | Il avait l'air abattu. | | |
+deplorable | adj | déplorable | | appalling | de-PLOR-a-ble | /dɪˈplɔːrəbəl/ | description | Deplorable conditions. | Des conditions déplorables. | | |
+deprived | adj | défavorisé / démuni | | disadvantaged | de-PRIVED | /dɪˈpraɪvd/ | argent | Deprived areas. | Les quartiers défavorisés. | | |
+derogatory | adj | désobligeant / péjoratif | | insulting | de-ROG-a-to-ry | /dɪˈrɑːɡətɔːri/ | communication | A derogatory term. | Un terme péjoratif. | | |
+desolate | adj | désolé / désert / abandonné | | deserted | DES-o-late | /ˈdesələt/ | nature | A desolate landscape. | Un paysage désert. | | |
+despicable | adj | méprisable / ignoble | | vile | de-SPIC-a-ble | /dɪˈspɪkəbəl/ | caractère | A despicable act. | Un acte ignoble. | | |
+destitute | adj | sans ressources / indigent | | penniless | DES-ti-tute | /ˈdestɪtuːt/ | argent | Destitute families. | Des familles démunies. | | |
+devoid | adj | dépourvu de | devoid of | lacking | de-VOID | /dɪˈvɔɪd/ | description | Devoid of meaning. | Dépourvu de sens. | | |
+diplomatic | adj | diplomatique / plein de tact | | tactful | dip-lo-MAT-ic | /ˌdɪpləˈmætɪk/ | communication | A diplomatic answer. | Une réponse diplomatique. | | |
+dire | adj | désastreux / extrême | | terrible | | /daɪr/ | description | In dire need of help. | En grand besoin d'aide. | | |
+discerning | adj | averti / exigeant | | | dis-CERN-ing | /dɪˈsɝːnɪŋ/ | caractère | Discerning customers. | Une clientèle avertie. | | |
+disgruntled | adj | mécontent | | annoyed | dis-GRUN-tled | /dɪsˈɡrʌntəld/ | émotions | A disgruntled employee. | Un employé mécontent. | | |
+dismal | adj | lugubre / lamentable | | dreary | DIS-mal | /ˈdɪzməl/ | description | A dismal performance. | Une prestation lamentable. | | |
+disposable | adj | jetable / disponible | | | dis-POS-a-ble | /dɪˈspoʊzəbəl/ | shopping; argent | Disposable cups. | Des gobelets jetables. | | |
+disproportionate | adj | disproportionné | | | dis-pro-POR-tion-ate | /ˌdɪsprəˈpɔːrʃənət/ | description | A disproportionate response. | Une réaction disproportionnée. | | |
+disruptive | adj | perturbateur / dérangeant | | | dis-RUP-tive | /dɪsˈrʌptɪv/ | école | A disruptive pupil. | Un élève perturbateur. | | |
+distinctive | adj | caractéristique / distinctif | | characteristic | dis-TINC-tive | /dɪˈstɪŋktɪv/ | description | A distinctive voice. | Une voix caractéristique. | | |
+distraught | adj | éperdu / bouleversé | | upset | dis-TRAUGHT | /dɪˈstrɑːt/ | émotions | The mother was distraught. | La mère était bouleversée. | | |
+divisive | adj | qui divise / clivant | | | di-VI-sive | /dɪˈvaɪsɪv/ | communication | A divisive issue. | Une question clivante. | | |
+domestic | adj | domestique / national | | | do-MES-tic | /dəˈmestɪk/ | maison; voyage | Domestic flights. | Les vols intérieurs. | | |
+dreary | adj | morne / ennuyeux | | dull | DREAR-y | /ˈdrɪri/ | description | A dreary afternoon. | Un après-midi morne. | | |
+dual | adj | double / à deux fonctions | soutenu | double | DU-al | /ˈduːəl/ | description | Dual nationality. | La double nationalité. | | |
+earnest | adj | sérieux / sincère | | serious | EAR-nest | /ˈɝːnɪst/ | caractère | An earnest young man. | Un jeune homme sérieux. | | |
+ecstatic | adj | extatique / fou de joie | | thrilled | ec-STAT-ic | /ɪkˈstætɪk/ | émotions | She was ecstatic. | Elle était folle de joie. | | |
+elated | adj | transporté de joie / exultant | | overjoyed | e-LAT-ed | /iˈleɪtɪd/ | émotions | We were elated by the news. | La nouvelle nous a transportés de joie. | | |
+elementary | adj | élémentaire | | basic | el-e-MEN-ta-ry | /ˌeləˈmentəri/ | école | Elementary mistakes. | Des erreurs élémentaires. | | |
+elite | adj | d'élite | | | e-LITE | /ɪˈliːt/ | sport; école | An elite athlete. | Un athlète de haut niveau. | | |
+emphatic | adj | catégorique / énergique | | firm | em-PHAT-ic | /ɪmˈfætɪk/ | communication | An emphatic no. | Un non catégorique. | | |
+endearing | adj | attachant / touchant | | lovable | en-DEAR-ing | /ɪnˈdɪrɪŋ/ | caractère | An endearing smile. | Un sourire attachant. | | |
+enlightening | adj | instructif / éclairant | | informative | en-LIGHT-en-ing | /ɪnˈlaɪtənɪŋ/ | école | An enlightening talk. | Une conférence instructive. | | |
+equitable | adj | équitable | | fair | EQ-ui-ta-ble | /ˈekwɪtəbəl/ | argent | An equitable distribution. | Une répartition équitable. | | |
+eventful | adj | mouvementé / riche en événements | | | e-VENT-ful | /ɪˈventfəl/ | temps | An eventful day. | Une journée mouvementée. | | |
+exasperated | adj | exaspéré | | annoyed | ex-AS-per-at-ed | /ɪɡˈzæspəreɪtɪd/ | émotions | An exasperated sigh. | Un soupir exaspéré. | | |
+exhilarating | adj | grisant / exaltant | | thrilling | ex-HIL-a-rat-ing | /ɪɡˈzɪləreɪtɪŋ/ | émotions; sport | An exhilarating ride. | Une balade grisante. | | |
+exquisite | adj | exquis / raffiné | | beautiful | ex-QUIS-ite | /ɪkˈskwɪzɪt/ | description | Exquisite food. | Une cuisine exquise. | | |
+extravagant | adj | extravagant / dépensier | | lavish | ex-TRAV-a-gant | /ɪkˈstrævəɡənt/ | argent | An extravagant lifestyle. | Un train de vie extravagant. | | |
+fallible | adj | faillible | | | FAL-li-ble | /ˈfæləbəl/ | caractère | Humans are fallible. | Les humains sont faillibles. | | |
+far-fetched | adj | tiré par les cheveux | | unlikely | | /ˌfɑːrˈfetʃt/ | communication | The plot is a bit far-fetched. | L'intrigue est un peu tirée par les cheveux. | | |
+fatal | adj | mortel / fatal | | deadly | FA-tal | /ˈfeɪtəl/ | santé | A fatal accident. | Un accident mortel. | | |
+feeble | adj | faible / piètre | | weak | FEE-ble | /ˈfiːbəl/ | description | A feeble excuse. | Une piètre excuse. | | |
+fertile | adj | fertile / fécond | | | FER-tile | /ˈfɝːtəl/ | nature | Fertile soil. | Une terre fertile. | | |
+fiscal | adj | fiscal / budgétaire | | | FIS-cal | /ˈfɪskəl/ | argent | Fiscal policy. | La politique budgétaire. | | |
+flimsy | adj | fragile / peu convaincant | | weak | FLIM-sy | /ˈflɪmzi/ | description | A flimsy excuse. | Une excuse peu convaincante. | | |
+forthcoming | adj | prochain / disponible / coopératif | | upcoming | forth-COM-ing | /ˌfɔːrθˈkʌmɪŋ/ | temps | The forthcoming elections. | Les prochaines élections. | | |
+fraudulent | adj | frauduleux | | | FRAUD-u-lent | /ˈfrɑːdʒələnt/ | argent | Fraudulent transactions. | Des transactions frauduleuses. | | |
+fruitful | adj | fructueux | | productive | FRUIT-ful | /ˈfruːtfəl/ | travail | A fruitful discussion. | Une discussion fructueuse. | | |
+gratifying | adj | gratifiant / satisfaisant | | rewarding | GRAT-i-fy-ing | /ˈɡrætɪfaɪɪŋ/ | émotions | It's gratifying to see results. | C'est gratifiant de voir des résultats. | | |
+gruelling | adj | exténuant / éreintant | | exhausting | GRU-el-ling | /ˈɡruːəlɪŋ/ | sport; travail | A gruelling marathon. | Un marathon éreintant. | | |

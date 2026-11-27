@@ -1,0 +1,149 @@
+# C1 — lot 6 : adverbes, connecteurs, prépositions et verbes
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+abruptly | adv | brusquement / soudainement | | suddenly | a-BRUPT-ly | /əˈbrʌptli/ | description | The meeting ended abruptly. | La réunion s'est terminée brusquement. | | |
+adequately | adv | convenablement / suffisamment | | properly | AD-e-quate-ly | /ˈædɪkwətli/ | description | The staff are not adequately trained. | Le personnel n'est pas suffisamment formé. | | |
+allegedly | adv | prétendument / soi-disant | | supposedly | al-LEG-ed-ly | /əˈledʒɪdli/ | communication | He allegedly stole the money. | Il aurait volé l'argent. | | |
+conceivably | adv | éventuellement / en théorie | | possibly | con-CEIV-a-bly | /kənˈsiːvəbli/ | communication | It could conceivably work. | En théorie, ça pourrait marcher. | | |
+concurrently | adv | simultanément / en parallèle | | at the same time | con-CUR-rent-ly | /kənˈkɝːəntli/ | temps | The two events ran concurrently. | Les deux événements se sont déroulés en parallèle. | | |
+conspicuously | adv | visiblement / de façon voyante | | noticeably | con-SPIC-u-ous-ly | /kənˈspɪkjuəsli/ | description | He was conspicuously absent. | Son absence a été remarquée. | | |
+consistently | adv | régulièrement / systématiquement | | always | con-SIS-tent-ly | /kənˈsɪstəntli/ | travail | She consistently gets top marks. | Elle obtient systématiquement les meilleures notes. | | |
+correspondingly | adv | en conséquence / proportionnellement | | | cor-re-SPOND-ing-ly | /ˌkɔːrəˈspɑːndɪŋli/ | nombres | Prices rose and wages rose correspondingly. | Les prix ont augmenté, et les salaires en proportion. | | |
+crucially | adv | surtout / de façon cruciale | | | CRU-cial-ly | /ˈkruːʃəli/ | communication | Crucially, nobody was hurt. | Et surtout, personne n'a été blessé. | | |
+decidedly | adv | résolument / nettement | | clearly | de-CID-ed-ly | /dɪˈsaɪdɪdli/ | description | The weather is decidedly cooler. | Il fait nettement plus frais. | | |
+drastically | adv | radicalement / considérablement | | dramatically | DRAS-ti-cal-ly | /ˈdræstɪkəli/ | description | Prices have fallen drastically. | Les prix ont chuté de manière radicale. | | |
+duly | adv | dûment / comme prévu | | properly | DU-ly | /ˈduːli/ | travail | The form was duly signed. | Le formulaire a été dûment signé. | | |
+effectively | adv | efficacement / en fait | | in effect | ef-FEC-tive-ly | /ɪˈfektɪvli/ | travail | He effectively runs the company. | C'est lui qui dirige l'entreprise, en fait. | | |
+emphatically | adv | catégoriquement / avec insistance | | firmly | em-PHAT-i-cal-ly | /ɪmˈfætɪkəli/ | communication | She emphatically denied it. | Elle l'a démenti catégoriquement. | | |
+essentially | adv | essentiellement / au fond | | basically | es-SEN-tial-ly | /ɪˈsenʃəli/ | communication | Essentially, it's the same thing. | Au fond, c'est la même chose. | | |
+explicitly | adv | explicitement | | clearly | ex-PLIC-it-ly | /ɪkˈsplɪsɪtli/ | communication | I explicitly told you not to. | Je t'avais explicitement dit de ne pas le faire. | | |
+extensively | adv | largement / abondamment | | widely | ex-TEN-sive-ly | /ɪkˈstensɪvli/ | travail | He has travelled extensively. | Il a beaucoup voyagé. | | |
+fundamentally | adv | fondamentalement | | basically | fun-da-MEN-tal-ly | /ˌfʌndəˈmentəli/ | description | The two plans are fundamentally different. | Les deux projets sont fondamentalement différents. | | |
+genuinely | adv | sincèrement / vraiment | | truly | GEN-u-ine-ly | /ˈdʒenjuɪnli/ | émotions | I'm genuinely sorry. | Je suis sincèrement désolé. | | |
+hitherto | adv | jusqu'ici / jusqu'alors | soutenu | until now | hith-er-TO | /ˌhɪðɚˈtuː/ | temps | A hitherto unknown species. | Une espèce jusqu'alors inconnue. | | |
+implicitly | adv | implicitement / totalement | faire confiance | | im-PLIC-it-ly | /ɪmˈplɪsɪtli/ | communication | I trust her implicitly. | J'ai une confiance absolue en elle. | | |
+inherently | adv | intrinsèquement / par nature | | by nature | in-HER-ent-ly | /ɪnˈherəntli/ | description | The job is inherently risky. | Le métier est risqué par nature. | | |
+intentionally | adv | intentionnellement | | on purpose | in-TEN-tion-al-ly | /ɪnˈtenʃənəli/ | communication | I didn't do it intentionally. | Je ne l'ai pas fait intentionnellement. | | |
+invariably | adv | invariablement / immanquablement | | always | in-VAR-i-a-bly | /ɪnˈveriəbli/ | temps | He's invariably late. | Il est immanquablement en retard. | | |
+ironically | adv | paradoxalement / ironiquement | | | i-RON-i-cal-ly | /aɪˈrɑːnɪkəli/ | communication | Ironically, the fire station burned down. | Ironie du sort, la caserne de pompiers a brûlé. | | |
+markedly | adv | nettement / sensiblement | | noticeably | MARK-ed-ly | /ˈmɑːrkɪdli/ | description | Things have improved markedly. | Les choses se sont nettement améliorées. | | |
+marginally | adv | légèrement / à peine | | slightly | MAR-gin-al-ly | /ˈmɑːrdʒɪnəli/ | nombres | Marginally more expensive. | Un tout petit peu plus cher. | | |
+mutually | adv | mutuellement / réciproquement | | | MU-tu-al-ly | /ˈmjuːtʃuəli/ | personnes | A mutually beneficial deal. | Un accord mutuellement avantageux. | | |
+notoriously | adv | notoirement | | | no-TO-ri-ous-ly | /noʊˈtɔːriəsli/ | description | British weather is notoriously unpredictable. | La météo britannique est notoirement imprévisible. | | |
+overwhelmingly | adv | massivement / en écrasante majorité | | | o-ver-WHELM-ing-ly | /ˌoʊvɚˈwelmɪŋli/ | nombres | They voted overwhelmingly in favour. | Ils ont voté pour à une écrasante majorité. | | |
+predominantly | adv | majoritairement / principalement | | mainly | pre-DOM-i-nant-ly | /prɪˈdɑːmɪnəntli/ | description | A predominantly rural area. | Une région majoritairement rurale. | | |
+profoundly | adv | profondément | | deeply | pro-FOUND-ly | /prəˈfaʊndli/ | émotions | I was profoundly moved. | J'ai été profondément ému. | | |
+purportedly | adv | prétendument / à ce qu'on dit | soutenu | allegedly | pur-PORT-ed-ly | /pɚˈpɔːrtɪdli/ | communication | A letter purportedly written by Lincoln. | Une lettre prétendument écrite par Lincoln. | | |
+reluctantly | adv | à contrecœur | | unwillingly | re-LUC-tant-ly | /rɪˈlʌktəntli/ | émotions | She reluctantly agreed. | Elle a accepté à contrecœur. | | |
+remarkably | adv | remarquablement | | | re-MARK-a-bly | /rɪˈmɑːrkəbli/ | description | She's remarkably calm. | Elle est remarquablement calme. | | |
+respectively | adv | respectivement | | | re-SPEC-tive-ly | /rɪˈspektɪvli/ | nombres | They are 10 and 12 respectively. | Ils ont respectivement 10 et 12 ans. | | |
+rigorously | adv | rigoureusement | | strictly | RIG-or-ous-ly | /ˈrɪɡɚəsli/ | travail | The rules are rigorously applied. | Les règles sont rigoureusement appliquées. | | |
+scarcely | adv | à peine / guère | soutenu | hardly | SCARCE-ly | /ˈskersli/ | description | I could scarcely believe it. | J'avais du mal à y croire. | | |
+sharply | adv | fortement / brusquement | | steeply | SHARP-ly | /ˈʃɑːrpli/ | nombres | Prices rose sharply. | Les prix ont fortement augmenté. | | |
+solely | adv | uniquement / seulement | | only | SOLE-ly | /ˈsoʊlli/ | description | I'm solely responsible. | J'en suis seul responsable. | | |
+steadily | adv | régulièrement / progressivement | | gradually | STEAD-i-ly | /ˈstedəli/ | temps | Sales have grown steadily. | Les ventes ont augmenté régulièrement. | | |
+substantially | adv | considérablement / substantiellement | | considerably | sub-STAN-tial-ly | /səbˈstænʃəli/ | nombres | Costs have risen substantially. | Les coûts ont considérablement augmenté. | | |
+sufficiently | adv | suffisamment | soutenu | enough | suf-FI-cient-ly | /səˈfɪʃəntli/ | description | Is it sufficiently clear? | Est-ce suffisamment clair ? | | |
+superficially | adv | superficiellement / en apparence | | | su-per-FI-cial-ly | /ˌsuːpɚˈfɪʃəli/ | description | Superficially, they look alike. | En apparence, ils se ressemblent. | | |
+tentatively | adv | provisoirement / timidement | | | TEN-ta-tive-ly | /ˈtentətɪvli/ | communication | The meeting is tentatively set for Monday. | La réunion est provisoirement fixée à lundi. | | |
+unanimously | adv | à l'unanimité | | | u-NAN-i-mous-ly | /juˈnænɪməsli/ | communication | The motion was passed unanimously. | La motion a été adoptée à l'unanimité. | | |
+unduly | adv | outre mesure / excessivement | | excessively | un-DU-ly | /ʌnˈduːli/ | émotions | Don't worry unduly. | Ne t'inquiète pas outre mesure. | | |
+unwittingly | adv | sans le savoir / involontairement | | unknowingly | un-WIT-ting-ly | /ʌnˈwɪtɪŋli/ | communication | She unwittingly helped the thieves. | Elle a aidé les voleurs sans le savoir. | | |
+vehemently | adv | véhémentement / farouchement | | strongly | VE-he-ment-ly | /ˈviːəməntli/ | communication | He vehemently opposed the plan. | Il s'est farouchement opposé au projet. | | |
+vigorously | adv | vigoureusement / énergiquement | | | VIG-or-ous-ly | /ˈvɪɡɚəsli/ | description | Stir vigorously. | Remuez énergiquement. | | |
+wholeheartedly | adv | sans réserve / de tout cœur | | completely | whole-HEART-ed-ly | /ˌhoʊlˈhɑːrtɪdli/ | émotions | I agree wholeheartedly. | Je suis d'accord sans réserve. | | |
+wholly | adv | entièrement / totalement | | completely | WHOL-ly | /ˈhoʊlli/ | description | I'm not wholly convinced. | Je ne suis pas totalement convaincu. | | |
+whereby | conj | par lequel / selon lequel | | | where-BY | /werˈbaɪ/ | grammaire | A system whereby users pay monthly. | Un système selon lequel les utilisateurs paient chaque mois. | | |
+notwithstanding | prep | nonobstant / en dépit de | soutenu | despite | not-with-STAND-ing | /ˌnɑːtwɪθˈstændɪŋ/ | grammaire | Notwithstanding the cost, it's worth it. | En dépit du coût, ça vaut le coup. | | |
+henceforth | adv | dorénavant / désormais | soutenu | from now on | hence-FORTH | /ˌhensˈfɔːrθ/ | temps | Henceforth, all meetings will be online. | Dorénavant, toutes les réunions se feront en ligne. | | |
+hereby | adv | par la présente | soutenu | | here-BY | /hɪrˈbaɪ/ | travail | I hereby declare the meeting open. | Je déclare la séance ouverte. | | |
+albeit | conj | quoique / bien que | | although | al-BE-it | /ɑːlˈbiːɪt/ | grammaire | He agreed, albeit reluctantly. | Il a accepté, quoique à contrecœur. | | |
+lest | conj | de peur que | soutenu | in case | | /lest/ | grammaire | He wrote it down lest he forget. | Il l'a noté de peur d'oublier. | | |
+pending | prep | en attendant | | until | PEND-ing | /ˈpendɪŋ/ | temps | He was suspended pending an inquiry. | Il a été suspendu en attendant une enquête. | | |
+barring | prep | sauf / à moins de | | except for | BAR-ring | /ˈbɑːrɪŋ/ | grammaire | Barring accidents, we'll arrive at six. | Sauf imprévu, nous arriverons à six heures. | | |
+concerning | prep | concernant / au sujet de | | about | con-CERN-ing | /kənˈsɝːnɪŋ/ | grammaire | Questions concerning the project. | Les questions concernant le projet. | | |
+regarding | prep | en ce qui concerne / quant à | | about | re-GARD-ing | /rɪˈɡɑːrdɪŋ/ | grammaire | Regarding your request… | En ce qui concerne votre demande… | | |
+considering | prep | étant donné / compte tenu de | | given | con-SID-er-ing | /kənˈsɪdɚɪŋ/ | grammaire | He did well, considering his age. | Il s'en est bien sorti, compte tenu de son âge. | | |
+versus | prep | contre / par rapport à | | vs | VER-sus | /ˈvɝːsəs/ | sport | France versus Brazil. | France contre Brésil. | | |
+abide | verb | supporter / respecter | abide by | stand | a-BIDE | /əˈbaɪd/ | travail | You must abide by the rules. | Vous devez respecter les règles. | | |
+acclaim | verb | acclamer / saluer | | praise | ac-CLAIM | /əˈkleɪm/ | loisirs | The film was acclaimed by critics. | Le film a été salué par la critique. | | |
+accrue | verb | s'accumuler / courir | des intérêts | build up | ac-CRUE | /əˈkruː/ | argent | Interest accrues daily. | Les intérêts courent chaque jour. | | |
+affirm | verb | affirmer / confirmer | | state | af-FIRM | /əˈfɝːm/ | communication | He affirmed his support. | Il a réaffirmé son soutien. | | |
+align | verb | aligner / s'aligner | | | a-LIGN | /əˈlaɪn/ | travail | Our goals are aligned. | Nos objectifs sont alignés. | | |
+allude | verb | faire allusion | | refer | al-LUDE | /əˈluːd/ | communication | What are you alluding to? | À quoi fais-tu allusion ? | | |
+amass | verb | amasser | | accumulate | a-MASS | /əˈmæs/ | argent | He amassed a fortune. | Il a amassé une fortune. | | |
+appease | verb | apaiser | | calm | ap-PEASE | /əˈpiːz/ | communication | They tried to appease the crowd. | Ils ont essayé d'apaiser la foule. | | |
+ascribe | verb | attribuer / imputer | | attribute | as-CRIBE | /əˈskraɪb/ | communication | He ascribed his failure to bad luck. | Il a imputé son échec à la malchance. | | |
+avert | verb | éviter / détourner | une crise, le regard | prevent | a-VERT | /əˈvɝːt/ | communication | A crisis was narrowly averted. | Une crise a été évitée de justesse. | | |
+bestow | verb | accorder / conférer | soutenu | grant | be-STOW | /bɪˈstoʊ/ | communication | The honour was bestowed on her. | L'honneur lui a été conféré. | | |
+bewilder | verb | déconcerter / dérouter | | confuse | be-WIL-der | /bɪˈwɪldɚ/ | émotions | His reaction bewildered me. | Sa réaction m'a déconcerté. | | |
+blur | verb | brouiller / estomper | | | | /blɝː/ | description | The line between work and life is blurring. | La frontière entre travail et vie privée s'estompe. | | |
+brace | verb | se préparer / se cramponner | brace for | prepare | | /breɪs/ | émotions | Brace yourself for bad news. | Prépare-toi à une mauvaise nouvelle. | | |
+broaden | verb | élargir | | widen | BROAD-en | /ˈbrɑːdən/ | école | Travel broadens the mind. | Les voyages forment la jeunesse. | | |
+cater | verb | s'adresser à / organiser la restauration | cater for | | CA-ter | /ˈkeɪtɚ/ | nourriture; travail | The course caters for beginners. | Le cours s'adresse aux débutants. | | |
+coax | verb | amadouer / persuader en douceur | | persuade | | /koʊks/ | communication | She coaxed the cat out of the tree. | Elle a convaincu le chat de descendre de l'arbre. | | |
+cherish | verb | chérir / tenir à | | treasure | CHER-ish | /ˈtʃerɪʃ/ | émotions | I cherish those memories. | Je chéris ces souvenirs. | | |
+confiscate | verb | confisquer | | seize | CON-fis-cate | /ˈkɑːnfɪskeɪt/ | école | The teacher confiscated his phone. | Le prof lui a confisqué son téléphone. | | |
+conform | verb | se conformer / se plier | | comply | con-FORM | /kənˈfɔːrm/ | personnes | Teenagers feel pressure to conform. | Les ados se sentent obligés de rentrer dans le moule. | | |
+contaminate | verb | contaminer / polluer | | pollute | con-TAM-i-nate | /kənˈtæmɪneɪt/ | santé; nature | The water was contaminated. | L'eau était contaminée. | | |
+corroborate | verb | corroborer / confirmer | | confirm | cor-ROB-o-rate | /kəˈrɑːbəreɪt/ | travail | Witnesses corroborated his story. | Des témoins ont confirmé sa version. | | |
+cripple | verb | paralyser / handicaper | | paralyse | CRIP-ple | /ˈkrɪpəl/ | argent | Debt is crippling the economy. | La dette paralyse l'économie. | | |
+dampen | verb | refroidir / tempérer | l'enthousiasme | | DAMP-en | /ˈdæmpən/ | émotions | The rain didn't dampen our spirits. | La pluie n'a pas entamé notre moral. | | |
+debunk | verb | démystifier / démonter | un mythe | disprove | de-BUNK | /diːˈbʌŋk/ | communication | The study debunked the myth. | L'étude a démonté le mythe. | | |
+decipher | verb | déchiffrer | | decode | de-CI-pher | /dɪˈsaɪfɚ/ | communication | I can't decipher his handwriting. | Je n'arrive pas à déchiffrer son écriture. | | |
+deduce | verb | déduire | soutenu | infer | de-DUCE | /dɪˈduːs/ | communication | What can you deduce from this? | Qu'en déduis-tu ? | | |
+defy | verb | défier / braver | | challenge | de-FY | /dɪˈfaɪ/ | caractère | It defies explanation. | Cela défie toute explication. | | |
+demolish | verb | démolir | | knock down | de-MOL-ish | /dɪˈmɑːlɪʃ/ | ville | They demolished the old stadium. | Ils ont démoli le vieux stade. | | |
+designate | verb | désigner / classer | | name | DES-ig-nate | /ˈdezɪɡneɪt/ | travail | The area was designated a national park. | La zone a été classée parc national. | | |
+dilute | verb | diluer | | water down | di-LUTE | /daɪˈluːt/ | nourriture | Dilute the juice with water. | Dilue le jus avec de l'eau. | | |
+disperse | verb | disperser / se disperser | | scatter | dis-PERSE | /dɪˈspɝːs/ | ville | The crowd dispersed. | La foule s'est dispersée. | | |
+dissuade | verb | dissuader | soutenu | talk out of | dis-SUADE | /dɪˈsweɪd/ | communication | I tried to dissuade him. | J'ai essayé de l'en dissuader. | | |
+dwell | verb | s'attarder sur / ressasser | dwell on | | | /dwel/ | émotions | Don't dwell on the past. | Ne ressasse pas le passé. | | |
+elicit | verb | susciter / obtenir | une réponse | provoke | e-LIC-it | /ɪˈlɪsɪt/ | communication | The question elicited no response. | La question n'a suscité aucune réponse. | | |
+elude | verb | échapper à | | escape | e-LUDE | /ɪˈluːd/ | communication | His name eludes me. | Son nom m'échappe. | | |
+embellish | verb | enjoliver / embellir | | exaggerate | em-BEL-lish | /ɪmˈbelɪʃ/ | communication | He embellished the story. | Il a enjolivé l'histoire. | | |
+enact | verb | promulguer / adopter | une loi | pass | en-ACT | /ɪˈnækt/ | travail | The law was enacted in 2020. | La loi a été promulguée en 2020. | | |
+endow | verb | doter | | | en-DOW | /ɪnˈdaʊ/ | caractère | She's endowed with great talent. | Elle est dotée d'un grand talent. | | |
+enlist | verb | s'enrôler / solliciter | | recruit | en-LIST | /ɪnˈlɪst/ | travail | He enlisted in the army. | Il s'est engagé dans l'armée. | | |
+ensue | verb | s'ensuivre | | follow | en-SUE | /ɪnˈsuː/ | temps | Chaos ensued. | Le chaos s'est ensuivi. | | |
+entice | verb | attirer / allécher | | lure | en-TICE | /ɪnˈtaɪs/ | shopping | Low prices entice customers. | Les prix bas attirent les clients. | | |
+entrust | verb | confier | | | en-TRUST | /ɪnˈtrʌst/ | travail | I entrusted him with my keys. | Je lui ai confié mes clés. | | |
+evade | verb | éviter / se soustraire à | | avoid | e-VADE | /ɪˈveɪd/ | argent | He was accused of evading tax. | Il a été accusé de fraude fiscale. | | |
+evict | verb | expulser | un locataire | throw out | e-VICT | /ɪˈvɪkt/ | maison | They were evicted from their flat. | Ils ont été expulsés de leur appartement. | | |
+exemplify | verb | illustrer / incarner | | illustrate | ex-EM-pli-fy | /ɪɡˈzemplɪfaɪ/ | communication | This case exemplifies the problem. | Ce cas illustre le problème. | | |
+flaunt | verb | étaler / afficher | sa richesse | show off | | /flɑːnt/ | caractère | He loves to flaunt his wealth. | Il adore étaler sa richesse. | | |
+fluctuate | verb | fluctuer / varier | | vary | FLUC-tu-ate | /ˈflʌktʃueɪt/ | argent | Prices fluctuate a lot. | Les prix fluctuent beaucoup. | | |
+forfeit | verb | perdre / renoncer à | | lose | FOR-feit | /ˈfɔːrfɪt/ | sport | They forfeited the match. | Ils ont perdu le match par forfait. | | |
+glean | verb | glaner / recueillir | | gather | | /ɡliːn/ | communication | We gleaned a lot of information. | Nous avons recueilli beaucoup d'informations. | | |
+heed | verb | tenir compte de / écouter | | listen to | | /hiːd/ | communication | He didn't heed my warning. | Il n'a pas tenu compte de mon avertissement. | | |
+hoard | verb | amasser / stocker | | stockpile | | /hɔːrd/ | argent; shopping | People hoarded toilet paper. | Les gens ont fait des stocks de papier toilette. | | |
+illuminate | verb | éclairer / illuminer | | light up | il-LU-mi-nate | /ɪˈluːmɪneɪt/ | description | The study illuminates the problem. | L'étude éclaire le problème. | | |
+immerse | verb | plonger / immerger | | | im-MERSE | /ɪˈmɝːs/ | école | Immerse yourself in the language. | Plonge-toi dans la langue. | | |
+impart | verb | transmettre / communiquer | un savoir | convey | im-PART | /ɪmˈpɑːrt/ | école | Teachers impart knowledge. | Les enseignants transmettent le savoir. | | |
+incur | verb | encourir / engager | des frais | | in-CUR | /ɪnˈkɝː/ | argent | We incurred extra costs. | Nous avons engagé des frais supplémentaires. | | |
+indulge | verb | se faire plaisir / céder à | | spoil | in-DULGE | /ɪnˈdʌldʒ/ | loisirs | Indulge yourself! | Fais-toi plaisir ! | | |
+inhabit | verb | habiter / peupler | | live in | in-HAB-it | /ɪnˈhæbɪt/ | nature | Bears inhabit these forests. | Des ours peuplent ces forêts. | | |
+instil | verb | inculquer / insuffler | | instill | in-STIL | /ɪnˈstɪl/ | famille | Parents instil values. | Les parents inculquent des valeurs. | | |
+lament | verb | se lamenter / déplorer | | mourn | la-MENT | /ləˈment/ | émotions | They lamented the loss of tradition. | Ils déploraient la perte des traditions. | | |
+loathe | verb | détester / exécrer | | hate | | /loʊð/ | émotions | I loathe getting up early. | J'ai horreur de me lever tôt. | | |
+mar | verb | gâcher / entacher | | spoil | | /mɑːr/ | description | The match was marred by violence. | Le match a été entaché par la violence. | | |
+muster | verb | rassembler / trouver | du courage | gather | MUS-ter | /ˈmʌstɚ/ | émotions | She mustered the courage to speak. | Elle a trouvé le courage de parler. | | |
+negate | verb | annuler / réduire à néant | | cancel out | ne-GATE | /nɪˈɡeɪt/ | description | It negates all our efforts. | Ça réduit à néant tous nos efforts. | | |
+oust | verb | évincer / chasser | | remove | | /aʊst/ | travail | He was ousted as leader. | Il a été évincé de la tête du parti. | | |
+overrule | verb | rejeter / passer outre | une décision | overturn | o-ver-RULE | /ˌoʊvɚˈruːl/ | travail | The judge overruled the objection. | Le juge a rejeté l'objection. | | |
+pacify | verb | pacifier / calmer | | calm | PAC-i-fy | /ˈpæsɪfaɪ/ | émotions | She tried to pacify the baby. | Elle a essayé de calmer le bébé. | | |
+pave | verb | paver / ouvrir la voie | pave the way | | | /peɪv/ | ville | This paves the way for reform. | Cela ouvre la voie à des réformes. | | |
+perish | verb | périr | soutenu | die | PER-ish | /ˈperɪʃ/ | santé | Thousands perished in the flood. | Des milliers de personnes ont péri dans l'inondation. | | |
+persevere | verb | persévérer | | persist | per-se-VERE | /ˌpɝːsəˈvɪr/ | caractère | Keep persevering! | Persévère ! | | |
+plummet | verb | chuter / dégringoler | | plunge | PLUM-met | /ˈplʌmɪt/ | nombres | Share prices plummeted. | Le cours des actions a dégringolé. | | |
+plunge | verb | plonger / chuter | | dive | | /plʌndʒ/ | mouvement; nombres | The country plunged into chaos. | Le pays a plongé dans le chaos. | | |
+portray | verb | dépeindre / représenter | | depict | por-TRAY | /pɔːrˈtreɪ/ | loisirs | The film portrays him as a hero. | Le film le dépeint comme un héros. | | |
+proliferate | verb | proliférer | | multiply | pro-LIF-er-ate | /prəˈlɪfəreɪt/ | description | Fake news proliferates online. | Les fausses informations prolifèrent en ligne. | | |
+prosper | verb | prospérer | | thrive | PROS-per | /ˈprɑːspɚ/ | argent | The town prospered. | La ville a prospéré. | | |
+quell | verb | réprimer / apaiser | | suppress | | /kwel/ | communication | Police quelled the riot. | La police a réprimé l'émeute. | | |
+rebuke | verb | réprimander | | scold | re-BUKE | /rɪˈbjuːk/ | communication | She was rebuked for her mistake. | Elle a été réprimandée pour son erreur. | | |
+recede | verb | reculer / se retirer | | retreat | re-CEDE | /rɪˈsiːd/ | nature | The flood waters receded. | Les eaux de crue se sont retirées. | | |
+reconcile | verb | réconcilier / concilier | | | REC-on-cile | /ˈrekənsaɪl/ | personnes | It's hard to reconcile work and family. | C'est dur de concilier travail et famille. | | |
+recount | verb | raconter / relater | | tell | re-COUNT | /rɪˈkaʊnt/ | communication | She recounted her adventures. | Elle a relaté ses aventures. | | |
+redeem | verb | racheter / échanger | un bon | | re-DEEM | /rɪˈdiːm/ | shopping; caractère | Redeem your voucher online. | Utilisez votre bon en ligne. | | |
+reinstate | verb | réintégrer / rétablir | | restore | re-in-STATE | /ˌriːɪnˈsteɪt/ | travail | He was reinstated in his job. | Il a été réintégré à son poste. | | |
+relish | verb | savourer / se réjouir de | | enjoy | REL-ish | /ˈrelɪʃ/ | émotions | I don't relish the idea. | L'idée ne m'enchante pas. | | |

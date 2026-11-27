@@ -1,0 +1,129 @@
+# C1 — lot 3 : adjectifs soutenus
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+abundant | adj | abondant | | plentiful | a-BUN-dant | /əˈbʌndənt/ | nature | Fish are abundant here. | Le poisson est abondant ici. | | |
+adamant | adj | catégorique / inflexible | | determined | AD-a-mant | /ˈædəmənt/ | caractère | She was adamant that she was right. | Elle était catégorique : elle avait raison. | | |
+adept | adj | habile / expert | | skilled | a-DEPT | /əˈdept/ | caractère | He's adept at avoiding questions. | Il est passé maître dans l'art d'esquiver les questions. | | ≠ adepte (= follower) |
+adverse | adj | défavorable / indésirable | | negative | ad-VERSE | /ædˈvɝːs/ | santé; météo | Adverse weather conditions. | Des conditions météo défavorables. | | |
+affluent | adj | aisé / riche | | wealthy | AF-flu-ent | /ˈæfluənt/ | argent | They live in an affluent suburb. | Ils habitent une banlieue aisée. | | |
+agile | adj | agile / souple | | nimble | AG-ile | /ˈædʒəl/ | sport; travail | An agile mind. | Un esprit vif. | | |
+altruistic | adj | altruiste | | selfless | al-tru-IS-tic | /ˌæltruˈɪstɪk/ | caractère | It was an altruistic gesture. | C'était un geste altruiste. | | |
+ambiguous | adj | ambigu | | unclear | am-BIG-u-ous | /æmˈbɪɡjuəs/ | communication | His answer was ambiguous. | Sa réponse était ambiguë. | | |
+ample | adj | amplement suffisant / abondant | | plenty of | AM-ple | /ˈæmpəl/ | description | There's ample time. | Il y a largement le temps. | | |
+arbitrary | adj | arbitraire | | random | AR-bi-trar-y | /ˈɑːrbɪtreri/ | communication | The decision seems arbitrary. | La décision semble arbitraire. | | |
+arduous | adj | ardu / pénible | | hard | AR-du-ous | /ˈɑːrdʒuəs/ | travail | It was an arduous journey. | Ce fut un voyage pénible. | | |
+articulate | adj | qui s'exprime bien / éloquent | | eloquent | ar-TIC-u-late | /ɑːrˈtɪkjələt/ | communication | She's very articulate. | Elle s'exprime très bien. | | |
+astute | adj | astucieux / perspicace | | shrewd | as-TUTE | /əˈstuːt/ | caractère | An astute businesswoman. | Une femme d'affaires avisée. | | |
+audacious | adj | audacieux | soutenu | bold | au-DA-cious | /ɑːˈdeɪʃəs/ | caractère | An audacious plan. | Un plan audacieux. | | |
+austere | adj | austère | | severe | aus-TERE | /ɑːˈstɪr/ | description | The room was austere. | La pièce était austère. | | |
+avid | adj | passionné / avide | | keen | AV-id | /ˈævɪd/ | loisirs | He's an avid reader. | C'est un lecteur passionné. | | |
+benevolent | adj | bienveillant | | kind | be-NEV-o-lent | /bəˈnevələnt/ | caractère | A benevolent smile. | Un sourire bienveillant. | | |
+blatant | adj | flagrant / éhonté | | obvious | BLA-tant | /ˈbleɪtənt/ | communication | It's a blatant lie. | C'est un mensonge éhonté. | | |
+candid | adj | franc / sincère | | frank | CAN-did | /ˈkændɪd/ | communication | Let me be candid with you. | Laissez-moi être franc avec vous. | | ≠ candide (= naive) |
+coherent | adj | cohérent | | logical | co-HER-ent | /koʊˈhɪrənt/ | communication | A coherent argument. | Un argument cohérent. | | |
+commendable | adj | louable | | praiseworthy | com-MEND-a-ble | /kəˈmendəbəl/ | caractère | Her honesty is commendable. | Son honnêteté est louable. | | |
+compatible | adj | compatible | | | com-PAT-i-ble | /kəmˈpætəbəl/ | tech; personnes | Is it compatible with my phone? | C'est compatible avec mon téléphone ? | | |
+complacent | adj | content de soi / trop sûr de soi | | smug | com-PLA-cent | /kəmˈpleɪsənt/ | caractère | We can't afford to be complacent. | Nous ne pouvons pas nous reposer sur nos lauriers. | | ≠ complaisant (= obliging) |
+conclusive | adj | concluant / probant | | definitive | con-CLU-sive | /kənˈkluːsɪv/ | école | There's no conclusive evidence. | Il n'y a aucune preuve concluante. | | |
+concise | adj | concis | | brief | con-CISE | /kənˈsaɪs/ | communication | Keep your answers concise. | Sois concis dans tes réponses. | | |
+conducive | adj | propice / favorable | | favourable | con-DU-cive | /kənˈduːsɪv/ | description | Noise isn't conducive to work. | Le bruit n'est pas propice au travail. | | |
+conscientious | adj | consciencieux | | diligent | con-sci-EN-tious | /ˌkɑːnʃiˈenʃəs/ | caractère; travail | She's a conscientious student. | C'est une élève consciencieuse. | | |
+contentious | adj | controversé / litigieux | | controversial | con-TEN-tious | /kənˈtenʃəs/ | communication | A contentious issue. | Une question litigieuse. | | |
+credible | adj | crédible | | believable | CRED-i-ble | /ˈkredəbəl/ | communication | A credible witness. | Un témoin crédible. | | |
+cumbersome | adj | encombrant / lourd | | bulky | CUM-ber-some | /ˈkʌmbɚsəm/ | description | The process is cumbersome. | La procédure est lourde. | | |
+cunning | adj | rusé / malin | | sly | CUN-ning | /ˈkʌnɪŋ/ | caractère | A cunning plan. | Un plan rusé. | | |
+cynical | adj | cynique | | | CYN-i-cal | /ˈsɪnɪkəl/ | caractère | He's very cynical about politics. | Il est très cynique à l'égard de la politique. | | |
+daunting | adj | intimidant / décourageant | | intimidating | DAUNT-ing | /ˈdɑːntɪŋ/ | émotions | It's a daunting task. | C'est une tâche intimidante. | | |
+decisive | adj | décisif / résolu | | | de-CI-sive | /dɪˈsaɪsɪv/ | caractère | A decisive victory. | Une victoire décisive. | | |
+defiant | adj | provocateur / insoumis | | rebellious | de-FI-ant | /dɪˈfaɪənt/ | caractère | A defiant teenager. | Un ado insoumis. | | |
+detrimental | adj | nuisible / préjudiciable | | harmful | det-ri-MEN-tal | /ˌdetrɪˈmentəl/ | santé | Smoking is detrimental to health. | Le tabac est nuisible à la santé. | | |
+devious | adj | sournois / tortueux | | sly | DE-vi-ous | /ˈdiːviəs/ | caractère | A devious plan. | Un plan sournois. | | |
+diligent | adj | appliqué / assidu | | hard-working | DIL-i-gent | /ˈdɪlɪdʒənt/ | travail; école | A diligent worker. | Un travailleur assidu. | | |
+discreet | adj | discret | | | dis-CREET | /dɪˈskriːt/ | caractère | Please be discreet. | Sois discret, s'il te plaît. | | |
+disillusioned | adj | désabusé / désenchanté | | disappointed | dis-il-LU-sioned | /ˌdɪsɪˈluːʒənd/ | émotions | Voters are disillusioned. | Les électeurs sont désabusés. | | |
+dormant | adj | en sommeil / endormi | | inactive | DOR-mant | /ˈdɔːrmənt/ | nature | A dormant volcano. | Un volcan endormi. | | |
+drastic | adj | radical / draconien | | extreme | DRAS-tic | /ˈdræstɪk/ | description | Drastic measures. | Des mesures radicales. | | |
+dubious | adj | douteux / sceptique | | doubtful | DU-bi-ous | /ˈduːbiəs/ | description | A dubious character. | Un individu douteux. | | |
+elusive | adj | insaisissable / difficile à trouver | | | e-LU-sive | /ɪˈluːsɪv/ | description | Success remained elusive. | Le succès restait insaisissable. | | |
+eloquent | adj | éloquent | | articulate | EL-o-quent | /ˈeləkwənt/ | communication | An eloquent speech. | Un discours éloquent. | | |
+eminent | adj | éminent | | distinguished | EM-i-nent | /ˈemɪnənt/ | personnes | An eminent scientist. | Un éminent scientifique. | | |
+empirical | adj | empirique | | | em-PIR-i-cal | /ɪmˈpɪrɪkəl/ | école | Empirical evidence. | Des preuves empiriques. | | |
+erratic | adj | irrégulier / imprévisible | | unpredictable | er-RAT-ic | /ɪˈrætɪk/ | description | His behaviour is erratic. | Son comportement est imprévisible. | | |
+exemplary | adj | exemplaire | | | ex-EM-pla-ry | /ɪɡˈzempləri/ | caractère | Exemplary behaviour. | Un comportement exemplaire. | | |
+exhaustive | adj | exhaustif | | comprehensive | ex-HAUS-tive | /ɪɡˈzɑːstɪv/ | travail | An exhaustive list. | Une liste exhaustive. | | |
+exorbitant | adj | exorbitant / excessif | | extortionate | ex-OR-bi-tant | /ɪɡˈzɔːrbɪtənt/ | argent | Exorbitant prices. | Des prix exorbitants. | | |
+explicit | adj | explicite | | clear | ex-PLIC-it | /ɪkˈsplɪsɪt/ | communication | Explicit instructions. | Des instructions explicites. | | |
+feasible | adj | faisable / réalisable | | possible | FEA-si-ble | /ˈfiːzəbəl/ | travail | Is the plan feasible? | Le projet est-il réalisable ? | | |
+fervent | adj | fervent / ardent | | passionate | FER-vent | /ˈfɝːvənt/ | émotions | A fervent supporter. | Un fervent partisan. | | |
+fictitious | adj | fictif | | imaginary | fic-TI-tious | /fɪkˈtɪʃəs/ | communication | A fictitious name. | Un nom fictif. | | |
+flawed | adj | imparfait / défaillant | | faulty | | /flɑːd/ | description | The system is deeply flawed. | Le système présente de graves défauts. | | |
+frugal | adj | frugal / économe | | thrifty | FRU-gal | /ˈfruːɡəl/ | argent | A frugal lifestyle. | Un mode de vie frugal. | | |
+futile | adj | futile / vain | inutile | pointless | FU-tile | /ˈfjuːtəl/ | description | It's futile to resist. | Il est vain de résister. | | |
+grim | adj | sinistre / sombre | | gloomy | | /ɡrɪm/ | émotions | The outlook is grim. | Les perspectives sont sombres. | | |
+hazardous | adj | dangereux / risqué | | dangerous | HAZ-ard-ous | /ˈhæzɚdəs/ | santé | Hazardous waste. | Des déchets dangereux. | | ≠ hasardeux (= risky) |
+hectic | adj | trépidant / mouvementé | | busy | HEC-tic | /ˈhektɪk/ | quotidien | I've had a hectic week. | J'ai eu une semaine de folie. | | |
+hypocritical | adj | hypocrite | | | hyp-o-CRIT-i-cal | /ˌhɪpəˈkrɪtɪkəl/ | caractère | It's hypocritical of him. | C'est hypocrite de sa part. | | |
+impartial | adj | impartial | | neutral | im-PAR-tial | /ɪmˈpɑːrʃəl/ | travail | An impartial judge. | Un juge impartial. | | |
+impeccable | adj | impeccable | | perfect | im-PEC-ca-ble | /ɪmˈpekəbəl/ | description | Her English is impeccable. | Son anglais est impeccable. | | |
+imperative | adj | impératif / essentiel | | vital | im-PER-a-tive | /ɪmˈperətɪv/ | description | It's imperative that we act now. | Il est impératif d'agir maintenant. | | |
+implicit | adj | implicite | | implied | im-PLIC-it | /ɪmˈplɪsɪt/ | communication | An implicit threat. | Une menace implicite. | | |
+incessant | adj | incessant | | constant | in-CES-sant | /ɪnˈsesənt/ | description | The incessant noise. | Le bruit incessant. | | |
+incompetent | adj | incompétent | | | in-COM-pe-tent | /ɪnˈkɑːmpɪtənt/ | travail | An incompetent manager. | Un responsable incompétent. | | |
+inconsistent | adj | incohérent / inégal | | | in-con-SIS-tent | /ˌɪnkənˈsɪstənt/ | description | His story is inconsistent. | Son récit est incohérent. | | |
+indispensable | adj | indispensable | | essential | in-dis-PEN-sa-ble | /ˌɪndɪˈspensəbəl/ | description | She's indispensable to the team. | Elle est indispensable à l'équipe. | | |
+inherent | adj | inhérent | | intrinsic | in-HER-ent | /ɪnˈherənt/ | description | The risks inherent in the job. | Les risques inhérents au métier. | | |
+innate | adj | inné | | natural | in-NATE | /ɪˈneɪt/ | caractère | An innate talent. | Un talent inné. | | |
+insightful | adj | perspicace / éclairant | | perceptive | IN-sight-ful | /ˈɪnsaɪtfəl/ | communication | An insightful comment. | Une remarque perspicace. | | |
+intricate | adj | complexe / détaillé | | complex | IN-tri-cate | /ˈɪntrɪkət/ | description | An intricate design. | Un motif complexe. | | |
+intrinsic | adj | intrinsèque | | inherent | in-TRIN-sic | /ɪnˈtrɪnzɪk/ | description | Its intrinsic value. | Sa valeur intrinsèque. | | |
+invaluable | adj | inestimable / précieux | | priceless | in-VAL-u-a-ble | /ɪnˈvæljuəbəl/ | description | Your help was invaluable. | Ton aide a été précieuse. | | ≠ invalide (= invalid) |
+irrelevant | adj | sans rapport / hors sujet | | | ir-REL-e-vant | /ɪˈreləvənt/ | communication | That's irrelevant. | Ça n'a rien à voir. | | |
+legitimate | adj | légitime / légal | | lawful | le-GIT-i-mate | /lɪˈdʒɪtəmət/ | travail | A legitimate question. | Une question légitime. | | |
+lenient | adj | indulgent / clément | | tolerant | LE-ni-ent | /ˈliːniənt/ | caractère | The judge was lenient. | Le juge a été clément. | | |
+lucid | adj | lucide / clair | | clear | LU-cid | /ˈluːsɪd/ | communication | A lucid explanation. | Une explication claire. | | |
+lucrative | adj | lucratif | | profitable | LU-cra-tive | /ˈluːkrətɪv/ | argent | A lucrative business. | Une affaire lucrative. | | |
+meticulous | adj | méticuleux | | thorough | me-TIC-u-lous | /məˈtɪkjələs/ | caractère | She's meticulous in her work. | Elle est méticuleuse dans son travail. | | |
+mundane | adj | banal / terre à terre | | ordinary | mun-DANE | /mʌnˈdeɪn/ | quotidien | Mundane tasks. | Des tâches banales. | | ≠ mondain (= society) |
+negligent | adj | négligent | | careless | NEG-li-gent | /ˈneɡlɪdʒənt/ | travail | The doctor was negligent. | Le médecin a été négligent. | | |
+notorious | adj | tristement célèbre / notoire | | infamous | no-TO-ri-ous | /noʊˈtɔːriəs/ | description | A notorious criminal. | Un criminel tristement célèbre. | | |
+obscure | adj | obscur / peu connu | | unknown | ob-SCURE | /əbˈskjʊr/ | description | An obscure poet. | Un poète méconnu. | | |
+ominous | adj | menaçant / inquiétant | | threatening | OM-i-nous | /ˈɑːmɪnəs/ | émotions; météo | Ominous clouds. | Des nuages menaçants. | | |
+overt | adj | manifeste / déclaré | | open | o-VERT | /oʊˈvɝːt/ | communication | Overt racism. | Un racisme déclaré. | | |
+paramount | adj | primordial / suprême | | vital | PAR-a-mount | /ˈperəmaʊnt/ | description | Safety is paramount. | La sécurité est primordiale. | | |
+pertinent | adj | pertinent | soutenu | relevant | PER-ti-nent | /ˈpɝːtənənt/ | communication | A pertinent question. | Une question pertinente. | | |
+pivotal | adj | crucial / déterminant | | key | PIV-o-tal | /ˈpɪvətəl/ | description | A pivotal moment. | Un moment déterminant. | | |
+plausible | adj | plausible / vraisemblable | | believable | PLAU-si-ble | /ˈplɑːzəbəl/ | communication | A plausible explanation. | Une explication plausible. | | |
+pragmatic | adj | pragmatique | | practical | prag-MAT-ic | /præɡˈmætɪk/ | caractère | A pragmatic approach. | Une approche pragmatique. | | |
+precarious | adj | précaire / instable | | unstable | pre-CAR-i-ous | /prɪˈkeriəs/ | argent | A precarious situation. | Une situation précaire. | | |
+predominant | adj | prédominant | | main | pre-DOM-i-nant | /prɪˈdɑːmɪnənt/ | description | The predominant colour is blue. | La couleur dominante est le bleu. | | |
+prestigious | adj | prestigieux | | | pres-TI-gious | /preˈstɪdʒəs/ | école | A prestigious university. | Une université prestigieuse. | | |
+profound | adj | profond | sens, effet | deep | pro-FOUND | /prəˈfaʊnd/ | émotions | A profound effect. | Un effet profond. | | |
+prolific | adj | prolifique | | | pro-LIF-ic | /prəˈlɪfɪk/ | loisirs | A prolific writer. | Un écrivain prolifique. | | |
+prominent | adj | éminent / proéminent | | important | PROM-i-nent | /ˈprɑːmɪnənt/ | personnes | A prominent politician. | Un homme politique en vue. | | |
+provocative | adj | provocateur / provocant | | | pro-VOC-a-tive | /prəˈvɑːkətɪv/ | communication | A provocative question. | Une question provocatrice. | | |
+prudent | adj | prudent / sage | soutenu | wise | PRU-dent | /ˈpruːdənt/ | caractère | A prudent decision. | Une décision sage. | | |
+rampant | adj | endémique / effréné | | widespread | RAM-pant | /ˈræmpənt/ | description | Rampant corruption. | Une corruption endémique. | | |
+reputable | adj | de bonne réputation / sérieux | | respected | REP-u-ta-ble | /ˈrepjətəbəl/ | travail | Use a reputable company. | Fais appel à une entreprise sérieuse. | | |
+resilient | adj | résilient / résistant | | tough | re-SIL-ient | /rɪˈzɪljənt/ | caractère | Children are resilient. | Les enfants sont résilients. | | |
+resolute | adj | résolu / déterminé | | determined | RES-o-lute | /ˈrezəluːt/ | caractère | A resolute leader. | Un dirigeant déterminé. | | |
+rigorous | adj | rigoureux | | thorough | RIG-or-ous | /ˈrɪɡɚəs/ | travail | Rigorous tests. | Des tests rigoureux. | | |
+robust | adj | robuste / solide | | sturdy | ro-BUST | /roʊˈbʌst/ | description | A robust economy. | Une économie solide. | | |
+ruthless | adj | impitoyable | | merciless | RUTH-less | /ˈruːθləs/ | caractère | A ruthless dictator. | Un dictateur impitoyable. | | |
+scarce | adj | rare / peu abondant | | rare | | /skers/ | nature | Water is scarce. | L'eau est rare. | | |
+sheer | adj | pur / total | | pure | | /ʃɪr/ | description | It was sheer luck. | C'était de la chance pure. | | |
+shrewd | adj | astucieux / avisé | | astute | | /ʃruːd/ | caractère | A shrewd move. | Un coup habile. | | |
+sluggish | adj | lent / mou | | slow | SLUG-gish | /ˈslʌɡɪʃ/ | argent; santé | The economy is sluggish. | L'économie tourne au ralenti. | | |
+sombre | adj | sombre / grave | | somber; gloomy | SOM-bre | /ˈsɑːmbɚ/ | émotions | A sombre mood. | Une ambiance grave. | | |
+sparse | adj | clairsemé / épars | | scattered | | /spɑːrs/ | description | Sparse vegetation. | Une végétation clairsemée. | | |
+stringent | adj | strict / rigoureux | | strict | STRIN-gent | /ˈstrɪndʒənt/ | travail | Stringent rules. | Des règles strictes. | | |
+substantial | adj | considérable / substantiel | | considerable | sub-STAN-tial | /səbˈstænʃəl/ | nombres | A substantial amount of money. | Une somme considérable. | | |
+succinct | adj | succinct / concis | | concise | suc-CINCT | /səkˈsɪŋkt/ | communication | A succinct summary. | Un résumé succinct. | | |
+susceptible | adj | sujet à / vulnérable | | vulnerable | sus-CEP-ti-ble | /səˈseptəbəl/ | santé | Susceptible to infection. | Sujet aux infections. | | ≠ susceptible (= touchy) |
+tangible | adj | tangible / concret | | concrete | TAN-gi-ble | /ˈtændʒəbəl/ | description | Tangible results. | Des résultats concrets. | | |
+tenacious | adj | tenace | | persistent | te-NA-cious | /təˈneɪʃəs/ | caractère | A tenacious opponent. | Un adversaire tenace. | | |
+tentative | adj | provisoire / hésitant | | provisional | TEN-ta-tive | /ˈtentətɪv/ | communication | A tentative agreement. | Un accord provisoire. | | ≠ tentative (= attempt) |
+turbulent | adj | turbulent / agité | | stormy | TUR-bu-lent | /ˈtɝːbjələnt/ | description | A turbulent period. | Une période agitée. | | |
+unanimous | adj | unanime | | | u-NAN-i-mous | /juˈnænɪməs/ | communication | A unanimous decision. | Une décision unanime. | | |
+unprecedented | adj | sans précédent | | | un-PREC-e-dent-ed | /ʌnˈpresɪdentɪd/ | description | An unprecedented crisis. | Une crise sans précédent. | | |
+viable | adj | viable | | feasible | VI-a-ble | /ˈvaɪəbəl/ | travail | A viable alternative. | Une alternative viable. | | |
+vigilant | adj | vigilant | | alert | VIG-i-lant | /ˈvɪdʒələnt/ | caractère | Stay vigilant. | Restez vigilants. | | |
+volatile | adj | instable / explosif | | unstable | VOL-a-tile | /ˈvɑːlətəl/ | argent; émotions | A volatile market. | Un marché instable. | | |
