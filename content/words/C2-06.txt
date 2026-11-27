@@ -1,0 +1,107 @@
+# C2 — lot 6 : noms rares (a → h)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+aberration | noun | aberration / anomalie | | anomaly | ab-er-RA-tion | /ˌæbəˈreɪʃən/ | description | A statistical aberration. | Une anomalie statistique. | | |
+accolade | noun | distinction / éloge | | honour | AC-co-lade | /ˈækəleɪd/ | travail | The highest accolade. | La plus haute distinction. | | ≠ accolade (= hug) |
+acquiescence | noun | acquiescement / consentement | | consent | ac-qui-ES-cence | /ˌækwiˈesəns/ | communication | Silent acquiescence. | Un consentement tacite. | | |
+acumen | noun | sens / flair | des affaires | shrewdness | AC-u-men | /ˈækjəmən/ | travail | Business acumen. | Le sens des affaires. | | |
+adage | noun | adage / dicton | | saying | AD-age | /ˈædɪdʒ/ | communication | As the old adage goes… | Comme dit le vieil adage… | | |
+admonition | noun | avertissement / remontrance | | warning | ad-mo-NI-tion | /ˌædməˈnɪʃən/ | communication | A gentle admonition. | Une douce remontrance. | | |
+affinity | noun | affinité | | rapport | af-FIN-i-ty | /əˈfɪnəti/ | personnes | An affinity with nature. | Une affinité avec la nature. | | |
+alacrity | noun | empressement / promptitude | | eagerness | a-LAC-ri-ty | /əˈlækrəti/ | caractère | She accepted with alacrity. | Elle a accepté avec empressement. | | |
+allure | noun | attrait / charme | | appeal | al-LURE | /əˈlʊr/ | description | The allure of fame. | L'attrait de la célébrité. | | ≠ allure (= pace) |
+ambivalence | noun | ambivalence | | uncertainty | am-BIV-a-lence | /æmˈbɪvələns/ | émotions | A sense of ambivalence. | Un sentiment d'ambivalence. | | |
+anathema | noun | abomination / anathème | | | a-NATH-e-ma | /əˈnæθəmə/ | émotions | Violence is anathema to him. | La violence lui fait horreur. | | |
+animosity | noun | animosité | | hostility | an-i-MOS-i-ty | /ˌænɪˈmɑːsəti/ | émotions | There's no animosity between us. | Il n'y a aucune animosité entre nous. | | |
+antagonism | noun | antagonisme / hostilité | | | an-TAG-o-ni-sm | /ænˈtæɡənɪzəm/ | personnes | Deep antagonism. | Un profond antagonisme. | | |
+antipathy | noun | antipathie | | dislike | an-TIP-a-thy | /ænˈtɪpəθi/ | émotions | Mutual antipathy. | Une antipathie réciproque. | | |
+apex | noun | sommet / apogée | | peak | A-pex | /ˈeɪpeks/ | description | At the apex of his career. | À l'apogée de sa carrière. | | |
+aplomb | noun | aplomb / assurance | | poise | a-PLOMB | /əˈplɑːm/ | caractère | She handled it with aplomb. | Elle s'en est tirée avec aplomb. | | |
+apparatus | noun | appareil / dispositif | | equipment | ap-pa-RAT-us | /ˌæpəˈrætəs/ | tech; travail | Breathing apparatus. | Un appareil respiratoire. | | |
+apprehension | noun | appréhension / arrestation | | anxiety | ap-pre-HEN-sion | /ˌæprɪˈhenʃən/ | émotions | A feeling of apprehension. | Un sentiment d'appréhension. | | |
+arbiter | noun | arbitre / juge | du goût | judge | AR-bi-ter | /ˈɑːrbɪtɚ/ | communication | An arbiter of taste. | Un arbitre des élégances. | | |
+ardour | noun | ardeur / ferveur | | ardor; passion | AR-dour | /ˈɑːrdɚ/ | émotions | Youthful ardour. | L'ardeur de la jeunesse. | | |
+artifice | noun | artifice / ruse | | trickery | AR-ti-fice | /ˈɑːrtɪfɪs/ | communication | Without artifice. | Sans artifice. | | |
+ascendancy | noun | ascendant / domination | | dominance | as-CEND-an-cy | /əˈsendənsi/ | communication | The party is in the ascendancy. | Le parti a le vent en poupe. | | |
+assent | noun | assentiment / accord | | approval | as-SENT | /əˈsent/ | communication | She nodded her assent. | Elle a acquiescé d'un signe de tête. | | |
+atonement | noun | expiation / réparation | | amends | a-TONE-ment | /əˈtoʊnmənt/ | émotions | An act of atonement. | Un acte d'expiation. | | |
+attrition | noun | usure / attrition | | erosion | at-TRI-tion | /əˈtrɪʃən/ | travail | A war of attrition. | Une guerre d'usure. | | |
+audacity | noun | audace / culot | | nerve | au-DAC-i-ty | /ɑːˈdæsəti/ | caractère | He had the audacity to ask. | Il a eu le culot de demander. | | |
+auspices | noun | égide / auspices | under the auspices of | | AUS-pi-ces | /ˈɑːspɪsɪz/ | travail | Under the auspices of the UN. | Sous l'égide de l'ONU. | | |
+avarice | noun | avarice / cupidité | | greed | AV-a-rice | /ˈævərɪs/ | caractère | Driven by avarice. | Poussé par la cupidité. | | |
+banter | noun | badinage / plaisanteries | | teasing | BAN-ter | /ˈbæntɚ/ | communication | Friendly banter. | Des plaisanteries amicales. | | |
+bastion | noun | bastion | | stronghold | BAS-tion | /ˈbæstʃən/ | communication | A bastion of tradition. | Un bastion de la tradition. | | |
+behest | noun | demande / injonction | at the behest of | request | be-HEST | /bɪˈhest/ | communication | At the behest of the king. | À la demande du roi. | | |
+bigotry | noun | sectarisme / intolérance | | intolerance | BIG-ot-ry | /ˈbɪɡətri/ | personnes | Racial bigotry. | L'intolérance raciale. | | |
+blasphemy | noun | blasphème | | | BLAS-phe-my | /ˈblæsfəmi/ | communication | Accused of blasphemy. | Accusé de blasphème. | | |
+bluster | noun | fanfaronnade / rodomontades | | bravado | BLUS-ter | /ˈblʌstɚ/ | communication | All bluster and no action. | Beaucoup de bruit pour rien. | | |
+bravado | noun | bravade / bravoure affichée | | bluster | bra-VA-do | /brəˈvɑːdoʊ/ | caractère | Teenage bravado. | La bravade adolescente. | | |
+brevity | noun | brièveté / concision | | conciseness | BREV-i-ty | /ˈbrevəti/ | communication | Brevity is the soul of wit. | La concision est l'âme de l'esprit. | | |
+bulwark | noun | rempart / bastion | | defence | BUL-wark | /ˈbʊlwɚk/ | communication | A bulwark against tyranny. | Un rempart contre la tyrannie. | | |
+cacophony | noun | cacophonie | | din | ca-COPH-o-ny | /kəˈkɑːfəni/ | description | A cacophony of car horns. | Une cacophonie de klaxons. | | |
+cadence | noun | cadence / intonation | | rhythm | CA-dence | /ˈkeɪdəns/ | communication | The cadence of her voice. | La cadence de sa voix. | | |
+camaraderie | noun | camaraderie | | friendship | cam-a-RA-de-rie | /ˌkɑːməˈrɑːdəri/ | personnes | The camaraderie of the team. | La camaraderie de l'équipe. | | |
+candour | noun | franchise / candeur | | candor; frankness | CAN-dour | /ˈkændɚ/ | caractère | I appreciate your candour. | J'apprécie ta franchise. | | ≠ candeur (= naivety) |
+caveat | noun | mise en garde / réserve | | warning | CAV-e-at | /ˈkæviæt/ | communication | One caveat, though. | Une réserve, toutefois. | | |
+chagrin | noun | dépit / contrariété | | annoyance | cha-GRIN | /ʃəˈɡrɪn/ | émotions | Much to his chagrin. | À son grand dépit. | | ≠ chagrin (= grief) |
+charlatan | noun | charlatan / imposteur | | fraud | CHAR-la-tan | /ˈʃɑːrlətən/ | personnes | He's a charlatan. | C'est un charlatan. | | |
+chasm | noun | gouffre / abîme | | gulf | CHA-sm | /ˈkæzəm/ | nature | A chasm between rich and poor. | Un gouffre entre riches et pauvres. | | |
+chicanery | noun | manigances / chicane | | trickery | chi-CA-ner-y | /ʃɪˈkeɪnəri/ | communication | Political chicanery. | Des manigances politiques. | | |
+clamour | noun | clameur / tollé | | clamor; outcry | CLAM-our | /ˈklæmɚ/ | communication | A clamour for reform. | Un tollé réclamant des réformes. | | |
+clemency | noun | clémence | | mercy | CLEM-en-cy | /ˈklemənsi/ | travail | A plea for clemency. | Un appel à la clémence. | | |
+cliché | noun | cliché / lieu commun | | platitude | cli-CHÉ | /kliˈʃeɪ/ | communication | It's a cliché, but it's true. | C'est un cliché, mais c'est vrai. | | |
+complicity | noun | complicité | dans un délit | | com-PLIC-i-ty | /kəmˈplɪsəti/ | travail | Complicity in the crime. | Complicité dans le crime. | | |
+compunction | noun | scrupule / remords | | qualm | com-PUNC-tion | /kəmˈpʌŋkʃən/ | émotions | He had no compunction about lying. | Il n'avait aucun scrupule à mentir. | | |
+conundrum | noun | casse-tête / énigme | | puzzle | co-NUN-drum | /kəˈnʌndrəm/ | communication | A real conundrum. | Un vrai casse-tête. | | |
+connoisseur | noun | connaisseur | | expert | con-nois-SEUR | /ˌkɑːnəˈsɝː/ | loisirs | A wine connoisseur. | Un connaisseur en vin. | | |
+consternation | noun | consternation | | dismay | con-ster-NA-tion | /ˌkɑːnstɚˈneɪʃən/ | émotions | To everyone's consternation. | À la consternation générale. | | |
+contrition | noun | contrition / repentir | | remorse | con-TRI-tion | /kənˈtrɪʃən/ | émotions | A show of contrition. | Une marque de repentir. | | |
+conviviality | noun | convivialité | | friendliness | con-viv-i-AL-i-ty | /kənˌvɪviˈæləti/ | personnes | The conviviality of the evening. | La convivialité de la soirée. | | |
+credence | noun | crédit / foi | give credence to | belief | CRE-dence | /ˈkriːdəns/ | communication | It gives credence to the theory. | Cela donne du crédit à la théorie. | | |
+culpability | noun | culpabilité | juridique | guilt | cul-pa-BIL-i-ty | /ˌkʌlpəˈbɪləti/ | travail | Admission of culpability. | Un aveu de culpabilité. | | |
+cynicism | noun | cynisme | | scepticism | CYN-i-ci-sm | /ˈsɪnɪsɪzəm/ | caractère | Political cynicism. | Le cynisme politique. | | |
+dearth | noun | rareté / disette | | lack | | /dɝːθ/ | description | A dearth of information. | Un manque d'informations. | | |
+debacle | noun | fiasco / débâcle | | fiasco | de-BA-cle | /deɪˈbɑːkəl/ | description | The election was a debacle. | L'élection a été une débâcle. | | |
+decorum | noun | bienséance / décorum | | propriety | de-CO-rum | /dɪˈkɔːrəm/ | caractère | A sense of decorum. | Le sens des convenances. | | |
+deference | noun | déférence / égard | | respect | DEF-er-ence | /ˈdefɚəns/ | personnes | Out of deference to her. | Par égard pour elle. | | |
+deluge | noun | déluge / avalanche | | flood | DEL-uge | /ˈdeljuːdʒ/ | météo; communication | A deluge of complaints. | Une avalanche de plaintes. | | |
+demeanour | noun | comportement / attitude | | demeanor; manner | de-MEAN-our | /dɪˈmiːnɚ/ | caractère | A calm demeanour. | Une attitude calme. | | |
+derision | noun | dérision / moquerie | | mockery | de-RI-sion | /dɪˈrɪʒən/ | communication | Met with derision. | Accueilli par des moqueries. | | |
+despondency | noun | abattement / découragement | | despair | de-SPOND-en-cy | /dɪˈspɑːndənsi/ | émotions | A mood of despondency. | Une humeur d'abattement. | | |
+detriment | noun | détriment / préjudice | | harm | DET-ri-ment | /ˈdetrɪmənt/ | description | To the detriment of his health. | Au détriment de sa santé. | | |
+diatribe | noun | diatribe | | tirade | DI-a-tribe | /ˈdaɪətraɪb/ | communication | A diatribe against the media. | Une diatribe contre les médias. | | |
+dichotomy | noun | dichotomie / opposition | | division | di-CHOT-o-my | /daɪˈkɑːtəmi/ | communication | A false dichotomy. | Une fausse alternative. | | |
+diligence | noun | assiduité / diligence | | hard work | DIL-i-gence | /ˈdɪlɪdʒəns/ | travail | Due diligence. | Une vérification préalable. | | |
+discord | noun | discorde / désaccord | | conflict | DIS-cord | /ˈdɪskɔːrd/ | personnes | Family discord. | La discorde familiale. | | |
+dissonance | noun | dissonance | | | DIS-so-nance | /ˈdɪsənəns/ | description | Cognitive dissonance. | La dissonance cognitive. | | |
+duplicity | noun | duplicité / fourberie | | deceit | du-PLIC-i-ty | /duˈplɪsəti/ | caractère | An act of duplicity. | Un acte de fourberie. | | |
+effrontery | noun | effronterie / culot | | nerve | ef-FRONT-er-y | /ɪˈfrʌntəri/ | caractère | She had the effrontery to complain. | Elle a eu le culot de se plaindre. | | |
+elation | noun | allégresse / exultation | | joy | e-LA-tion | /iˈleɪʃən/ | émotions | A feeling of elation. | Un sentiment d'allégresse. | | |
+eminence | noun | éminence / renommée | | prominence | EM-i-nence | /ˈemɪnəns/ | personnes | A scientist of great eminence. | Un scientifique très renommé. | | |
+enigma | noun | énigme | | mystery | e-NIG-ma | /ɪˈnɪɡmə/ | communication | He remains an enigma. | Il reste une énigme. | | |
+ennui | noun | ennui / lassitude | soutenu | boredom | en-NUI | /ɑːnˈwiː/ | émotions | A feeling of ennui. | Un sentiment de lassitude. | | |
+epiphany | noun | révélation / déclic | | revelation | e-PIPH-a-ny | /ɪˈpɪfəni/ | émotions | I had an epiphany. | J'ai eu une révélation. | | |
+equanimity | noun | sérénité / égalité d'humeur | | composure | e-qua-NIM-i-ty | /ˌekwəˈnɪməti/ | émotions | She accepted it with equanimity. | Elle l'a accepté avec sérénité. | | |
+erudition | noun | érudition | | learning | er-u-DI-tion | /ˌerʊˈdɪʃən/ | école | A man of great erudition. | Un homme d'une grande érudition. | | |
+euphoria | noun | euphorie | | elation | eu-PHO-ri-a | /juˈfɔːriə/ | émotions | A wave of euphoria. | Une vague d'euphorie. | | |
+exasperation | noun | exaspération | | | ex-as-per-A-tion | /ɪɡˌzæspəˈreɪʃən/ | émotions | He sighed with exasperation. | Il a soupiré d'exaspération. | | |
+exigency | noun | exigence / nécessité | soutenu | demand | EX-i-gen-cy | /ˈeksɪdʒənsi/ | travail | The exigencies of war. | Les impératifs de la guerre. | | |
+expediency | noun | opportunisme / commodité | | convenience | ex-PE-di-en-cy | /ɪkˈspiːdiənsi/ | communication | Political expediency. | L'opportunisme politique. | | |
+façade | noun | façade / apparence | | front | fa-ÇADE | /fəˈsɑːd/ | description | Behind a façade of calm. | Derrière une façade de calme. | | |
+fervour | noun | ferveur | | fervor; zeal | FER-vour | /ˈfɝːvɚ/ | émotions | Religious fervour. | La ferveur religieuse. | | |
+finesse | noun | finesse / doigté | | skill | fi-NESSE | /fɪˈnes/ | caractère | She handled it with finesse. | Elle s'en est occupée avec doigté. | | |
+flair | noun | flair / talent | | talent | | /fler/ | caractère | A flair for languages. | Un don pour les langues. | | |
+foible | noun | travers / petit défaut | | quirk | FOI-ble | /ˈfɔɪbəl/ | caractère | Everyone has their foibles. | Chacun a ses petits travers. | | |
+forbearance | noun | patience / indulgence | | tolerance | for-BEAR-ance | /fɔːrˈberəns/ | caractère | Thank you for your forbearance. | Merci pour votre indulgence. | | |
+fortitude | noun | courage / force d'âme | | resilience | FOR-ti-tude | /ˈfɔːrtɪtuːd/ | caractère | She showed great fortitude. | Elle a fait preuve d'une grande force d'âme. | | |
+furore | noun | tollé / scandale | | furor; outcry | fu-RO-re | /fjʊˈrɔːri/ | communication | The decision caused a furore. | La décision a provoqué un tollé. | | |
+gaffe | noun | gaffe / bévue | | blunder | | /ɡæf/ | communication | A diplomatic gaffe. | Une gaffe diplomatique. | | |
+gall | noun | culot / toupet | | nerve | | /ɡɑːl/ | caractère | He had the gall to ask for more. | Il a eu le toupet d'en redemander. | | |
+gamut | noun | gamme complète / registre | | range | GAM-ut | /ˈɡæmət/ | description | The whole gamut of emotions. | Toute la gamme des émotions. | | |
+glut | noun | surabondance / excédent | | surplus | | /ɡlʌt/ | argent | A glut of oil. | Une surabondance de pétrole. | | |
+grandeur | noun | grandeur / splendeur | | splendour | GRAN-deur | /ˈɡrændʒɚ/ | description | The grandeur of Versailles. | La splendeur de Versailles. | | |
+gravitas | noun | sérieux / poids | | seriousness | GRAV-i-tas | /ˈɡrævɪtæs/ | caractère | He lacks gravitas. | Il manque de poids. | | |
+guile | noun | ruse / astuce | | cunning | | /ɡaɪl/ | caractère | Without guile. | Sans malice. | | |
+hegemony | noun | hégémonie | | dominance | he-GEM-o-ny | /hɪˈdʒeməni/ | communication | Cultural hegemony. | L'hégémonie culturelle. | | |
+hiatus | noun | interruption / pause | | break | hi-A-tus | /haɪˈeɪtəs/ | temps | The band went on hiatus. | Le groupe a fait une pause. | | |
+histrionics | noun | comédie / cinéma | | melodrama | his-tri-ON-ics | /ˌhɪstriˈɑːnɪks/ | émotions | Spare me the histrionics. | Épargne-moi ton cinéma. | | |
+hubris | noun | démesure / orgueil | | arrogance | HU-bris | /ˈhjuːbrɪs/ | caractère | His hubris led to his downfall. | Son orgueil a causé sa chute. | | |

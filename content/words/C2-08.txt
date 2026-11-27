@@ -1,0 +1,109 @@
+# C2 — lot 8 : emprunts (latin, français, allemand) et adverbes rares
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+ad hoc | adj | ponctuel / improvisé | | improvised | | /ˌæd ˈhɑːk/ | travail | An ad hoc committee. | Un comité ponctuel. | | |
+bona fide | adj | authentique / de bonne foi | | genuine | | /ˌboʊnə ˈfaɪd/ | description | A bona fide expert. | Un véritable expert. | | |
+de facto | adj | de fait | | actual | | /ˌdeɪ ˈfæktoʊ/ | communication | The de facto leader. | Le dirigeant de fait. | | |
+per se | adv | en soi / à proprement parler | | as such | | /ˌpɝː ˈseɪ/ | communication | It's not illegal per se. | Ce n'est pas illégal en soi. | | |
+quid pro quo | noun | contrepartie / donnant-donnant | | trade-off | | /ˌkwɪd proʊ ˈkwoʊ/ | communication | It was a quid pro quo. | C'était du donnant-donnant. | | ≠ quiproquo (= misunderstanding) |
+status quo | noun | statu quo | | | | /ˌsteɪtəs ˈkwoʊ/ | communication | To maintain the status quo. | Maintenir le statu quo. | | |
+en masse | adv | en masse | | all together | | /ˌɑːn ˈmæs/ | personnes | They resigned en masse. | Ils ont démissionné en masse. | | |
+faux pas | noun | impair / gaffe | | blunder | | /ˌfoʊ ˈpɑː/ | communication | A social faux pas. | Un impair. | | |
+carte blanche | noun | carte blanche | | free hand | | /ˌkɑːrt ˈblɑːnʃ/ | travail | She was given carte blanche. | On lui a donné carte blanche. | | |
+deja vu | noun | impression de déjà-vu | | | | /ˌdeɪʒɑː ˈvuː/ | émotions | I had a feeling of deja vu. | J'avais une impression de déjà-vu. | | |
+raison d'etre | noun | raison d'être | | purpose | | /ˌreɪzɑːn ˈdetrə/ | émotions | Music is her raison d'etre. | La musique est sa raison d'être. | | |
+avant-garde | adj | avant-gardiste | | cutting-edge | | /ˌævɑːnt ˈɡɑːrd/ | loisirs | Avant-garde art. | L'art d'avant-garde. | | |
+cul-de-sac | noun | impasse | une rue | dead end | | /ˈkʌl də sæk/ | ville | They live in a quiet cul-de-sac. | Ils habitent une impasse tranquille. | | |
+fait accompli | noun | fait accompli | | | | /ˌfeɪt əˈkɑːmpliː/ | communication | Presented as a fait accompli. | Présenté comme un fait accompli. | | |
+laissez-faire | adj | non interventionniste / de laisser-faire | | hands-off | | /ˌleseɪ ˈfer/ | argent | A laissez-faire attitude. | Une attitude de laisser-faire. | | |
+coup de grace | noun | coup de grâce | | finishing blow | | /ˌkuː də ˈɡrɑːs/ | communication | It delivered the coup de grace. | Cela a porté le coup de grâce. | | |
+tour de force | noun | tour de force / prouesse | | feat | | /ˌtʊr də ˈfɔːrs/ | loisirs | Her performance was a tour de force. | Sa prestation fut un tour de force. | | |
+alter ego | noun | alter ego / double | | | | /ˌɔːltɚ ˈiːɡoʊ/ | personnes | Batman is Bruce Wayne's alter ego. | Batman est l'alter ego de Bruce Wayne. | | |
+ad nauseam | adv | jusqu'à l'écœurement / à n'en plus finir | | endlessly | | /ˌæd ˈnɑːziəm/ | communication | He repeated it ad nauseam. | Il l'a répété à n'en plus finir. | | |
+verbatim | adv | mot pour mot / textuellement | | word for word | ver-BA-tim | /vɝːˈbeɪtɪm/ | communication | He quoted it verbatim. | Il l'a cité mot pour mot. | | |
+inter alia | adv | entre autres | soutenu | among others | | /ˌɪntɚ ˈeɪliə/ | communication | It covers, inter alia, tax and law. | Il couvre, entre autres, la fiscalité et le droit. | | |
+prima facie | adj | de prime abord / à première vue | | apparent | | /ˌpraɪmə ˈfeɪʃə/ | travail | Prima facie evidence. | Un commencement de preuve. | | |
+vice versa | adv | vice versa / inversement | | conversely | | /ˌvaɪs ˈvɝːsə/ | communication | He helps her and vice versa. | Il l'aide et vice versa. | | |
+pro rata | adj | au prorata / proportionnel | | proportional | | /ˌproʊ ˈrɑːtə/ | argent | A pro rata salary. | Un salaire au prorata. | | |
+sine qua non | noun | condition sine qua non | | prerequisite | | /ˌsɪni kwɑː ˈnɑːn/ | travail | Experience is a sine qua non. | L'expérience est une condition indispensable. | | |
+magnum opus | noun | chef-d'œuvre / œuvre maîtresse | | masterpiece | | /ˌmæɡnəm ˈoʊpəs/ | loisirs | This novel is her magnum opus. | Ce roman est son œuvre maîtresse. | | |
+modus operandi | noun | mode opératoire | | method | | /ˌmoʊdəs ɑːpəˈrændi/ | travail | The killer's modus operandi. | Le mode opératoire du tueur. | | |
+zeitgeist | noun | air du temps / esprit de l'époque | | spirit of the age | ZEIT-geist | /ˈzaɪtɡaɪst/ | communication | It captures the zeitgeist. | Cela saisit l'air du temps. | | |
+angst | noun | angoisse existentielle | | anxiety | | /ɑːŋst/ | émotions | Teenage angst. | Le mal-être adolescent. | | |
+schadenfreude | noun | joie maligne | se réjouir du malheur d'autrui | | SCHA-den-freu-de | /ˈʃɑːdənfrɔɪdə/ | émotions | A touch of schadenfreude. | Une pointe de joie maligne. | | |
+kitsch | noun | kitsch / mauvais goût | | tackiness | | /kɪtʃ/ | loisirs | A shop full of kitsch. | Une boutique pleine de kitsch. | | |
+doppelganger | noun | sosie / double | | lookalike | DOP-pel-gang-er | /ˈdɑːpəlɡæŋɚ/ | personnes | I met my doppelganger. | J'ai croisé mon sosie. | | |
+hinterland | noun | arrière-pays | | backcountry | HIN-ter-land | /ˈhɪntɚlænd/ | nature | The rural hinterland. | L'arrière-pays rural. | | |
+rendezvous | noun | rendez-vous / lieu de rencontre | secret | meeting | REN-dez-vous | /ˈrɑːndeɪvuː/ | personnes | A secret rendezvous. | Un rendez-vous secret. | | |
+savoir-faire | noun | savoir-vivre / aisance | | tact | | /ˌsævwɑːr ˈfer/ | caractère | Social savoir-faire. | Le savoir-vivre. | | ≠ savoir-faire (= know-how) |
+cause celebre | noun | affaire retentissante | | | | /ˌkoʊz səˈlebrə/ | communication | The trial became a cause celebre. | Le procès est devenu une affaire retentissante. | | |
+nouveau riche | noun | nouveau riche / parvenu | | upstart | | /ˌnuːvoʊ ˈriːʃ/ | argent | The nouveau riche. | Les nouveaux riches. | | |
+inadvertently | adv | par inadvertance / par mégarde | | accidentally | in-ad-VER-tent-ly | /ˌɪnədˈvɝːtəntli/ | quotidien | I inadvertently deleted it. | Je l'ai supprimé par mégarde. | | |
+ostensibly | adv | en apparence / officiellement | | apparently | os-TEN-si-bly | /ɑːˈstensəbli/ | communication | Ostensibly, he was there on business. | Officiellement, il était là pour affaires. | | |
+irrevocably | adv | irrévocablement | | permanently | ir-REV-o-ca-bly | /ɪˈrevəkəbli/ | temps | Irrevocably changed. | Changé à tout jamais. | | |
+inexorably | adv | inexorablement | | relentlessly | in-EX-o-ra-bly | /ɪnˈeksɚəbli/ | temps | Prices are rising inexorably. | Les prix augmentent inexorablement. | | |
+categorically | adv | catégoriquement | soutenu | absolutely | cat-e-GOR-i-cal-ly | /ˌkætəˈɡɔːrɪkəli/ | communication | I categorically deny it. | Je le nie catégoriquement. | | |
+meticulously | adv | méticuleusement | | carefully | me-TIC-u-lous-ly | /məˈtɪkjələsli/ | travail | Meticulously planned. | Planifié méticuleusement. | | |
+painstakingly | adv | minutieusement / laborieusement | | carefully | PAINS-tak-ing-ly | /ˈpeɪnzteɪkɪŋli/ | travail | Painstakingly restored. | Minutieusement restauré. | | |
+unequivocally | adv | sans équivoque | | clearly | un-e-QUIV-o-cal-ly | /ˌʌnɪˈkwɪvəkəli/ | communication | She stated it unequivocally. | Elle l'a déclaré sans équivoque. | | |
+perennially | adv | perpétuellement / éternellement | | constantly | pe-REN-ni-al-ly | /pəˈreniəli/ | temps | Perennially popular. | Toujours populaire. | | |
+vicariously | adv | par procuration / indirectement | l'adverbe | indirectly | vi-CAR-i-ous-ly | /vaɪˈkeriəsli/ | émotions | Living vicariously through her children. | Vivre par procuration à travers ses enfants. | | |
+begrudgingly | adv | à contrecœur / de mauvaise grâce | | grudgingly | be-GRUDG-ing-ly | /bɪˈɡrʌdʒɪŋli/ | émotions | He begrudgingly agreed. | Il a accepté de mauvaise grâce. | | |
+inextricably | adv | inextricablement / indissociablement | | inseparably | in-ex-TRIC-a-bly | /ˌɪnɪkˈstrɪkəbli/ | description | Inextricably linked. | Indissociablement liés. | | |
+obliquely | adv | indirectement / de biais | | indirectly | o-BLIQUE-ly | /oʊˈbliːkli/ | communication | He referred obliquely to the scandal. | Il a fait indirectement allusion au scandale. | | |
+perfunctorily | adv | machinalement / pour la forme | | cursorily | per-FUNC-to-ri-ly | /pɚˈfʌŋktərəli/ | communication | He nodded perfunctorily. | Il a hoché la tête pour la forme. | | |
+posthumously | adv | à titre posthume | | | POST-hu-mous-ly | /ˈpɑːstʃəməsli/ | loisirs | Published posthumously. | Publié à titre posthume. | | |
+surreptitiously | adv | subrepticement / en douce | | secretly | sur-rep-TI-tious-ly | /ˌsɝːəpˈtɪʃəsli/ | description | She surreptitiously checked her phone. | Elle a regardé son téléphone en douce. | | |
+tacitly | adv | tacitement | | implicitly | TAC-it-ly | /ˈtæsɪtli/ | communication | They tacitly agreed. | Ils ont tacitement accepté. | | |
+unabashedly | adv | sans complexe / sans honte | | openly | un-a-BASH-ed-ly | /ˌʌnəˈbæʃɪdli/ | caractère | Unabashedly romantic. | Romantique sans complexe. | | |
+unreservedly | adv | sans réserve | | wholeheartedly | un-re-SERV-ed-ly | /ˌʌnrɪˈzɝːvɪdli/ | communication | I apologise unreservedly. | Je présente mes excuses sans réserve. | | |
+wittingly | adv | sciemment / en connaissance de cause | | knowingly | WIT-ting-ly | /ˈwɪtɪŋli/ | communication | Wittingly or unwittingly. | Sciemment ou non. | | |
+ruefully | adv | avec regret / d'un air contrit | | regretfully | RUE-ful-ly | /ˈruːfəli/ | émotions | She smiled ruefully. | Elle a souri d'un air contrit. | | |
+forthwith | adv | sur-le-champ / immédiatement | soutenu | immediately | forth-WITH | /ˌfɔːrθˈwɪθ/ | temps | Effective forthwith. | Avec effet immédiat. | | |
+heretofore | adv | jusqu'ici / jusqu'à présent | soutenu | until now | here-to-FORE | /ˌhɪrtəˈfɔːr/ | temps | A heretofore unknown fact. | Un fait jusqu'ici inconnu. | | |
+thereupon | adv | sur ce / là-dessus | soutenu | then | there-up-ON | /ˌðerəˈpɑːn/ | temps | Thereupon he left. | Sur ce, il est parti. | | |
+whence | adv | d'où | littéraire | from where | | /wens/ | grammaire | Return whence you came. | Retourne d'où tu viens. | | |
+whereupon | conj | sur quoi / après quoi | | after which | where-up-ON | /ˌwerəˈpɑːn/ | grammaire | He insulted her, whereupon she left. | Il l'a insultée, sur quoi elle est partie. | | |
+anew | adv | à nouveau / de nouveau | soutenu | again | a-NEW | /əˈnuː/ | temps | To start anew. | Repartir à zéro. | | |
+afresh | adv | à nouveau / de zéro | | from scratch | a-FRESH | /əˈfreʃ/ | temps | Let's start afresh. | Recommençons de zéro. | | |
+erstwhile | adj | ancien / d'autrefois | | former | ERST-while | /ˈɝːstwaɪl/ | temps | His erstwhile friend. | Son ancien ami. | | |
+nigh | adv | presque / proche | littéraire | almost | | /naɪ/ | temps | Well nigh impossible. | Pratiquement impossible. | | |
+assiduously | adv | assidûment | | diligently | as-SID-u-ous-ly | /əˈsɪdʒuəsli/ | travail | She worked assiduously. | Elle a travaillé assidûment. | | |
+judiciously | adv | judicieusement | | wisely | ju-DI-cious-ly | /dʒuˈdɪʃəsli/ | caractère | Use it judiciously. | Utilise-le judicieusement. | | |
+unwaveringly | adv | sans faillir / inébranlablement | | steadfastly | un-WA-ver-ing-ly | /ʌnˈweɪvɚɪŋli/ | caractère | She supported him unwaveringly. | Elle l'a soutenu sans faillir. | | |
+flippantly | adv | avec désinvolture | | casually | FLIP-pant-ly | /ˈflɪpəntli/ | communication | He answered flippantly. | Il a répondu avec désinvolture. | | |
+wryly | adv | avec ironie / d'un air désabusé | | ironically | WRY-ly | /ˈraɪli/ | communication | She smiled wryly. | Elle a souri avec ironie. | | |
+haphazardly | adv | au petit bonheur / n'importe comment | | randomly | hap-HAZ-ard-ly | /hæpˈhæzɚdli/ | description | Books piled haphazardly. | Des livres empilés n'importe comment. | | |
+impeccably | adv | impeccablement | | perfectly | im-PEC-ca-bly | /ɪmˈpekəbli/ | vêtements | Impeccably dressed. | Impeccablement habillé. | | |
+incessantly | adv | sans cesse / continuellement | | constantly | in-CES-sant-ly | /ɪnˈsesəntli/ | temps | The dog barked incessantly. | Le chien aboyait sans cesse. | | |
+irrefutably | adv | de manière irréfutable | | indisputably | ir-re-FUT-a-bly | /ˌɪrɪˈfjuːtəbli/ | communication | Irrefutably proven. | Prouvé de manière irréfutable. | | |
+palpably | adv | manifestement / visiblement | | obviously | PAL-pa-bly | /ˈpælpəbli/ | description | Palpably nervous. | Visiblement nerveux. | | |
+profusely | adv | abondamment / avec effusion | | abundantly | pro-FUSE-ly | /prəˈfjuːsli/ | émotions | He apologised profusely. | Il s'est confondu en excuses. | | |
+scrupulously | adv | scrupuleusement | | meticulously | SCRU-pu-lous-ly | /ˈskruːpjələsli/ | caractère | Scrupulously honest. | D'une honnêteté scrupuleuse. | | |
+sporadically | adv | sporadiquement / de façon irrégulière | | occasionally | spo-RAD-i-cal-ly | /spəˈrædɪkəli/ | temps | Fighting continued sporadically. | Les combats se sont poursuivis de façon sporadique. | | |
+vociferously | adv | bruyamment / avec véhémence | | loudly | vo-CIF-er-ous-ly | /voʊˈsɪfɚəsli/ | communication | They protested vociferously. | Ils ont protesté avec véhémence. | | |
+wistfully | adv | avec nostalgie / mélancoliquement | | longingly | WIST-ful-ly | /ˈwɪstfəli/ | émotions | She looked wistfully at the sea. | Elle regardait la mer avec nostalgie. | | |
+bemoan | verb | déplorer / se lamenter sur | | lament | be-MOAN | /bɪˈmoʊn/ | émotions | He bemoaned the lack of funding. | Il a déploré le manque de financement. | | |
+belie | verb | démentir / masquer | | contradict | be-LIE | /bɪˈlaɪ/ | description | Her smile belied her fear. | Son sourire masquait sa peur. | | |
+dither | verb | tergiverser / hésiter | | hesitate | DITH-er | /ˈdɪðɚ/ | caractère | Stop dithering and decide! | Arrête de tergiverser et décide-toi ! | | |
+embroil | verb | entraîner / impliquer | dans un conflit | involve | em-BROIL | /ɪmˈbrɔɪl/ | communication | Embroiled in a scandal. | Mêlé à un scandale. | | |
+encapsulate | verb | résumer / condenser | | sum up | en-CAP-su-late | /ɪnˈkæpsəleɪt/ | communication | This photo encapsulates the era. | Cette photo résume l'époque. | | |
+engender | verb | engendrer / susciter | | cause | en-GEN-der | /ɪnˈdʒendɚ/ | communication | It engendered distrust. | Cela a suscité la méfiance. | | |
+exude | verb | respirer / dégager | une qualité | radiate | ex-UDE | /ɪɡˈzuːd/ | caractère | She exudes confidence. | Elle respire la confiance. | | |
+fester | verb | s'envenimer / suppurer | | worsen | FES-ter | /ˈfestɚ/ | santé; émotions | Don't let resentment fester. | Ne laisse pas la rancœur s'envenimer. | | |
+flout | verb | bafouer / se moquer de | une règle | defy | | /flaʊt/ | travail | They flouted the rules. | Ils ont bafoué les règles. | | |
+hanker | verb | avoir très envie de | hanker after | crave | HAN-ker | /ˈhæŋkɚ/ | émotions | He hankers after fame. | Il rêve de célébrité. | | |
+obviate | verb | éviter / rendre inutile | soutenu | prevent | OB-vi-ate | /ˈɑːbvieɪt/ | travail | It obviates the need for surgery. | Cela évite de devoir opérer. | | |
+pervade | verb | imprégner / envahir | | permeate | per-VADE | /pɚˈveɪd/ | description | Fear pervaded the town. | La peur envahissait la ville. | | |
+quibble | verb | chicaner / ergoter | | nitpick | QUIB-ble | /ˈkwɪbəl/ | communication | Let's not quibble over details. | N'ergotons pas sur les détails. | | |
+rankle | verb | rester en travers de la gorge | | irk | RAN-kle | /ˈræŋkəl/ | émotions | His comment still rankles. | Sa remarque me reste en travers de la gorge. | | |
+smirk | verb | sourire d'un air suffisant | | | | /smɝːk/ | émotions | Stop smirking! | Arrête de sourire bêtement ! | | |
+wheedle | verb | enjôler / soutirer par la cajolerie | | coax | WHEE-dle | /ˈwiːdəl/ | communication | She wheedled money out of him. | Elle lui a soutiré de l'argent par la cajolerie. | | |
+wince | verb | grimacer / tressaillir | | flinch | | /wɪns/ | santé; émotions | He winced with pain. | Il a grimacé de douleur. | | |
+lambast | verb | éreinter / descendre en flammes | | slam | lam-BAST | /læmˈbæst/ | communication | Critics lambasted the film. | Les critiques ont descendu le film en flammes. | | |
+lampoon | verb | tourner en ridicule / caricaturer | | satirise | lam-POON | /læmˈpuːn/ | loisirs | He lampooned the president. | Il a caricaturé le président. | | |
+prevaricate | verb | biaiser / tergiverser | | equivocate | pre-VAR-i-cate | /prɪˈverɪkeɪt/ | communication | Stop prevaricating and answer. | Arrête de biaiser et réponds. | | |
+reprove | verb | réprouver / blâmer | | rebuke | re-PROVE | /rɪˈpruːv/ | communication | She gently reproved him. | Elle l'a doucement réprimandé. | | |
+skulk | verb | rôder / se cacher | | lurk | | /skʌlk/ | mouvement | Someone was skulking outside. | Quelqu'un rôdait dehors. | | |
+splurge | verb | faire une folie / claquer de l'argent | | splash out | | /splɝːdʒ/ | argent | We splurged on a nice dinner. | On a fait une folie pour un bon dîner. | | |
+squabble | verb | se chamailler | | bicker | SQUAB-ble | /ˈskwɑːbəl/ | famille | The kids squabbled all day. | Les enfants se sont chamaillés toute la journée. | | |
+cavort | verb | s'ébattre / gambader | | frolic | ca-VORT | /kəˈvɔːrt/ | mouvement | Children cavorting on the beach. | Des enfants qui s'ébattent sur la plage. | | |

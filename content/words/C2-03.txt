@@ -1,0 +1,81 @@
+# C2 — lot 3 : adjectifs rares (1)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+gaudy | adj | tape-à-l'œil / criard | | flashy | GAU-dy | /ˈɡɑːdi/ | description | Gaudy jewellery. | Des bijoux tape-à-l'œil. | | |
+haughty | adj | hautain / altier | | arrogant | HAUGH-ty | /ˈhɑːti/ | caractère | A haughty look. | Un regard hautain. | | |
+haphazard | adj | désordonné / fait au hasard | | random | hap-HAZ-ard | /hæpˈhæzɚd/ | description | A haphazard approach. | Une approche désordonnée. | | |
+harrowing | adj | déchirant / atroce | | distressing | HAR-row-ing | /ˈheroʊɪŋ/ | émotions | A harrowing experience. | Une expérience atroce. | | |
+flamboyant | adj | extravagant / flamboyant | | showy | flam-BOY-ant | /flæmˈbɔɪənt/ | caractère | A flamboyant character. | Un personnage haut en couleur. | | |
+frivolous | adj | frivole / futile | | silly | FRIV-o-lous | /ˈfrɪvələs/ | caractère | A frivolous lawsuit. | Un procès futile. | | |
+fastidious | adj | méticuleux / pointilleux | | fussy | fas-TID-i-ous | /fæˈstɪdiəs/ | caractère | He's fastidious about cleanliness. | Il est maniaque de la propreté. | | ≠ fastidieux (= tedious) |
+egalitarian | adj | égalitaire | | | e-gal-i-TAR-i-an | /ɪˌɡælɪˈteriən/ | communication | An egalitarian society. | Une société égalitaire. | | |
+enigmatic | adj | énigmatique | | mysterious | en-ig-MAT-ic | /ˌenɪɡˈmætɪk/ | description | An enigmatic smile. | Un sourire énigmatique. | | |
+exuberant | adj | exubérant / débordant | | lively | ex-U-ber-ant | /ɪɡˈzuːbɚənt/ | caractère | An exuberant child. | Un enfant exubérant. | | |
+dogmatic | adj | dogmatique | | rigid | dog-MAT-ic | /dɑːɡˈmætɪk/ | caractère | A dogmatic approach. | Une approche dogmatique. | | |
+devout | adj | fervent / pieux | | pious | de-VOUT | /dɪˈvaʊt/ | caractère | A devout Catholic. | Un catholique fervent. | | |
+incredulous | adj | incrédule | | disbelieving | in-CRED-u-lous | /ɪnˈkredʒələs/ | émotions | An incredulous look. | Un regard incrédule. | | |
+inept | adj | inepte / incompétent | | incompetent | in-EPT | /ɪˈnept/ | travail | An inept government. | Un gouvernement incompétent. | | |
+intrepid | adj | intrépide | | fearless | in-TREP-id | /ɪnˈtrepɪd/ | caractère | An intrepid explorer. | Un explorateur intrépide. | | |
+jovial | adj | jovial | | cheerful | JO-vi-al | /ˈdʒoʊviəl/ | caractère | A jovial host. | Un hôte jovial. | | |
+judicious | adj | judicieux | | wise | ju-DI-cious | /dʒuˈdɪʃəs/ | caractère | A judicious choice. | Un choix judicieux. | | |
+lax | adj | laxiste / relâché | | slack | | /læks/ | travail | Security was lax. | La sécurité était relâchée. | | |
+lofty | adj | noble / élevé / hautain | | high | LOF-ty | /ˈlɑːfti/ | description | Lofty ideals. | De nobles idéaux. | | |
+menial | adj | subalterne / ingrat | une tâche | | ME-ni-al | /ˈmiːniəl/ | travail | Menial jobs. | Des petits boulots ingrats. | | |
+morbid | adj | morbide | | macabre | MOR-bid | /ˈmɔːrbɪd/ | émotions | A morbid fascination. | Une fascination morbide. | | |
+nominal | adj | symbolique / nominal | | token | NOM-i-nal | /ˈnɑːmɪnəl/ | argent | A nominal fee. | Une somme symbolique. | | |
+opulent | adj | opulent / somptueux | | luxurious | OP-u-lent | /ˈɑːpjələnt/ | argent | An opulent palace. | Un palais somptueux. | | |
+perennial | adj | perpétuel / éternel / vivace | | constant | pe-REN-ni-al | /pəˈreniəl/ | temps; nature | A perennial problem. | Un problème récurrent. | | |
+placid | adj | placide / calme | | calm | PLAC-id | /ˈplæsɪd/ | caractère | A placid baby. | Un bébé placide. | | |
+pompous | adj | pompeux / prétentieux | | pretentious | POMP-ous | /ˈpɑːmpəs/ | caractère | A pompous speech. | Un discours pompeux. | | |
+preposterous | adj | grotesque / absurde | | absurd | pre-POS-ter-ous | /prɪˈpɑːstɚəs/ | description | A preposterous claim. | Une affirmation grotesque. | | |
+pristine | adj | immaculé / intact | | spotless | PRIS-tine | /ˈprɪstiːn/ | description | In pristine condition. | En parfait état. | | |
+punitive | adj | punitif / écrasant | | harsh | PU-ni-tive | /ˈpjuːnətɪv/ | argent | Punitive taxes. | Des impôts écrasants. | | |
+raucous | adj | bruyant / rauque | | loud | RAU-cous | /ˈrɑːkəs/ | description | Raucous laughter. | Des rires bruyants. | | |
+squalid | adj | sordide / misérable | | filthy | SQUAL-id | /ˈskwɑːlɪd/ | maison | Squalid living conditions. | Des conditions de vie sordides. | | |
+stoic | adj | stoïque | | | STO-ic | /ˈstoʊɪk/ | caractère | A stoic acceptance. | Une acceptation stoïque. | | |
+sullen | adj | maussade / renfrogné | | sulky | SUL-len | /ˈsʌlən/ | émotions | A sullen teenager. | Un ado renfrogné. | | |
+supple | adj | souple | | flexible | SUP-ple | /ˈsʌpəl/ | corps; sport | Supple leather. | Un cuir souple. | | |
+tacit | adj | tacite | | implicit | TAC-it | /ˈtæsɪt/ | communication | Tacit approval. | Un accord tacite. | | |
+vindictive | adj | vindicatif / rancunier | | vengeful | vin-DIC-tive | /vɪnˈdɪktɪv/ | caractère | A vindictive person. | Une personne rancunière. | | |
+wistful | adj | mélancolique / nostalgique | | nostalgic | WIST-ful | /ˈwɪstfəl/ | émotions | A wistful smile. | Un sourire mélancolique. | | |
+wry | adj | ironique / désabusé | | ironic | | /raɪ/ | communication | A wry smile. | Un sourire en coin. | | |
+insolent | adj | insolent | | rude | IN-so-lent | /ˈɪnsələnt/ | caractère | An insolent reply. | Une réponse insolente. | | |
+abject | adj | abject / extrême | misère, échec | wretched | AB-ject | /ˈæbdʒekt/ | description | Abject poverty. | La misère la plus noire. | | |
+abrasive | adj | abrasif / caustique | | harsh | a-BRA-sive | /əˈbreɪsɪv/ | caractère | An abrasive manner. | Des manières rugueuses. | | |
+acerbic | adj | acerbe / caustique | | sharp | a-CER-bic | /əˈsɝːbɪk/ | communication | An acerbic wit. | Un humour acerbe. | | |
+acrimonious | adj | acrimonieux / amer | | bitter | ac-ri-MO-ni-ous | /ˌækrɪˈmoʊniəs/ | personnes | An acrimonious divorce. | Un divorce amer. | | |
+adroit | adj | adroit / plein de doigté | | skilful | a-DROIT | /əˈdrɔɪt/ | caractère | An adroit politician. | Un politicien habile. | | |
+affable | adj | affable / aimable | | friendly | AF-fa-ble | /ˈæfəbəl/ | caractère | An affable host. | Un hôte affable. | | |
+aloof | adj | distant / réservé | | distant | a-LOOF | /əˈluːf/ | caractère | She seems aloof. | Elle semble distante. | | |
+ambivalent | adj | ambivalent / partagé | | mixed | am-BIV-a-lent | /æmˈbɪvələnt/ | émotions | I feel ambivalent about it. | Je suis partagé à ce sujet. | | |
+amenable | adj | disposé / ouvert | à une suggestion | willing | a-ME-na-ble | /əˈmiːnəbəl/ | caractère | He's amenable to change. | Il est ouvert au changement. | | |
+anachronistic | adj | anachronique | | outdated | a-nach-ro-NIS-tic | /əˌnækrəˈnɪstɪk/ | temps | An anachronistic law. | Une loi anachronique. | | |
+antiquated | adj | vieillot / dépassé | | outdated | AN-ti-quat-ed | /ˈæntɪkweɪtɪd/ | description | Antiquated equipment. | Un équipement dépassé. | | |
+apocryphal | adj | apocryphe / douteux | | dubious | a-POC-ry-phal | /əˈpɑːkrɪfəl/ | communication | An apocryphal story. | Une anecdote douteuse. | | |
+arcane | adj | obscur / ésotérique | | obscure | ar-CANE | /ɑːrˈkeɪn/ | description | Arcane rules. | Des règles obscures. | | |
+assiduous | adj | assidu / diligent | | diligent | as-SID-u-ous | /əˈsɪdʒuəs/ | travail | Assiduous research. | Des recherches assidues. | | |
+auspicious | adj | propice / de bon augure | | promising | aus-PI-cious | /ɑːˈspɪʃəs/ | description | An auspicious start. | Un début prometteur. | | |
+avaricious | adj | cupide / avare | | greedy | av-a-RI-cious | /ˌævəˈrɪʃəs/ | caractère | An avaricious landlord. | Un propriétaire cupide. | | |
+banal | adj | banal / insipide | | trite | ba-NAL | /bəˈnɑːl/ | description | A banal conversation. | Une conversation banale. | | |
+bellicose | adj | belliqueux | | aggressive | BEL-li-cose | /ˈbelɪkoʊs/ | caractère | Bellicose rhetoric. | Une rhétorique belliqueuse. | | |
+benign | adj | bénin / bienveillant | | harmless | be-NIGN | /bɪˈnaɪn/ | santé | A benign tumour. | Une tumeur bénigne. | | |
+beleaguered | adj | assiégé / en difficulté | | troubled | be-LEA-guered | /bɪˈliːɡɚd/ | travail | The beleaguered minister. | Le ministre en difficulté. | | |
+bombastic | adj | grandiloquent / ampoulé | | pompous | bom-BAS-tic | /bɑːmˈbæstɪk/ | communication | A bombastic speech. | Un discours ampoulé. | | |
+brazen | adj | effronté / éhonté | | shameless | BRA-zen | /ˈbreɪzən/ | caractère | A brazen lie. | Un mensonge éhonté. | | |
+brusque | adj | brusque / sec | | curt | | /brʌsk/ | communication | A brusque reply. | Une réponse sèche. | | |
+cantankerous | adj | grincheux / acariâtre | | grumpy | can-TAN-ker-ous | /kænˈtæŋkɚəs/ | caractère | A cantankerous old man. | Un vieil homme acariâtre. | | |
+capricious | adj | capricieux / changeant | | fickle | ca-PRI-cious | /kəˈprɪʃəs/ | caractère | Capricious weather. | Un temps capricieux. | | |
+caustic | adj | caustique / mordant | | biting | CAUS-tic | /ˈkɑːstɪk/ | communication | A caustic remark. | Une remarque mordante. | | |
+cavalier | adj | désinvolte | | offhand | cav-a-LIER | /ˌkævəˈlɪr/ | caractère | A cavalier attitude. | Une attitude désinvolte. | | ≠ cavalier (= rider) |
+circumspect | adj | circonspect / prudent | | cautious | CIR-cum-spect | /ˈsɝːkəmspekt/ | caractère | Be more circumspect. | Sois plus prudent. | | |
+cogent | adj | convaincant / solide | un argument | compelling | CO-gent | /ˈkoʊdʒənt/ | communication | A cogent argument. | Un argument solide. | | |
+complicit | adj | complice | | | com-PLIC-it | /kəmˈplɪsɪt/ | travail | Complicit in the fraud. | Complice de la fraude. | | |
+congenial | adj | agréable / sympathique | | pleasant | con-GE-ni-al | /kənˈdʒiːniəl/ | personnes | A congenial atmosphere. | Une ambiance sympathique. | | |
+contrite | adj | contrit / repentant | | remorseful | con-TRITE | /kənˈtraɪt/ | émotions | A contrite apology. | Des excuses contrites. | | |
+convoluted | adj | alambiqué / compliqué | | complicated | CON-vo-lut-ed | /ˈkɑːnvəluːtɪd/ | communication | A convoluted explanation. | Une explication alambiquée. | | |
+copious | adj | copieux / abondant | | abundant | CO-pi-ous | /ˈkoʊpiəs/ | description | Copious notes. | Des notes abondantes. | | |
+cursory | adj | superficiel / rapide | un coup d'œil | quick | CUR-so-ry | /ˈkɝːsəri/ | description | A cursory glance. | Un rapide coup d'œil. | | |
+decrepit | adj | décrépit / délabré | | dilapidated | de-CREP-it | /dɪˈkrepɪt/ | description | A decrepit building. | Un bâtiment délabré. | | |
+deferential | adj | déférent / respectueux | | respectful | def-er-EN-tial | /ˌdefəˈrenʃəl/ | caractère | A deferential tone. | Un ton déférent. | | |
+deleterious | adj | nocif / délétère | | harmful | del-e-TE-ri-ous | /ˌdeləˈtɪriəs/ | santé | Deleterious effects. | Des effets nocifs. | | |
+demure | adj | réservé / modeste | | modest | de-MURE | /dɪˈmjʊr/ | caractère | A demure smile. | Un sourire réservé. | | |
+derelict | adj | à l'abandon / délabré | | abandoned | DER-e-lict | /ˈderəlɪkt/ | ville | A derelict factory. | Une usine à l'abandon. | | |

@@ -1,0 +1,107 @@
+# C2 — lot 1 : verbes rares et littéraires (1)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+reminisce | verb | évoquer des souvenirs | | look back | rem-i-NISCE | /ˌremɪˈnɪs/ | émotions | We reminisced about our school days. | Nous avons évoqué nos années d'école. | | |
+renounce | verb | renoncer à / abjurer | soutenu | give up | re-NOUNCE | /rɪˈnaʊns/ | communication | He renounced his title. | Il a renoncé à son titre. | | |
+replenish | verb | réapprovisionner / remplir | | refill | re-PLEN-ish | /rɪˈplenɪʃ/ | shopping | Replenish the stocks. | Réapprovisionne les stocks. | | |
+repress | verb | réprimer / refouler | | suppress | re-PRESS | /rɪˈpres/ | émotions | Repressed anger. | Une colère refoulée. | | |
+reprimand | verb | réprimander / blâmer | officiellement | rebuke | REP-ri-mand | /ˈreprɪmænd/ | travail | He was reprimanded by his boss. | Il a été réprimandé par son chef. | | |
+resonate | verb | résonner / trouver un écho | | | RES-o-nate | /ˈrezəneɪt/ | émotions | His words resonated with voters. | Ses paroles ont trouvé un écho chez les électeurs. | | |
+revamp | verb | remanier / moderniser | | overhaul | re-VAMP | /riːˈvæmp/ | travail | They revamped the website. | Ils ont refait le site web. | | |
+revere | verb | révérer / vénérer | | worship | re-VERE | /rɪˈvɪr/ | émotions | He is revered as a hero. | Il est vénéré comme un héros. | | |
+rummage | verb | fouiller / farfouiller | | search | RUM-mage | /ˈrʌmɪdʒ/ | maison | She rummaged in her bag. | Elle a fouillé dans son sac. | | |
+salvage | verb | sauver / récupérer | | rescue | SAL-vage | /ˈsælvɪdʒ/ | quotidien | They salvaged what they could. | Ils ont récupéré ce qu'ils ont pu. | | |
+savour | verb | savourer | | savor; relish | SA-vour | /ˈseɪvɚ/ | nourriture; émotions | Savour the moment. | Savoure l'instant. | | |
+scold | verb | gronder / réprimander | | tell off | | /skoʊld/ | famille | She scolded the children. | Elle a grondé les enfants. | | |
+scrap | verb | abandonner / mettre au rebut | | drop | | /skræp/ | travail | They scrapped the project. | Ils ont abandonné le projet. | | |
+shatter | verb | voler en éclats / briser | | smash | SHAT-ter | /ˈʃætɚ/ | émotions | The glass shattered. | Le verre a volé en éclats. | | |
+skew | verb | fausser / biaiser | | distort | | /skjuː/ | nombres | The results were skewed. | Les résultats ont été faussés. | | |
+soar | verb | monter en flèche / planer | | rocket | | /sɔːr/ | nombres; nature | Prices soared. | Les prix ont flambé. | | |
+spur | verb | stimuler / pousser | | encourage | | /spɝː/ | travail | Success spurred him on. | Le succès l'a poussé à continuer. | | |
+squander | verb | gaspiller / dilapider | | waste | SQUAN-der | /ˈskwɑːndɚ/ | argent | He squandered his fortune. | Il a dilapidé sa fortune. | | |
+stagger | verb | tituber / échelonner / stupéfier | | | STAG-ger | /ˈstæɡɚ/ | mouvement | He staggered home. | Il est rentré en titubant. | | |
+stem | verb | endiguer / enrayer | | stop | | /stem/ | santé | To stem the flow of refugees. | Pour endiguer l'afflux de réfugiés. | | |
+stifle | verb | étouffer / réprimer | | suppress | STI-fle | /ˈstaɪfəl/ | émotions | She stifled a yawn. | Elle a réprimé un bâillement. | | |
+subdue | verb | maîtriser / soumettre | | overpower | sub-DUE | /səbˈduː/ | communication | Police subdued the attacker. | La police a maîtrisé l'agresseur. | | |
+succumb | verb | succomber / céder | | give in | suc-CUMB | /səˈkʌm/ | santé; émotions | He succumbed to temptation. | Il a succombé à la tentation. | | |
+summon | verb | convoquer / rassembler | | call | SUM-mon | /ˈsʌmən/ | travail | She was summoned to the office. | Elle a été convoquée au bureau. | | |
+surmount | verb | surmonter | soutenu | overcome | sur-MOUNT | /sɚˈmaʊnt/ | émotions | They surmounted every obstacle. | Ils ont surmonté tous les obstacles. | | |
+swindle | verb | escroquer | | con | SWIN-dle | /ˈswɪndəl/ | argent | He swindled old people. | Il escroquait des personnes âgées. | | |
+tarnish | verb | ternir | une réputation | stain | TAR-nish | /ˈtɑːrnɪʃ/ | communication | The scandal tarnished his image. | Le scandale a terni son image. | | |
+thwart | verb | contrecarrer / déjouer | | foil | | /θwɔːrt/ | communication | Police thwarted the plot. | La police a déjoué le complot. | | |
+topple | verb | renverser / basculer | | overthrow | TOP-ple | /ˈtɑːpəl/ | communication | The regime was toppled. | Le régime a été renversé. | | |
+transcend | verb | transcender / dépasser | | go beyond | tran-SCEND | /trænˈsend/ | description | Music transcends borders. | La musique transcende les frontières. | | |
+unveil | verb | dévoiler / inaugurer | | reveal | un-VEIL | /ʌnˈveɪl/ | communication | They unveiled the new model. | Ils ont dévoilé le nouveau modèle. | | |
+uproot | verb | déraciner | | | up-ROOT | /ʌpˈruːt/ | nature; famille | The storm uprooted trees. | La tempête a déraciné des arbres. | | |
+usurp | verb | usurper | | seize | u-SURP | /juˈsɝːp/ | communication | He usurped the throne. | Il a usurpé le trône. | | |
+vent | verb | décharger / exprimer | sa colère | express | | /vent/ | émotions | He vented his anger on me. | Il a passé sa colère sur moi. | | |
+wane | verb | décliner / faiblir | | fade | | /weɪn/ | description | His popularity is waning. | Sa popularité décline. | | |
+weave | verb | tisser / se faufiler | | | | /wiːv/ | mouvement | He wove through the traffic. | Il s'est faufilé dans la circulation. | | |
+wither | verb | se faner / dépérir | | wilt | WITH-er | /ˈwɪðɚ/ | nature | The flowers withered. | Les fleurs se sont fanées. | | |
+abate | verb | diminuer / s'apaiser | soutenu | subside | a-BATE | /əˈbeɪt/ | météo | The storm abated. | La tempête s'est apaisée. | | |
+abdicate | verb | abdiquer / se décharger | | | AB-di-cate | /ˈæbdɪkeɪt/ | communication | The king abdicated. | Le roi a abdiqué. | | |
+abhor | verb | abhorrer / avoir horreur de | | loathe | ab-HOR | /əbˈhɔːr/ | émotions | I abhor violence. | J'ai horreur de la violence. | | |
+absolve | verb | absoudre / disculper | | clear | ab-SOLVE | /əbˈzɑːlv/ | travail | He was absolved of all blame. | Il a été lavé de tout soupçon. | | |
+abstain | verb | s'abstenir | voter, boire | refrain | ab-STAIN | /əbˈsteɪn/ | communication | Three members abstained. | Trois membres se sont abstenus. | | |
+acquiesce | verb | acquiescer / consentir | | agree | ac-qui-ESCE | /ˌækwiˈes/ | communication | She reluctantly acquiesced. | Elle a consenti à contrecœur. | | |
+admonish | verb | admonester / réprimander | | reprimand | ad-MON-ish | /ədˈmɑːnɪʃ/ | communication | He admonished her for lying. | Il l'a admonestée pour avoir menti. | | |
+alienate | verb | s'aliéner / éloigner | | estrange | A-li-en-ate | /ˈeɪliəneɪt/ | personnes | He alienated his friends. | Il s'est mis ses amis à dos. | | |
+allay | verb | apaiser / dissiper | des craintes | ease | al-LAY | /əˈleɪ/ | émotions | To allay fears. | Pour apaiser les craintes. | | |
+ameliorate | verb | améliorer | soutenu | improve | a-MEL-io-rate | /əˈmiːljəreɪt/ | travail | Measures to ameliorate poverty. | Des mesures pour améliorer la situation des pauvres. | | |
+annul | verb | annuler | un mariage, un contrat | cancel | an-NUL | /əˈnʌl/ | famille; travail | The marriage was annulled. | Le mariage a été annulé. | | |
+arbitrate | verb | arbitrer | | mediate | AR-bi-trate | /ˈɑːrbɪtreɪt/ | travail | A judge will arbitrate. | Un juge arbitrera. | | |
+assuage | verb | apaiser / calmer | soutenu | ease | as-SUAGE | /əˈsweɪdʒ/ | émotions | To assuage his guilt. | Pour apaiser sa culpabilité. | | |
+attest | verb | attester / témoigner | | confirm | at-TEST | /əˈtest/ | communication | I can attest to his honesty. | Je peux témoigner de son honnêteté. | | |
+beguile | verb | séduire / charmer | | charm | be-GUILE | /bɪˈɡaɪl/ | émotions | She was beguiled by his charm. | Elle a été séduite par son charme. | | |
+belittle | verb | rabaisser / dénigrer | | | be-LIT-tle | /bɪˈlɪtl̩/ | personnes | Don't belittle her efforts. | Ne rabaisse pas ses efforts. | | |
+berate | verb | réprimander vertement | | scold | be-RATE | /bɪˈreɪt/ | communication | He berated the waiter. | Il a passé un savon au serveur. | | |
+besiege | verb | assiéger / harceler | | | be-SIEGE | /bɪˈsiːdʒ/ | communication | Besieged by journalists. | Assailli par les journalistes. | | |
+bequeath | verb | léguer | | leave | be-QUEATH | /bɪˈkwiːð/ | famille; argent | He bequeathed his house to her. | Il lui a légué sa maison. | | |
+burgeon | verb | se développer rapidement / bourgeonner | | flourish | BUR-geon | /ˈbɝːdʒən/ | argent | A burgeoning industry. | Une industrie en plein essor. | | |
+cajole | verb | enjôler / amadouer | | coax | ca-JOLE | /kəˈdʒoʊl/ | communication | She cajoled him into coming. | Elle l'a amadoué pour qu'il vienne. | | |
+capitulate | verb | capituler | | surrender | ca-PIT-u-late | /kəˈpɪtʃəleɪt/ | communication | They finally capitulated. | Ils ont fini par capituler. | | |
+castigate | verb | fustiger / critiquer sévèrement | | criticise | CAS-ti-gate | /ˈkæstɪɡeɪt/ | communication | The report castigates the government. | Le rapport fustige le gouvernement. | | |
+chastise | verb | réprimander / châtier | | | chas-TISE | /tʃæsˈtaɪz/ | communication | He chastised his staff. | Il a réprimandé son personnel. | | |
+coalesce | verb | s'unir / fusionner | | merge | co-a-LESCE | /ˌkoʊəˈles/ | communication | The groups coalesced. | Les groupes se sont unis. | | |
+commandeer | verb | réquisitionner | | seize | com-man-DEER | /ˌkɑːmənˈdɪr/ | transports | Police commandeered a car. | La police a réquisitionné une voiture. | | |
+commiserate | verb | compatir | | sympathise | com-MIS-er-ate | /kəˈmɪzəreɪt/ | émotions | I commiserated with her. | J'ai compati à sa peine. | | |
+concoct | verb | concocter / inventer | | invent | con-COCT | /kənˈkɑːkt/ | communication | He concocted an excuse. | Il a inventé une excuse. | | |
+condescend | verb | condescendre / daigner | | patronise | con-de-SCEND | /ˌkɑːndɪˈsend/ | caractère | Don't condescend to me. | Ne me prends pas de haut. | | |
+construe | verb | interpréter | soutenu | interpret | con-STRUE | /kənˈstruː/ | communication | It could be construed as a threat. | Ça pourrait être interprété comme une menace. | | |
+contravene | verb | enfreindre / contrevenir à | | break | con-tra-VENE | /ˌkɑːntrəˈviːn/ | travail | It contravenes the law. | Cela enfreint la loi. | | |
+convalesce | verb | se rétablir / être en convalescence | | recover | con-va-LESCE | /ˌkɑːnvəˈles/ | santé | She's convalescing at home. | Elle est en convalescence chez elle. | | |
+curtail | verb | restreindre / écourter | | cut short | cur-TAIL | /kɝːˈteɪl/ | travail | Spending was curtailed. | Les dépenses ont été restreintes. | | |
+debase | verb | avilir / dévaloriser | | degrade | de-BASE | /dɪˈbeɪs/ | communication | It debases the language. | Cela avilit la langue. | | |
+debilitate | verb | affaiblir / débiliter | | weaken | de-BIL-i-tate | /dɪˈbɪlɪteɪt/ | santé | A debilitating illness. | Une maladie invalidante. | | |
+decry | verb | décrier / dénoncer | | condemn | de-CRY | /dɪˈkraɪ/ | communication | Critics decried the decision. | Les critiques ont décrié la décision. | | |
+deface | verb | dégrader / barbouiller | | vandalise | de-FACE | /dɪˈfeɪs/ | ville | The statue was defaced. | La statue a été dégradée. | | |
+defame | verb | diffamer | | slander | de-FAME | /dɪˈfeɪm/ | communication | He sued them for defaming him. | Il les a poursuivis pour diffamation. | | |
+delineate | verb | délimiter / exposer | | outline | de-LIN-e-ate | /dɪˈlɪnieɪt/ | travail | The report delineates the plan. | Le rapport expose le plan. | | |
+demean | verb | rabaisser / avilir | | degrade | de-MEAN | /dɪˈmiːn/ | émotions | A demeaning job. | Un travail dégradant. | | |
+denigrate | verb | dénigrer | | belittle | DEN-i-grate | /ˈdenɪɡreɪt/ | communication | Don't denigrate his work. | Ne dénigre pas son travail. | | |
+deride | verb | tourner en dérision / railler | | mock | de-RIDE | /dɪˈraɪd/ | communication | His ideas were derided. | Ses idées ont été tournées en dérision. | | |
+desecrate | verb | profaner | | violate | DES-e-crate | /ˈdesɪkreɪt/ | communication | Graves were desecrated. | Des tombes ont été profanées. | | |
+deviate | verb | dévier / s'écarter | | depart | DE-vi-ate | /ˈdiːvieɪt/ | travail | Don't deviate from the plan. | Ne t'écarte pas du plan. | | |
+digress | verb | faire une digression | | wander | di-GRESS | /daɪˈɡres/ | communication | Sorry, I digress. | Pardon, je m'égare. | | |
+disavow | verb | désavouer / renier | | deny | dis-a-VOW | /ˌdɪsəˈvaʊ/ | communication | He disavowed the statement. | Il a désavoué la déclaration. | | |
+discredit | verb | discréditer | | | dis-CRED-it | /dɪsˈkredɪt/ | communication | They tried to discredit him. | Ils ont essayé de le discréditer. | | |
+disdain | verb | dédaigner | | scorn | dis-DAIN | /dɪsˈdeɪn/ | émotions | She disdains fast food. | Elle dédaigne la restauration rapide. | | |
+disparage | verb | dénigrer / déprécier | soutenu | belittle | dis-PAR-age | /dɪˈsperɪdʒ/ | communication | He disparaged his rivals. | Il a dénigré ses rivaux. | | |
+dissipate | verb | se dissiper / dilapider | | disperse | DIS-si-pate | /ˈdɪsɪpeɪt/ | description | The fog dissipated. | Le brouillard s'est dissipé. | | |
+divulge | verb | divulguer | | reveal | di-VULGE | /daɪˈvʌldʒ/ | communication | He refused to divulge his sources. | Il a refusé de divulguer ses sources. | | |
+dupe | verb | duper / berner | | trick | | /duːp/ | communication | They were duped into paying. | On les a dupés pour qu'ils paient. | | |
+eclipse | verb | éclipser | | overshadow | e-CLIPSE | /ɪˈklɪps/ | description | Her success eclipsed his. | Son succès a éclipsé le sien. | | |
+efface | verb | effacer | soutenu | erase | ef-FACE | /ɪˈfeɪs/ | description | Time effaced the inscription. | Le temps a effacé l'inscription. | | |
+elucidate | verb | élucider / éclaircir | | explain | e-LU-ci-date | /ɪˈluːsɪdeɪt/ | communication | Could you elucidate? | Pourriez-vous éclaircir ce point ? | | |
+emanate | verb | émaner / provenir | | come from | EM-a-nate | /ˈeməneɪt/ | description | A smell emanated from the kitchen. | Une odeur émanait de la cuisine. | | |
+embezzle | verb | détourner des fonds | | | em-BEZ-zle | /ɪmˈbezəl/ | argent | He embezzled company money. | Il a détourné l'argent de l'entreprise. | | |
+encroach | verb | empiéter | | intrude | en-CROACH | /ɪnˈkroʊtʃ/ | ville | Cities encroach on farmland. | Les villes empiètent sur les terres agricoles. | | |
+endear | verb | se faire aimer / rendre cher | | | en-DEAR | /ɪnˈdɪr/ | émotions | His honesty endeared him to voters. | Son honnêteté l'a rendu sympathique aux électeurs. | | |
+enthral | verb | captiver / envoûter | | enthrall; captivate | en-THRAL | /ɪnˈθrɑːl/ | loisirs | The audience was enthralled. | Le public était captivé. | | |
+enunciate | verb | articuler / énoncer | | pronounce | e-NUN-ci-ate | /ɪˈnʌnsieɪt/ | communication | Please enunciate clearly. | Articule bien, s'il te plaît. | | |
+epitomise | verb | incarner / être l'exemple même de | | epitomize; embody | e-PIT-o-mise | /ɪˈpɪtəmaɪz/ | description | She epitomises elegance. | Elle incarne l'élégance. | | |
+equivocate | verb | tergiverser / user de faux-fuyants | | hedge | e-QUIV-o-cate | /ɪˈkwɪvəkeɪt/ | communication | Stop equivocating! | Arrête de tergiverser ! | | |
+eschew | verb | éviter / s'abstenir de | soutenu | avoid | es-CHEW | /ɪsˈtʃuː/ | caractère | He eschews publicity. | Il fuit la publicité. | | |
+espouse | verb | épouser / adopter | une cause | support | es-POUSE | /ɪˈspaʊz/ | communication | She espoused feminism. | Elle a embrassé la cause féministe. | | |
+exalt | verb | exalter / glorifier | | praise | ex-ALT | /ɪɡˈzɑːlt/ | communication | Poems exalting nature. | Des poèmes qui exaltent la nature. | | |
+exasperate | verb | exaspérer | | infuriate | ex-AS-per-ate | /ɪɡˈzæspəreɪt/ | émotions | His attitude exasperates me. | Son attitude m'exaspère. | | |
+excavate | verb | fouiller / creuser | | dig | EX-ca-vate | /ˈekskəveɪt/ | école | Archaeologists excavated the site. | Les archéologues ont fouillé le site. | | |

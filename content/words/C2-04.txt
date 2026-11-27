@@ -1,0 +1,77 @@
+# C2 — lot 4 : adjectifs rares (2)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+desultory | adj | décousu / sans conviction | | half-hearted | DES-ul-to-ry | /ˈdesəltɔːri/ | communication | A desultory conversation. | Une conversation décousue. | | |
+diffident | adj | timide / qui manque d'assurance | | shy | DIF-fi-dent | /ˈdɪfɪdənt/ | caractère | A diffident young man. | Un jeune homme réservé. | | |
+disconsolate | adj | inconsolable / désespéré | | dejected | dis-CON-so-late | /dɪsˈkɑːnsələt/ | émotions | The fans were disconsolate. | Les supporters étaient inconsolables. | | |
+discordant | adj | discordant / dissonant | | | dis-COR-dant | /dɪˈskɔːrdənt/ | description | A discordant note. | Une note discordante. | | |
+disingenuous | adj | hypocrite / de mauvaise foi | | insincere | dis-in-GEN-u-ous | /ˌdɪsɪnˈdʒenjuəs/ | caractère | A disingenuous answer. | Une réponse de mauvaise foi. | | |
+disparate | adj | disparate | | varied | DIS-pa-rate | /ˈdɪspərət/ | description | Disparate groups. | Des groupes disparates. | | |
+dispassionate | adj | impartial / dépassionné | | objective | dis-PAS-sion-ate | /dɪsˈpæʃənət/ | communication | A dispassionate analysis. | Une analyse impartiale. | | |
+docile | adj | docile | | obedient | DOC-ile | /ˈdɑːsəl/ | animaux; caractère | A docile horse. | Un cheval docile. | | |
+droll | adj | drôle / cocasse | ironique | amusing | | /droʊl/ | caractère | A droll sense of humour. | Un humour pince-sans-rire. | | |
+ebullient | adj | exubérant / débordant d'enthousiasme | | exuberant | e-BUL-lient | /ɪˈbʊljənt/ | caractère | An ebullient mood. | Une humeur débordante. | | |
+eclectic | adj | éclectique | | varied | ec-LEC-tic | /ɪˈklektɪk/ | loisirs | Eclectic tastes in music. | Des goûts musicaux éclectiques. | | |
+efficacious | adj | efficace | soutenu, un remède | effective | ef-fi-CA-cious | /ˌefɪˈkeɪʃəs/ | santé | An efficacious treatment. | Un traitement efficace. | | |
+effusive | adj | expansif / démonstratif | | gushing | ef-FU-sive | /ɪˈfjuːsɪv/ | émotions | Effusive praise. | Des éloges dithyrambiques. | | |
+egregious | adj | flagrant / énorme | une erreur | shocking | e-GRE-gious | /ɪˈɡriːdʒəs/ | description | An egregious error. | Une erreur flagrante. | | |
+emaciated | adj | émacié / décharné | | gaunt | e-MA-ci-at-ed | /ɪˈmeɪsieɪtɪd/ | santé | An emaciated dog. | Un chien décharné. | | |
+ephemeral | adj | éphémère | | short-lived | e-PHEM-er-al | /ɪˈfemɚəl/ | temps | Fame is ephemeral. | La gloire est éphémère. | | |
+erroneous | adj | erroné | | wrong | er-RO-ne-ous | /ɪˈroʊniəs/ | communication | An erroneous assumption. | Une hypothèse erronée. | | |
+erudite | adj | érudit | | learned | ER-u-dite | /ˈerʊdaɪt/ | école | An erudite scholar. | Un savant érudit. | | |
+esoteric | adj | ésotérique / obscur | | obscure | es-o-TER-ic | /ˌesəˈterɪk/ | description | Esoteric knowledge. | Un savoir ésotérique. | | |
+ethereal | adj | éthéré / aérien | | delicate | e-THE-re-al | /ɪˈθɪriəl/ | description | Ethereal beauty. | Une beauté éthérée. | | |
+euphoric | adj | euphorique | | elated | eu-PHOR-ic | /juˈfɔːrɪk/ | émotions | A euphoric crowd. | Une foule euphorique. | | |
+exacting | adj | exigeant / astreignant | | demanding | ex-ACT-ing | /ɪɡˈzæktɪŋ/ | travail | Exacting standards. | Des critères exigeants. | | |
+expedient | adj | opportun / commode | | convenient | ex-PE-di-ent | /ɪkˈspiːdiənt/ | communication | Politically expedient. | Politiquement opportun. | | |
+facetious | adj | facétieux / déplacé | | flippant | fa-CE-tious | /fəˈsiːʃəs/ | communication | A facetious remark. | Une remarque déplacée. | | |
+fatuous | adj | stupide / niais | | silly | FAT-u-ous | /ˈfætʃuəs/ | caractère | A fatuous comment. | Un commentaire niais. | | |
+feckless | adj | incapable / irresponsable | | useless | FECK-less | /ˈfekləs/ | caractère | A feckless son. | Un fils bon à rien. | | |
+flagrant | adj | flagrant | | blatant | FLA-grant | /ˈfleɪɡrənt/ | communication | A flagrant violation. | Une violation flagrante. | | |
+florid | adj | fleuri / rougeaud | style, teint | ornate | FLOR-id | /ˈflɔːrɪd/ | description | A florid style. | Un style fleuri. | | |
+foolhardy | adj | téméraire / imprudent | | reckless | FOOL-har-dy | /ˈfuːlhɑːrdi/ | caractère | A foolhardy attempt. | Une tentative téméraire. | | |
+formidable | adj | redoutable / impressionnant | | daunting | FOR-mi-da-ble | /ˈfɔːrmɪdəbəl/ | description | A formidable opponent. | Un adversaire redoutable. | | ≠ formidable (= great) |
+fortuitous | adj | fortuit / heureux | | lucky | for-TU-i-tous | /fɔːrˈtuːɪtəs/ | quotidien | A fortuitous meeting. | Une rencontre fortuite. | | |
+fractious | adj | grincheux / agité | | irritable | FRAC-tious | /ˈfrækʃəs/ | caractère | A fractious child. | Un enfant grincheux. | | |
+furtive | adj | furtif | | secretive | FUR-tive | /ˈfɝːtɪv/ | description | A furtive glance. | Un regard furtif. | | |
+garrulous | adj | bavard / volubile | | talkative | GAR-ru-lous | /ˈɡerələs/ | caractère | A garrulous neighbour. | Un voisin bavard. | | |
+germane | adj | pertinent / en rapport | | relevant | ger-MANE | /dʒɝːˈmeɪn/ | communication | Not germane to the discussion. | Sans rapport avec la discussion. | | |
+gratuitous | adj | gratuit / injustifié | | unjustified | gra-TU-i-tous | /ɡrəˈtuːɪtəs/ | description | Gratuitous violence. | De la violence gratuite. | | |
+gregarious | adj | sociable / grégaire | | sociable | gre-GAR-i-ous | /ɡrɪˈɡeriəs/ | caractère | A gregarious person. | Une personne sociable. | | |
+guileless | adj | candide / ingénu | | innocent | GUILE-less | /ˈɡaɪlləs/ | caractère | A guileless child. | Un enfant candide. | | |
+hackneyed | adj | rebattu / banal | | clichéd | HACK-neyed | /ˈhæknid/ | communication | A hackneyed phrase. | Une formule rebattue. | | |
+hapless | adj | malchanceux / infortuné | | unlucky | HAP-less | /ˈhæpləs/ | émotions | The hapless victim. | La malheureuse victime. | | |
+headstrong | adj | entêté / volontaire | | stubborn | HEAD-strong | /ˈhedstrɑːŋ/ | caractère | A headstrong girl. | Une fille têtue. | | |
+heterogeneous | adj | hétérogène | | diverse | het-er-o-GE-ne-ous | /ˌhetərəˈdʒiːniəs/ | description | A heterogeneous group. | Un groupe hétérogène. | | |
+homogeneous | adj | homogène | | uniform | ho-mo-GE-ne-ous | /ˌhoʊməˈdʒiːniəs/ | description | A homogeneous society. | Une société homogène. | | |
+idiosyncratic | adj | particulier / singulier | | peculiar | id-i-o-syn-CRAT-ic | /ˌɪdioʊsɪŋˈkrætɪk/ | caractère | An idiosyncratic style. | Un style très personnel. | | |
+ignominious | adj | ignominieux / honteux | | shameful | ig-no-MIN-i-ous | /ˌɪɡnəˈmɪniəs/ | émotions | An ignominious defeat. | Une défaite honteuse. | | |
+illustrious | adj | illustre | | famous | il-LUS-tri-ous | /ɪˈlʌstriəs/ | personnes | An illustrious career. | Une carrière illustre. | | |
+immutable | adj | immuable | | unchangeable | im-MU-ta-ble | /ɪˈmjuːtəbəl/ | description | Immutable laws. | Des lois immuables. | | |
+impassive | adj | impassible | | expressionless | im-PAS-sive | /ɪmˈpæsɪv/ | émotions | An impassive face. | Un visage impassible. | | |
+impecunious | adj | désargenté / sans le sou | | penniless | im-pe-CU-ni-ous | /ˌɪmpɪˈkjuːniəs/ | argent | An impecunious student. | Un étudiant désargenté. | | |
+imperious | adj | impérieux / autoritaire | | domineering | im-PE-ri-ous | /ɪmˈpɪriəs/ | caractère | An imperious tone. | Un ton impérieux. | | |
+impervious | adj | imperméable / insensible | | resistant | im-PER-vi-ous | /ɪmˈpɝːviəs/ | caractère | Impervious to criticism. | Insensible aux critiques. | | |
+impetuous | adj | impétueux / irréfléchi | | impulsive | im-PET-u-ous | /ɪmˈpetʃuəs/ | caractère | An impetuous decision. | Une décision irréfléchie. | | |
+implacable | adj | implacable | | relentless | im-PLAC-a-ble | /ɪmˈplækəbəl/ | caractère | An implacable enemy. | Un ennemi implacable. | | |
+impromptu | adj | impromptu / improvisé | | improvised | im-PROMP-tu | /ɪmˈprɑːmptuː/ | loisirs | An impromptu party. | Une fête improvisée. | | |
+inane | adj | inepte / idiot | | silly | in-ANE | /ɪˈneɪn/ | communication | Inane chatter. | Des bavardages idiots. | | |
+incisive | adj | incisif / pénétrant | | sharp | in-CI-sive | /ɪnˈsaɪsɪv/ | communication | An incisive analysis. | Une analyse incisive. | | |
+incongruous | adj | incongru / déplacé | | out of place | in-CON-gru-ous | /ɪnˈkɑːŋɡruəs/ | description | An incongruous sight. | Un spectacle incongru. | | |
+inconsequential | adj | sans importance / insignifiant | | trivial | in-con-se-QUEN-tial | /ɪnˌkɑːnsəˈkwenʃəl/ | description | An inconsequential detail. | Un détail sans importance. | | |
+indefatigable | adj | infatigable | | tireless | in-de-FAT-i-ga-ble | /ˌɪndɪˈfætɪɡəbəl/ | caractère | An indefatigable campaigner. | Un militant infatigable. | | |
+indelible | adj | indélébile | | permanent | in-DEL-i-ble | /ɪnˈdeləbəl/ | description | An indelible memory. | Un souvenir indélébile. | | |
+indolent | adj | indolent / paresseux | | lazy | IN-do-lent | /ˈɪndələnt/ | caractère | An indolent student. | Un élève indolent. | | |
+indomitable | adj | indomptable | | invincible | in-DOM-i-ta-ble | /ɪnˈdɑːmɪtəbəl/ | caractère | An indomitable spirit. | Un esprit indomptable. | | |
+ineffable | adj | ineffable / indicible | | indescribable | in-EF-fa-ble | /ɪnˈefəbəl/ | émotions | Ineffable joy. | Une joie indicible. | | |
+inexorable | adj | inexorable | | relentless | in-EX-o-ra-ble | /ɪnˈeksɚəbəl/ | temps | The inexorable rise of prices. | La hausse inexorable des prix. | | |
+ingenuous | adj | ingénu / candide | | naive | in-GEN-u-ous | /ɪnˈdʒenjuəs/ | caractère | An ingenuous smile. | Un sourire ingénu. | | |
+innocuous | adj | inoffensif / anodin | | harmless | in-NOC-u-ous | /ɪˈnɑːkjuəs/ | description | An innocuous question. | Une question anodine. | | |
+inscrutable | adj | impénétrable / insondable | | mysterious | in-SCRU-ta-ble | /ɪnˈskruːtəbəl/ | caractère | An inscrutable expression. | Une expression impénétrable. | | |
+insidious | adj | insidieux / sournois | | subtle | in-SID-i-ous | /ɪnˈsɪdiəs/ | santé | An insidious disease. | Une maladie insidieuse. | | |
+insipid | adj | insipide / fade | | bland | in-SIP-id | /ɪnˈsɪpɪd/ | nourriture | Insipid food. | Une nourriture insipide. | | |
+insolvent | adj | insolvable | | bankrupt | in-SOL-vent | /ɪnˈsɑːlvənt/ | argent | An insolvent company. | Une entreprise insolvable. | | |
+insular | adj | insulaire / fermé | d'esprit | narrow-minded | IN-su-lar | /ˈɪnsəlɚ/ | caractère | An insular community. | Une communauté repliée sur elle-même. | | |
+intransigent | adj | intransigeant | | uncompromising | in-TRAN-si-gent | /ɪnˈtrænzɪdʒənt/ | caractère | An intransigent attitude. | Une attitude intransigeante. | | |
+inveterate | adj | invétéré | | habitual | in-VET-er-ate | /ɪnˈvetɚət/ | caractère | An inveterate liar. | Un menteur invétéré. | | |
+irascible | adj | irascible / coléreux | | irritable | i-RAS-ci-ble | /ɪˈræsəbəl/ | caractère | An irascible old man. | Un vieil homme irascible. | | |
+irrevocable | adj | irrévocable | | final | ir-REV-o-ca-ble | /ɪˈrevəkəbəl/ | description | An irrevocable decision. | Une décision irrévocable. | | |

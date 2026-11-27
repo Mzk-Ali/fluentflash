@@ -1,0 +1,122 @@
+# C2 — lot 7 : noms rares (h → z)
+# en | pos | fr | frHint | enAlt | syl | ipa | themes | exampleEn | exampleFr | img | fauxAmi | formeOrale
+hyperbole | noun | hyperbole / exagération | | exaggeration | hy-PER-bo-le | /haɪˈpɝːbəli/ | communication | That's pure hyperbole. | C'est de l'exagération pure. | | |
+idiosyncrasy | noun | particularité / manie | | quirk | id-i-o-SYN-cra-sy | /ˌɪdioʊˈsɪŋkrəsi/ | caractère | One of his idiosyncrasies. | Une de ses manies. | | |
+ignominy | noun | ignominie / déshonneur | | disgrace | IG-no-min-y | /ˈɪɡnəmɪni/ | émotions | The ignominy of defeat. | Le déshonneur de la défaite. | | |
+impunity | noun | impunité | | | im-PU-ni-ty | /ɪmˈpjuːnəti/ | travail | They acted with impunity. | Ils ont agi en toute impunité. | | |
+incongruity | noun | incongruité / décalage | | | in-con-GRU-i-ty | /ˌɪnkɑːŋˈɡruːəti/ | description | The incongruity of the situation. | Le décalage de la situation. | | |
+indignation | noun | indignation | | outrage | in-dig-NA-tion | /ˌɪndɪɡˈneɪʃən/ | émotions | Public indignation. | L'indignation publique. | | |
+indolence | noun | indolence / paresse | | laziness | IN-do-lence | /ˈɪndələns/ | caractère | A life of indolence. | Une vie d'oisiveté. | | |
+infamy | noun | infamie | | notoriety | IN-fa-my | /ˈɪnfəmi/ | communication | A day that will live in infamy. | Un jour qui restera marqué par l'infamie. | | |
+innuendo | noun | insinuation / sous-entendu | | insinuation | in-nu-EN-do | /ˌɪnjuˈendoʊ/ | communication | Full of sexual innuendo. | Plein de sous-entendus. | | |
+insolence | noun | insolence | | rudeness | IN-so-lence | /ˈɪnsələns/ | caractère | Such insolence! | Quelle insolence ! | | |
+interlude | noun | intermède / interlude | | interval | IN-ter-lude | /ˈɪntɚluːd/ | loisirs; temps | A brief romantic interlude. | Un bref intermède romantique. | | |
+intransigence | noun | intransigeance | | stubbornness | in-TRAN-si-gence | /ɪnˈtrænzɪdʒəns/ | caractère | Political intransigence. | L'intransigeance politique. | | |
+intrigue | noun | intrigue / manigances | | plotting | IN-trigue | /ˈɪntriːɡ/ | communication | Political intrigue. | Les intrigues politiques. | | |
+invective | noun | invectives / insultes | | abuse | in-VEC-tive | /ɪnˈvektɪv/ | communication | A torrent of invective. | Un torrent d'invectives. | | |
+jeopardy | noun | danger / péril | in jeopardy | danger | JEOP-ar-dy | /ˈdʒepɚdi/ | travail | Jobs are in jeopardy. | Des emplois sont menacés. | | |
+juncture | noun | conjoncture / moment | | point | JUNC-ture | /ˈdʒʌŋktʃɚ/ | temps | At this juncture. | À ce stade. | | |
+kudos | noun | prestige / félicitations | | praise | KU-dos | /ˈkuːdɑːs/ | travail | Kudos to the team! | Bravo à l'équipe ! | | |
+lethargy | noun | léthargie / torpeur | | sluggishness | LETH-ar-gy | /ˈleθɚdʒi/ | santé | A feeling of lethargy. | Une sensation de torpeur. | | |
+levity | noun | légèreté / désinvolture | | frivolity | LEV-i-ty | /ˈlevəti/ | caractère | A moment of levity. | Un moment de légèreté. | | |
+libel | noun | diffamation | écrite | defamation | LI-bel | /ˈlaɪbəl/ | travail | He sued for libel. | Il a porté plainte pour diffamation. | | |
+linchpin | noun | pivot / pilier | | cornerstone | LINCH-pin | /ˈlɪntʃpɪn/ | travail | She's the linchpin of the team. | C'est le pilier de l'équipe. | | |
+malaise | noun | malaise | général | unease | ma-LAISE | /məˈleɪz/ | émotions | Economic malaise. | Le malaise économique. | | |
+malevolence | noun | malveillance | | malice | ma-LEV-o-lence | /məˈlevələns/ | caractère | Pure malevolence. | De la pure malveillance. | | |
+mayhem | noun | chaos / pagaille totale | | havoc | MAY-hem | /ˈmeɪhem/ | description | Complete mayhem. | Un chaos total. | | |
+melancholy | noun | mélancolie | | sadness | MEL-an-chol-y | /ˈmelənkɑːli/ | émotions | A feeling of melancholy. | Un sentiment de mélancolie. | | |
+mettle | noun | courage / trempe | | spirit | MET-tle | /ˈmetl̩/ | caractère | To prove your mettle. | Montrer de quoi on est capable. | | |
+minutiae | noun | menus détails | | details | mi-NU-ti-ae | /mɪˈnuːʃiiː/ | description | The minutiae of the contract. | Les menus détails du contrat. | | |
+misnomer | noun | appellation impropre | | | mis-NO-mer | /ˌmɪsˈnoʊmɚ/ | communication | "Fast food" is a misnomer here. | « Restauration rapide » est un terme impropre ici. | | |
+modicum | noun | minimum / once | a modicum of | bit | MOD-i-cum | /ˈmɑːdɪkəm/ | description | A modicum of common sense. | Un minimum de bon sens. | | |
+mores | noun | mœurs | | customs | MO-res | /ˈmɔːreɪz/ | personnes | Social mores. | Les mœurs sociales. | | |
+myriad | noun | myriade / multitude | | multitude | MYR-i-ad | /ˈmɪriəd/ | nombres | A myriad of options. | Une multitude d'options. | | |
+nadir | noun | nadir / point le plus bas | | low point | NA-dir | /ˈneɪdɚ/ | description | The nadir of his career. | Le point le plus bas de sa carrière. | | |
+nemesis | noun | ennemi juré / bête noire | | arch-enemy | NEM-e-sis | /ˈneməsɪs/ | personnes | Maths is my nemesis. | Les maths, c'est ma bête noire. | | |
+nonchalance | noun | nonchalance / désinvolture | | | non-cha-LANCE | /ˌnɑːnʃəˈlɑːns/ | caractère | With studied nonchalance. | Avec une nonchalance étudiée. | | |
+notoriety | noun | notoriété / mauvaise réputation | | infamy | no-to-RI-e-ty | /ˌnoʊtəˈraɪəti/ | communication | He gained notoriety for his crimes. | Ses crimes lui ont valu une triste célébrité. | | |
+oblivion | noun | oubli / néant | | | ob-LIV-i-on | /əˈblɪviən/ | temps | Faded into oblivion. | Tombé dans l'oubli. | | |
+onus | noun | responsabilité / charge | | burden | O-nus | /ˈoʊnəs/ | travail | The onus is on you. | C'est à toi qu'il incombe. | | |
+opulence | noun | opulence / faste | | luxury | OP-u-lence | /ˈɑːpjələns/ | argent | The opulence of the palace. | Le faste du palais. | | |
+ostracism | noun | ostracisme / exclusion | | exclusion | OS-tra-ci-sm | /ˈɑːstrəsɪzəm/ | personnes | Social ostracism. | L'exclusion sociale. | | |
+panacea | noun | panacée / remède miracle | | cure-all | pan-a-CE-a | /ˌpænəˈsiːə/ | santé | There's no panacea. | Il n'y a pas de remède miracle. | | |
+paragon | noun | modèle / parangon | | model | PAR-a-gon | /ˈperəɡɑːn/ | caractère | A paragon of virtue. | Un modèle de vertu. | | |
+pariah | noun | paria | | outcast | pa-RI-ah | /pəˈraɪə/ | personnes | He became a pariah. | Il est devenu un paria. | | |
+parity | noun | parité / égalité | | equality | PAR-i-ty | /ˈperəti/ | travail | Pay parity. | L'égalité salariale. | | |
+parody | noun | parodie | | spoof | PAR-o-dy | /ˈperədi/ | loisirs | A parody of the film. | Une parodie du film. | | |
+paucity | noun | rareté / insuffisance | soutenu | scarcity | PAU-ci-ty | /ˈpɑːsəti/ | description | A paucity of evidence. | Une insuffisance de preuves. | | |
+penchant | noun | penchant / goût | | liking | PEN-chant | /ˈpentʃənt/ | caractère | A penchant for gambling. | Un penchant pour le jeu. | | |
+penury | noun | pénurie / misère | | poverty | PEN-u-ry | /ˈpenjəri/ | argent | They lived in penury. | Ils vivaient dans la misère. | | ≠ pénurie (= shortage) |
+perfidy | noun | perfidie / traîtrise | | treachery | PER-fi-dy | /ˈpɝːfədi/ | caractère | An act of perfidy. | Un acte de traîtrise. | | |
+periphery | noun | périphérie / marge | | edge | pe-RIPH-er-y | /pəˈrɪfɚi/ | ville | On the periphery of the city. | À la périphérie de la ville. | | |
+pinnacle | noun | summum / faîte | | peak | PIN-na-cle | /ˈpɪnəkəl/ | travail | The pinnacle of her career. | Le sommet de sa carrière. | | |
+platitude | noun | platitude / banalité | | cliché | PLAT-i-tude | /ˈplætɪtuːd/ | communication | Empty platitudes. | Des banalités creuses. | | |
+plethora | noun | pléthore / profusion | | abundance | PLETH-o-ra | /ˈpleθərə/ | nombres | A plethora of choices. | Une pléthore de choix. | | |
+polemic | noun | polémique / pamphlet | | | po-LEM-ic | /pəˈlemɪk/ | communication | A polemic against capitalism. | Un pamphlet contre le capitalisme. | | |
+precipice | noun | précipice | | cliff | PREC-i-pice | /ˈpresɪpɪs/ | nature | On the edge of a precipice. | Au bord du précipice. | | |
+predilection | noun | prédilection | | preference | pred-i-LEC-tion | /ˌpredəˈlekʃən/ | caractère | A predilection for sweets. | Une prédilection pour les sucreries. | | |
+premonition | noun | prémonition / pressentiment | | foreboding | prem-o-NI-tion | /ˌpreməˈnɪʃən/ | émotions | I had a premonition. | J'ai eu un pressentiment. | | |
+prerogative | noun | prérogative | | right | pre-ROG-a-tive | /prɪˈrɑːɡətɪv/ | travail | It's your prerogative. | C'est ton droit. | | |
+pretext | noun | prétexte | | excuse | PRE-text | /ˈpriːtekst/ | communication | Under the pretext of helping. | Sous prétexte d'aider. | | |
+probity | noun | probité / intégrité | | integrity | PRO-bi-ty | /ˈproʊbəti/ | caractère | A man of probity. | Un homme intègre. | | |
+prodigy | noun | prodige | | genius | PROD-i-gy | /ˈprɑːdədʒi/ | personnes | A child prodigy. | Un enfant prodige. | | |
+propensity | noun | propension / tendance | | tendency | pro-PEN-si-ty | /prəˈpensəti/ | caractère | A propensity for violence. | Une propension à la violence. | | |
+proviso | noun | condition / réserve | | condition | pro-VI-so | /prəˈvaɪzoʊ/ | travail | With one proviso. | À une condition. | | |
+prowess | noun | prouesse / talent | | skill | PROW-ess | /ˈpraʊəs/ | sport | Athletic prowess. | Des prouesses athlétiques. | | |
+purview | noun | champ de compétence / ressort | | scope | PUR-view | /ˈpɝːvjuː/ | travail | Outside my purview. | Hors de mon ressort. | | |
+qualm | noun | état d'âme / hésitation | | misgiving | | /kwɑːm/ | émotions | I have no qualms about it. | Je n'ai aucun scrupule à ce sujet. | | |
+quandary | noun | dilemme / embarras | | dilemma | QUAN-da-ry | /ˈkwɑːndəri/ | émotions | I'm in a quandary. | Je suis dans l'embarras. | | |
+quip | noun | bon mot / boutade | | joke | | /kwɪp/ | communication | A witty quip. | Un bon mot. | | |
+rancour | noun | rancœur | | rancor; bitterness | RAN-cour | /ˈræŋkɚ/ | émotions | Without rancour. | Sans rancœur. | | |
+recluse | noun | reclus / ermite | | hermit | REC-luse | /ˈrekluːs/ | personnes | He lives like a recluse. | Il vit en reclus. | | |
+rectitude | noun | droiture / rectitude | | integrity | REC-ti-tude | /ˈrektɪtuːd/ | caractère | Moral rectitude. | La droiture morale. | | |
+redress | noun | réparation / dédommagement | | compensation | re-DRESS | /rɪˈdres/ | travail | To seek redress. | Demander réparation. | | |
+reprieve | noun | sursis / répit | | respite | re-PRIEVE | /rɪˈpriːv/ | travail | A last-minute reprieve. | Un sursis de dernière minute. | | |
+repartee | noun | repartie | | banter | rep-ar-TEE | /ˌrepɑːrˈtiː/ | communication | Witty repartee. | Un sens de la repartie. | | |
+reprisal | noun | représailles | | retaliation | re-PRIS-al | /rɪˈpraɪzəl/ | communication | Fear of reprisals. | La peur des représailles. | | |
+respite | noun | répit / accalmie | | break | RES-pite | /ˈrespɪt/ | temps | A brief respite. | Un bref répit. | | |
+reticence | noun | réticence / réserve | | reserve | RET-i-cence | /ˈretɪsəns/ | caractère | His reticence about his past. | Sa réserve à propos de son passé. | | |
+retribution | noun | châtiment / vengeance | | punishment | ret-ri-BU-tion | /ˌretrɪˈbjuːʃən/ | communication | Fear of retribution. | La peur du châtiment. | | |
+reverie | noun | rêverie | | daydream | REV-er-ie | /ˈrevəri/ | émotions | Lost in reverie. | Perdu dans ses rêveries. | | |
+rift | noun | fossé / brouille | | split | | /rɪft/ | personnes | A rift in the family. | Une brouille familiale. | | |
+ruse | noun | ruse / stratagème | | trick | | /ruːz/ | communication | A clever ruse. | Un stratagème habile. | | |
+sanctity | noun | caractère sacré | | holiness | SANC-ti-ty | /ˈsæŋktəti/ | communication | The sanctity of life. | Le caractère sacré de la vie. | | |
+schism | noun | schisme / scission | | split | SCHI-sm | /ˈskɪzəm/ | communication | A schism in the party. | Une scission au sein du parti. | | |
+semblance | noun | semblant / apparence | | appearance | SEM-blance | /ˈsembləns/ | description | A semblance of order. | Un semblant d'ordre. | | |
+serendipity | noun | heureux hasard / sérendipité | | luck | ser-en-DIP-i-ty | /ˌserənˈdɪpəti/ | quotidien | It was pure serendipity. | C'était un pur hasard. | | |
+solace | noun | réconfort / consolation | | comfort | SOL-ace | /ˈsɑːləs/ | émotions | She found solace in music. | Elle a trouvé du réconfort dans la musique. | | |
+solitude | noun | solitude | choisie | | SOL-i-tude | /ˈsɑːlɪtuːd/ | émotions | He enjoys his solitude. | Il apprécie sa solitude. | | |
+sophistry | noun | sophisme / arguties | | | SOPH-is-try | /ˈsɑːfɪstri/ | communication | Legal sophistry. | Des arguties juridiques. | | |
+spate | noun | série / vague | | wave | | /speɪt/ | description | A spate of burglaries. | Une série de cambriolages. | | |
+squalor | noun | misère / saleté sordide | | filth | SQUAL-or | /ˈskwɑːlɚ/ | maison | Living in squalor. | Vivre dans des conditions sordides. | | |
+stalemate | noun | impasse / pat | | deadlock | STALE-mate | /ˈsteɪlmeɪt/ | travail | The talks reached a stalemate. | Les pourparlers ont abouti à une impasse totale. | | |
+stamina | noun | endurance / résistance | | endurance | STAM-i-na | /ˈstæmɪnə/ | sport; santé | Marathon runners need stamina. | Les marathoniens ont besoin d'endurance. | | |
+stupor | noun | stupeur / hébétude | | daze | STU-por | /ˈstuːpɚ/ | santé | A drunken stupor. | Une hébétude d'ivrogne. | | |
+subterfuge | noun | subterfuge | | trickery | SUB-ter-fuge | /ˈsʌbtɚfjuːdʒ/ | communication | They used subterfuge. | Ils ont eu recours à un subterfuge. | | |
+succour | noun | secours / aide | soutenu | succor; help | SUC-cour | /ˈsʌkɚ/ | santé | To give succour to the wounded. | Porter secours aux blessés. | | |
+surfeit | noun | excès / surabondance | | excess | SUR-feit | /ˈsɝːfɪt/ | description | A surfeit of food. | Un excès de nourriture. | | |
+sycophant | noun | flagorneur / lèche-bottes | | flatterer | SYC-o-phant | /ˈsɪkəfænt/ | personnes | Surrounded by sycophants. | Entouré de flatteurs. | | |
+tact | noun | tact / délicatesse | | diplomacy | | /tækt/ | caractère | She showed great tact. | Elle a fait preuve de beaucoup de tact. | | |
+temerity | noun | témérité / audace | | audacity | te-MER-i-ty | /təˈmerəti/ | caractère | He had the temerity to object. | Il a eu l'audace de protester. | | |
+tenacity | noun | ténacité | | persistence | te-NAC-i-ty | /təˈnæsəti/ | caractère | Her tenacity paid off. | Sa ténacité a payé. | | |
+tirade | noun | tirade / diatribe | | rant | TI-rade | /ˈtaɪreɪd/ | communication | A long tirade. | Une longue tirade. | | |
+trepidation | noun | inquiétude / appréhension | | anxiety | trep-i-DA-tion | /ˌtrepɪˈdeɪʃən/ | émotions | With some trepidation. | Avec une certaine appréhension. | | |
+tribulation | noun | tribulation / épreuve | | trial | trib-u-LA-tion | /ˌtrɪbjəˈleɪʃən/ | émotions | Trials and tribulations. | Les épreuves de la vie. | | |
+truism | noun | truisme / évidence | | platitude | TRU-i-sm | /ˈtruːɪzəm/ | communication | It's a truism. | C'est une évidence. | | |
+umbrage | noun | ombrage / vexation | take umbrage | offence | UM-brage | /ˈʌmbrɪdʒ/ | émotions | He took umbrage at the remark. | Il s'est offusqué de la remarque. | | |
+vagary | noun | caprice / aléa | | whim | VA-ga-ry | /ˈveɪɡəri/ | description | The vagaries of the weather. | Les caprices de la météo. | | |
+valour | noun | bravoure / vaillance | | valor; courage | VAL-our | /ˈvælɚ/ | caractère | A medal for valour. | Une médaille pour bravoure. | | |
+vendetta | noun | vendetta / croisade personnelle | | feud | ven-DET-ta | /venˈdetə/ | personnes | A personal vendetta. | Une vendetta personnelle. | | |
+veneer | noun | vernis / apparence | | façade | ve-NEER | /vəˈnɪr/ | description | A veneer of respectability. | Un vernis de respectabilité. | | |
+verisimilitude | noun | vraisemblance | | realism | ver-i-si-MIL-i-tude | /ˌverɪsɪˈmɪlɪtuːd/ | loisirs | The film lacks verisimilitude. | Le film manque de vraisemblance. | | |
+vestige | noun | vestige / trace | | trace | VES-tige | /ˈvestɪdʒ/ | description | Not a vestige of doubt. | Pas l'ombre d'un doute. | | |
+vicissitude | noun | vicissitude / aléa | | | vi-CIS-si-tude | /vɪˈsɪsɪtuːd/ | temps | The vicissitudes of life. | Les vicissitudes de la vie. | | |
+vigour | noun | vigueur / énergie | | vigor; energy | VIG-our | /ˈvɪɡɚ/ | santé | With renewed vigour. | Avec une vigueur renouvelée. | | |
+vindication | noun | justification / réhabilitation | | | vin-di-CA-tion | /ˌvɪndɪˈkeɪʃən/ | communication | A vindication of his methods. | Une justification de ses méthodes. | | |
+virtuoso | noun | virtuose | | maestro | vir-tu-O-so | /ˌvɝːtʃuˈoʊsoʊ/ | loisirs | A piano virtuoso. | Un virtuose du piano. | | |
+vitriol | noun | venin / hargne | | venom | VIT-ri-ol | /ˈvɪtriəl/ | communication | Online vitriol. | La haine en ligne. | | |
+volition | noun | volonté / libre arbitre | of one's own volition | will | vo-LI-tion | /voʊˈlɪʃən/ | caractère | She left of her own volition. | Elle est partie de son plein gré. | | |
+wanderlust | noun | envie de voyager / bougeotte | | | WAN-der-lust | /ˈwɑːndɚlʌst/ | voyage | Struck by wanderlust. | Pris par l'envie de voyager. | | |
+wherewithal | noun | moyens / ressources | | means | WHERE-with-al | /ˈwerwɪðɑːl/ | argent | The wherewithal to buy a house. | Les moyens d'acheter une maison. | | |
+whim | noun | caprice / lubie | | impulse | | /wɪm/ | caractère | On a whim. | Sur un coup de tête. | | |
+zenith | noun | zénith / apogée | | peak | ZE-nith | /ˈziːnɪθ/ | description | At the zenith of its power. | À l'apogée de sa puissance. | | |
