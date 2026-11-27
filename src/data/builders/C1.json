@@ -1,0 +1,890 @@
+[
+  {
+    "id": "s_c1_0001",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Si j'avais su… (inversion)",
+    "en": [
+      "Had I known…",
+      "Had I known…, I would have…"
+    ],
+    "note": "Inversion soutenue : had + sujet + participe passé remplace if + past perfect.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0001.mp3",
+    "drills": [
+      {
+        "fr": "Si j'avais su, je ne serais pas venu.",
+        "en": [
+          "Had I known, I wouldn't have come.",
+          "If I had known, I wouldn't have come."
+        ]
+      },
+      {
+        "fr": "S'il était parti plus tôt, il aurait eu son train.",
+        "en": [
+          "Had he left earlier, he would have caught his train."
+        ]
+      },
+      {
+        "fr": "Si nous avions été prévenus, nous aurions agi.",
+        "en": [
+          "Had we been warned, we would have acted."
+        ]
+      },
+      {
+        "fr": "Si elle avait accepté, tout aurait été différent.",
+        "en": [
+          "Had she accepted, everything would have been different."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0002",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Si jamais vous avez besoin…",
+    "en": [
+      "Should you need…",
+      "Should you have any questions…"
+    ],
+    "note": "Inversion soutenue : should + sujet + verbe = if + présent (courrier formel).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0002.mp3",
+    "drills": [
+      {
+        "fr": "Si jamais vous avez besoin d'aide, appelez-moi.",
+        "en": [
+          "Should you need any help, call me.",
+          "Should you need help, please call me."
+        ]
+      },
+      {
+        "fr": "Pour toute question, n'hésitez pas à me contacter.",
+        "en": [
+          "Should you have any questions, do not hesitate to contact me."
+        ]
+      },
+      {
+        "fr": "Si le problème persiste, contactez le support.",
+        "en": [
+          "Should the problem persist, contact support."
+        ]
+      },
+      {
+        "fr": "Si vous changez d'avis, faites-le-moi savoir.",
+        "en": [
+          "Should you change your mind, let me know."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0003",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Sans… / S'il n'y avait pas…",
+    "en": [
+      "Were it not for…",
+      "Had it not been for…"
+    ],
+    "note": "Inversion : were it not for (présent) / had it not been for (passé) = sans.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0003.mp3",
+    "drills": [
+      {
+        "fr": "Sans ton aide, j'échouerais.",
+        "en": [
+          "Were it not for your help, I would fail.",
+          "Without your help, I would fail."
+        ]
+      },
+      {
+        "fr": "Sans la pluie, on aurait gagné.",
+        "en": [
+          "Had it not been for the rain, we would have won."
+        ]
+      },
+      {
+        "fr": "Sans elle, l'entreprise n'existerait pas.",
+        "en": [
+          "Were it not for her, the company wouldn't exist."
+        ]
+      },
+      {
+        "fr": "Sans ce retard, nous serions arrivés à l'heure.",
+        "en": [
+          "Had it not been for the delay, we would have arrived on time."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0004",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Ce n'est qu'en… que j'ai…",
+    "en": [
+      "Not until… did I…",
+      "It wasn't until… that I…"
+    ],
+    "note": "Not until en tête entraîne l'inversion de la principale (soutenu). Équivalent courant : It wasn't until… that…",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0004.mp3",
+    "drills": [
+      {
+        "fr": "Ce n'est qu'à trente ans que j'ai appris à nager.",
+        "en": [
+          "Not until I was thirty did I learn to swim.",
+          "It wasn't until I was thirty that I learned to swim."
+        ]
+      },
+      {
+        "fr": "Ce n'est qu'après son départ que j'ai compris.",
+        "en": [
+          "Not until he left did I understand.",
+          "It wasn't until he left that I understood."
+        ]
+      },
+      {
+        "fr": "Ce n'est que le lendemain qu'elle a appelé.",
+        "en": [
+          "It wasn't until the next day that she called."
+        ]
+      },
+      {
+        "fr": "Ce n'est qu'en lisant le rapport que j'ai vu l'erreur.",
+        "en": [
+          "Not until I read the report did I see the mistake."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0005",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Ce n'est que lorsque… que…",
+    "en": [
+      "Only when…",
+      "Only after…"
+    ],
+    "note": "Only when / only after en tête : inversion dans la principale.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0005.mp3",
+    "drills": [
+      {
+        "fr": "Ce n'est qu'en arrivant que j'ai vu le problème.",
+        "en": [
+          "Only when I arrived did I see the problem."
+        ]
+      },
+      {
+        "fr": "Ce n'est qu'après avoir signé qu'il a lu le contrat.",
+        "en": [
+          "Only after signing did he read the contract.",
+          "Only after he had signed did he read the contract."
+        ]
+      },
+      {
+        "fr": "On ne se rend compte de sa valeur que lorsqu'on la perd.",
+        "en": [
+          "Only when you lose it do you realise its value.",
+          "Only when you lose something do you realize its value."
+        ]
+      },
+      {
+        "fr": "Ce n'est qu'alors que j'ai compris.",
+        "en": [
+          "Only then did I understand."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0006",
+    "level": "C1",
+    "type": "builder",
+    "fr": "J'étais loin de me douter que…",
+    "en": [
+      "Little did I know…",
+      "Little did I think…"
+    ],
+    "note": "Little en tête + inversion : « j'étais loin de savoir / de me douter ».",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0006.mp3",
+    "drills": [
+      {
+        "fr": "J'étais loin de me douter qu'il mentait.",
+        "en": [
+          "Little did I know that he was lying.",
+          "Little did I know he was lying."
+        ]
+      },
+      {
+        "fr": "Elle était loin d'imaginer ce qui l'attendait.",
+        "en": [
+          "Little did she know what was waiting for her."
+        ]
+      },
+      {
+        "fr": "Nous étions loin de penser que nous gagnerions.",
+        "en": [
+          "Little did we think we would win."
+        ]
+      },
+      {
+        "fr": "Ils ne se doutaient pas que c'était un piège.",
+        "en": [
+          "Little did they know it was a trap."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0007",
+    "level": "C1",
+    "type": "builder",
+    "fr": "À peine… que…",
+    "en": [
+      "No sooner had… than…",
+      "Hardly had… when…"
+    ],
+    "note": "no sooner + inversion au past perfect… than / hardly… when : succession immédiate.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0007.mp3",
+    "drills": [
+      {
+        "fr": "À peine étais-je arrivé qu'il est parti.",
+        "en": [
+          "No sooner had I arrived than he left.",
+          "Hardly had I arrived when he left."
+        ]
+      },
+      {
+        "fr": "À peine était-elle sortie qu'il s'est mis à pleuvoir.",
+        "en": [
+          "No sooner had she gone out than it started to rain."
+        ]
+      },
+      {
+        "fr": "À peine avions-nous commencé que le courant a sauté.",
+        "en": [
+          "Hardly had we started when the power went off."
+        ]
+      },
+      {
+        "fr": "À peine avait-il fini qu'il a recommencé.",
+        "en": [
+          "No sooner had he finished than he started again."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0008",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Ce n'est pas que…, c'est juste que…",
+    "en": [
+      "It's not that…, it's just that…"
+    ],
+    "note": "Nuance une objection : on écarte une raison pour en donner une autre.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0008.mp3",
+    "drills": [
+      {
+        "fr": "Ce n'est pas que je ne t'aime pas, c'est juste que je suis fatigué.",
+        "en": [
+          "It's not that I don't like you, it's just that I'm tired."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas que ce soit cher, c'est juste que je n'en ai pas besoin.",
+        "en": [
+          "It's not that it's expensive, it's just that I don't need it."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas que je refuse, c'est juste que je n'ai pas le temps.",
+        "en": [
+          "It's not that I refuse, it's just that I don't have time."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas qu'il soit méchant, c'est juste qu'il est maladroit.",
+        "en": [
+          "It's not that he's mean, it's just that he's clumsy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0009",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Ce qui me frappe, c'est…",
+    "en": [
+      "What strikes me is…",
+      "What surprises me is…"
+    ],
+    "note": "Phrase clivée en What… is… pour mettre en valeur une idée.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0009.mp3",
+    "drills": [
+      {
+        "fr": "Ce qui me frappe, c'est son calme.",
+        "en": [
+          "What strikes me is his calm.",
+          "What strikes me is how calm he is."
+        ]
+      },
+      {
+        "fr": "Ce qui m'inquiète, c'est le prix.",
+        "en": [
+          "What worries me is the price."
+        ]
+      },
+      {
+        "fr": "Ce qui compte, c'est d'essayer.",
+        "en": [
+          "What matters is trying.",
+          "What matters is to try."
+        ]
+      },
+      {
+        "fr": "Ce qui m'agace, c'est son arrogance.",
+        "en": [
+          "What annoys me is his arrogance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0010",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Tout ce que je veux, c'est…",
+    "en": [
+      "All I want is…",
+      "All I need is…"
+    ],
+    "note": "All + sujet + verbe + is… : « tout ce que… c'est » (= seulement).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0010.mp3",
+    "drills": [
+      {
+        "fr": "Tout ce que je veux, c'est dormir.",
+        "en": [
+          "All I want is to sleep.",
+          "All I want is some sleep."
+        ]
+      },
+      {
+        "fr": "Tout ce dont j'ai besoin, c'est d'un peu de temps.",
+        "en": [
+          "All I need is a little time."
+        ]
+      },
+      {
+        "fr": "Tout ce qu'il a fait, c'est se plaindre.",
+        "en": [
+          "All he did was complain."
+        ]
+      },
+      {
+        "fr": "Tout ce que tu as à faire, c'est signer ici.",
+        "en": [
+          "All you have to do is sign here."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0011",
+    "level": "C1",
+    "type": "builder",
+    "fr": "J'aimerais autant… que…",
+    "en": [
+      "I'd sooner… than…",
+      "I'd just as soon…"
+    ],
+    "note": "would sooner = would rather (préférence), suivi de la base verbale.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0011.mp3",
+    "drills": [
+      {
+        "fr": "J'aimerais mieux mourir que de m'excuser.",
+        "en": [
+          "I'd sooner die than apologise.",
+          "I'd sooner die than apologize."
+        ]
+      },
+      {
+        "fr": "Je préférerais rester ici plutôt que de sortir.",
+        "en": [
+          "I'd sooner stay here than go out."
+        ]
+      },
+      {
+        "fr": "J'aimerais autant ne pas en parler.",
+        "en": [
+          "I'd sooner not talk about it.",
+          "I'd just as soon not talk about it."
+        ]
+      },
+      {
+        "fr": "Elle préférerait marcher plutôt que d'attendre le bus.",
+        "en": [
+          "She'd sooner walk than wait for the bus."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0012",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Advienne que pourra,",
+    "en": [
+      "Come what may,",
+      "Whatever happens,"
+    ],
+    "note": "Expression figée : « quoi qu'il arrive ».",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0012.mp3",
+    "drills": [
+      {
+        "fr": "Advienne que pourra, je resterai avec toi.",
+        "en": [
+          "Come what may, I'll stay with you."
+        ]
+      },
+      {
+        "fr": "Quoi qu'il arrive, on part demain.",
+        "en": [
+          "Whatever happens, we're leaving tomorrow.",
+          "Come what may, we leave tomorrow."
+        ]
+      },
+      {
+        "fr": "Quoi qu'il arrive, ne perds pas espoir.",
+        "en": [
+          "Whatever happens, don't lose hope."
+        ]
+      },
+      {
+        "fr": "Advienne que pourra, j'essaie.",
+        "en": [
+          "Come what may, I'm going to try."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0013",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Qu'il s'agisse de… ou de…",
+    "en": [
+      "Be it… or…",
+      "Whether it's… or…"
+    ],
+    "note": "be it… or… (soutenu) = whether it is… or…",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0013.mp3",
+    "drills": [
+      {
+        "fr": "Qu'il s'agisse de sport ou de musique, il excelle.",
+        "en": [
+          "Be it sport or music, he excels.",
+          "Whether it's sport or music, he excels."
+        ]
+      },
+      {
+        "fr": "Qu'il pleuve ou qu'il vente, elle court.",
+        "en": [
+          "Rain or shine, she runs.",
+          "Whether it rains or not, she runs."
+        ]
+      },
+      {
+        "fr": "Qu'il soit riche ou pauvre, on le traite pareil.",
+        "en": [
+          "Be he rich or poor, he's treated the same.",
+          "Whether he's rich or poor, he's treated the same."
+        ]
+      },
+      {
+        "fr": "Qu'il s'agisse de grandes ou de petites entreprises, toutes souffrent.",
+        "en": [
+          "Whether big or small, all companies are suffering."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0014",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Impossible de savoir…",
+    "en": [
+      "There's no telling…",
+      "There's no knowing…"
+    ],
+    "note": "There's no telling / knowing + mot interrogatif : impossible de prévoir.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0014.mp3",
+    "drills": [
+      {
+        "fr": "Impossible de savoir ce qu'il va faire.",
+        "en": [
+          "There's no telling what he'll do.",
+          "There's no knowing what he will do."
+        ]
+      },
+      {
+        "fr": "On ne sait pas combien de temps ça va durer.",
+        "en": [
+          "There's no telling how long it will last."
+        ]
+      },
+      {
+        "fr": "Impossible de prévoir sa réaction.",
+        "en": [
+          "There's no telling how he'll react."
+        ]
+      },
+      {
+        "fr": "Qui sait où elle est maintenant ?",
+        "en": [
+          "There's no knowing where she is now."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0015",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Je ne peux m'empêcher de…",
+    "en": [
+      "I can't help but…",
+      "I couldn't help but…"
+    ],
+    "note": "can't help but + base verbale (plus soutenu que can't help + -ing).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0015.mp3",
+    "drills": [
+      {
+        "fr": "Je ne peux m'empêcher de penser qu'il a raison.",
+        "en": [
+          "I can't help but think he's right.",
+          "I can't help thinking he's right."
+        ]
+      },
+      {
+        "fr": "Elle n'a pu s'empêcher de sourire.",
+        "en": [
+          "She couldn't help but smile.",
+          "She couldn't help smiling."
+        ]
+      },
+      {
+        "fr": "On ne peut que l'admirer.",
+        "en": [
+          "You can't help but admire her."
+        ]
+      },
+      {
+        "fr": "Je n'ai pas pu m'empêcher de remarquer.",
+        "en": [
+          "I couldn't help but notice.",
+          "I couldn't help noticing."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0016",
+    "level": "C1",
+    "type": "builder",
+    "fr": "J'ai beau l'aimer, …",
+    "en": [
+      "Much as I…",
+      "As much as I…"
+    ],
+    "note": "much as + sujet + verbe : concession (« j'ai beau, bien que »).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0016.mp3",
+    "drills": [
+      {
+        "fr": "J'ai beau l'aimer, je ne peux pas vivre avec lui.",
+        "en": [
+          "Much as I love him, I can't live with him.",
+          "As much as I love him, I can't live with him."
+        ]
+      },
+      {
+        "fr": "Bien que j'aimerais t'aider, je ne peux pas.",
+        "en": [
+          "Much as I'd like to help you, I can't."
+        ]
+      },
+      {
+        "fr": "J'ai beau comprendre, je ne suis pas d'accord.",
+        "en": [
+          "Much as I understand, I don't agree."
+        ]
+      },
+      {
+        "fr": "Bien qu'elle déteste l'avion, elle part en Australie.",
+        "en": [
+          "Much as she hates flying, she's going to Australia."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0017",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Aussi étrange que cela paraisse,",
+    "en": [
+      "Strange as it may seem,",
+      "As strange as it seems,"
+    ],
+    "note": "adjectif + as + sujet + verbe : concession (« aussi… que »).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0017.mp3",
+    "drills": [
+      {
+        "fr": "Aussi étrange que cela paraisse, il a dit oui.",
+        "en": [
+          "Strange as it may seem, he said yes."
+        ]
+      },
+      {
+        "fr": "Aussi fatigué qu'il soit, il continue.",
+        "en": [
+          "Tired as he is, he keeps going.",
+          "Tired though he is, he carries on."
+        ]
+      },
+      {
+        "fr": "Aussi difficile que ce soit, il faut essayer.",
+        "en": [
+          "Difficult as it is, we must try.",
+          "Hard as it may be, we have to try."
+        ]
+      },
+      {
+        "fr": "Aussi riche qu'elle soit, elle n'est pas heureuse.",
+        "en": [
+          "Rich as she is, she isn't happy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0018",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Étant donné que… / Vu que…",
+    "en": [
+      "Given that…",
+      "Seeing as…"
+    ],
+    "note": "given that (soutenu) / seeing as (familier) : cause connue.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0018.mp3",
+    "drills": [
+      {
+        "fr": "Étant donné qu'il pleut, restons ici.",
+        "en": [
+          "Given that it's raining, let's stay here.",
+          "Seeing as it's raining, let's stay here."
+        ]
+      },
+      {
+        "fr": "Vu que tu es là, aide-moi.",
+        "en": [
+          "Seeing as you're here, help me."
+        ]
+      },
+      {
+        "fr": "Étant donné les circonstances, c'est normal.",
+        "en": [
+          "Given the circumstances, it's normal."
+        ]
+      },
+      {
+        "fr": "Vu qu'il est malade, il ne viendra pas.",
+        "en": [
+          "Given that he's ill, he won't come.",
+          "Seeing as he's sick, he won't come."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0019",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Au motif que…",
+    "en": [
+      "On the grounds that…",
+      "On the grounds of…"
+    ],
+    "note": "on the grounds that + phrase / of + nom : justification officielle.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0019.mp3",
+    "drills": [
+      {
+        "fr": "Il a été licencié au motif qu'il était souvent absent.",
+        "en": [
+          "He was dismissed on the grounds that he was often absent."
+        ]
+      },
+      {
+        "fr": "Ils ont refusé pour des raisons de sécurité.",
+        "en": [
+          "They refused on the grounds of safety.",
+          "They refused on safety grounds."
+        ]
+      },
+      {
+        "fr": "Elle a contesté la décision au motif qu'elle était injuste.",
+        "en": [
+          "She challenged the decision on the grounds that it was unfair."
+        ]
+      },
+      {
+        "fr": "Le projet a été rejeté pour des raisons de coût.",
+        "en": [
+          "The project was rejected on the grounds of cost."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0020",
+    "level": "C1",
+    "type": "builder",
+    "fr": "J'ai tendance à penser que…",
+    "en": [
+      "I'm inclined to think…",
+      "I tend to think…"
+    ],
+    "note": "be inclined to + verbe : avis prudent, nuancé.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0020.mp3",
+    "drills": [
+      {
+        "fr": "J'ai tendance à penser qu'il a raison.",
+        "en": [
+          "I'm inclined to think he's right.",
+          "I tend to think he's right."
+        ]
+      },
+      {
+        "fr": "Je serais tenté d'accepter.",
+        "en": [
+          "I'm inclined to accept."
+        ]
+      },
+      {
+        "fr": "J'ai tendance à le croire.",
+        "en": [
+          "I'm inclined to believe him."
+        ]
+      },
+      {
+        "fr": "Je pencherais plutôt pour la seconde option.",
+        "en": [
+          "I'm inclined to go for the second option."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0021",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Il convient de rappeler que…",
+    "en": [
+      "It's worth bearing in mind that…",
+      "It should be noted that…"
+    ],
+    "note": "Formules de rédaction soutenue pour introduire une remarque.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0021.mp3",
+    "drills": [
+      {
+        "fr": "Il convient de rappeler que les prix ont augmenté.",
+        "en": [
+          "It's worth bearing in mind that prices have risen.",
+          "It should be noted that prices have gone up."
+        ]
+      },
+      {
+        "fr": "Il faut noter que personne n'a été blessé.",
+        "en": [
+          "It should be noted that nobody was hurt."
+        ]
+      },
+      {
+        "fr": "Gardons à l'esprit qu'il est jeune.",
+        "en": [
+          "It's worth bearing in mind that he's young."
+        ]
+      },
+      {
+        "fr": "Il est à noter que l'étude est ancienne.",
+        "en": [
+          "It should be noted that the study is old."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c1_0022",
+    "level": "C1",
+    "type": "builder",
+    "fr": "Tel était… que…",
+    "en": [
+      "Such was… that…",
+      "So… was… that…"
+    ],
+    "note": "Inversion emphatique : such + be + sujet + that… / so + adj + be + sujet + that…",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c1_0022.mp3",
+    "drills": [
+      {
+        "fr": "Sa colère était telle qu'il ne pouvait pas parler.",
+        "en": [
+          "Such was his anger that he couldn't speak."
+        ]
+      },
+      {
+        "fr": "Le bruit était si fort que personne n'a dormi.",
+        "en": [
+          "So loud was the noise that nobody slept.",
+          "The noise was so loud that nobody slept."
+        ]
+      },
+      {
+        "fr": "Son succès fut tel qu'elle partit en tournée mondiale.",
+        "en": [
+          "Such was her success that she went on a world tour."
+        ]
+      },
+      {
+        "fr": "La demande était telle que les billets se sont vendus en une heure.",
+        "en": [
+          "Such was the demand that tickets sold out in an hour."
+        ]
+      }
+    ]
+  }
+]

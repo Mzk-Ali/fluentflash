@@ -1,0 +1,135 @@
+# C1 — sentence builders
+# = fr | en1;en2 | note | formeOrale
+# - mini-phrase fr | traduction1;traduction2
+
+= Si j'avais su… (inversion) | Had I known…;Had I known…, I would have… | Inversion soutenue : had + sujet + participe passé remplace if + past perfect.
+- Si j'avais su, je ne serais pas venu. | Had I known, I wouldn't have come.;If I had known, I wouldn't have come.
+- S'il était parti plus tôt, il aurait eu son train. | Had he left earlier, he would have caught his train.
+- Si nous avions été prévenus, nous aurions agi. | Had we been warned, we would have acted.
+- Si elle avait accepté, tout aurait été différent. | Had she accepted, everything would have been different.
+
+= Si jamais vous avez besoin… | Should you need…;Should you have any questions… | Inversion soutenue : should + sujet + verbe = if + présent (courrier formel).
+- Si jamais vous avez besoin d'aide, appelez-moi. | Should you need any help, call me.;Should you need help, please call me.
+- Pour toute question, n'hésitez pas à me contacter. | Should you have any questions, do not hesitate to contact me.
+- Si le problème persiste, contactez le support. | Should the problem persist, contact support.
+- Si vous changez d'avis, faites-le-moi savoir. | Should you change your mind, let me know.
+
+= Sans… / S'il n'y avait pas… | Were it not for…;Had it not been for… | Inversion : were it not for (présent) / had it not been for (passé) = sans.
+- Sans ton aide, j'échouerais. | Were it not for your help, I would fail.;Without your help, I would fail.
+- Sans la pluie, on aurait gagné. | Had it not been for the rain, we would have won.
+- Sans elle, l'entreprise n'existerait pas. | Were it not for her, the company wouldn't exist.
+- Sans ce retard, nous serions arrivés à l'heure. | Had it not been for the delay, we would have arrived on time.
+
+= Ce n'est qu'en… que j'ai… | Not until… did I…;It wasn't until… that I… | Not until en tête entraîne l'inversion de la principale (soutenu). Équivalent courant : It wasn't until… that…
+- Ce n'est qu'à trente ans que j'ai appris à nager. | Not until I was thirty did I learn to swim.;It wasn't until I was thirty that I learned to swim.
+- Ce n'est qu'après son départ que j'ai compris. | Not until he left did I understand.;It wasn't until he left that I understood.
+- Ce n'est que le lendemain qu'elle a appelé. | It wasn't until the next day that she called.
+- Ce n'est qu'en lisant le rapport que j'ai vu l'erreur. | Not until I read the report did I see the mistake.
+
+= Ce n'est que lorsque… que… | Only when…;Only after… | Only when / only after en tête : inversion dans la principale.
+- Ce n'est qu'en arrivant que j'ai vu le problème. | Only when I arrived did I see the problem.
+- Ce n'est qu'après avoir signé qu'il a lu le contrat. | Only after signing did he read the contract.;Only after he had signed did he read the contract.
+- On ne se rend compte de sa valeur que lorsqu'on la perd. | Only when you lose it do you realise its value.;Only when you lose something do you realize its value.
+- Ce n'est qu'alors que j'ai compris. | Only then did I understand.
+
+= J'étais loin de me douter que… | Little did I know…;Little did I think… | Little en tête + inversion : « j'étais loin de savoir / de me douter ».
+- J'étais loin de me douter qu'il mentait. | Little did I know that he was lying.;Little did I know he was lying.
+- Elle était loin d'imaginer ce qui l'attendait. | Little did she know what was waiting for her.
+- Nous étions loin de penser que nous gagnerions. | Little did we think we would win.
+- Ils ne se doutaient pas que c'était un piège. | Little did they know it was a trap.
+
+= À peine… que… | No sooner had… than…;Hardly had… when… | no sooner + inversion au past perfect… than / hardly… when : succession immédiate.
+- À peine étais-je arrivé qu'il est parti. | No sooner had I arrived than he left.;Hardly had I arrived when he left.
+- À peine était-elle sortie qu'il s'est mis à pleuvoir. | No sooner had she gone out than it started to rain.
+- À peine avions-nous commencé que le courant a sauté. | Hardly had we started when the power went off.
+- À peine avait-il fini qu'il a recommencé. | No sooner had he finished than he started again.
+
+= Ce n'est pas que…, c'est juste que… | It's not that…, it's just that… | Nuance une objection : on écarte une raison pour en donner une autre.
+- Ce n'est pas que je ne t'aime pas, c'est juste que je suis fatigué. | It's not that I don't like you, it's just that I'm tired.
+- Ce n'est pas que ce soit cher, c'est juste que je n'en ai pas besoin. | It's not that it's expensive, it's just that I don't need it.
+- Ce n'est pas que je refuse, c'est juste que je n'ai pas le temps. | It's not that I refuse, it's just that I don't have time.
+- Ce n'est pas qu'il soit méchant, c'est juste qu'il est maladroit. | It's not that he's mean, it's just that he's clumsy.
+
+= Ce qui me frappe, c'est… | What strikes me is…;What surprises me is… | Phrase clivée en What… is… pour mettre en valeur une idée.
+- Ce qui me frappe, c'est son calme. | What strikes me is his calm.;What strikes me is how calm he is.
+- Ce qui m'inquiète, c'est le prix. | What worries me is the price.
+- Ce qui compte, c'est d'essayer. | What matters is trying.;What matters is to try.
+- Ce qui m'agace, c'est son arrogance. | What annoys me is his arrogance.
+
+= Tout ce que je veux, c'est… | All I want is…;All I need is… | All + sujet + verbe + is… : « tout ce que… c'est » (= seulement).
+- Tout ce que je veux, c'est dormir. | All I want is to sleep.;All I want is some sleep.
+- Tout ce dont j'ai besoin, c'est d'un peu de temps. | All I need is a little time.
+- Tout ce qu'il a fait, c'est se plaindre. | All he did was complain.
+- Tout ce que tu as à faire, c'est signer ici. | All you have to do is sign here.
+
+= J'aimerais autant… que… | I'd sooner… than…;I'd just as soon… | would sooner = would rather (préférence), suivi de la base verbale.
+- J'aimerais mieux mourir que de m'excuser. | I'd sooner die than apologise.;I'd sooner die than apologize.
+- Je préférerais rester ici plutôt que de sortir. | I'd sooner stay here than go out.
+- J'aimerais autant ne pas en parler. | I'd sooner not talk about it.;I'd just as soon not talk about it.
+- Elle préférerait marcher plutôt que d'attendre le bus. | She'd sooner walk than wait for the bus.
+
+= Advienne que pourra, | Come what may,;Whatever happens, | Expression figée : « quoi qu'il arrive ».
+- Advienne que pourra, je resterai avec toi. | Come what may, I'll stay with you.
+- Quoi qu'il arrive, on part demain. | Whatever happens, we're leaving tomorrow.;Come what may, we leave tomorrow.
+- Quoi qu'il arrive, ne perds pas espoir. | Whatever happens, don't lose hope.
+- Advienne que pourra, j'essaie. | Come what may, I'm going to try.
+
+= Qu'il s'agisse de… ou de… | Be it… or…;Whether it's… or… | be it… or… (soutenu) = whether it is… or…
+- Qu'il s'agisse de sport ou de musique, il excelle. | Be it sport or music, he excels.;Whether it's sport or music, he excels.
+- Qu'il pleuve ou qu'il vente, elle court. | Rain or shine, she runs.;Whether it rains or not, she runs.
+- Qu'il soit riche ou pauvre, on le traite pareil. | Be he rich or poor, he's treated the same.;Whether he's rich or poor, he's treated the same.
+- Qu'il s'agisse de grandes ou de petites entreprises, toutes souffrent. | Whether big or small, all companies are suffering.
+
+= Impossible de savoir… | There's no telling…;There's no knowing… | There's no telling / knowing + mot interrogatif : impossible de prévoir.
+- Impossible de savoir ce qu'il va faire. | There's no telling what he'll do.;There's no knowing what he will do.
+- On ne sait pas combien de temps ça va durer. | There's no telling how long it will last.
+- Impossible de prévoir sa réaction. | There's no telling how he'll react.
+- Qui sait où elle est maintenant ? | There's no knowing where she is now.
+
+= Je ne peux m'empêcher de… | I can't help but…;I couldn't help but… | can't help but + base verbale (plus soutenu que can't help + -ing).
+- Je ne peux m'empêcher de penser qu'il a raison. | I can't help but think he's right.;I can't help thinking he's right.
+- Elle n'a pu s'empêcher de sourire. | She couldn't help but smile.;She couldn't help smiling.
+- On ne peut que l'admirer. | You can't help but admire her.
+- Je n'ai pas pu m'empêcher de remarquer. | I couldn't help but notice.;I couldn't help noticing.
+
+= J'ai beau l'aimer, … | Much as I…;As much as I… | much as + sujet + verbe : concession (« j'ai beau, bien que »).
+- J'ai beau l'aimer, je ne peux pas vivre avec lui. | Much as I love him, I can't live with him.;As much as I love him, I can't live with him.
+- Bien que j'aimerais t'aider, je ne peux pas. | Much as I'd like to help you, I can't.
+- J'ai beau comprendre, je ne suis pas d'accord. | Much as I understand, I don't agree.
+- Bien qu'elle déteste l'avion, elle part en Australie. | Much as she hates flying, she's going to Australia.
+
+= Aussi étrange que cela paraisse, | Strange as it may seem,;As strange as it seems, | adjectif + as + sujet + verbe : concession (« aussi… que »).
+- Aussi étrange que cela paraisse, il a dit oui. | Strange as it may seem, he said yes.
+- Aussi fatigué qu'il soit, il continue. | Tired as he is, he keeps going.;Tired though he is, he carries on.
+- Aussi difficile que ce soit, il faut essayer. | Difficult as it is, we must try.;Hard as it may be, we have to try.
+- Aussi riche qu'elle soit, elle n'est pas heureuse. | Rich as she is, she isn't happy.
+
+= Étant donné que… / Vu que… | Given that…;Seeing as… | given that (soutenu) / seeing as (familier) : cause connue.
+- Étant donné qu'il pleut, restons ici. | Given that it's raining, let's stay here.;Seeing as it's raining, let's stay here.
+- Vu que tu es là, aide-moi. | Seeing as you're here, help me.
+- Étant donné les circonstances, c'est normal. | Given the circumstances, it's normal.
+- Vu qu'il est malade, il ne viendra pas. | Given that he's ill, he won't come.;Seeing as he's sick, he won't come.
+
+= Au motif que… | On the grounds that…;On the grounds of… | on the grounds that + phrase / of + nom : justification officielle.
+- Il a été licencié au motif qu'il était souvent absent. | He was dismissed on the grounds that he was often absent.
+- Ils ont refusé pour des raisons de sécurité. | They refused on the grounds of safety.;They refused on safety grounds.
+- Elle a contesté la décision au motif qu'elle était injuste. | She challenged the decision on the grounds that it was unfair.
+- Le projet a été rejeté pour des raisons de coût. | The project was rejected on the grounds of cost.
+
+= J'ai tendance à penser que… | I'm inclined to think…;I tend to think… | be inclined to + verbe : avis prudent, nuancé.
+- J'ai tendance à penser qu'il a raison. | I'm inclined to think he's right.;I tend to think he's right.
+- Je serais tenté d'accepter. | I'm inclined to accept.
+- J'ai tendance à le croire. | I'm inclined to believe him.
+- Je pencherais plutôt pour la seconde option. | I'm inclined to go for the second option.
+
+= Il convient de rappeler que… | It's worth bearing in mind that…;It should be noted that… | Formules de rédaction soutenue pour introduire une remarque.
+- Il convient de rappeler que les prix ont augmenté. | It's worth bearing in mind that prices have risen.;It should be noted that prices have gone up.
+- Il faut noter que personne n'a été blessé. | It should be noted that nobody was hurt.
+- Gardons à l'esprit qu'il est jeune. | It's worth bearing in mind that he's young.
+- Il est à noter que l'étude est ancienne. | It should be noted that the study is old.
+
+= Tel était… que… | Such was… that…;So… was… that… | Inversion emphatique : such + be + sujet + that… / so + adj + be + sujet + that…
+- Sa colère était telle qu'il ne pouvait pas parler. | Such was his anger that he couldn't speak.
+- Le bruit était si fort que personne n'a dormi. | So loud was the noise that nobody slept.;The noise was so loud that nobody slept.
+- Son succès fut tel qu'elle partit en tournée mondiale. | Such was her success that she went on a world tour.
+- La demande était telle que les billets se sont vendus en une heure. | Such was the demand that tickets sold out in an hour.

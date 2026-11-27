@@ -635,3 +635,37 @@ high-speed train/noun | 🚄
 germ/noun | 🦠
 abacus/noun | 🧮
 bubble/noun | 🫧
+# --- C1
+dodo/noun | 🦤
+mammoth/noun | 🦣
+pufferfish/noun | 🐡
+dragon/noun | 🐉
+unicorn/noun | 🦄
+mermaid/noun | 🧜
+vampire/noun | 🧛
+ghost/noun | 👻
+alien/noun | 👽
+robot/noun | 🤖
+urn/noun | ⚱️
+amulet/noun | 🧿
+amphora/noun | 🏺
+dagger/noun | 🗡️
+sword/noun | ⚔️
+trident/noun | 🔱
+prosthesis/noun | 🦿
+cobweb/noun | 🕸️
+ruins/noun | 🏚️
+banjo/noun | 🪕
+wizard/noun | 🧙
+elf/noun | 🧝
+genie/noun | 🧞
+superhero/noun | 🦸
+ninja/noun | 🥷
+fencing/noun | 🤺
+badminton/noun | 🏸
+curling/noun | 🥌
+skis/noun | 🎿
+snorkel/noun | 🤿
+crystal ball/noun | 🔮
+satellite dish/noun | 📡
+petri dish/noun | 🧫

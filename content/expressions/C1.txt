@@ -1,0 +1,146 @@
+# C1 — expressions
+# fr | en1;en2 | kind (expr, phrasal, colloc, idiom) | register (inf, neu, for) | exampleEn | exampleFr | themes | frHint | formeOrale | fauxAmi
+# — phrasal verbs
+écarter d'un revers de main | brush aside | phrasal | neu | He brushed aside all criticism. | Il a balayé toutes les critiques d'un revers de main. | communication
+envoyer promener / snober | brush off | phrasal | inf | She brushed me off. | Elle m'a envoyé promener. | personnes
+se retirer / tirer sa révérence | bow out | phrasal | neu | He bowed out after twenty years. | Il a tiré sa révérence après vingt ans. | travail
+céder / s'effondrer | cave in | phrasal | neu | The government caved in to pressure. | Le gouvernement a cédé à la pression. | communication
+participer / mettre la main à la poche | chip in | phrasal | inf | We all chipped in for her present. | On s'est tous cotisés pour son cadeau. | argent
+sévir contre / réprimer | crack down on;clamp down on | phrasal | neu | Police are cracking down on speeding. | La police sévit contre les excès de vitesse. | ville
+venir à l'esprit / se rendre compte | dawn on | phrasal | neu | It dawned on me that he was lying. | J'ai soudain compris qu'il mentait. | émotions
+approfondir / se plonger dans | delve into | phrasal | neu | The book delves into his past. | Le livre se penche sur son passé. | école
+traîner en longueur | drag on | phrasal | neu | The meeting dragged on for hours. | La réunion a traîné pendant des heures. | temps
+pousser / encourager | egg on | phrasal | inf | His friends egged him on. | Ses amis l'ont poussé à le faire. | personnes
+repousser / parer | fend off | phrasal | neu | She fended off the questions. | Elle a esquivé les questions. | communication
+tourner court / s'essouffler | fizzle out | phrasal | inf | The protest fizzled out. | La manifestation s'est essoufflée. | communication
+éclater / se raviver | flare up | phrasal | neu | Violence flared up again. | La violence a de nouveau éclaté. | santé; communication
+passer sous silence / glisser sur | gloss over | phrasal | neu | He glossed over the problems. | Il a glissé sur les problèmes. | communication
+élaborer à force de négociations | hammer out | phrasal | neu | They hammered out a deal. | Ils ont arraché un accord. | travail
+retenir / se retenir | hold back | phrasal | neu | She held back her tears. | Elle a retenu ses larmes. | émotions
+cibler / se concentrer sur | home in on;zero in on | phrasal | neu | Let's home in on the main issue. | Concentrons-nous sur le problème principal. | travail
+étouffer | hush up | phrasal | neu | The scandal was hushed up. | Le scandale a été étouffé. | communication | une affaire
+commencer / donner le coup d'envoi | kick off | phrasal | inf | The festival kicks off on Friday. | Le festival commence vendredi. | loisirs
+s'en prendre violemment à | lash out | phrasal | neu | He lashed out at journalists. | Il s'en est pris violemment aux journalistes. | émotions
+être franc avec | level with | phrasal | inf | I'll level with you. | Je vais être franc avec toi. | communication
+réfléchir longuement | mull over | phrasal | neu | Let me mull it over. | Laisse-moi y réfléchir. | communication
+opter pour | opt for | phrasal | neu | We opted for the train. | Nous avons opté pour le train. | quotidien
+se dérouler / aboutir | pan out | phrasal | inf | Let's see how things pan out. | Voyons comment ça tourne. | quotidien
+cerner / coincer | pin down | phrasal | neu | It's hard to pin down the cause. | C'est difficile de cerner la cause. | communication
+minimiser | play down;downplay | phrasal | neu | The minister played down the risks. | Le ministre a minimisé les risques. | communication
+mettre en avant / faire des siennes | play up | phrasal | inf | My knee is playing up again. | Mon genou me fait encore souffrir. | santé
+freiner / tenir la bride | rein in | phrasal | neu | We must rein in spending. | Nous devons freiner les dépenses. | argent
+exclure / écarter | rule out | phrasal | neu | We can't rule out a strike. | On ne peut pas exclure une grève. | communication
+réduire / revoir à la baisse | scale back;scale down | phrasal | neu | They scaled back the project. | Ils ont revu le projet à la baisse. | travail
+balayer / ignorer | shrug off | phrasal | neu | She shrugged off the criticism. | Elle a ignoré les critiques. | émotions
+aplanir / arranger | smooth over | phrasal | neu | He tried to smooth things over. | Il a essayé d'arranger les choses. | personnes
+sonder / tâter le terrain | sound out | phrasal | neu | I'll sound out my boss. | Je vais sonder mon patron. | travail
+expliquer clairement / épeler | spell out | phrasal | neu | Do I have to spell it out? | Faut-il que je te fasse un dessin ? | communication
+surgir / apparaître | spring up;crop up | phrasal | neu | New cafés are springing up everywhere. | De nouveaux cafés surgissent partout. | ville
+soutenir / se tenir prêt | stand by | phrasal | neu | I'll stand by you. | Je serai à tes côtés. | personnes
+démissionner / se retirer | step down | phrasal | neu | The CEO stepped down. | Le PDG a démissionné. | travail
+provenir de / découler de | stem from | phrasal | neu | The problem stems from a lack of money. | Le problème vient d'un manque d'argent. | communication
+défendre / prendre la défense de | stick up for;stand up for | phrasal | inf | Thanks for sticking up for me. | Merci d'avoir pris ma défense. | personnes
+engager / lier | strike up | phrasal | neu | We struck up a conversation. | Nous avons engagé la conversation. | communication
+exploiter / puiser dans | tap into | phrasal | neu | We need to tap into new markets. | Nous devons exploiter de nouveaux marchés. | travail
+dépanner / aider à tenir | tide over | phrasal | inf | Here's 50 euros to tide you over. | Voilà 50 euros pour te dépanner. | argent
+aborder / effleurer | touch on;touch upon | phrasal | neu | He touched on the subject. | Il a effleuré le sujet. | communication
+inaugurer / marquer le début de | usher in | phrasal | for | The war ushered in a new era. | La guerre a marqué le début d'une nouvelle ère. | temps
+éliminer / écarter | weed out | phrasal | neu | We weeded out the weak candidates. | Nous avons écarté les candidats faibles. | travail
+passer le temps | while away | phrasal | neu | We whiled away the afternoon. | Nous avons passé l'après-midi tranquillement. | loisirs
+se détendre / ralentir | wind down | phrasal | inf | I need to wind down after work. | J'ai besoin de décompresser après le travail. | loisirs
+conclure / terminer | wrap up | phrasal | inf | Let's wrap up the meeting. | Concluons la réunion. | travail
+passer par pertes et profits | write off | phrasal | neu | The car was written off. | La voiture a été déclarée épave. | argent
+# — collocations
+subir de plein fouet | bear the brunt of | colloc | neu | The poor bear the brunt of the crisis. | Les pauvres subissent la crise de plein fouet. | argent
+combler le fossé | bridge the gap | colloc | neu | We must bridge the gap between rich and poor. | Nous devons combler le fossé entre riches et pauvres. | communication
+jeter le doute sur | cast doubt on | colloc | neu | New evidence casts doubt on his story. | De nouvelles preuves jettent le doute sur sa version. | communication
+être la cible de critiques | come under fire | colloc | neu | The minister came under fire. | Le ministre a été vivement critiqué. | communication
+tenir ses promesses | deliver on a promise;keep a promise | colloc | neu | They failed to deliver on their promises. | Ils n'ont pas tenu leurs promesses. | communication
+fixer des limites | draw the line | colloc | neu | I draw the line at lying. | Mentir, c'est là que je mets la limite. | caractère
+se mettre en place | fall into place | colloc | neu | Everything fell into place. | Tout s'est mis en place. | quotidien
+payer la note | foot the bill | colloc | inf | Who's going to foot the bill? | Qui va payer la note ? | argent
+gagner du terrain | gain ground | colloc | neu | The idea is gaining ground. | L'idée gagne du terrain. | communication
+donner lieu à | give rise to | colloc | for | It gave rise to many questions. | Cela a donné lieu à de nombreuses questions. | communication
+se donner beaucoup de mal | go to great lengths | colloc | neu | She went to great lengths to help. | Elle s'est donné beaucoup de mal pour aider. | caractère
+préparer le terrain | lay the groundwork | colloc | neu | This lays the groundwork for future talks. | Cela prépare le terrain pour les futures négociations. | travail
+se faire pardonner / réparer ses torts | make amends | colloc | neu | He tried to make amends. | Il a essayé de se faire pardonner. | personnes
+progresser / avancer | make headway | colloc | neu | We're making headway. | Nous avançons. | travail
+faire semblant d'adhérer | pay lip service to | colloc | neu | They pay lip service to equality. | Ils ne défendent l'égalité qu'en paroles. | communication
+jouer un rôle clé | play a key role;play a pivotal role | colloc | neu | She played a key role in the deal. | Elle a joué un rôle clé dans l'accord. | travail
+faire sa part | pull your weight | colloc | inf | Everyone must pull their weight. | Chacun doit faire sa part. | travail
+placer la barre plus haut | raise the bar | colloc | neu | This phone raises the bar. | Ce téléphone place la barre plus haut. | travail
+suivre son cours | run its course | colloc | neu | Let the illness run its course. | Laisse la maladie suivre son cours. | santé
+créer un précédent | set a precedent | colloc | neu | It would set a dangerous precedent. | Cela créerait un dangereux précédent. | travail
+faire la lumière sur | shed light on;throw light on | colloc | neu | The report sheds light on the problem. | Le rapport fait la lumière sur le problème. | communication
+avoir une chance | stand a chance | colloc | neu | We don't stand a chance. | Nous n'avons aucune chance. | sport
+susciter la polémique | stir up controversy | colloc | neu | His comments stirred up controversy. | Ses propos ont suscité la polémique. | communication
+avoir des effets néfastes | take its toll | colloc | neu | Stress is taking its toll. | Le stress fait des ravages. | santé
+se jeter à l'eau | take the plunge | colloc | inf | We finally took the plunge and bought a house. | Nous nous sommes enfin lancés et avons acheté une maison. | émotions
+faire des ravages | wreak havoc | colloc | neu | The storm wreaked havoc. | La tempête a fait des ravages. | nature
+fermer les yeux sur | turn a blind eye | colloc | neu | They turned a blind eye to the problem. | Ils ont fermé les yeux sur le problème. | communication
+avoir un intérêt personnel | have a vested interest | colloc | for | He has a vested interest in the project. | Il a un intérêt personnel dans le projet. | travail
+# — discours
+De même, / Dans le même ordre d'idées, | By the same token, | expr | for | By the same token, we must cut costs. | Dans le même ordre d'idées, nous devons réduire les coûts. | communication
+En bref, / En un mot, | In a nutshell, | expr | neu | In a nutshell, it was a disaster. | En bref, ce fut un désastre. | communication
+Tout compte fait, | On balance, | expr | neu | On balance, I think it's a good idea. | Tout compte fait, je pense que c'est une bonne idée. | communication
+Pour le moment, | For the time being,;For now, | expr | neu | For the time being, nothing changes. | Pour le moment, rien ne change. | temps
+Il se trouve que… | As it happens,… | expr | neu | As it happens, I know him. | Il se trouve que je le connais. | communication
+Avec le recul, | In hindsight,;With hindsight, | expr | neu | In hindsight, we should have waited. | Avec le recul, nous aurions dû attendre. | temps
+En ce qui concerne… | With regard to…;Regarding… | expr | for | With regard to your request… | En ce qui concerne votre demande… | communication
+À la lumière de… | In light of…;In the light of… | expr | for | In light of recent events… | À la lumière des récents événements… | communication
+Quoi qu'il en soit, | Be that as it may, | expr | for | Be that as it may, we must decide. | Quoi qu'il en soit, nous devons décider. | communication
+C'est le moins qu'on puisse dire. | To put it mildly. | expr | neu | He was annoyed, to put it mildly. | Il était agacé, c'est le moins qu'on puisse dire. | communication
+Pratiquement / À toutes fins utiles | To all intents and purposes | expr | for | To all intents and purposes, it's over. | Pratiquement, c'est terminé. | communication
+Sans parler de… | Not to mention…;Let alone… | expr | neu | It's expensive, not to mention ugly. | C'est cher, sans parler de la laideur. | communication
+En règle générale, | As a rule, | expr | neu | As a rule, I don't eat meat. | En règle générale, je ne mange pas de viande. | communication
+Pour ce que ça vaut, | For what it's worth, | expr | neu | For what it's worth, I think you're right. | Pour ce que ça vaut, je pense que tu as raison. | communication
+À première vue, | On the face of it, | expr | neu | On the face of it, it looks easy. | À première vue, ça a l'air facile. | communication
+Au bout du compte, | At the end of the day, | expr | inf | At the end of the day, it's your choice. | Au bout du compte, c'est ton choix. | communication
+Reste à voir. | It remains to be seen. | expr | neu | It remains to be seen whether it works. | Reste à voir si ça marche. | communication
+Inutile de préciser que… | Suffice it to say that… | expr | for | Suffice it to say that he wasn't happy. | Inutile de préciser qu'il n'était pas content. | communication
+Le problème, c'est que… | The thing is,… | expr | inf | The thing is, I can't afford it. | Le problème, c'est que je n'en ai pas les moyens. | communication
+Retiens bien ce que je te dis. | Mark my words. | expr | inf | Mark my words, he'll regret it. | Crois-moi, il le regrettera. | communication
+Dans le grand ordre des choses, | In the grand scheme of things, | expr | neu | In the grand scheme of things, it doesn't matter. | À l'échelle des choses, ça n'a pas d'importance. | communication
+# — idioms
+Très loin de… / Rien à voir avec… | A far cry from | idiom | neu | It's a far cry from what we expected. | C'est très loin de ce que nous attendions. | description
+Une arme à double tranchant. | A double-edged sword. | idiom | neu | Fame is a double-edged sword. | La célébrité est une arme à double tranchant. | communication
+Des règles du jeu équitables. | A level playing field. | idiom | neu | We want a level playing field. | Nous voulons les mêmes règles pour tous. | travail
+Un pari risqué / peu de chances. | A long shot. | idiom | inf | It's a long shot, but try it. | C'est peu probable, mais essaie. | quotidien
+Une pente glissante. | A slippery slope. | idiom | neu | It's a slippery slope. | C'est une pente glissante. | communication
+En avance sur son temps. | Ahead of the curve. | idiom | neu | The company is ahead of the curve. | L'entreprise a une longueur d'avance. | travail
+Au pied levé / Sans hésiter. | At the drop of a hat. | idiom | inf | He'd travel at the drop of a hat. | Il partirait en voyage sans hésiter. | quotidien
+Retour à la case départ. | Back to square one. | idiom | inf | The plan failed, so it's back to square one. | Le plan a échoué, retour à la case départ. | quotidien
+Se tromper de cible. | Bark up the wrong tree. | idiom | inf | If you think I did it, you're barking up the wrong tree. | Si tu crois que c'est moi, tu te trompes de cible. | communication
+Se plier en quatre. | Bend over backwards. | idiom | inf | They bent over backwards to help us. | Ils se sont pliés en quatre pour nous aider. | caractère
+Serrer les dents. | Bite the bullet. | idiom | inf | I bit the bullet and called him. | J'ai pris mon courage à deux mains et je l'ai appelé. | émotions
+Faire la loi / Mener la danse. | Call the shots. | idiom | inf | Who calls the shots here? | Qui commande ici ? | travail
+Boucler la boucle. | Come full circle. | idiom | neu | My career has come full circle. | Ma carrière a bouclé la boucle. | temps
+Aller droit au but. | Cut to the chase. | idiom | inf | Let's cut to the chase. | Allons droit au but. | communication
+Se faire l'avocat du diable. | Play devil's advocate. | idiom | neu | Let me play devil's advocate. | Laissez-moi me faire l'avocat du diable. | communication
+Faire une bourde / Laisser tomber. | Drop the ball. | idiom | inf | Someone dropped the ball. | Quelqu'un a fait une boulette. | travail
+Lancer les choses. | Get the ball rolling. | idiom | inf | Let's get the ball rolling. | Lançons les choses. | travail
+Être opérationnel tout de suite. | Hit the ground running. | idiom | inf | The new manager hit the ground running. | La nouvelle responsable a été opérationnelle tout de suite. | travail
+In extremis / Juste à temps. | In the nick of time. | idiom | inf | We arrived in the nick of time. | Nous sommes arrivés juste à temps. | temps
+Agir prématurément. | Jump the gun. | idiom | inf | Let's not jump the gun. | Ne nous précipitons pas. | temps
+Apprendre les ficelles. | Learn the ropes. | idiom | inf | It takes time to learn the ropes. | Il faut du temps pour apprendre les ficelles du métier. | travail
+Remuer ciel et terre. | Leave no stone unturned. | idiom | neu | Police left no stone unturned. | La police a remué ciel et terre. | travail
+S'en mettre plein les poches. | Make a killing. | idiom | inf | They made a killing on the stock market. | Ils se sont fait un fric fou en Bourse. | argent
+Changer les règles en cours de route. | Move the goalposts. | idiom | inf | They keep moving the goalposts. | Ils n'arrêtent pas de changer les règles. | travail
+Étouffer dans l'œuf. | Nip it in the bud. | idiom | inf | We must nip this in the bud. | Il faut étouffer ça dans l'œuf. | quotidien
+Comme ça, de tête. | Off the top of my head. | idiom | inf | Off the top of my head, I'd say fifty. | Comme ça, de tête, je dirais cinquante. | communication
+Être sur la corde raide. | Be on thin ice. | idiom | inf | You're on thin ice. | Tu es sur la corde raide. | communication
+Rien d'inhabituel / Le lot habituel. | Par for the course. | idiom | neu | Delays are par for the course. | Les retards, c'est habituel. | quotidien
+Mettre tous ses œufs dans le même panier. | Put all your eggs in one basket. | idiom | neu | Don't put all your eggs in one basket. | Ne mets pas tous tes œufs dans le même panier. | argent
+Lire entre les lignes. | Read between the lines. | idiom | neu | You have to read between the lines. | Il faut lire entre les lignes. | communication
+Faire des vagues. | Rock the boat. | idiom | inf | Don't rock the boat. | Ne fais pas de vagues. | travail
+Ordinaire / Quelconque. | Run-of-the-mill. | idiom | neu | It's a run-of-the-mill hotel. | C'est un hôtel quelconque. | description
+Le sujet que tout le monde évite. | The elephant in the room. | idiom | neu | Let's talk about the elephant in the room. | Parlons du sujet qui fâche. | communication
+La partie émergée de l'iceberg. | The tip of the iceberg. | idiom | neu | This is just the tip of the iceberg. | Ce n'est que la partie émergée de l'iceberg. | communication
+Sortir des sentiers battus. | Think outside the box. | idiom | neu | We need to think outside the box. | Il faut sortir des sentiers battus. | travail
+Pour faire court. | To cut a long story short. | idiom | inf | To cut a long story short, we got married. | Pour faire court, on s'est mariés. | communication
+Une lutte difficile. | An uphill battle;An uphill struggle. | idiom | neu | It's an uphill battle. | C'est une bataille difficile. | travail
+Le bouche-à-oreille. | Word of mouth. | idiom | neu | The restaurant grew by word of mouth. | Le restaurant s'est fait connaître par le bouche-à-oreille. | communication
+Ouvrir la boîte de Pandore. | Open a can of worms. | idiom | inf | That question opens a can of worms. | Cette question ouvre la boîte de Pandore. | communication
+Garder ses distances. | Keep someone at arm's length. | idiom | neu | She keeps people at arm's length. | Elle garde les gens à distance. | personnes
+Un point discutable / sans intérêt. | A moot point. | idiom | for | Whether he knew is a moot point. | Savoir s'il était au courant n'a plus d'importance. | communication
+Couper la poire en deux. | Meet halfway. | idiom | neu | Let's meet halfway on the price. | Coupons la poire en deux sur le prix. | argent

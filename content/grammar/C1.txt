@@ -1,0 +1,264 @@
+# C1 — grammaire
+# ## titre / rule: / trap: / ex: en | fr / t: fr | en / c: prompt | options | réponse / f: faux | correct / rel: builders
+
+## L'inversion conditionnelle
+rule: En registre soutenu, on peut supprimer if en inversant : Had I known (= If I had known), Should you need (= If you should need), Were I you / Were it not for (= If I were…).
+trap: La négation ne se contracte pas dans l'inversion : Had I not seen it (et non Hadn't I seen it).
+ex: Had I known, I would have called. | Si j'avais su, j'aurais appelé.
+ex: Should you have any questions, please ask. | Pour toute question, n'hésitez pas.
+t: Si j'étais vous, j'accepterais. | Were I you, I would accept.;If I were you, I would accept.
+t: S'il n'avait pas plu, nous serions sortis. | Had it not rained, we would have gone out.
+t: Si vous deviez changer d'avis, prévenez-nous. | Should you change your mind, let us know.
+c: ___ I known, I would have helped. | Had;If;Have | Had
+c: ___ you require assistance, call this number. | Should;Would;Will | Should
+f: Hadn't I seen it, I wouldn't believe it. | Had I not seen it, I wouldn't believe it.
+f: Would you need help, call me. | Should you need help, call me.
+rel: Had I known…;Should you need…
+
+## L'inversion après une expression restrictive
+rule: Avec only when/after/then, not until, little, hardly… when, no sooner… than, seldom, at no time, in no way en tête de phrase, la principale prend l'ordre auxiliaire + sujet.
+trap: Avec only when / not until, l'inversion se fait dans la principale, pas dans la subordonnée : Only when he left did I relax.
+ex: Only then did I understand. | Ce n'est qu'alors que j'ai compris.
+ex: At no time was he in danger. | À aucun moment il n'a été en danger.
+t: Ce n'est qu'à la fin que j'ai compris. | Only at the end did I understand.
+t: Je ne me doutais pas qu'elle partirait. | Little did I know she would leave.;Little did I think she would leave.
+t: À peine était-il parti qu'elle a appelé. | No sooner had he left than she called.;Hardly had he left when she called.
+c: Only when the rain stopped ___ out. | we went;did we go;we did go | did we go
+c: Not until later ___ the truth. | I learned;did I learn;learned I | did I learn
+f: Only when I arrived I saw him. | Only when I arrived did I see him.
+f: No sooner I had sat down than the phone rang. | No sooner had I sat down than the phone rang.
+rel: Not until… did I…;Only when…;Little did I know…;No sooner had… than…
+
+## Le subjonctif en anglais
+rule: Après des verbes ou adjectifs de demande et de nécessité (suggest, recommend, insist, demand, essential, vital, important that…), on peut utiliser la base verbale sans s, sans do, même au passé : I suggest that he be told.
+trap: Le britannique courant utilise aussi should + verbe : It's vital that she should attend. Mais jamais she attends dans ce sens strict.
+ex: It's essential that he be present. | Il est essentiel qu'il soit présent.
+ex: They insisted that she leave immediately. | Ils ont insisté pour qu'elle parte immédiatement.
+t: Je suggère qu'il prenne des vacances. | I suggest that he take a holiday.;I suggest he should take a holiday.
+t: Il est important que chacun soit informé. | It's important that everyone be informed.;It's important that everyone should be informed.
+t: Le médecin a recommandé qu'elle se repose. | The doctor recommended that she rest.;The doctor recommended she should rest.
+c: The committee demanded that he ___ immediately. | resign;resigns;resigned | resign
+c: It's vital that she ___ the meeting. | attend;attends;will attend | attend
+f: I suggest that he takes a break. | I suggest that he take a break.
+f: It's essential that you are on time. | It's essential that you be on time.
+
+## needn't have ou didn't need to ?
+rule: needn't have + participe passé : on l'a fait, mais c'était inutile. didn't need to + verbe : ce n'était pas nécessaire (on ne sait pas si on l'a fait, ou on ne l'a pas fait).
+trap: I needn't have bought bread = j'en ai acheté pour rien. I didn't need to buy bread = je n'avais pas besoin d'en acheter.
+ex: You needn't have come so early. | Tu n'avais pas besoin de venir si tôt (tu es venu).
+ex: I didn't need to wait, so I left. | Je n'avais pas besoin d'attendre, donc je suis parti.
+t: Tu n'aurais pas dû te donner cette peine. | You needn't have bothered.
+t: Je n'ai pas eu besoin de prendre un taxi, il m'a emmené. | I didn't need to take a taxi, he drove me.
+t: Nous n'aurions pas eu besoin de réserver, c'était vide. | We needn't have booked, it was empty.
+c: You ___ cooked, we've already eaten! | needn't have;didn't need to;mustn't have | needn't have
+c: It was sunny, so I ___ take an umbrella. | needn't have;didn't need to;mustn't | didn't need to
+f: You didn't need to buy flowers, but thank you! | You needn't have bought flowers, but thank you!
+f: I needn't to go to work yesterday. | I didn't need to go to work yesterday.
+
+## will et would : habitudes et caractère
+rule: will / would (accentués) expriment une habitude caractéristique, souvent agaçante : He will keep interrupting. would pour une habitude passée, won't / wouldn't pour un refus : The car won't start.
+trap: Avec ce sens, will n'exprime pas le futur : She will leave her shoes everywhere = elle laisse toujours traîner ses chaussures.
+ex: He will keep talking during films! | Il faut toujours qu'il parle pendant les films !
+ex: The door won't open. | La porte refuse de s'ouvrir.
+t: Ma voiture refuse de démarrer. | My car won't start.
+t: Il refusait de m'écouter. | He wouldn't listen to me.
+t: Elle laisse toujours traîner ses affaires. | She will leave her things lying around.
+c: I asked him to help but he ___. | won't;wouldn't;didn't would | wouldn't
+c: This window ___ close, it's stuck. | won't;doesn't will;wouldn't to | won't
+f: The computer doesn't want to start. | The computer won't start.
+f: He wouldn't to tell me his name. | He wouldn't tell me his name.
+
+## Le futur dans le passé
+rule: Pour parler d'un futur vu depuis le passé : was going to (intention), was about to (imminence), would (prévision), was to (destin ou plan fixé) : He was to become president.
+trap: was to have + participe passé = un plan qui ne s'est pas réalisé : She was to have married him.
+ex: I knew it would rain. | Je savais qu'il pleuvrait.
+ex: He was to become a famous writer. | Il allait devenir un écrivain célèbre.
+t: Elle était sur le point de partir quand il a appelé. | She was about to leave when he called.
+t: Ils ne savaient pas qu'ils ne se reverraient jamais. | They didn't know they would never see each other again.
+t: La réunion devait avoir lieu lundi. | The meeting was to take place on Monday.;The meeting was to be held on Monday.
+c: Little did they know that they ___ married ten years later. | would get;will get;get | would get
+c: I was just ___ call you! | about to;going;would | about to
+f: I knew he will be late. | I knew he would be late.
+f: The plane was about to taking off. | The plane was about to take off.
+
+## be to + verbe : consigne, plan officiel
+rule: be to + verbe exprime un arrangement officiel ou une consigne : The president is to visit Japan. You are to stay here. Fréquent dans la presse et les instructions.
+trap: If + be to = condition préalable : If we are to win, we must train harder.
+ex: The prime minister is to resign. | Le Premier ministre va démissionner.
+ex: You are not to leave this room. | Tu ne dois pas quitter cette pièce.
+t: Les enfants doivent être au lit à neuf heures. | The children are to be in bed by nine.
+t: Si nous voulons réussir, il faut travailler ensemble. | If we are to succeed, we must work together.
+t: Le nouveau pont doit ouvrir en mai. | The new bridge is to open in May.
+c: All staff ___ to wear a badge. | is;are;be | are
+c: If we ___ to finish on time, we need help. | are;will;would | are
+f: You are to leaving now. | You are to leave now.
+f: If we will be to win, we must train. | If we are to win, we must train.
+
+## Les propositions participiales absolues
+rule: Une participiale peut avoir son propre sujet : The weather being fine, we went out. Expressions figées : weather permitting, all things considered, generally speaking, given the circumstances.
+trap: Une participiale sans sujet propre doit se rapporter au sujet de la principale, sinon la phrase est fautive : Driving home, the rain started (faux : la pluie ne conduit pas).
+ex: Weather permitting, we'll have a picnic. | Si le temps le permet, nous ferons un pique-nique.
+ex: All things considered, it went well. | Tout bien considéré, ça s'est bien passé.
+t: Le travail terminé, nous sommes rentrés. | The work done, we went home.;The work having been finished, we went home.
+t: D'une manière générale, les gens sont gentils. | Generally speaking, people are kind.
+t: En marchant vers la gare, j'ai vu un accident. | Walking to the station, I saw an accident.
+c: ___ permitting, we'll leave at dawn. | Weather;The weather is;Weathers | Weather
+c: There ___ no buses, we walked. | being;been;be | being
+f: Walking home, the rain started. | As I was walking home, the rain started.;Walking home, I got caught in the rain.
+f: Having finished dinner, the dishes were washed. | Having finished dinner, we washed the dishes.
+
+## L'ellipse et la substitution
+rule: Pour éviter la répétition : so / not après think, hope, expect, be afraid (I hope so / I hope not), do so pour reprendre une action, one / ones pour un nom, et ellipse après un auxiliaire (He can swim and so can I).
+trap: On ne dit pas I think it ou I hope it : I think so / I hope not.
+ex: Will it rain? — I hope not. | Il va pleuvoir ? — J'espère que non.
+ex: She was asked to leave, and did so. | On lui a demandé de partir, ce qu'elle a fait.
+t: Je crois que oui. | I think so.
+t: J'ai peur que non. | I'm afraid not.
+t: Je préfère le rouge, pas le bleu. | I prefer the red one, not the blue one.
+c: Is he coming? — I don't think ___. | it;so;that | so
+c: I wanted to go, but I couldn't afford ___. | to;it;so | to
+f: Is it true? — I think it. | Is it true? — I think so.
+f: I don't like these shoes, I prefer the black. | I don't like these shoes, I prefer the black ones.
+
+## Les relatives avec préposition
+rule: En registre soutenu, la préposition se place devant whom ou which : the man to whom I spoke, the house in which I was born. En registre courant, elle se place à la fin : the man I spoke to.
+trap: Après une préposition, on n'utilise jamais that ni who : the person with whom (et non with who / with that).
+ex: The man to whom I spoke was very helpful. | L'homme à qui j'ai parlé a été très serviable.
+ex: The town where I grew up. / The town in which I grew up. | La ville où j'ai grandi.
+t: La personne avec qui je travaille est française. | The person I work with is French.;The person with whom I work is French.
+t: C'est le sujet sur lequel il a écrit. | It's the subject on which he wrote.;It's the subject he wrote about.
+t: Plusieurs candidats, dont la plupart étaient jeunes, ont postulé. | Several candidates, most of whom were young, applied.
+c: The colleague with ___ I share an office is away. | who;whom;that | whom
+c: He has three sisters, all of ___ live abroad. | them;whom;who | whom
+f: The man with who I spoke was rude. | The man with whom I spoke was rude.
+f: I have two cars, both of them are red. | I have two cars, both of which are red.
+
+## Les indénombrables pièges
+rule: advice, information, news, furniture, luggage, equipment, research, evidence, knowledge, progress, accommodation, feedback sont indénombrables : pas d'article a, pas de pluriel. Pour compter : a piece of, an item of, a bit of.
+trap: « des informations » = information (sans s) ; « un conseil » = a piece of advice ; « les nouvelles sont bonnes » = the news is good.
+ex: Can you give me some advice? | Tu peux me donner un conseil ?
+ex: The news is good. | Les nouvelles sont bonnes.
+t: J'ai besoin d'informations. | I need some information.;I need information.
+t: Nous avons acheté de nouveaux meubles. | We bought some new furniture.;We bought new furniture.
+t: Il y a eu beaucoup de progrès. | There has been a lot of progress.
+c: She gave me a useful piece of ___. | advice;advices;advise | advice
+c: The evidence ___ clear. | is;are;were | is
+f: Thanks for the informations. | Thanks for the information.
+f: I have three luggages. | I have three pieces of luggage.;I have three bags.
+
+## Le futur officiel : be due to, be set to, be bound to
+rule: be due to (prévu à une heure), be set to (sur le point, selon toute vraisemblance), be bound to (c'est certain), be on the verge of (au bord de). Fréquents dans la presse.
+trap: due to + nom signifie aussi « en raison de » : due to bad weather. Ne pas confondre avec be due to + verbe.
+ex: The train is due to arrive at six. | Le train doit arriver à six heures.
+ex: Prices are set to rise. | Les prix devraient augmenter.
+t: Le film doit sortir en mars. | The film is due to come out in March.;The film is due out in March.
+t: L'entreprise est sur le point de fermer. | The company is on the verge of closing.;The company is about to close.
+t: Il va forcément s'en rendre compte. | He's bound to notice.;He's bound to find out.
+c: The new law is ___ to come into force next year. | set;bound;due on | set
+c: The flight was cancelled ___ fog. | due to;bound to;set to | due to
+f: The plane is due to arriving at noon. | The plane is due to arrive at noon.
+f: He's bound to winning. | He's bound to win.
+
+## L'emphase avec do / does / did
+rule: À l'affirmatif, do / does / did + base verbale insiste ou contredit : I do like it! (j'aime vraiment). Aussi à l'impératif pour insister poliment : Do sit down.
+trap: Le verbe reste à la base verbale après l'auxiliaire : She does work hard (et non does works).
+ex: I do understand your concerns. | Je comprends vraiment vos inquiétudes.
+ex: Do come in! | Mais entrez donc !
+t: Je l'ai bien fermée, la porte ! | I did lock the door!;I did close the door!
+t: Elle travaille vraiment dur. | She does work hard.
+t: Mais asseyez-vous donc ! | Do sit down!
+c: I ___ tell you, but you didn't listen! | did;do;was | did
+c: He does ___ a lot. | travel;travels;travelled | travel
+f: She does knows the answer. | She does know the answer.
+f: I did called you yesterday. | I did call you yesterday.
+
+## L'accord sujet-verbe : cas délicats
+rule: Les noms collectifs (team, government, family) prennent un verbe au singulier ou au pluriel (britannique). everyone, nobody, each + singulier. a number of + pluriel, the number of + singulier. Une somme, une durée ou une distance = singulier : Ten euros is enough.
+trap: Avec neither / either… nor / or, le verbe s'accorde avec le sujet le plus proche : Neither the teacher nor the students were there.
+ex: A number of people have complained. | Un certain nombre de personnes se sont plaintes.
+ex: The number of tourists is rising. | Le nombre de touristes augmente.
+t: Tout le monde est là. | Everyone is here.;Everybody is here.
+t: Dix kilomètres, c'est trop loin. | Ten kilometres is too far.;Ten kilometers is too far.
+t: Chacun des enfants a reçu un cadeau. | Each of the children has received a present.;Each of the children got a present.
+c: The number of cars ___ increased. | have;has;are | has
+c: Neither my brother nor my parents ___ coming. | is;are;be | are
+f: Everybody have finished. | Everybody has finished.
+f: Five hundred euros are a lot of money. | Five hundred euros is a lot of money.
+
+## Adjectifs gradables et non gradables
+rule: Les adjectifs gradables (good, cold, tired) se renforcent avec very, extremely. Les adjectifs extrêmes (excellent, freezing, exhausted, impossible) se renforcent avec absolutely, utterly, totally. really va avec les deux.
+trap: On ne dit pas very exhausted ou absolutely tired : very tired / absolutely exhausted.
+ex: It's absolutely freezing outside. | Il fait un froid glacial dehors.
+ex: I'm very tired. | Je suis très fatigué.
+t: Le film était absolument génial. | The film was absolutely brilliant.;The movie was absolutely amazing.
+t: C'est totalement impossible. | It's totally impossible.;It's completely impossible.
+t: Elle était extrêmement en colère. | She was extremely angry.
+c: The food was ___ delicious. | very;absolutely;extremely | absolutely
+c: I'm ___ hungry. | very;absolutely;utterly | very
+f: The view was very magnificent. | The view was absolutely magnificent.
+f: I'm absolutely tired. | I'm very tired.;I'm absolutely exhausted.
+
+## Verbes de perception : base verbale ou -ing
+rule: see, hear, watch, notice, feel + objet + base verbale = action vue en entier. + objet + -ing = action vue en cours (une partie seulement).
+trap: Au passif, on ajoute to : He was seen to leave (actif : I saw him leave).
+ex: I saw him cross the road. | Je l'ai vu traverser la rue (du début à la fin).
+ex: I saw him crossing the road. | Je l'ai vu en train de traverser.
+t: Je l'ai entendue chanter. | I heard her sing.;I heard her singing.
+t: J'ai senti quelque chose me toucher le bras. | I felt something touch my arm.
+t: On l'a vu sortir de la banque. | He was seen to leave the bank.;He was seen leaving the bank.
+c: I heard someone ___ the door, then footsteps. | close;to close;closed | close
+c: She was seen ___ the building at noon. | enter;to enter;entered | to enter
+f: I saw him to leave. | I saw him leave.
+f: He was heard say that. | He was heard to say that.
+
+## Le contraste : whereas, while, nevertheless
+rule: whereas / while relient deux idées opposées dans une même phrase. nevertheless / nonetheless / however ouvrent une nouvelle phrase ou proposition. even so = malgré tout (oral).
+trap: However relie deux phrases, pas deux propositions sans ponctuation : It was late; however, we stayed. (et non It was late however we stayed).
+ex: I like tea, whereas my wife prefers coffee. | J'aime le thé, alors que ma femme préfère le café.
+ex: It was risky. Nevertheless, we did it. | C'était risqué. Nous l'avons néanmoins fait.
+t: Il est grand, alors que son frère est petit. | He's tall, whereas his brother is short.;He's tall, while his brother is short.
+t: C'était cher. Malgré tout, ça valait le coup. | It was expensive. Even so, it was worth it.;It was expensive. Nevertheless, it was worth it.
+t: Certains aiment le froid, tandis que d'autres le détestent. | Some people love the cold, while others hate it.
+c: Paris is expensive, ___ Lyon is cheaper. | whereas;nevertheless;however | whereas
+c: The hotel was old. ___, it was very clean. | Whereas;Nevertheless;While | Nevertheless
+f: He's rich, nevertheless he's unhappy. | He's rich; nevertheless, he's unhappy.;He's rich, but he's unhappy.
+f: Whereas it rained, we went out. | Although it rained, we went out.
+
+## La nominalisation (style écrit)
+rule: L'écrit formel transforme souvent les verbes en noms : decide → the decision to, fail → failure, improve → an improvement in. Le style devient plus dense et impersonnel.
+trap: Ne pas abuser : à l'oral, la tournure verbale reste plus naturelle (We decided to… plutôt que We made the decision to…).
+ex: The closure of the factory shocked the town. | La fermeture de l'usine a choqué la ville.
+ex: There has been a significant increase in sales. | Il y a eu une hausse importante des ventes.
+t: Le gouvernement a annoncé une réduction des impôts. | The government announced a reduction in taxes.;The government announced a tax cut.
+t: Son refus de coopérer a surpris tout le monde. | His refusal to cooperate surprised everyone.
+t: L'arrivée du train a été retardée. | The arrival of the train was delayed.;The train's arrival was delayed.
+c: There's been a sharp ___ in prices. | rise;rising;risen | rise
+c: Her ___ to resign was unexpected. | decide;decision;deciding | decision
+f: The fail of the project was costly. | The failure of the project was costly.
+f: There was an improve of the situation. | There was an improvement in the situation.
+
+## Les prépositions dépendantes
+rule: Beaucoup d'adjectifs, verbes et noms imposent une préposition : depend on, consist of, insist on, succeed in, accuse of, responsible for, aware of, keen on, good at, the reason for, an increase in, a solution to.
+trap: Les prépositions ne suivent pas le français : dépendre de = depend on, se marier avec = get married to, entrer dans = enter (sans préposition).
+ex: It depends on the weather. | Ça dépend du temps.
+ex: She's responsible for the budget. | Elle est responsable du budget.
+t: Il a réussi à trouver un travail. | He succeeded in finding a job.;He managed to find a job.
+t: Je ne suis pas au courant de ce problème. | I'm not aware of this problem.
+t: Quelle est la solution à ce problème ? | What's the solution to this problem?
+c: She's very keen ___ photography. | on;of;in | on
+c: He was accused ___ stealing. | for;of;with | of
+f: It depends of you. | It depends on you.
+f: She entered in the room. | She entered the room.
+
+## Quantifieurs soutenus
+rule: a great deal of / a large amount of + indénombrable ; a great many / a large number of + dénombrable pluriel ; the vast majority of ; plenty of (familier) ; scarcely any, hardly any = presque pas de.
+trap: a great deal of people est fautif : a great many people / a large number of people.
+ex: A great deal of money was wasted. | Beaucoup d'argent a été gaspillé.
+ex: A great many people attended. | Un très grand nombre de personnes étaient présentes.
+t: La grande majorité des élèves ont réussi. | The vast majority of students passed.
+t: Il n'y avait presque personne. | There was hardly anyone there.;There was scarcely anybody there.
+t: Il reste beaucoup de temps. | There's plenty of time left.;There's a great deal of time left.
+c: A large ___ of tourists visit the city. | amount;number;deal | number
+c: We spent a great ___ of time on it. | many;number;deal | deal
+f: A great deal of people came. | A great many people came.;A large number of people came.
+f: There's hardly no milk left. | There's hardly any milk left.
