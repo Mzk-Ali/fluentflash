@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p_b2_0001",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/iː/ vs /ɪ/",
+    "a": {
+      "word": "heel",
+      "ipa": "/hiːl/",
+      "audio": "audio/en_US/p_b2_0001_a.mp3"
+    },
+    "b": {
+      "word": "hill",
+      "ipa": "/hɪl/",
+      "audio": "audio/en_US/p_b2_0001_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0002",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/iː/ vs /ɪ/",
+    "a": {
+      "word": "peak",
+      "ipa": "/piːk/",
+      "audio": "audio/en_US/p_b2_0002_a.mp3"
+    },
+    "b": {
+      "word": "pick",
+      "ipa": "/pɪk/",
+      "audio": "audio/en_US/p_b2_0002_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0003",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/æ/ vs /ʌ/",
+    "a": {
+      "word": "match",
+      "ipa": "/mætʃ/",
+      "audio": "audio/en_US/p_b2_0003_a.mp3"
+    },
+    "b": {
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "audio": "audio/en_US/p_b2_0003_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0004",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/æ/ vs /ʌ/",
+    "a": {
+      "word": "track",
+      "ipa": "/træk/",
+      "audio": "audio/en_US/p_b2_0004_a.mp3"
+    },
+    "b": {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "audio": "audio/en_US/p_b2_0004_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0005",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/ɑː/ vs /oʊ/",
+    "a": {
+      "word": "cost",
+      "ipa": "/kɑːst/",
+      "audio": "audio/en_US/p_b2_0005_a.mp3"
+    },
+    "b": {
+      "word": "coast",
+      "ipa": "/koʊst/",
+      "audio": "audio/en_US/p_b2_0005_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0006",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/ɑː/ vs /oʊ/",
+    "a": {
+      "word": "got",
+      "ipa": "/ɡɑːt/",
+      "audio": "audio/en_US/p_b2_0006_a.mp3"
+    },
+    "b": {
+      "word": "goat",
+      "ipa": "/ɡoʊt/",
+      "audio": "audio/en_US/p_b2_0006_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0007",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/e/ vs /eɪ/",
+    "a": {
+      "word": "wet",
+      "ipa": "/wet/",
+      "audio": "audio/en_US/p_b2_0007_a.mp3"
+    },
+    "b": {
+      "word": "wait",
+      "ipa": "/weɪt/",
+      "audio": "audio/en_US/p_b2_0007_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0008",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/e/ vs /eɪ/",
+    "a": {
+      "word": "west",
+      "ipa": "/west/",
+      "audio": "audio/en_US/p_b2_0008_a.mp3"
+    },
+    "b": {
+      "word": "waste",
+      "ipa": "/weɪst/",
+      "audio": "audio/en_US/p_b2_0008_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0009",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/θ/ vs /t/",
+    "a": {
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "audio": "audio/en_US/p_b2_0009_a.mp3"
+    },
+    "b": {
+      "word": "tank",
+      "ipa": "/tæŋk/",
+      "audio": "audio/en_US/p_b2_0009_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0010",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/θ/ vs /t/ final",
+    "a": {
+      "word": "path",
+      "ipa": "/pæθ/",
+      "audio": "audio/en_US/p_b2_0010_a.mp3"
+    },
+    "b": {
+      "word": "pat",
+      "ipa": "/pæt/",
+      "audio": "audio/en_US/p_b2_0010_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0011",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/ð/ vs /d/",
+    "a": {
+      "word": "though",
+      "ipa": "/ðoʊ/",
+      "audio": "audio/en_US/p_b2_0011_a.mp3"
+    },
+    "b": {
+      "word": "dough",
+      "ipa": "/doʊ/",
+      "audio": "audio/en_US/p_b2_0011_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0012",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/v/ vs /f/",
+    "a": {
+      "word": "van",
+      "ipa": "/væn/",
+      "audio": "audio/en_US/p_b2_0012_a.mp3"
+    },
+    "b": {
+      "word": "fan",
+      "ipa": "/fæn/",
+      "audio": "audio/en_US/p_b2_0012_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0013",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/v/ vs /f/ final",
+    "a": {
+      "word": "leave",
+      "ipa": "/liːv/",
+      "audio": "audio/en_US/p_b2_0013_a.mp3"
+    },
+    "b": {
+      "word": "leaf",
+      "ipa": "/liːf/",
+      "audio": "audio/en_US/p_b2_0013_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0014",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/l/ vs /r/",
+    "a": {
+      "word": "glass",
+      "ipa": "/ɡlæs/",
+      "audio": "audio/en_US/p_b2_0014_a.mp3"
+    },
+    "b": {
+      "word": "grass",
+      "ipa": "/ɡræs/",
+      "audio": "audio/en_US/p_b2_0014_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0015",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/l/ vs /r/",
+    "a": {
+      "word": "collect",
+      "ipa": "/kəˈlekt/",
+      "audio": "audio/en_US/p_b2_0015_a.mp3"
+    },
+    "b": {
+      "word": "correct",
+      "ipa": "/kəˈrekt/",
+      "audio": "audio/en_US/p_b2_0015_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0016",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/n/ vs /ŋ/",
+    "a": {
+      "word": "sin",
+      "ipa": "/sɪn/",
+      "audio": "audio/en_US/p_b2_0016_a.mp3"
+    },
+    "b": {
+      "word": "sing",
+      "ipa": "/sɪŋ/",
+      "audio": "audio/en_US/p_b2_0016_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0017",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/n/ vs /ŋ/",
+    "a": {
+      "word": "win",
+      "ipa": "/wɪn/",
+      "audio": "audio/en_US/p_b2_0017_a.mp3"
+    },
+    "b": {
+      "word": "wing",
+      "ipa": "/wɪŋ/",
+      "audio": "audio/en_US/p_b2_0017_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0018",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/z/ vs /s/ final",
+    "a": {
+      "word": "eyes",
+      "ipa": "/aɪz/",
+      "audio": "audio/en_US/p_b2_0018_a.mp3"
+    },
+    "b": {
+      "word": "ice",
+      "ipa": "/aɪs/",
+      "audio": "audio/en_US/p_b2_0018_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0019",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/z/ vs /s/ final",
+    "a": {
+      "word": "peas",
+      "ipa": "/piːz/",
+      "audio": "audio/en_US/p_b2_0019_a.mp3"
+    },
+    "b": {
+      "word": "peace",
+      "ipa": "/piːs/",
+      "audio": "audio/en_US/p_b2_0019_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0020",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/h/ vs h muet",
+    "a": {
+      "word": "hold",
+      "ipa": "/hoʊld/",
+      "audio": "audio/en_US/p_b2_0020_a.mp3"
+    },
+    "b": {
+      "word": "old",
+      "ipa": "/oʊld/",
+      "audio": "audio/en_US/p_b2_0020_b.mp3"
+    }
+  },
+  {
+    "id": "p_b2_0021",
+    "level": "B2",
+    "type": "pair",
+    "contrast": "/h/ vs h muet",
+    "a": {
+      "word": "hate",
+      "ipa": "/heɪt/",
+      "audio": "audio/en_US/p_b2_0021_a.mp3"
+    },
+    "b": {
+      "word": "eight",
+      "ipa": "/eɪt/",
+      "audio": "audio/en_US/p_b2_0021_b.mp3"
+    }
+  }
+]

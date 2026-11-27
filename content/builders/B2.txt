@@ -1,0 +1,165 @@
+# B2 — sentence builders
+# = fr | en1;en2 | note | formeOrale
+# - mini-phrase fr | traduction1;traduction2
+
+= Si j'avais su…, j'aurais… | If I had known…, I would have…;If I'd known…, I'd have… | Conditionnel 3 : if + past perfect, puis would have + participe passé. Regret ou hypothèse sur le passé. | If I'd known, I'd've…
+- Si j'avais su, je serais venu. | If I had known, I would have come.;If I'd known, I'd have come.
+- Si tu m'avais appelé, je t'aurais aidé. | If you had called me, I would have helped you.;If you'd called me, I'd have helped you.
+- S'il avait révisé, il aurait réussi. | If he had studied, he would have passed.;If he'd revised, he'd have passed.
+- On n'aurait pas raté le train si on était partis plus tôt. | We wouldn't have missed the train if we had left earlier.;We wouldn't have missed the train if we'd left earlier.
+
+= Il est grand temps que… | It's high time…;It's about time… | It's high time + sujet + prétérit (sens présent) ou + to + verbe.
+- Il est grand temps que tu trouves un travail. | It's high time you found a job.;It's about time you found a job.
+- Il est temps qu'on parte. | It's time we left.;It's time for us to leave.
+- Il était temps que quelqu'un le lui dise. | It was high time someone told him.
+- Il est grand temps d'agir. | It's high time to act.
+
+= Je préférerais que tu… | I'd rather you…;I'd prefer you to… | would rather + sujet + prétérit : préférence sur l'action de quelqu'un d'autre.
+- Je préférerais que tu restes. | I'd rather you stayed.;I'd prefer you to stay.
+- Je préférerais que tu ne fumes pas ici. | I'd rather you didn't smoke here.
+- Elle préférerait qu'on vienne demain. | She'd rather we came tomorrow.
+- Je préférerais que vous ne le disiez à personne. | I'd rather you didn't tell anyone.
+
+= Non seulement…, mais aussi… | Not only…, but also…;not only… but… as well | not only… but also relie deux idées. En tête de phrase, not only entraîne une inversion (soutenu).
+- Elle parle non seulement anglais, mais aussi chinois. | She speaks not only English but also Chinese.
+- Il est non seulement intelligent, mais aussi drôle. | He's not only clever but also funny.
+- Non seulement il est en retard, mais en plus il a oublié les billets. | Not only is he late, but he also forgot the tickets.;Not only is he late, he's also forgotten the tickets.
+- C'est non seulement cher, mais aussi inutile. | It's not only expensive but also useless.
+
+= Plus…, plus… | The more…, the more…;The -er…, the -er… | the + comparatif…, the + comparatif… : progression parallèle.
+- Plus tu pratiques, plus tu progresses. | The more you practise, the more you improve.;The more you practice, the better you get.
+- Plus c'est tôt, mieux c'est. | The sooner, the better.
+- Plus il vieillit, plus il est sage. | The older he gets, the wiser he becomes.
+- Moins on en dit, mieux c'est. | The less said, the better.
+
+= Quoi que… / Qui que… / Où que… | Whatever…;Whoever…;Wherever… | whatever, whoever, wherever, however : « quoi que, qui que, où que, quelle que soit la manière ».
+- Quoi que tu fasses, ne lui dis rien. | Whatever you do, don't tell him.
+- Qui que ce soit, je ne suis pas là. | Whoever it is, I'm not here.
+- J'irai où que tu ailles. | I'll go wherever you go.
+- Peu importe à quel point c'est dur, n'abandonne pas. | However hard it is, don't give up.
+
+= Ça ne sert à rien de… | It's no use + -ing;There's no point in + -ing | it's no use / there's no point (in) + -ing : c'est inutile.
+- Ça ne sert à rien de pleurer. | It's no use crying.;There's no point crying.
+- Ça ne sert à rien de l'appeler, il dort. | There's no point calling him, he's asleep.;It's no use calling him, he's asleep.
+- À quoi bon se disputer ? | What's the point of arguing?
+- Ça ne sert à rien d'attendre plus longtemps. | There's no point in waiting any longer.
+
+= Je n'ai pas les moyens de… | I can't afford to…;I can't afford… | can't afford + to + verbe ou + nom : ne pas pouvoir se permettre (argent, temps, risque).
+- Je n'ai pas les moyens d'acheter une maison. | I can't afford to buy a house.
+- On ne peut pas se permettre de perdre ce client. | We can't afford to lose this client.
+- Je ne peux pas me permettre une nouvelle voiture. | I can't afford a new car.
+- Elle ne peut pas se permettre d'être en retard. | She can't afford to be late.
+
+= J'ai hâte de… | I'm looking forward to + -ing;I look forward to + -ing | look forward to + -ing (to est une préposition). I look forward to… est plus formel (fin de lettre).
+- J'ai hâte de te voir. | I'm looking forward to seeing you.
+- Au plaisir de vous lire. | I look forward to hearing from you.
+- Elle a hâte de partir en vacances. | She's looking forward to going on holiday.;She's looking forward to her holiday.
+- On a hâte de rencontrer ta famille. | We're looking forward to meeting your family.
+
+= Malgré… / Bien que… | Despite + -ing;In spite of… | despite / in spite of + nom ou -ing (jamais + sujet + verbe).
+- Malgré la pluie, on est sortis. | Despite the rain, we went out.;In spite of the rain, we went out.
+- Bien qu'il soit fatigué, il a continué. | Despite being tired, he carried on.
+- Malgré son âge, elle court des marathons. | Despite her age, she runs marathons.
+- Il a réussi malgré le fait de ne pas avoir révisé. | He passed despite not having studied.
+
+= J'envisage de… | I'm considering + -ing;I'm planning to… | consider + -ing : envisager. plan + to : prévoir de.
+- J'envisage de vendre ma voiture. | I'm considering selling my car.
+- Ils envisagent de s'installer en Irlande. | They're considering moving to Ireland.
+- Tu as envisagé de changer de métier ? | Have you considered changing jobs?;Have you considered changing careers?
+- Je prévois de partir en mai. | I'm planning to leave in May.
+
+= Il a dû… / Il n'a pas pu… (déduction passée) | He must have…;He can't have… | must have + participe passé : certitude sur le passé. can't have : impossibilité.
+- Il a dû oublier. | He must have forgotten.
+- Tu as dû être très fatigué. | You must have been very tired.
+- Elle n'a pas pu dire ça ! | She can't have said that!
+- Ils ont peut-être raté le bus. | They might have missed the bus.;They may have missed the bus.
+
+= Ça va forcément… / Il est sûr que… | It's bound to…;I'm bound to… | be bound to + verbe : c'est presque certain.
+- Il va forcément pleuvoir. | It's bound to rain.
+- Tu vas forcément réussir. | You're bound to pass.;You're bound to succeed.
+- Ça va forcément mal finir. | It's bound to end badly.
+- Il y aura forcément des problèmes. | There are bound to be problems.
+
+= Il est probable que… | I'm likely to…;It's unlikely that… | be likely / unlikely to + verbe : probabilité.
+- Il va probablement être en retard. | He's likely to be late.
+- Il est peu probable qu'il vienne. | He's unlikely to come.;It's unlikely that he'll come.
+- Les prix vont sans doute augmenter. | Prices are likely to rise.
+- Il est peu probable qu'il neige. | It's unlikely to snow.
+
+= Du moment que… / À condition que… | As long as…;Provided that… | as long as / provided (that) + présent : condition.
+- Tu peux sortir, du moment que tu rentres avant minuit. | You can go out as long as you're back before midnight.
+- À condition que tu paies, je viens. | Provided that you pay, I'll come.;Provided you pay, I'll come.
+- Tant qu'on est ensemble, tout va bien. | As long as we're together, everything's fine.
+- Je te prête ma voiture à condition que tu fasses attention. | I'll lend you my car as long as you're careful.;I'll lend you my car provided you're careful.
+
+= Au cas où… | In case…;Just in case | in case + présent : par précaution. À ne pas confondre avec if.
+- Prends un parapluie au cas où il pleuvrait. | Take an umbrella in case it rains.
+- Je te donne mon numéro au cas où. | I'll give you my number just in case.;I'll give you my number in case.
+- Garde le ticket au cas où tu voudrais le rendre. | Keep the receipt in case you want to return it.
+- Au cas où tu l'aurais oublié, c'est demain. | In case you've forgotten, it's tomorrow.
+
+= Pour que… / Afin de… | So that…;In order to… | so that + sujet + can/could/will : but. in order to + verbe : afin de.
+- Parle plus fort pour que tout le monde entende. | Speak louder so that everyone can hear.
+- Je suis parti tôt pour ne pas rater le train. | I left early so that I wouldn't miss the train.;I left early so as not to miss the train.
+- Il travaille la nuit afin de payer ses études. | He works at night in order to pay for his studies.
+- Écris-le pour ne pas oublier. | Write it down so you don't forget.;Write it down so that you won't forget.
+
+= Je voudrais que tu… | I'd like you to…;I want you to… | want / would like + personne + to + verbe (jamais « that »).
+- Je voudrais que tu m'aides. | I'd like you to help me.;I want you to help me.
+- Elle veut que je l'appelle. | She wants me to call her.
+- Ils veulent qu'on reste. | They want us to stay.
+- Je ne veux pas que tu partes. | I don't want you to leave.;I don't want you to go.
+
+= Ça fait longtemps que je compte… | I've been meaning to…;I keep meaning to… | have been meaning to + verbe : intention répétée pas encore réalisée.
+- Ça fait longtemps que je compte t'appeler. | I've been meaning to call you.
+- Je voulais te le demander depuis un moment. | I've been meaning to ask you.
+- Je compte réparer ça depuis des semaines. | I've been meaning to fix that for weeks.
+- Elle compte lire ce livre depuis des mois. | She's been meaning to read that book for months.
+
+= D'ici…, j'aurai… (futur antérieur) | By the time…, I'll have…;By… I'll have… | will have + participe passé : action terminée avant un moment futur.
+- D'ici ce soir, j'aurai fini. | By tonight, I'll have finished.;I'll have finished by tonight.
+- Quand tu arriveras, on aura mangé. | By the time you arrive, we'll have eaten.
+- En juin, ça fera dix ans que je travaille ici. | By June, I'll have worked here for ten years.
+- Il sera parti avant qu'on arrive. | He'll have left by the time we arrive.
+
+= À cette heure-ci demain, je serai en train de… | This time tomorrow, I'll be + -ing;I'll be + -ing | futur continu : action en cours à un moment du futur.
+- Demain à cette heure-ci, je serai en train de voler vers Rome. | This time tomorrow, I'll be flying to Rome.
+- Ne m'appelle pas à huit heures, je serai en train de dîner. | Don't call me at eight, I'll be having dinner.
+- La semaine prochaine, on sera en train de skier. | This time next week, we'll be skiing.
+- Tu travailleras samedi ? | Will you be working on Saturday?
+
+= On dit que… / Il paraît que… | It's said that…;He's said to be… | Passif de rapport : it is said/thought/believed that… ou sujet + is said to + verbe.
+- On dit que c'est le meilleur restaurant de la ville. | It's said to be the best restaurant in town.;It's said that it's the best restaurant in town.
+- On pense qu'il a quitté le pays. | He's thought to have left the country.;It's thought that he has left the country.
+- On estime que mille personnes sont venues. | It's estimated that a thousand people came.
+- Elle serait très riche. | She's said to be very rich.
+
+= Je me suis habitué à… | I've got used to + -ing;I've gotten used to… | get used to + -ing ou nom : processus d'adaptation (accompli au present perfect).
+- Je me suis habitué à vivre seul. | I've got used to living alone.;I've gotten used to living alone.
+- Tu t'es habitué au climat ? | Have you got used to the climate?;Have you gotten used to the weather?
+- Elle ne s'est jamais habituée au bruit. | She never got used to the noise.
+- On s'habitue à tout. | You get used to everything.;You can get used to anything.
+
+= Je n'aurais jamais cru que… | I never thought…;I would never have thought… | never thought + would : surprise rétrospective.
+- Je n'aurais jamais cru qu'il viendrait. | I never thought he would come.;I never thought he'd come.
+- Je n'aurais jamais cru que ce serait si facile. | I never thought it would be so easy.
+- On n'aurait jamais pensé gagner. | We never thought we would win.;We never thought we'd win.
+- Qui aurait cru qu'elle deviendrait célèbre ? | Who would have thought she'd become famous?
+
+= C'est… qui… (mise en relief) | It was… who…;It's… that… | Phrase clivée : it is/was + élément mis en valeur + who/that…
+- C'est Paul qui a cassé la fenêtre. | It was Paul who broke the window.;It was Paul that broke the window.
+- C'est à Londres qu'ils se sont rencontrés. | It was in London that they met.
+- Ce que je veux, c'est dormir. | What I want is to sleep.;What I want is some sleep.
+- C'est le prix qui me pose problème. | It's the price that bothers me.
+
+= Je n'ai pas l'habitude qu'on me… | I'm not used to being + participe passé | be used to + being + participe passé : habitude passive.
+- Je n'ai pas l'habitude qu'on me dise quoi faire. | I'm not used to being told what to do.
+- Elle n'a pas l'habitude qu'on la critique. | She isn't used to being criticised.;She's not used to being criticized.
+- Il a l'habitude d'être interviewé. | He's used to being interviewed.
+- On n'a pas l'habitude d'être servis. | We're not used to being served.;We aren't used to being waited on.
+
+= Avoir beau… | No matter how…;However much… | no matter how / what / where… + verbe : « avoir beau, peu importe ».
+- J'ai beau essayer, je n'y arrive pas. | No matter how hard I try, I can't do it.;However hard I try, I can't do it.
+- Il a beau manger, il ne grossit pas. | No matter how much he eats, he doesn't put on weight.;However much he eats, he doesn't gain weight.
+- Quoi qu'il arrive, appelle-moi. | No matter what happens, call me.
+- Où que tu sois, je te trouverai. | No matter where you are, I'll find you.

@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "s_b2_0001",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Si j'avais su…, j'aurais…",
+    "en": [
+      "If I had known…, I would have…",
+      "If I'd known…, I'd have…"
+    ],
+    "note": "Conditionnel 3 : if + past perfect, puis would have + participe passé. Regret ou hypothèse sur le passé.",
+    "spokenForm": "If I'd known, I'd've…",
+    "audio": "audio/en_US/s_b2_0001.mp3",
+    "drills": [
+      {
+        "fr": "Si j'avais su, je serais venu.",
+        "en": [
+          "If I had known, I would have come.",
+          "If I'd known, I'd have come."
+        ]
+      },
+      {
+        "fr": "Si tu m'avais appelé, je t'aurais aidé.",
+        "en": [
+          "If you had called me, I would have helped you.",
+          "If you'd called me, I'd have helped you."
+        ]
+      },
+      {
+        "fr": "S'il avait révisé, il aurait réussi.",
+        "en": [
+          "If he had studied, he would have passed.",
+          "If he'd revised, he'd have passed."
+        ]
+      },
+      {
+        "fr": "On n'aurait pas raté le train si on était partis plus tôt.",
+        "en": [
+          "We wouldn't have missed the train if we had left earlier.",
+          "We wouldn't have missed the train if we'd left earlier."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0002",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Il est grand temps que…",
+    "en": [
+      "It's high time…",
+      "It's about time…"
+    ],
+    "note": "It's high time + sujet + prétérit (sens présent) ou + to + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0002.mp3",
+    "drills": [
+      {
+        "fr": "Il est grand temps que tu trouves un travail.",
+        "en": [
+          "It's high time you found a job.",
+          "It's about time you found a job."
+        ]
+      },
+      {
+        "fr": "Il est temps qu'on parte.",
+        "en": [
+          "It's time we left.",
+          "It's time for us to leave."
+        ]
+      },
+      {
+        "fr": "Il était temps que quelqu'un le lui dise.",
+        "en": [
+          "It was high time someone told him."
+        ]
+      },
+      {
+        "fr": "Il est grand temps d'agir.",
+        "en": [
+          "It's high time to act."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0003",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Je préférerais que tu…",
+    "en": [
+      "I'd rather you…",
+      "I'd prefer you to…"
+    ],
+    "note": "would rather + sujet + prétérit : préférence sur l'action de quelqu'un d'autre.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0003.mp3",
+    "drills": [
+      {
+        "fr": "Je préférerais que tu restes.",
+        "en": [
+          "I'd rather you stayed.",
+          "I'd prefer you to stay."
+        ]
+      },
+      {
+        "fr": "Je préférerais que tu ne fumes pas ici.",
+        "en": [
+          "I'd rather you didn't smoke here."
+        ]
+      },
+      {
+        "fr": "Elle préférerait qu'on vienne demain.",
+        "en": [
+          "She'd rather we came tomorrow."
+        ]
+      },
+      {
+        "fr": "Je préférerais que vous ne le disiez à personne.",
+        "en": [
+          "I'd rather you didn't tell anyone."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0004",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Non seulement…, mais aussi…",
+    "en": [
+      "Not only…, but also…",
+      "not only… but… as well"
+    ],
+    "note": "not only… but also relie deux idées. En tête de phrase, not only entraîne une inversion (soutenu).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0004.mp3",
+    "drills": [
+      {
+        "fr": "Elle parle non seulement anglais, mais aussi chinois.",
+        "en": [
+          "She speaks not only English but also Chinese."
+        ]
+      },
+      {
+        "fr": "Il est non seulement intelligent, mais aussi drôle.",
+        "en": [
+          "He's not only clever but also funny."
+        ]
+      },
+      {
+        "fr": "Non seulement il est en retard, mais en plus il a oublié les billets.",
+        "en": [
+          "Not only is he late, but he also forgot the tickets.",
+          "Not only is he late, he's also forgotten the tickets."
+        ]
+      },
+      {
+        "fr": "C'est non seulement cher, mais aussi inutile.",
+        "en": [
+          "It's not only expensive but also useless."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0005",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Plus…, plus…",
+    "en": [
+      "The more…, the more…",
+      "The -er…, the -er…"
+    ],
+    "note": "the + comparatif…, the + comparatif… : progression parallèle.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0005.mp3",
+    "drills": [
+      {
+        "fr": "Plus tu pratiques, plus tu progresses.",
+        "en": [
+          "The more you practise, the more you improve.",
+          "The more you practice, the better you get."
+        ]
+      },
+      {
+        "fr": "Plus c'est tôt, mieux c'est.",
+        "en": [
+          "The sooner, the better."
+        ]
+      },
+      {
+        "fr": "Plus il vieillit, plus il est sage.",
+        "en": [
+          "The older he gets, the wiser he becomes."
+        ]
+      },
+      {
+        "fr": "Moins on en dit, mieux c'est.",
+        "en": [
+          "The less said, the better."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0006",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Quoi que… / Qui que… / Où que…",
+    "en": [
+      "Whatever…",
+      "Whoever…",
+      "Wherever…"
+    ],
+    "note": "whatever, whoever, wherever, however : « quoi que, qui que, où que, quelle que soit la manière ».",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0006.mp3",
+    "drills": [
+      {
+        "fr": "Quoi que tu fasses, ne lui dis rien.",
+        "en": [
+          "Whatever you do, don't tell him."
+        ]
+      },
+      {
+        "fr": "Qui que ce soit, je ne suis pas là.",
+        "en": [
+          "Whoever it is, I'm not here."
+        ]
+      },
+      {
+        "fr": "J'irai où que tu ailles.",
+        "en": [
+          "I'll go wherever you go."
+        ]
+      },
+      {
+        "fr": "Peu importe à quel point c'est dur, n'abandonne pas.",
+        "en": [
+          "However hard it is, don't give up."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0007",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Ça ne sert à rien de…",
+    "en": [
+      "It's no use + -ing",
+      "There's no point in + -ing"
+    ],
+    "note": "it's no use / there's no point (in) + -ing : c'est inutile.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0007.mp3",
+    "drills": [
+      {
+        "fr": "Ça ne sert à rien de pleurer.",
+        "en": [
+          "It's no use crying.",
+          "There's no point crying."
+        ]
+      },
+      {
+        "fr": "Ça ne sert à rien de l'appeler, il dort.",
+        "en": [
+          "There's no point calling him, he's asleep.",
+          "It's no use calling him, he's asleep."
+        ]
+      },
+      {
+        "fr": "À quoi bon se disputer ?",
+        "en": [
+          "What's the point of arguing?"
+        ]
+      },
+      {
+        "fr": "Ça ne sert à rien d'attendre plus longtemps.",
+        "en": [
+          "There's no point in waiting any longer."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0008",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Je n'ai pas les moyens de…",
+    "en": [
+      "I can't afford to…",
+      "I can't afford…"
+    ],
+    "note": "can't afford + to + verbe ou + nom : ne pas pouvoir se permettre (argent, temps, risque).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0008.mp3",
+    "drills": [
+      {
+        "fr": "Je n'ai pas les moyens d'acheter une maison.",
+        "en": [
+          "I can't afford to buy a house."
+        ]
+      },
+      {
+        "fr": "On ne peut pas se permettre de perdre ce client.",
+        "en": [
+          "We can't afford to lose this client."
+        ]
+      },
+      {
+        "fr": "Je ne peux pas me permettre une nouvelle voiture.",
+        "en": [
+          "I can't afford a new car."
+        ]
+      },
+      {
+        "fr": "Elle ne peut pas se permettre d'être en retard.",
+        "en": [
+          "She can't afford to be late."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0009",
+    "level": "B2",
+    "type": "builder",
+    "fr": "J'ai hâte de…",
+    "en": [
+      "I'm looking forward to + -ing",
+      "I look forward to + -ing"
+    ],
+    "note": "look forward to + -ing (to est une préposition). I look forward to… est plus formel (fin de lettre).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0009.mp3",
+    "drills": [
+      {
+        "fr": "J'ai hâte de te voir.",
+        "en": [
+          "I'm looking forward to seeing you."
+        ]
+      },
+      {
+        "fr": "Au plaisir de vous lire.",
+        "en": [
+          "I look forward to hearing from you."
+        ]
+      },
+      {
+        "fr": "Elle a hâte de partir en vacances.",
+        "en": [
+          "She's looking forward to going on holiday.",
+          "She's looking forward to her holiday."
+        ]
+      },
+      {
+        "fr": "On a hâte de rencontrer ta famille.",
+        "en": [
+          "We're looking forward to meeting your family."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0010",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Malgré… / Bien que…",
+    "en": [
+      "Despite + -ing",
+      "In spite of…"
+    ],
+    "note": "despite / in spite of + nom ou -ing (jamais + sujet + verbe).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0010.mp3",
+    "drills": [
+      {
+        "fr": "Malgré la pluie, on est sortis.",
+        "en": [
+          "Despite the rain, we went out.",
+          "In spite of the rain, we went out."
+        ]
+      },
+      {
+        "fr": "Bien qu'il soit fatigué, il a continué.",
+        "en": [
+          "Despite being tired, he carried on."
+        ]
+      },
+      {
+        "fr": "Malgré son âge, elle court des marathons.",
+        "en": [
+          "Despite her age, she runs marathons."
+        ]
+      },
+      {
+        "fr": "Il a réussi malgré le fait de ne pas avoir révisé.",
+        "en": [
+          "He passed despite not having studied."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0011",
+    "level": "B2",
+    "type": "builder",
+    "fr": "J'envisage de…",
+    "en": [
+      "I'm considering + -ing",
+      "I'm planning to…"
+    ],
+    "note": "consider + -ing : envisager. plan + to : prévoir de.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0011.mp3",
+    "drills": [
+      {
+        "fr": "J'envisage de vendre ma voiture.",
+        "en": [
+          "I'm considering selling my car."
+        ]
+      },
+      {
+        "fr": "Ils envisagent de s'installer en Irlande.",
+        "en": [
+          "They're considering moving to Ireland."
+        ]
+      },
+      {
+        "fr": "Tu as envisagé de changer de métier ?",
+        "en": [
+          "Have you considered changing jobs?",
+          "Have you considered changing careers?"
+        ]
+      },
+      {
+        "fr": "Je prévois de partir en mai.",
+        "en": [
+          "I'm planning to leave in May."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0012",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Il a dû… / Il n'a pas pu… (déduction passée)",
+    "en": [
+      "He must have…",
+      "He can't have…"
+    ],
+    "note": "must have + participe passé : certitude sur le passé. can't have : impossibilité.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0012.mp3",
+    "drills": [
+      {
+        "fr": "Il a dû oublier.",
+        "en": [
+          "He must have forgotten."
+        ]
+      },
+      {
+        "fr": "Tu as dû être très fatigué.",
+        "en": [
+          "You must have been very tired."
+        ]
+      },
+      {
+        "fr": "Elle n'a pas pu dire ça !",
+        "en": [
+          "She can't have said that!"
+        ]
+      },
+      {
+        "fr": "Ils ont peut-être raté le bus.",
+        "en": [
+          "They might have missed the bus.",
+          "They may have missed the bus."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0013",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Ça va forcément… / Il est sûr que…",
+    "en": [
+      "It's bound to…",
+      "I'm bound to…"
+    ],
+    "note": "be bound to + verbe : c'est presque certain.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0013.mp3",
+    "drills": [
+      {
+        "fr": "Il va forcément pleuvoir.",
+        "en": [
+          "It's bound to rain."
+        ]
+      },
+      {
+        "fr": "Tu vas forcément réussir.",
+        "en": [
+          "You're bound to pass.",
+          "You're bound to succeed."
+        ]
+      },
+      {
+        "fr": "Ça va forcément mal finir.",
+        "en": [
+          "It's bound to end badly."
+        ]
+      },
+      {
+        "fr": "Il y aura forcément des problèmes.",
+        "en": [
+          "There are bound to be problems."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0014",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Il est probable que…",
+    "en": [
+      "I'm likely to…",
+      "It's unlikely that…"
+    ],
+    "note": "be likely / unlikely to + verbe : probabilité.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0014.mp3",
+    "drills": [
+      {
+        "fr": "Il va probablement être en retard.",
+        "en": [
+          "He's likely to be late."
+        ]
+      },
+      {
+        "fr": "Il est peu probable qu'il vienne.",
+        "en": [
+          "He's unlikely to come.",
+          "It's unlikely that he'll come."
+        ]
+      },
+      {
+        "fr": "Les prix vont sans doute augmenter.",
+        "en": [
+          "Prices are likely to rise."
+        ]
+      },
+      {
+        "fr": "Il est peu probable qu'il neige.",
+        "en": [
+          "It's unlikely to snow."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0015",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Du moment que… / À condition que…",
+    "en": [
+      "As long as…",
+      "Provided that…"
+    ],
+    "note": "as long as / provided (that) + présent : condition.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0015.mp3",
+    "drills": [
+      {
+        "fr": "Tu peux sortir, du moment que tu rentres avant minuit.",
+        "en": [
+          "You can go out as long as you're back before midnight."
+        ]
+      },
+      {
+        "fr": "À condition que tu paies, je viens.",
+        "en": [
+          "Provided that you pay, I'll come.",
+          "Provided you pay, I'll come."
+        ]
+      },
+      {
+        "fr": "Tant qu'on est ensemble, tout va bien.",
+        "en": [
+          "As long as we're together, everything's fine."
+        ]
+      },
+      {
+        "fr": "Je te prête ma voiture à condition que tu fasses attention.",
+        "en": [
+          "I'll lend you my car as long as you're careful.",
+          "I'll lend you my car provided you're careful."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0016",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Au cas où…",
+    "en": [
+      "In case…",
+      "Just in case"
+    ],
+    "note": "in case + présent : par précaution. À ne pas confondre avec if.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0016.mp3",
+    "drills": [
+      {
+        "fr": "Prends un parapluie au cas où il pleuvrait.",
+        "en": [
+          "Take an umbrella in case it rains."
+        ]
+      },
+      {
+        "fr": "Je te donne mon numéro au cas où.",
+        "en": [
+          "I'll give you my number just in case.",
+          "I'll give you my number in case."
+        ]
+      },
+      {
+        "fr": "Garde le ticket au cas où tu voudrais le rendre.",
+        "en": [
+          "Keep the receipt in case you want to return it."
+        ]
+      },
+      {
+        "fr": "Au cas où tu l'aurais oublié, c'est demain.",
+        "en": [
+          "In case you've forgotten, it's tomorrow."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0017",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Pour que… / Afin de…",
+    "en": [
+      "So that…",
+      "In order to…"
+    ],
+    "note": "so that + sujet + can/could/will : but. in order to + verbe : afin de.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0017.mp3",
+    "drills": [
+      {
+        "fr": "Parle plus fort pour que tout le monde entende.",
+        "en": [
+          "Speak louder so that everyone can hear."
+        ]
+      },
+      {
+        "fr": "Je suis parti tôt pour ne pas rater le train.",
+        "en": [
+          "I left early so that I wouldn't miss the train.",
+          "I left early so as not to miss the train."
+        ]
+      },
+      {
+        "fr": "Il travaille la nuit afin de payer ses études.",
+        "en": [
+          "He works at night in order to pay for his studies."
+        ]
+      },
+      {
+        "fr": "Écris-le pour ne pas oublier.",
+        "en": [
+          "Write it down so you don't forget.",
+          "Write it down so that you won't forget."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0018",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Je voudrais que tu…",
+    "en": [
+      "I'd like you to…",
+      "I want you to…"
+    ],
+    "note": "want / would like + personne + to + verbe (jamais « that »).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0018.mp3",
+    "drills": [
+      {
+        "fr": "Je voudrais que tu m'aides.",
+        "en": [
+          "I'd like you to help me.",
+          "I want you to help me."
+        ]
+      },
+      {
+        "fr": "Elle veut que je l'appelle.",
+        "en": [
+          "She wants me to call her."
+        ]
+      },
+      {
+        "fr": "Ils veulent qu'on reste.",
+        "en": [
+          "They want us to stay."
+        ]
+      },
+      {
+        "fr": "Je ne veux pas que tu partes.",
+        "en": [
+          "I don't want you to leave.",
+          "I don't want you to go."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0019",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Ça fait longtemps que je compte…",
+    "en": [
+      "I've been meaning to…",
+      "I keep meaning to…"
+    ],
+    "note": "have been meaning to + verbe : intention répétée pas encore réalisée.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0019.mp3",
+    "drills": [
+      {
+        "fr": "Ça fait longtemps que je compte t'appeler.",
+        "en": [
+          "I've been meaning to call you."
+        ]
+      },
+      {
+        "fr": "Je voulais te le demander depuis un moment.",
+        "en": [
+          "I've been meaning to ask you."
+        ]
+      },
+      {
+        "fr": "Je compte réparer ça depuis des semaines.",
+        "en": [
+          "I've been meaning to fix that for weeks."
+        ]
+      },
+      {
+        "fr": "Elle compte lire ce livre depuis des mois.",
+        "en": [
+          "She's been meaning to read that book for months."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0020",
+    "level": "B2",
+    "type": "builder",
+    "fr": "D'ici…, j'aurai… (futur antérieur)",
+    "en": [
+      "By the time…, I'll have…",
+      "By… I'll have…"
+    ],
+    "note": "will have + participe passé : action terminée avant un moment futur.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0020.mp3",
+    "drills": [
+      {
+        "fr": "D'ici ce soir, j'aurai fini.",
+        "en": [
+          "By tonight, I'll have finished.",
+          "I'll have finished by tonight."
+        ]
+      },
+      {
+        "fr": "Quand tu arriveras, on aura mangé.",
+        "en": [
+          "By the time you arrive, we'll have eaten."
+        ]
+      },
+      {
+        "fr": "En juin, ça fera dix ans que je travaille ici.",
+        "en": [
+          "By June, I'll have worked here for ten years."
+        ]
+      },
+      {
+        "fr": "Il sera parti avant qu'on arrive.",
+        "en": [
+          "He'll have left by the time we arrive."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0021",
+    "level": "B2",
+    "type": "builder",
+    "fr": "À cette heure-ci demain, je serai en train de…",
+    "en": [
+      "This time tomorrow, I'll be + -ing",
+      "I'll be + -ing"
+    ],
+    "note": "futur continu : action en cours à un moment du futur.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0021.mp3",
+    "drills": [
+      {
+        "fr": "Demain à cette heure-ci, je serai en train de voler vers Rome.",
+        "en": [
+          "This time tomorrow, I'll be flying to Rome."
+        ]
+      },
+      {
+        "fr": "Ne m'appelle pas à huit heures, je serai en train de dîner.",
+        "en": [
+          "Don't call me at eight, I'll be having dinner."
+        ]
+      },
+      {
+        "fr": "La semaine prochaine, on sera en train de skier.",
+        "en": [
+          "This time next week, we'll be skiing."
+        ]
+      },
+      {
+        "fr": "Tu travailleras samedi ?",
+        "en": [
+          "Will you be working on Saturday?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0022",
+    "level": "B2",
+    "type": "builder",
+    "fr": "On dit que… / Il paraît que…",
+    "en": [
+      "It's said that…",
+      "He's said to be…"
+    ],
+    "note": "Passif de rapport : it is said/thought/believed that… ou sujet + is said to + verbe.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0022.mp3",
+    "drills": [
+      {
+        "fr": "On dit que c'est le meilleur restaurant de la ville.",
+        "en": [
+          "It's said to be the best restaurant in town.",
+          "It's said that it's the best restaurant in town."
+        ]
+      },
+      {
+        "fr": "On pense qu'il a quitté le pays.",
+        "en": [
+          "He's thought to have left the country.",
+          "It's thought that he has left the country."
+        ]
+      },
+      {
+        "fr": "On estime que mille personnes sont venues.",
+        "en": [
+          "It's estimated that a thousand people came."
+        ]
+      },
+      {
+        "fr": "Elle serait très riche.",
+        "en": [
+          "She's said to be very rich."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0023",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Je me suis habitué à…",
+    "en": [
+      "I've got used to + -ing",
+      "I've gotten used to…"
+    ],
+    "note": "get used to + -ing ou nom : processus d'adaptation (accompli au present perfect).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0023.mp3",
+    "drills": [
+      {
+        "fr": "Je me suis habitué à vivre seul.",
+        "en": [
+          "I've got used to living alone.",
+          "I've gotten used to living alone."
+        ]
+      },
+      {
+        "fr": "Tu t'es habitué au climat ?",
+        "en": [
+          "Have you got used to the climate?",
+          "Have you gotten used to the weather?"
+        ]
+      },
+      {
+        "fr": "Elle ne s'est jamais habituée au bruit.",
+        "en": [
+          "She never got used to the noise."
+        ]
+      },
+      {
+        "fr": "On s'habitue à tout.",
+        "en": [
+          "You get used to everything.",
+          "You can get used to anything."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0024",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Je n'aurais jamais cru que…",
+    "en": [
+      "I never thought…",
+      "I would never have thought…"
+    ],
+    "note": "never thought + would : surprise rétrospective.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0024.mp3",
+    "drills": [
+      {
+        "fr": "Je n'aurais jamais cru qu'il viendrait.",
+        "en": [
+          "I never thought he would come.",
+          "I never thought he'd come."
+        ]
+      },
+      {
+        "fr": "Je n'aurais jamais cru que ce serait si facile.",
+        "en": [
+          "I never thought it would be so easy."
+        ]
+      },
+      {
+        "fr": "On n'aurait jamais pensé gagner.",
+        "en": [
+          "We never thought we would win.",
+          "We never thought we'd win."
+        ]
+      },
+      {
+        "fr": "Qui aurait cru qu'elle deviendrait célèbre ?",
+        "en": [
+          "Who would have thought she'd become famous?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0025",
+    "level": "B2",
+    "type": "builder",
+    "fr": "C'est… qui… (mise en relief)",
+    "en": [
+      "It was… who…",
+      "It's… that…"
+    ],
+    "note": "Phrase clivée : it is/was + élément mis en valeur + who/that…",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0025.mp3",
+    "drills": [
+      {
+        "fr": "C'est Paul qui a cassé la fenêtre.",
+        "en": [
+          "It was Paul who broke the window.",
+          "It was Paul that broke the window."
+        ]
+      },
+      {
+        "fr": "C'est à Londres qu'ils se sont rencontrés.",
+        "en": [
+          "It was in London that they met."
+        ]
+      },
+      {
+        "fr": "Ce que je veux, c'est dormir.",
+        "en": [
+          "What I want is to sleep.",
+          "What I want is some sleep."
+        ]
+      },
+      {
+        "fr": "C'est le prix qui me pose problème.",
+        "en": [
+          "It's the price that bothers me."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0026",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Je n'ai pas l'habitude qu'on me…",
+    "en": [
+      "I'm not used to being + participe passé"
+    ],
+    "note": "be used to + being + participe passé : habitude passive.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0026.mp3",
+    "drills": [
+      {
+        "fr": "Je n'ai pas l'habitude qu'on me dise quoi faire.",
+        "en": [
+          "I'm not used to being told what to do."
+        ]
+      },
+      {
+        "fr": "Elle n'a pas l'habitude qu'on la critique.",
+        "en": [
+          "She isn't used to being criticised.",
+          "She's not used to being criticized."
+        ]
+      },
+      {
+        "fr": "Il a l'habitude d'être interviewé.",
+        "en": [
+          "He's used to being interviewed."
+        ]
+      },
+      {
+        "fr": "On n'a pas l'habitude d'être servis.",
+        "en": [
+          "We're not used to being served.",
+          "We aren't used to being waited on."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_b2_0027",
+    "level": "B2",
+    "type": "builder",
+    "fr": "Avoir beau…",
+    "en": [
+      "No matter how…",
+      "However much…"
+    ],
+    "note": "no matter how / what / where… + verbe : « avoir beau, peu importe ».",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_b2_0027.mp3",
+    "drills": [
+      {
+        "fr": "J'ai beau essayer, je n'y arrive pas.",
+        "en": [
+          "No matter how hard I try, I can't do it.",
+          "However hard I try, I can't do it."
+        ]
+      },
+      {
+        "fr": "Il a beau manger, il ne grossit pas.",
+        "en": [
+          "No matter how much he eats, he doesn't put on weight.",
+          "However much he eats, he doesn't gain weight."
+        ]
+      },
+      {
+        "fr": "Quoi qu'il arrive, appelle-moi.",
+        "en": [
+          "No matter what happens, call me."
+        ]
+      },
+      {
+        "fr": "Où que tu sois, je te trouverai.",
+        "en": [
+          "No matter where you are, I'll find you."
+        ]
+      }
+    ]
+  }
+]

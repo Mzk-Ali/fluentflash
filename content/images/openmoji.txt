@@ -542,3 +542,96 @@ injection/noun | 💉
 crutches/noun | 🩼
 wheelchair/noun | 🦽
 X-ray/noun | 🩻
+# --- B2
+flamingo/noun | 🦩
+sloth/noun | 🦥
+skunk/noun | 🦨
+badger/noun | 🦡
+leopard/noun | 🐆
+bison/noun | 🦬
+llama/noun | 🦙
+seal/noun | 🦭
+jellyfish/noun | 🪼
+coral/noun | 🪸
+scorpion/noun | 🦂
+cockroach/noun | 🪳
+cricket[insect]/noun | 🦗
+caterpillar/noun | 🐛
+turkey/noun | 🦃
+rooster/noun | 🐓
+goose/noun | 🪿
+moose/noun | 🫎
+dinosaur/noun | 🦕
+pretzel/noun | 🥨
+bagel/noun | 🥯
+taco/noun | 🌮
+burrito/noun | 🌯
+dumpling/noun | 🥟
+cupcake/noun | 🧁
+baguette/noun | 🥖
+fondue/noun | 🫕
+sweet potato/noun | 🍠
+peas/noun | 🫛
+chestnut/noun | 🌰
+hot dog/noun | 🌭
+cocktail/noun | 🍸
+champagne/noun | 🍾
+mousetrap/noun | 🪤
+fire extinguisher/noun | 🧯
+gravestone/noun | 🪦
+hook/noun | 🪝
+test tube/noun | 🧪
+stethoscope/noun | 🩺
+torch/noun | 🔦
+lantern/noun | 🏮
+maracas/noun | 🪇
+flute/noun | 🪈
+scales/noun | ⚖️
+toolbox/noun | 🧰
+boomerang/noun | 🪃
+roller skates/noun | 🛼
+yo-yo/noun | 🪀
+knot/noun | 🪢
+goggles/noun | 🥽
+lab coat/noun | 🥼
+shorts/noun | 🩳
+bikini/noun | 👙
+kimono/noun | 👘
+flip-flops/noun | 🩴
+high heels/noun | 👠
+sandal/noun | 👡
+mortarboard/noun | 🎓
+hand fan/noun | 🪭
+plunger/noun | 🪠
+filing cabinet/noun | 🗄️
+drawing pin/noun | 📌
+set square/noun | 📐
+fountain pen/noun | 🖋️
+crayon/noun | 🖍️
+ballot box/noun | 🗳️
+barrel/noun | 🛢️
+campsite/noun | 🏕️
+carousel/noun | 🎠
+slide[playground]/noun | 🛝
+galaxy/noun | 🌌
+shooting star/noun | 🌠
+hurricane/noun | 🌀
+lotus/noun | 🪷
+daisy/noun | 🌼
+maple leaf/noun | 🍁
+wheat/noun | 🌾
+clover/noun | 🍀
+footprint/noun | 👣
+speedboat/noun | 🚤
+ferry/noun | ⛴️
+cable car/noun | 🚠
+minibus/noun | 🚐
+police car/noun | 🚓
+pickup truck/noun | 🛻
+racing car/noun | 🏎️
+satellite/noun | 🛰️
+steam train/noun | 🚂
+high-speed train/noun | 🚄
+germ/noun | 🦠
+abacus/noun | 🧮
+bubble/noun | 🫧

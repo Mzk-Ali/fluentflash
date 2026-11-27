@@ -1,0 +1,23 @@
+# B2 — paires minimales
+# a | ipaA | b | ipaB | contraste
+heel | /hiːl/ | hill | /hɪl/ | /iː/ vs /ɪ/
+peak | /piːk/ | pick | /pɪk/ | /iː/ vs /ɪ/
+match | /mætʃ/ | much | /mʌtʃ/ | /æ/ vs /ʌ/
+track | /træk/ | truck | /trʌk/ | /æ/ vs /ʌ/
+cost | /kɑːst/ | coast | /koʊst/ | /ɑː/ vs /oʊ/
+got | /ɡɑːt/ | goat | /ɡoʊt/ | /ɑː/ vs /oʊ/
+wet | /wet/ | wait | /weɪt/ | /e/ vs /eɪ/
+west | /west/ | waste | /weɪst/ | /e/ vs /eɪ/
+thank | /θæŋk/ | tank | /tæŋk/ | /θ/ vs /t/
+path | /pæθ/ | pat | /pæt/ | /θ/ vs /t/ final
+though | /ðoʊ/ | dough | /doʊ/ | /ð/ vs /d/
+van | /væn/ | fan | /fæn/ | /v/ vs /f/
+leave | /liːv/ | leaf | /liːf/ | /v/ vs /f/ final
+glass | /ɡlæs/ | grass | /ɡræs/ | /l/ vs /r/
+collect | /kəˈlekt/ | correct | /kəˈrekt/ | /l/ vs /r/
+sin | /sɪn/ | sing | /sɪŋ/ | /n/ vs /ŋ/
+win | /wɪn/ | wing | /wɪŋ/ | /n/ vs /ŋ/
+eyes | /aɪz/ | ice | /aɪs/ | /z/ vs /s/ final
+peas | /piːz/ | peace | /piːs/ | /z/ vs /s/ final
+hold | /hoʊld/ | old | /oʊld/ | /h/ vs h muet
+hate | /heɪt/ | eight | /eɪt/ | /h/ vs h muet

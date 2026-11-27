@@ -1,0 +1,1896 @@
+[
+  {
+    "id": "g_b2_0001",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Le conditionnel 3 (le passé irréel)",
+    "rule": "Pour imaginer un passé différent : if + past perfect, would have + participe passé. Contractions courantes : If I'd known, I'd have…",
+    "frTrap": "Le 'd vaut had après if et would dans la conséquence : If I'd (had) known, I'd (would) have come.",
+    "examples": [
+      {
+        "en": "If I had seen him, I would have told him.",
+        "fr": "Si je l'avais vu, je le lui aurais dit."
+      },
+      {
+        "en": "We'd have won if he hadn't been injured.",
+        "fr": "Nous aurions gagné s'il ne s'était pas blessé."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Si tu étais venu, tu te serais amusé.",
+        "en": [
+          "If you had come, you would have had fun.",
+          "If you'd come, you'd have had fun."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Je ne serais pas tombé si j'avais fait attention.",
+        "en": [
+          "I wouldn't have fallen if I had been careful.",
+          "I wouldn't have fallen if I'd been careful."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "S'il avait plu, on serait restés à la maison.",
+        "en": [
+          "If it had rained, we would have stayed at home.",
+          "If it had rained, we'd have stayed home."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "If I ___ the answer, I would have told you.",
+        "options": [
+          "knew",
+          "had known",
+          "would know"
+        ],
+        "answer": "had known"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She would have passed if she ___ harder.",
+        "options": [
+          "studied",
+          "had studied",
+          "has studied"
+        ],
+        "answer": "had studied"
+      },
+      {
+        "kind": "fix",
+        "prompt": "If I would have known, I would have come.",
+        "answer": "If I had known, I would have come."
+      },
+      {
+        "kind": "fix",
+        "prompt": "If you had asked, I would help you.",
+        "answer": "If you had asked, I would have helped you."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0001"
+    ]
+  },
+  {
+    "id": "g_b2_0002",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les conditionnels mixtes",
+    "rule": "On mélange les temps quand la condition et la conséquence ne sont pas au même moment. Passé → présent : if + past perfect, would + verbe. Présent → passé : if + prétérit, would have + participe passé.",
+    "frTrap": "Choisir le temps selon le moment réel de chaque partie, pas par habitude.",
+    "examples": [
+      {
+        "en": "If I had taken the job, I would be rich now.",
+        "fr": "Si j'avais accepté le poste, je serais riche maintenant."
+      },
+      {
+        "en": "If I spoke Spanish, I would have understood.",
+        "fr": "Si je parlais espagnol, j'aurais compris."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Si j'avais dormi, je ne serais pas fatigué maintenant.",
+        "en": [
+          "If I had slept, I wouldn't be tired now.",
+          "If I'd slept, I wouldn't be tired now."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "S'il était plus prudent, il n'aurait pas eu cet accident.",
+        "en": [
+          "If he were more careful, he wouldn't have had that accident.",
+          "If he was more careful, he wouldn't have had the accident."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Si on avait pris la carte, on ne serait pas perdus.",
+        "en": [
+          "If we had taken the map, we wouldn't be lost."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "If she had left earlier, she ___ here now.",
+        "options": [
+          "would be",
+          "would have been",
+          "will be"
+        ],
+        "answer": "would be"
+      },
+      {
+        "kind": "choose",
+        "prompt": "If I ___ afraid of flying, I would have come with you.",
+        "options": [
+          "wasn't",
+          "hadn't been",
+          "am not"
+        ],
+        "answer": "wasn't"
+      },
+      {
+        "kind": "fix",
+        "prompt": "If I had studied medicine, I would have been a doctor now.",
+        "answer": "If I had studied medicine, I would be a doctor now."
+      },
+      {
+        "kind": "fix",
+        "prompt": "If he would be taller, he would have joined the team.",
+        "answer": "If he were taller, he would have joined the team."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0003",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Le futur continu et le futur antérieur",
+    "rule": "will be + -ing : action en cours à un moment du futur. will have + participe passé : action terminée avant un moment futur (souvent avec by).",
+    "frTrap": "by + moment = « d'ici, au plus tard » : By Friday, I'll have finished.",
+    "examples": [
+      {
+        "en": "This time tomorrow I'll be lying on the beach.",
+        "fr": "Demain à cette heure-ci, je serai allongé sur la plage."
+      },
+      {
+        "en": "By 2030, they'll have built the new bridge.",
+        "fr": "D'ici 2030, ils auront construit le nouveau pont."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "À dix heures, je serai en réunion.",
+        "en": [
+          "At ten, I'll be having a meeting.",
+          "At ten o'clock I'll be in a meeting."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "D'ici la fin de l'année, j'aurai économisé 5 000 euros.",
+        "en": [
+          "By the end of the year, I'll have saved 5,000 euros."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il aura fini quand tu arriveras.",
+        "en": [
+          "He'll have finished by the time you arrive.",
+          "He will have finished when you arrive."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Don't call at eight, I'll ___ dinner.",
+        "options": [
+          "have",
+          "be having",
+          "have had"
+        ],
+        "answer": "be having"
+      },
+      {
+        "kind": "choose",
+        "prompt": "By next June, she ___ her degree.",
+        "options": [
+          "will finish",
+          "will have finished",
+          "finishes"
+        ],
+        "answer": "will have finished"
+      },
+      {
+        "kind": "fix",
+        "prompt": "By tomorrow I will finish the report.",
+        "answer": "By tomorrow I will have finished the report."
+      },
+      {
+        "kind": "fix",
+        "prompt": "This time next week I will lie on the beach.",
+        "answer": "This time next week I will be lying on the beach."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0020",
+      "s_b2_0021"
+    ]
+  },
+  {
+    "id": "g_b2_0004",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les modaux au passé : must have, can't have, might have",
+    "rule": "modal + have + participe passé pour une déduction sur le passé : must have (sûrement), might/may/could have (peut-être), can't/couldn't have (impossible).",
+    "frTrap": "Ne pas confondre could have (possibilité passée non réalisée : j'aurais pu) et might have (peut-être que).",
+    "examples": [
+      {
+        "en": "She must have left already.",
+        "fr": "Elle a dû déjà partir."
+      },
+      {
+        "en": "He can't have seen us.",
+        "fr": "Il n'a pas pu nous voir."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Ils se sont peut-être perdus.",
+        "en": [
+          "They might have got lost.",
+          "They may have got lost."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Tu as dû avoir peur.",
+        "en": [
+          "You must have been scared.",
+          "You must have been frightened."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ce n'est pas possible qu'elle ait dit ça.",
+        "en": [
+          "She can't have said that.",
+          "She couldn't have said that."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "The lights are off. They ___ gone to bed.",
+        "options": [
+          "must have",
+          "can't have",
+          "should have"
+        ],
+        "answer": "must have"
+      },
+      {
+        "kind": "choose",
+        "prompt": "He ___ stolen it, he was with me all day.",
+        "options": [
+          "must have",
+          "might have",
+          "can't have"
+        ],
+        "answer": "can't have"
+      },
+      {
+        "kind": "fix",
+        "prompt": "He must has forgotten.",
+        "answer": "He must have forgotten."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She mustn't have heard the phone.",
+        "answer": "She can't have heard the phone."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0012"
+    ]
+  },
+  {
+    "id": "g_b2_0005",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Le passif à tous les temps",
+    "rule": "be (au temps voulu) + participe passé : is being done (en cours), has been done (present perfect), will be done (futur), can/must be done (modal), was being done.",
+    "frTrap": "Au passif continu, on n'oublie pas being : The road is being repaired.",
+    "examples": [
+      {
+        "en": "The road is being repaired.",
+        "fr": "La route est en travaux."
+      },
+      {
+        "en": "The tickets have been sold.",
+        "fr": "Les billets ont été vendus."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "La réunion a été reportée.",
+        "en": [
+          "The meeting has been postponed.",
+          "The meeting was postponed."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Le colis sera livré demain.",
+        "en": [
+          "The parcel will be delivered tomorrow."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ce formulaire doit être rempli à l'encre noire.",
+        "en": [
+          "This form must be filled in in black ink."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ma voiture est en train d'être réparée.",
+        "en": [
+          "My car is being repaired."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "The new hospital ___ next year.",
+        "options": [
+          "will build",
+          "will be built",
+          "is building"
+        ],
+        "answer": "will be built"
+      },
+      {
+        "kind": "choose",
+        "prompt": "The kitchen is ___ painted at the moment.",
+        "options": [
+          "been",
+          "being",
+          "be"
+        ],
+        "answer": "being"
+      },
+      {
+        "kind": "fix",
+        "prompt": "The house is building now.",
+        "answer": "The house is being built now."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It must to be done today.",
+        "answer": "It must be done today."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0006",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Le passif de rapport : it is said that…",
+    "rule": "Pour rapporter une opinion générale : It is said / thought / believed / reported that… ou sujet + is said to + verbe (to have + participe passé pour le passé).",
+    "frTrap": "Avec un sujet personnel, on utilise to : He is said to be rich (et non He is said that he is rich).",
+    "examples": [
+      {
+        "en": "It is believed that he left the country.",
+        "fr": "On pense qu'il a quitté le pays."
+      },
+      {
+        "en": "She is said to be the best doctor in town.",
+        "fr": "On dit que c'est le meilleur médecin de la ville."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "On dit que ce château est hanté.",
+        "en": [
+          "This castle is said to be haunted.",
+          "It's said that this castle is haunted."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "On pense que les voleurs ont fui en voiture.",
+        "en": [
+          "The thieves are thought to have escaped by car.",
+          "It is thought that the thieves escaped by car."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "On rapporte que deux personnes ont été blessées.",
+        "en": [
+          "Two people are reported to have been injured.",
+          "It is reported that two people were injured."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "He is believed ___ in Spain.",
+        "options": [
+          "living",
+          "to live",
+          "that he lives"
+        ],
+        "answer": "to live"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She's said to ___ a fortune last year.",
+        "options": [
+          "win",
+          "have won",
+          "won"
+        ],
+        "answer": "have won"
+      },
+      {
+        "kind": "fix",
+        "prompt": "He is said that he is a genius.",
+        "answer": "He is said to be a genius."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It says that he's rich.",
+        "answer": "It is said that he's rich."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0022"
+    ]
+  },
+  {
+    "id": "g_b2_0007",
+    "level": "B2",
+    "type": "grammar",
+    "title": "La forme causative : have / get something done",
+    "rule": "have + objet + participe passé : faire faire quelque chose par un professionnel. get + objet + participe passé : même sens, plus familier. Aussi pour une mésaventure : I had my phone stolen.",
+    "frTrap": "L'ordre est objet puis participe : I had my car fixed (et non I had fixed my car, qui veut dire « je l'ai réparée moi-même »).",
+    "examples": [
+      {
+        "en": "I'm having my hair cut tomorrow.",
+        "fr": "Je me fais couper les cheveux demain."
+      },
+      {
+        "en": "We got the house painted.",
+        "fr": "Nous avons fait repeindre la maison."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il s'est fait voler son portefeuille.",
+        "en": [
+          "He had his wallet stolen.",
+          "He got his wallet stolen."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Tu devrais faire vérifier tes freins.",
+        "en": [
+          "You should have your brakes checked.",
+          "You should get your brakes checked."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nous faisons installer une nouvelle cuisine.",
+        "en": [
+          "We're having a new kitchen installed.",
+          "We're getting a new kitchen fitted."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I need to get my eyes ___.",
+        "options": [
+          "test",
+          "tested",
+          "testing"
+        ],
+        "answer": "tested"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She had her nails ___ for the wedding.",
+        "options": [
+          "done",
+          "do",
+          "doing"
+        ],
+        "answer": "done"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I cut my hair yesterday at the hairdresser's.",
+        "answer": "I had my hair cut yesterday."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I had repaired my bike by a mechanic.",
+        "answer": "I had my bike repaired by a mechanic."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b1_0031"
+    ]
+  },
+  {
+    "id": "g_b2_0008",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les relatives non essentielles",
+    "rule": "Entre virgules, elles ajoutent une information non indispensable. On utilise who ou which, jamais that, et le pronom ne peut pas disparaître. which peut reprendre toute la phrase précédente.",
+    "frTrap": "« ce qui » reprenant une phrase = which : He was late, which annoyed me (et non what annoyed me).",
+    "examples": [
+      {
+        "en": "My brother, who lives in Rome, is a chef.",
+        "fr": "Mon frère, qui habite à Rome, est chef."
+      },
+      {
+        "en": "She passed her exam, which surprised everyone.",
+        "fr": "Elle a réussi son examen, ce qui a surpris tout le monde."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Paris, qui est la capitale, est très chère.",
+        "en": [
+          "Paris, which is the capital, is very expensive."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il a oublié mon anniversaire, ce qui m'a vexé.",
+        "en": [
+          "He forgot my birthday, which upset me."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Mon voisin, dont le fils est médecin, est très gentil.",
+        "en": [
+          "My neighbour, whose son is a doctor, is very kind.",
+          "My neighbor, whose son is a doctor, is very nice."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "He didn't call, ___ was strange.",
+        "options": [
+          "what",
+          "which",
+          "that"
+        ],
+        "answer": "which"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Tom, ___ I've known for years, is getting married.",
+        "options": [
+          "that",
+          "who",
+          "which"
+        ],
+        "answer": "who"
+      },
+      {
+        "kind": "fix",
+        "prompt": "My car, that is new, is red.",
+        "answer": "My car, which is new, is red."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It rained all day, what ruined the picnic.",
+        "answer": "It rained all day, which ruined the picnic."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0009",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les propositions participiales",
+    "rule": "Une proposition en -ing (actif) ou en participe passé (passif) peut remplacer une relative ou une subordonnée : The man sitting there = the man who is sitting there. Having + participe passé marque l'antériorité.",
+    "frTrap": "Le sujet de la participiale doit être le même que celui de la principale : Walking home, I saw a fox (c'est moi qui marche).",
+    "examples": [
+      {
+        "en": "Feeling tired, she went to bed.",
+        "fr": "Se sentant fatiguée, elle est allée se coucher."
+      },
+      {
+        "en": "Having finished his work, he left.",
+        "fr": "Ayant fini son travail, il est parti."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "La femme assise à côté de moi parlait russe.",
+        "en": [
+          "The woman sitting next to me spoke Russian."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Les voitures fabriquées ici sont exportées.",
+        "en": [
+          "The cars made here are exported.",
+          "Cars made here are exported."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Après avoir mangé, nous sommes sortis.",
+        "en": [
+          "Having eaten, we went out.",
+          "After eating, we went out."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ the news, she started crying.",
+        "options": [
+          "Hear",
+          "Hearing",
+          "Heard"
+        ],
+        "answer": "Hearing"
+      },
+      {
+        "kind": "choose",
+        "prompt": "The book, ___ in 1850, is still popular.",
+        "options": [
+          "writing",
+          "written",
+          "wrote"
+        ],
+        "answer": "written"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Having arrived late, the teacher was angry with me.",
+        "answer": "Having arrived late, I was told off by the teacher."
+      },
+      {
+        "kind": "fix",
+        "prompt": "The man stood at the door is my uncle.",
+        "answer": "The man standing at the door is my uncle."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0010",
+    "level": "B2",
+    "type": "grammar",
+    "title": "L'inversion après une expression négative",
+    "rule": "En registre soutenu, une expression négative ou restrictive en tête de phrase entraîne l'inversion auxiliaire + sujet : Never have I…, Rarely do we…, Not only did he…, Under no circumstances should you…",
+    "frTrap": "Il faut ajouter do/does/did si la phrase n'a pas d'auxiliaire : Rarely does she complain.",
+    "examples": [
+      {
+        "en": "Never have I seen such a mess.",
+        "fr": "Jamais je n'ai vu un tel désordre."
+      },
+      {
+        "en": "Under no circumstances should you open this door.",
+        "fr": "N'ouvrez cette porte sous aucun prétexte."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Rarement ai-je été aussi heureux.",
+        "en": [
+          "Rarely have I been so happy."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Non seulement il a menti, mais il a aussi volé.",
+        "en": [
+          "Not only did he lie, but he also stole."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "À peine étions-nous arrivés qu'il s'est mis à pleuvoir.",
+        "en": [
+          "Hardly had we arrived when it started to rain.",
+          "No sooner had we arrived than it started to rain."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Never ___ such a beautiful view.",
+        "options": [
+          "I have seen",
+          "have I seen",
+          "I saw"
+        ],
+        "answer": "have I seen"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Rarely ___ she go out at night.",
+        "options": [
+          "does",
+          "do",
+          "is"
+        ],
+        "answer": "does"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Never I have been so tired.",
+        "answer": "Never have I been so tired."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Not only he is rude, but he's also lazy.",
+        "answer": "Not only is he rude, but he's also lazy."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0004"
+    ]
+  },
+  {
+    "id": "g_b2_0011",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les phrases clivées",
+    "rule": "Pour mettre un élément en valeur : It is/was + élément + who/that… ou What + sujet + verbe + is/was… (= ce que…, c'est…).",
+    "frTrap": "« Ce que » en tête de phrase se traduit par what, jamais par that : What I need is a holiday.",
+    "examples": [
+      {
+        "en": "It was Sarah who called.",
+        "fr": "C'est Sarah qui a appelé."
+      },
+      {
+        "en": "What I love about Paris is the food.",
+        "fr": "Ce que j'adore à Paris, c'est la cuisine."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "C'est toi que je veux voir.",
+        "en": [
+          "It's you I want to see.",
+          "It's you that I want to see."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ce dont j'ai besoin, c'est d'un café.",
+        "en": [
+          "What I need is a coffee."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est en 2010 qu'ils se sont mariés.",
+        "en": [
+          "It was in 2010 that they got married."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ I don't understand is why he left.",
+        "options": [
+          "That",
+          "What",
+          "Which"
+        ],
+        "answer": "What"
+      },
+      {
+        "kind": "choose",
+        "prompt": "It was my sister ___ found the keys.",
+        "options": [
+          "which",
+          "who",
+          "what"
+        ],
+        "answer": "who"
+      },
+      {
+        "kind": "fix",
+        "prompt": "That I want is to sleep.",
+        "answer": "What I want is to sleep."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It's him who he did it.",
+        "answer": "It's him who did it.;It was him who did it."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0025"
+    ]
+  },
+  {
+    "id": "g_b2_0012",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Verbes suivis de -ing ou de to : changement de sens",
+    "rule": "Certains verbes changent de sens : remember/forget + -ing (souvenir d'un fait passé) vs + to (penser à faire). stop + -ing (arrêter) vs + to (s'arrêter pour). try + -ing (essayer pour voir) vs + to (s'efforcer). regret + -ing (regretter un fait) vs + to (regretter d'annoncer). go on + -ing (continuer) vs + to (passer à autre chose).",
+    "frTrap": "I'll never forget meeting you (souvenir) ≠ Don't forget to meet him (penser à).",
+    "examples": [
+      {
+        "en": "I stopped to buy some bread.",
+        "fr": "Je me suis arrêté pour acheter du pain."
+      },
+      {
+        "en": "I stopped smoking ten years ago.",
+        "fr": "J'ai arrêté de fumer il y a dix ans."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Je me souviens d'avoir fermé la porte.",
+        "en": [
+          "I remember locking the door.",
+          "I remember closing the door."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Essaie de redémarrer l'ordinateur.",
+        "en": [
+          "Try restarting the computer.",
+          "Try turning the computer off and on again."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nous avons le regret de vous informer que le vol est annulé.",
+        "en": [
+          "We regret to inform you that the flight is cancelled."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Après l'école, elle est devenue avocate.",
+        "en": [
+          "After school, she went on to become a lawyer."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Don't forget ___ the lights.",
+        "options": [
+          "turning off",
+          "to turn off",
+          "turn off"
+        ],
+        "answer": "to turn off"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I'll never forget ___ the Pyramids.",
+        "options": [
+          "to see",
+          "seeing",
+          "see"
+        ],
+        "answer": "seeing"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I stopped to smoke last year, I feel healthier.",
+        "answer": "I stopped smoking last year, I feel healthier."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Remember locking the door when you leave!",
+        "answer": "Remember to lock the door when you leave!"
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0013",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Le discours indirect : questions et ordres",
+    "rule": "Question rapportée : ordre sujet + verbe, sans do, avec if/whether pour une question fermée (He asked if I was ready). Ordre ou demande : tell/ask + personne + (not) to + verbe.",
+    "frTrap": "Pas de point d'interrogation ni d'inversion dans une question rapportée : She asked where I lived.",
+    "examples": [
+      {
+        "en": "She asked me where I lived.",
+        "fr": "Elle m'a demandé où j'habitais."
+      },
+      {
+        "en": "He told me not to worry.",
+        "fr": "Il m'a dit de ne pas m'inquiéter."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il m'a demandé si j'étais marié.",
+        "en": [
+          "He asked me if I was married.",
+          "He asked me whether I was married."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle m'a demandé de l'attendre.",
+        "en": [
+          "She asked me to wait for her."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Le prof nous a dit de ne pas parler.",
+        "en": [
+          "The teacher told us not to talk."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "He asked me what time ___.",
+        "options": [
+          "was it",
+          "it was",
+          "is it"
+        ],
+        "answer": "it was"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She told me ___ late.",
+        "options": [
+          "don't be",
+          "not to be",
+          "to not being"
+        ],
+        "answer": "not to be"
+      },
+      {
+        "kind": "fix",
+        "prompt": "She asked me where did I live.",
+        "answer": "She asked me where I lived."
+      },
+      {
+        "kind": "fix",
+        "prompt": "He said me to sit down.",
+        "answer": "He told me to sit down."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0014",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les verbes introducteurs du discours indirect",
+    "rule": "Au lieu de say et tell, on peut résumer la parole : suggest + -ing ou that, advise/warn/remind/encourage + personne + to, deny/admit + -ing, offer/refuse/promise/agree + to, apologise for + -ing, accuse someone of + -ing.",
+    "frTrap": "suggest ne se construit jamais avec personne + to : He suggested going (et non He suggested me to go).",
+    "examples": [
+      {
+        "en": "She suggested taking a taxi.",
+        "fr": "Elle a proposé de prendre un taxi."
+      },
+      {
+        "en": "He denied stealing the money.",
+        "fr": "Il a nié avoir volé l'argent."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il m'a conseillé de me reposer.",
+        "en": [
+          "He advised me to rest."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle s'est excusée d'être en retard.",
+        "en": [
+          "She apologised for being late.",
+          "She apologized for being late."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ils m'ont accusé d'avoir menti.",
+        "en": [
+          "They accused me of lying."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il a proposé de m'aider.",
+        "en": [
+          "He offered to help me."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "He suggested ___ to the cinema.",
+        "options": [
+          "to go",
+          "going",
+          "us to go"
+        ],
+        "answer": "going"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She warned me ___ the dog.",
+        "options": [
+          "not to touch",
+          "to not touching",
+          "don't touch"
+        ],
+        "answer": "not to touch"
+      },
+      {
+        "kind": "fix",
+        "prompt": "He suggested me to leave.",
+        "answer": "He suggested that I leave.;He suggested I should leave."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She denied to take the money.",
+        "answer": "She denied taking the money."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0015",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les articles : cas particuliers",
+    "rule": "Pas d'article pour les institutions quand on parle de leur fonction (go to school, be in hospital, go to bed, go to prison), mais the pour le bâtiment (go to the school for a meeting). the + adjectif = un groupe de personnes (the rich, the elderly).",
+    "frTrap": "Les noms abstraits et les généralités n'ont pas d'article : Life is short (et non The life is short).",
+    "examples": [
+      {
+        "en": "He's in hospital.",
+        "fr": "Il est à l'hôpital (malade)."
+      },
+      {
+        "en": "The rich should pay more taxes.",
+        "fr": "Les riches devraient payer plus d'impôts."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Ma mère est allée à l'école pour voir le directeur.",
+        "en": [
+          "My mother went to the school to see the head teacher.",
+          "My mother went to the school to see the principal."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "La vie est belle.",
+        "en": [
+          "Life is beautiful."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il faut aider les pauvres.",
+        "en": [
+          "We must help the poor."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "My grandfather is in ___ hospital.",
+        "options": [
+          "the",
+          "a",
+          "—"
+        ],
+        "answer": "—"
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ unemployed need more support.",
+        "options": [
+          "The",
+          "—",
+          "An"
+        ],
+        "answer": "The"
+      },
+      {
+        "kind": "fix",
+        "prompt": "The nature is beautiful here.",
+        "answer": "Nature is beautiful here."
+      },
+      {
+        "kind": "fix",
+        "prompt": "The olds need care.",
+        "answer": "The elderly need care.;Old people need care."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0016",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les quantifieurs : both, either, neither, none",
+    "rule": "both : les deux. either : l'un ou l'autre (n'importe lequel). neither : ni l'un ni l'autre (verbe affirmatif). none : aucun (plus de deux). either… or, neither… nor.",
+    "frTrap": "neither est déjà négatif : Neither of them came (et non Neither of them didn't come).",
+    "examples": [
+      {
+        "en": "Both my parents are teachers.",
+        "fr": "Mes deux parents sont enseignants."
+      },
+      {
+        "en": "Neither answer is correct.",
+        "fr": "Aucune des deux réponses n'est juste."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Tu peux prendre l'un ou l'autre.",
+        "en": [
+          "You can take either.",
+          "You can take either one."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Aucun de mes amis n'est venu.",
+        "en": [
+          "None of my friends came."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ni Tom ni Ann ne parlent français.",
+        "en": [
+          "Neither Tom nor Ann speaks French.",
+          "Neither Tom nor Ann speak French."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ of the two hotels is cheap.",
+        "options": [
+          "Neither",
+          "None",
+          "Both"
+        ],
+        "answer": "Neither"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I've got three brothers but ___ of them live here.",
+        "options": [
+          "neither",
+          "none",
+          "either"
+        ],
+        "answer": "none"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Neither of them didn't call.",
+        "answer": "Neither of them called."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Both of my parents doesn't smoke.",
+        "answer": "Neither of my parents smokes."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0017",
+    "level": "B2",
+    "type": "grammar",
+    "title": "La concession : although, despite, however",
+    "rule": "although / even though + sujet + verbe. despite / in spite of + nom ou -ing. however en début de phrase (suivi d'une virgule) pour opposer deux phrases.",
+    "frTrap": "despite of n'existe pas : despite the rain ou in spite of the rain.",
+    "examples": [
+      {
+        "en": "Although it was cold, we swam.",
+        "fr": "Bien qu'il fît froid, nous nous sommes baignés."
+      },
+      {
+        "en": "Despite the cold, we swam.",
+        "fr": "Malgré le froid, nous nous sommes baignés."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Bien qu'il soit riche, il n'est pas heureux.",
+        "en": [
+          "Although he's rich, he isn't happy.",
+          "Even though he's rich, he's not happy."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Malgré ses efforts, il a échoué.",
+        "en": [
+          "Despite his efforts, he failed.",
+          "In spite of his efforts, he failed."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est cher. Cependant, c'est de très bonne qualité.",
+        "en": [
+          "It's expensive. However, it's very good quality."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ the traffic, we arrived on time.",
+        "options": [
+          "Although",
+          "Despite",
+          "However"
+        ],
+        "answer": "Despite"
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ she was ill, she went to work.",
+        "options": [
+          "Despite",
+          "In spite of",
+          "Although"
+        ],
+        "answer": "Although"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Despite of the rain, we went out.",
+        "answer": "Despite the rain, we went out."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Although the bad weather, we enjoyed it.",
+        "answer": "Despite the bad weather, we enjoyed it."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0010"
+    ]
+  },
+  {
+    "id": "g_b2_0018",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Le but et la conséquence",
+    "rule": "But : to / in order to / so as to + verbe ; so that + sujet + can/could/will/would. Conséquence : so + adjectif + that, such + (a) + nom + that.",
+    "frTrap": "Pour un but négatif : so as not to / in order not to + verbe, ou so that… won't/wouldn't.",
+    "examples": [
+      {
+        "en": "I left early so as not to miss the train.",
+        "fr": "Je suis parti tôt pour ne pas rater le train."
+      },
+      {
+        "en": "It was so cold that the lake froze.",
+        "fr": "Il faisait si froid que le lac a gelé."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Elle économise pour acheter une voiture.",
+        "en": [
+          "She's saving to buy a car.",
+          "She's saving in order to buy a car."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Parle lentement pour qu'il comprenne.",
+        "en": [
+          "Speak slowly so that he can understand.",
+          "Speak slowly so he understands."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'était un si bon film que je l'ai vu deux fois.",
+        "en": [
+          "It was such a good film that I saw it twice.",
+          "It was such a good movie that I watched it twice."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I whispered ___ wake the baby.",
+        "options": [
+          "so that not",
+          "so as not to",
+          "for not"
+        ],
+        "answer": "so as not to"
+      },
+      {
+        "kind": "choose",
+        "prompt": "He spoke ___ quickly that nobody understood.",
+        "options": [
+          "such",
+          "so",
+          "too"
+        ],
+        "answer": "so"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I came here for to learn English.",
+        "answer": "I came here to learn English."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It was a so good day that we stayed late.",
+        "answer": "It was such a good day that we stayed late."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0017"
+    ]
+  },
+  {
+    "id": "g_b2_0019",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les adjectifs composés",
+    "rule": "nombre + nom au singulier + trait d'union devant un nom : a two-hour flight, a ten-year-old boy, a five-star hotel. Aussi adjectif + participe : well-known, good-looking, long-haired.",
+    "frTrap": "Pas de s au nom dans l'adjectif composé : a three-day trip (et non three-days).",
+    "examples": [
+      {
+        "en": "We took a twelve-hour flight.",
+        "fr": "Nous avons pris un vol de douze heures."
+      },
+      {
+        "en": "She's a well-known actress.",
+        "fr": "C'est une actrice connue."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "C'est un garçon de dix ans.",
+        "en": [
+          "He's a ten-year-old boy."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ils ont une maison de trois étages.",
+        "en": [
+          "They have a three-storey house.",
+          "They have a three-story house."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "J'ai eu une pause de vingt minutes.",
+        "en": [
+          "I had a twenty-minute break."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "It's a ___ walk from here.",
+        "options": [
+          "five minutes",
+          "five-minute",
+          "five-minutes"
+        ],
+        "answer": "five-minute"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She has a ___ daughter.",
+        "options": [
+          "two-years-old",
+          "two-year-old",
+          "two years old"
+        ],
+        "answer": "two-year-old"
+      },
+      {
+        "kind": "fix",
+        "prompt": "It's a three-hours journey.",
+        "answer": "It's a three-hour journey."
+      },
+      {
+        "kind": "fix",
+        "prompt": "He's a well know singer.",
+        "answer": "He's a well-known singer."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0020",
+    "level": "B2",
+    "type": "grammar",
+    "title": "L'ordre des adjectifs",
+    "rule": "Ordre habituel : opinion, taille, âge, forme, couleur, origine, matière, fonction + nom : a lovely big old round red Italian wooden dining table.",
+    "frTrap": "En pratique, on dépasse rarement trois adjectifs ; l'opinion vient toujours en premier.",
+    "examples": [
+      {
+        "en": "She bought a beautiful long silk dress.",
+        "fr": "Elle a acheté une belle robe longue en soie."
+      },
+      {
+        "en": "A small old wooden house.",
+        "fr": "Une petite maison ancienne en bois."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "un grand chien noir",
+        "en": [
+          "a big black dog"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "une jolie petite maison blanche",
+        "en": [
+          "a pretty little white house",
+          "a nice little white house"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "un vieux sac en cuir marron",
+        "en": [
+          "an old brown leather bag"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "She has a ___ car.",
+        "options": [
+          "red new small",
+          "small new red",
+          "new red small"
+        ],
+        "answer": "small new red"
+      },
+      {
+        "kind": "choose",
+        "prompt": "He wore a ___ jacket.",
+        "options": [
+          "leather black",
+          "black leather",
+          "leather and black"
+        ],
+        "answer": "black leather"
+      },
+      {
+        "kind": "fix",
+        "prompt": "a wooden old table",
+        "answer": "an old wooden table"
+      },
+      {
+        "kind": "fix",
+        "prompt": "a French delicious meal",
+        "answer": "a delicious French meal"
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0021",
+    "level": "B2",
+    "type": "grammar",
+    "title": "used to et would : les habitudes passées",
+    "rule": "used to et would expriment une habitude passée répétée. Seul used to peut exprimer un état passé (be, live, have, like…).",
+    "frTrap": "On ne peut pas dire I would live in Paris pour un état : I used to live in Paris.",
+    "examples": [
+      {
+        "en": "When I was a child, I would spend hours reading.",
+        "fr": "Enfant, je passais des heures à lire."
+      },
+      {
+        "en": "We used to have a dog.",
+        "fr": "Nous avions un chien avant."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Le dimanche, mon grand-père nous emmenait à la pêche.",
+        "en": [
+          "On Sundays, my grandfather would take us fishing.",
+          "On Sundays, my grandfather used to take us fishing."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle avait les cheveux longs.",
+        "en": [
+          "She used to have long hair."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Avant, il n'y avait pas de supermarché ici.",
+        "en": [
+          "There didn't use to be a supermarket here."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ be very shy.",
+        "options": [
+          "would",
+          "used to",
+          "was used to"
+        ],
+        "answer": "used to"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Every summer we ___ go to the beach.",
+        "options": [
+          "would",
+          "use",
+          "were used"
+        ],
+        "answer": "would"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I would have a cat when I was young.",
+        "answer": "I used to have a cat when I was young."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She would be blonde as a child.",
+        "answer": "She used to be blonde as a child."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b1_0001"
+    ]
+  },
+  {
+    "id": "g_b2_0022",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Present perfect simple ou continu ?",
+    "rule": "Present perfect simple : résultat ou quantité accomplie (I've written three emails). Present perfect continu : durée ou activité en cours, avec un résultat parfois visible (I've been writing emails all morning).",
+    "frTrap": "Avec un nombre ou une quantité, on utilise le simple : I've read 50 pages (et non I've been reading 50 pages).",
+    "examples": [
+      {
+        "en": "I've painted the kitchen.",
+        "fr": "J'ai peint la cuisine (c'est fini)."
+      },
+      {
+        "en": "I've been painting the kitchen.",
+        "fr": "J'ai repeint la cuisine (d'où la peinture sur moi)."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "J'ai lu trois livres ce mois-ci.",
+        "en": [
+          "I've read three books this month."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ça fait une heure que je cherche mes clés.",
+        "en": [
+          "I've been looking for my keys for an hour."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Tu as l'air fatigué. Tu as travaillé ?",
+        "en": [
+          "You look tired. Have you been working?"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I've ___ four cups of coffee today.",
+        "options": [
+          "been drinking",
+          "drunk",
+          "drinking"
+        ],
+        "answer": "drunk"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Your eyes are red. Have you ___?",
+        "options": [
+          "cried",
+          "been crying",
+          "crying"
+        ],
+        "answer": "been crying"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I've been writing five emails this morning.",
+        "answer": "I've written five emails this morning."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I've been knowing him for years.",
+        "answer": "I've known him for years."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b1_0007"
+    ]
+  },
+  {
+    "id": "g_b2_0023",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Le passé irréel : it's time, I'd rather, as if",
+    "rule": "Après it's (high) time, I'd rather + autre sujet, as if / as though et wish, le prétérit exprime une situation présente irréelle ou souhaitée.",
+    "frTrap": "Le prétérit n'a pas ici de sens passé : It's time we went = il est temps qu'on parte (maintenant).",
+    "examples": [
+      {
+        "en": "It's time you went to bed.",
+        "fr": "Il est temps que tu ailles te coucher."
+      },
+      {
+        "en": "He talks as if he knew everything.",
+        "fr": "Il parle comme s'il savait tout."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Je préférerais que tu ne dises rien.",
+        "en": [
+          "I'd rather you didn't say anything."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il est temps qu'on change de voiture.",
+        "en": [
+          "It's time we changed our car.",
+          "It's time we got a new car."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle agit comme si elle était la patronne.",
+        "en": [
+          "She acts as if she were the boss.",
+          "She acts as if she was the boss."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "It's high time you ___ a job.",
+        "options": [
+          "find",
+          "found",
+          "will find"
+        ],
+        "answer": "found"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I'd rather you ___ here.",
+        "options": [
+          "stay",
+          "stayed",
+          "will stay"
+        ],
+        "answer": "stayed"
+      },
+      {
+        "kind": "fix",
+        "prompt": "It's time we go home.",
+        "answer": "It's time we went home."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I'd rather you don't smoke.",
+        "answer": "I'd rather you didn't smoke."
+      }
+    ],
+    "relatedBuilders": [
+      "s_b2_0002",
+      "s_b2_0003"
+    ]
+  },
+  {
+    "id": "g_b2_0024",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les noms composés et le génitif",
+    "rule": "'s pour un possesseur humain ou animal (my sister's car), aussi pour le temps (today's news, a week's holiday). of pour les choses (the end of the film). Un nom peut qualifier un autre nom : a coffee cup, a bus stop (le premier reste au singulier).",
+    "frTrap": "Pluriel en -s : apostrophe seule (my parents' house) ; un nom employé comme adjectif ne prend pas de s : a shoe shop.",
+    "examples": [
+      {
+        "en": "My parents' house is near the sea.",
+        "fr": "La maison de mes parents est près de la mer."
+      },
+      {
+        "en": "I need two weeks' holiday.",
+        "fr": "J'ai besoin de deux semaines de vacances."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "la voiture de mon frère",
+        "en": [
+          "my brother's car"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "la fin de l'histoire",
+        "en": [
+          "the end of the story"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "un arrêt de bus",
+        "en": [
+          "a bus stop"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "le journal d'aujourd'hui",
+        "en": [
+          "today's newspaper",
+          "today's paper"
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "This is ___ bedroom.",
+        "options": [
+          "the children's",
+          "the childrens'",
+          "the children"
+        ],
+        "answer": "the children's"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Meet me at the ___.",
+        "options": [
+          "station's entrance",
+          "entrance of station",
+          "station entrance"
+        ],
+        "answer": "station entrance"
+      },
+      {
+        "kind": "fix",
+        "prompt": "the car of my father",
+        "answer": "my father's car"
+      },
+      {
+        "kind": "fix",
+        "prompt": "a shoes shop",
+        "answer": "a shoe shop"
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_b2_0025",
+    "level": "B2",
+    "type": "grammar",
+    "title": "Les verbes à particule : place du complément",
+    "rule": "Avec un verbe à particule séparable (turn off, pick up, put on), le nom peut se placer avant ou après la particule, mais le pronom se place obligatoirement entre le verbe et la particule.",
+    "frTrap": "Turn it off (et non Turn off it). Avec les verbes inséparables (look after, get over), le complément suit toujours la particule.",
+    "examples": [
+      {
+        "en": "Turn the TV off. / Turn off the TV.",
+        "fr": "Éteins la télé."
+      },
+      {
+        "en": "Turn it off.",
+        "fr": "Éteins-la."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Mets-le.",
+        "en": [
+          "Put it on."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Je viens te chercher à six heures.",
+        "en": [
+          "I'll pick you up at six."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle s'occupe de lui.",
+        "en": [
+          "She looks after him."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Can you ___?",
+        "options": [
+          "pick up it",
+          "pick it up",
+          "it pick up"
+        ],
+        "answer": "pick it up"
+      },
+      {
+        "kind": "choose",
+        "prompt": "I can't ___.",
+        "options": [
+          "get it over",
+          "get over it",
+          "over it get"
+        ],
+        "answer": "get over it"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Take off them.",
+        "answer": "Take them off."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Please write down it.",
+        "answer": "Please write it down."
+      }
+    ],
+    "relatedBuilders": []
+  }
+]
