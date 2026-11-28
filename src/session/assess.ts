@@ -244,8 +244,11 @@ export function buildPlacement(
   rng: Rng = Math.random,
 ): CardDef[] {
   const levels = LEVELS.filter((l) => byLevel[l]);
-  const per = Math.floor(PLACEMENT_SIZE / Math.max(1, levels.length));
-  return levels.flatMap((l) => {
+  const base = Math.floor(PLACEMENT_SIZE / Math.max(1, levels.length));
+  const extra = PLACEMENT_SIZE - base * levels.length;
+  return levels.flatMap((l, li) => {
+    // Le reste de la division va aux premiers niveaux : toujours 40 cartes.
+    const per = base + (li < extra ? 1 : 0);
     const c = byLevel[l]!;
     const nWords = Math.round(per * 0.6);
     const nExpr = Math.round(per * 0.2);

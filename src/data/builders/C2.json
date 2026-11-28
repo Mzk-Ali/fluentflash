@@ -1,0 +1,634 @@
+[
+  {
+    "id": "s_c2_0001",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Si je devais…",
+    "en": [
+      "Were I to…",
+      "If I were to…"
+    ],
+    "note": "Hypothèse soutenue : were + sujet + to + verbe (= if + sujet + were to).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0001.mp3",
+    "drills": [
+      {
+        "fr": "Si je devais démissionner, que ferais-tu ?",
+        "en": [
+          "Were I to resign, what would you do?",
+          "If I were to resign, what would you do?"
+        ]
+      },
+      {
+        "fr": "Si nous devions perdre, ce serait la fin.",
+        "en": [
+          "Were we to lose, it would be the end."
+        ]
+      },
+      {
+        "fr": "S'il venait à pleuvoir, le match serait annulé.",
+        "en": [
+          "Were it to rain, the match would be cancelled."
+        ]
+      },
+      {
+        "fr": "Si elle devait apprendre la vérité, elle serait furieuse.",
+        "en": [
+          "Were she to find out the truth, she'd be furious."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0002",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Pas une seule fois je n'ai…",
+    "en": [
+      "Not once did I…",
+      "Not once have I…"
+    ],
+    "note": "Inversion après not once : auxiliaire + sujet.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0002.mp3",
+    "drills": [
+      {
+        "fr": "Pas une seule fois il ne s'est excusé.",
+        "en": [
+          "Not once did he apologise.",
+          "Not once did he apologize."
+        ]
+      },
+      {
+        "fr": "Je n'ai jamais douté de toi, pas une seule fois.",
+        "en": [
+          "Not once have I doubted you."
+        ]
+      },
+      {
+        "fr": "Pas une fois elle n'a regardé en arrière.",
+        "en": [
+          "Not once did she look back."
+        ]
+      },
+      {
+        "fr": "Pas une seule fois ils ne nous ont aidés.",
+        "en": [
+          "Not once did they help us."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0003",
+    "level": "C2",
+    "type": "builder",
+    "fr": "En aucun cas vous ne devez…",
+    "en": [
+      "Under no circumstances should you…",
+      "On no account should you…"
+    ],
+    "note": "Inversion après une négation absolue : interdiction très forte.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0003.mp3",
+    "drills": [
+      {
+        "fr": "En aucun cas vous ne devez ouvrir cette porte.",
+        "en": [
+          "Under no circumstances should you open this door.",
+          "On no account should you open this door."
+        ]
+      },
+      {
+        "fr": "Ne le dites à personne, sous aucun prétexte.",
+        "en": [
+          "On no account should you tell anyone."
+        ]
+      },
+      {
+        "fr": "En aucun cas le personnel ne doit fumer ici.",
+        "en": [
+          "Under no circumstances should staff smoke here."
+        ]
+      },
+      {
+        "fr": "Il ne faut en aucun cas le réveiller.",
+        "en": [
+          "On no account must he be woken."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0004",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Rarement ai-je…",
+    "en": [
+      "Rarely have I…",
+      "Seldom have I…"
+    ],
+    "note": "Rarely / seldom en tête de phrase + inversion (registre écrit).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0004.mp3",
+    "drills": [
+      {
+        "fr": "Rarement ai-je vu un tel talent.",
+        "en": [
+          "Rarely have I seen such talent.",
+          "Seldom have I seen such talent."
+        ]
+      },
+      {
+        "fr": "On voit rarement une telle générosité.",
+        "en": [
+          "Rarely do you see such generosity."
+        ]
+      },
+      {
+        "fr": "Il est rare qu'elle se trompe.",
+        "en": [
+          "Seldom is she wrong.",
+          "Rarely is she wrong."
+        ]
+      },
+      {
+        "fr": "Rarement un film m'a autant ému.",
+        "en": [
+          "Rarely has a film moved me so much."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0005",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Ce n'est pas tant… que…",
+    "en": [
+      "It's not so much… as…",
+      "It isn't so much that… as that…"
+    ],
+    "note": "Nuance : on corrige la cause apparente par la vraie cause.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0005.mp3",
+    "drills": [
+      {
+        "fr": "Ce n'est pas tant le prix que la qualité.",
+        "en": [
+          "It's not so much the price as the quality."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas tant qu'il soit paresseux, c'est qu'il s'ennuie.",
+        "en": [
+          "It's not so much that he's lazy as that he's bored."
+        ]
+      },
+      {
+        "fr": "Ce n'est pas tant une question d'argent que de temps.",
+        "en": [
+          "It's not so much a question of money as of time."
+        ]
+      },
+      {
+        "fr": "Ce n'était pas tant de la colère que de la tristesse.",
+        "en": [
+          "It wasn't so much anger as sadness."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0006",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Loin de…",
+    "en": [
+      "Far from + -ing",
+      "Far from it"
+    ],
+    "note": "far from + -ing ou nom : « loin de » (contraire de ce qu'on attendait).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0006.mp3",
+    "drills": [
+      {
+        "fr": "Loin de l'aider, ça l'a enfoncé.",
+        "en": [
+          "Far from helping him, it made things worse."
+        ]
+      },
+      {
+        "fr": "Loin d'être fini, le travail ne fait que commencer.",
+        "en": [
+          "Far from being finished, the work is only beginning."
+        ]
+      },
+      {
+        "fr": "Loin de se plaindre, elle a remercié tout le monde.",
+        "en": [
+          "Far from complaining, she thanked everyone."
+        ]
+      },
+      {
+        "fr": "Je ne suis pas riche, loin de là.",
+        "en": [
+          "I'm not rich, far from it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0007",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Entre… et… (accumulation de causes)",
+    "en": [
+      "What with… and…",
+      "What with everything"
+    ],
+    "note": "what with + nom/-ing… and… : énumération de raisons (souvent négatives).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0007.mp3",
+    "drills": [
+      {
+        "fr": "Entre le travail et les enfants, je n'ai pas le temps.",
+        "en": [
+          "What with work and the kids, I don't have time."
+        ]
+      },
+      {
+        "fr": "Entre la pluie et les grèves, le voyage a été un cauchemar.",
+        "en": [
+          "What with the rain and the strikes, the trip was a nightmare."
+        ]
+      },
+      {
+        "fr": "Avec tout ce qui se passe, j'ai oublié.",
+        "en": [
+          "What with everything going on, I forgot."
+        ]
+      },
+      {
+        "fr": "Entre la crise et l'inflation, les gens souffrent.",
+        "en": [
+          "What with the crisis and inflation, people are struggling."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0008",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Malgré tout son…",
+    "en": [
+      "For all his…",
+      "For all that…"
+    ],
+    "note": "for all + nom : concession (« malgré tout son / toute sa »).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0008.mp3",
+    "drills": [
+      {
+        "fr": "Malgré tout son argent, il n'est pas heureux.",
+        "en": [
+          "For all his money, he isn't happy.",
+          "For all his wealth, he's not happy."
+        ]
+      },
+      {
+        "fr": "Malgré tous ses défauts, je l'aime.",
+        "en": [
+          "For all his faults, I love him."
+        ]
+      },
+      {
+        "fr": "Malgré tous leurs efforts, ils ont perdu.",
+        "en": [
+          "For all their efforts, they lost."
+        ]
+      },
+      {
+        "fr": "Malgré toute son intelligence, elle manque de bon sens.",
+        "en": [
+          "For all her intelligence, she lacks common sense."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0009",
+    "level": "C2",
+    "type": "builder",
+    "fr": "J'ai beau essayer…",
+    "en": [
+      "Try as I might,…",
+      "Try as I may,…"
+    ],
+    "note": "Inversion concessive figée : « j'ai beau essayer ».",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0009.mp3",
+    "drills": [
+      {
+        "fr": "J'ai beau essayer, je n'arrive pas à dormir.",
+        "en": [
+          "Try as I might, I can't sleep."
+        ]
+      },
+      {
+        "fr": "Il a beau essayer, il ne gagne jamais.",
+        "en": [
+          "Try as he might, he never wins."
+        ]
+      },
+      {
+        "fr": "On a beau chercher, on ne trouve rien.",
+        "en": [
+          "Try as we might, we can't find anything."
+        ]
+      },
+      {
+        "fr": "Elle a eu beau essayer, elle n'a pas pu oublier.",
+        "en": [
+          "Try as she might, she couldn't forget."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0010",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Je mentirais si je disais que…",
+    "en": [
+      "I'd be lying if I said…",
+      "It would be a lie to say…"
+    ],
+    "note": "Conditionnel 2 figé pour un aveu nuancé.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0010.mp3",
+    "drills": [
+      {
+        "fr": "Je mentirais si je disais que je n'avais pas peur.",
+        "en": [
+          "I'd be lying if I said I wasn't scared."
+        ]
+      },
+      {
+        "fr": "Je mentirais en disant que ça m'est égal.",
+        "en": [
+          "I'd be lying if I said I didn't care."
+        ]
+      },
+      {
+        "fr": "Je mentirais si je prétendais tout comprendre.",
+        "en": [
+          "I'd be lying if I said I understood everything."
+        ]
+      },
+      {
+        "fr": "Je mentirais si je disais que ce n'était pas dur.",
+        "en": [
+          "I'd be lying if I said it wasn't hard."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0011",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Il n'y a plus qu'à…",
+    "en": [
+      "There's nothing for it but to…",
+      "There's no option but to…"
+    ],
+    "note": "« on n'a pas le choix, il faut… » (britannique, soutenu).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0011.mp3",
+    "drills": [
+      {
+        "fr": "Il n'y a plus qu'à attendre.",
+        "en": [
+          "There's nothing for it but to wait."
+        ]
+      },
+      {
+        "fr": "Il ne nous reste plus qu'à recommencer.",
+        "en": [
+          "There's nothing for it but to start again."
+        ]
+      },
+      {
+        "fr": "Pas d'autre choix que de marcher.",
+        "en": [
+          "There's no option but to walk.",
+          "There's nothing for it but to walk."
+        ]
+      },
+      {
+        "fr": "Il n'y avait plus qu'à appeler la police.",
+        "en": [
+          "There was nothing for it but to call the police."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0012",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Sans parler de…",
+    "en": [
+      "To say nothing of…",
+      "Not to mention…"
+    ],
+    "note": "to say nothing of + nom/-ing : ajoute un argument encore plus fort.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0012.mp3",
+    "drills": [
+      {
+        "fr": "C'est cher, sans parler du temps perdu.",
+        "en": [
+          "It's expensive, to say nothing of the time wasted."
+        ]
+      },
+      {
+        "fr": "Il est impoli, sans parler de sa paresse.",
+        "en": [
+          "He's rude, to say nothing of his laziness."
+        ]
+      },
+      {
+        "fr": "Le voyage est long, sans parler du décalage horaire.",
+        "en": [
+          "The trip is long, not to mention the jet lag."
+        ]
+      },
+      {
+        "fr": "Ça coûte une fortune, sans même parler de l'entretien.",
+        "en": [
+          "It costs a fortune, to say nothing of the maintenance."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0013",
+    "level": "C2",
+    "type": "builder",
+    "fr": "La dernière chose que je veux, c'est…",
+    "en": [
+      "The last thing I want is…",
+      "The last thing I need is…"
+    ],
+    "note": "the last + nom : « la dernière chose » = surtout pas.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0013.mp3",
+    "drills": [
+      {
+        "fr": "La dernière chose que je veux, c'est te blesser.",
+        "en": [
+          "The last thing I want is to hurt you."
+        ]
+      },
+      {
+        "fr": "C'est vraiment pas le moment d'avoir un problème.",
+        "en": [
+          "The last thing I need is a problem.",
+          "The last thing we need right now is a problem."
+        ]
+      },
+      {
+        "fr": "Il est la dernière personne que j'aurais soupçonnée.",
+        "en": [
+          "He's the last person I would have suspected."
+        ]
+      },
+      {
+        "fr": "La dernière chose dont elle a besoin, ce sont des critiques.",
+        "en": [
+          "The last thing she needs is criticism."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0014",
+    "level": "C2",
+    "type": "builder",
+    "fr": "C'est une chose de…, c'en est une autre de…",
+    "en": [
+      "It's one thing to…, it's quite another to…"
+    ],
+    "note": "Opposition de deux difficultés.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0014.mp3",
+    "drills": [
+      {
+        "fr": "C'est une chose de promettre, c'en est une autre de tenir parole.",
+        "en": [
+          "It's one thing to promise, it's quite another to keep your word."
+        ]
+      },
+      {
+        "fr": "Parler anglais est une chose, l'enseigner en est une autre.",
+        "en": [
+          "It's one thing to speak English, it's quite another to teach it."
+        ]
+      },
+      {
+        "fr": "Critiquer est facile, faire mieux est autre chose.",
+        "en": [
+          "It's one thing to criticise, it's quite another to do better.",
+          "It's one thing to criticize, it's another to do better."
+        ]
+      },
+      {
+        "fr": "Avoir une idée est une chose, la réaliser en est une autre.",
+        "en": [
+          "It's one thing to have an idea, it's quite another to make it happen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0015",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Non pas que…",
+    "en": [
+      "Not that…",
+      "Not that it matters, but…"
+    ],
+    "note": "Ellipse : « non pas que + subjonctif » (on écarte une interprétation).",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0015.mp3",
+    "drills": [
+      {
+        "fr": "Il est parti tôt, non pas qu'il s'ennuyait.",
+        "en": [
+          "He left early, not that he was bored."
+        ]
+      },
+      {
+        "fr": "Non pas que ça ait de l'importance, mais j'avais raison.",
+        "en": [
+          "Not that it matters, but I was right."
+        ]
+      },
+      {
+        "fr": "Je ne l'ai pas invité, non pas que je ne l'aime pas.",
+        "en": [
+          "I didn't invite him, not that I don't like him."
+        ]
+      },
+      {
+        "fr": "Non pas que je me plaigne, mais il fait froid.",
+        "en": [
+          "Not that I'm complaining, but it's cold."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s_c2_0016",
+    "level": "C2",
+    "type": "builder",
+    "fr": "Comme si ça ne suffisait pas,",
+    "en": [
+      "As if that weren't enough,",
+      "To make matters worse,"
+    ],
+    "note": "Pour enchaîner sur un problème supplémentaire.",
+    "spokenForm": null,
+    "audio": "audio/en_US/s_c2_0016.mp3",
+    "drills": [
+      {
+        "fr": "Comme si ça ne suffisait pas, il s'est mis à pleuvoir.",
+        "en": [
+          "As if that weren't enough, it started to rain."
+        ]
+      },
+      {
+        "fr": "Pour ne rien arranger, j'ai perdu mes clés.",
+        "en": [
+          "To make matters worse, I lost my keys."
+        ]
+      },
+      {
+        "fr": "Comme si ça ne suffisait pas, la voiture est tombée en panne.",
+        "en": [
+          "As if that weren't enough, the car broke down."
+        ]
+      },
+      {
+        "fr": "Et pour couronner le tout, il était en retard.",
+        "en": [
+          "And to make matters worse, he was late."
+        ]
+      }
+    ]
+  }
+]

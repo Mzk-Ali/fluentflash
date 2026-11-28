@@ -64,7 +64,7 @@ describe('App — parcours', () => {
     const start = await screen.findByRole('button', { name: /Séance du jour/ });
     await waitFor(() => expect(start).toBeEnabled());
     expect(screen.getByRole('button', { name: /^A1/ })).toHaveAttribute('aria-pressed', 'true');
-    expect(screen.getByRole('button', { name: /C2/ })).toBeDisabled();
+    expect(screen.getByRole('button', { name: /^C2/ })).toBeEnabled();
     expect(screen.getByRole('region', { name: 'Audio hors ligne' })).toBeInTheDocument();
     fireEvent.click(start);
     expect(await screen.findByRole('button', { name: /Terminer/ })).toBeInTheDocument();

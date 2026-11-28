@@ -1,0 +1,1799 @@
+[
+  {
+    "id": "x_c2_0001",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "évoquer à tort et à travers",
+    "frHint": null,
+    "en": [
+      "bandy about",
+      "bandy around"
+    ],
+    "register": "neutral",
+    "exampleEn": "Big numbers were bandied about.",
+    "exampleFr": "On a avancé de grands chiffres à tort et à travers.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0001.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0002",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'enliser / s'embourber",
+    "frHint": null,
+    "en": [
+      "get bogged down"
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't get bogged down in details.",
+    "exampleFr": "Ne t'enlise pas dans les détails.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0002.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0003",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "passer de la pommade",
+    "frHint": null,
+    "en": [
+      "butter up"
+    ],
+    "register": "informal",
+    "exampleEn": "He's buttering up the boss.",
+    "exampleFr": "Il passe de la pommade au patron.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0003.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0004",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "piger / saisir",
+    "frHint": null,
+    "en": [
+      "cotton on"
+    ],
+    "register": "informal",
+    "exampleEn": "She finally cottoned on.",
+    "exampleFr": "Elle a fini par piger.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0004.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0005",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "ressortir / déterrer",
+    "frHint": null,
+    "en": [
+      "dredge up"
+    ],
+    "register": "neutral",
+    "exampleEn": "Why dredge up the past?",
+    "exampleFr": "Pourquoi ressortir le passé ?",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0005.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0006",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se débarrasser de quelqu'un avec des excuses",
+    "frHint": null,
+    "en": [
+      "fob off"
+    ],
+    "register": "informal",
+    "exampleEn": "Don't let them fob you off.",
+    "exampleFr": "Ne te laisse pas mener en bateau.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0006.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0007",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "rappeler / remonter à",
+    "frHint": null,
+    "en": [
+      "hark back to"
+    ],
+    "register": "neutral",
+    "exampleEn": "The style harks back to the 1920s.",
+    "exampleFr": "Le style rappelle les années 1920.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0007.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0008",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "faire des courbettes",
+    "frHint": null,
+    "en": [
+      "kowtow to"
+    ],
+    "register": "informal",
+    "exampleEn": "He kowtows to his boss.",
+    "exampleFr": "Il fait des courbettes devant son patron.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0008.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0009",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "s'essouffler / s'éteindre",
+    "frHint": null,
+    "en": [
+      "peter out"
+    ],
+    "register": "neutral",
+    "exampleEn": "The conversation petered out.",
+    "exampleFr": "La conversation s'est essoufflée.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0009.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0010",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se faire un fric fou / ramasser",
+    "frHint": null,
+    "en": [
+      "rake in"
+    ],
+    "register": "informal",
+    "exampleEn": "They're raking in money.",
+    "exampleFr": "Ils se font un fric fou.",
+    "themes": [
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0010.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0011",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "débiter / réciter",
+    "frHint": null,
+    "en": [
+      "rattle off"
+    ],
+    "register": "informal",
+    "exampleEn": "She rattled off the list.",
+    "exampleFr": "Elle a débité la liste.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0011.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0012",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "surmonter / tenir bon pendant",
+    "frHint": null,
+    "en": [
+      "ride out"
+    ],
+    "register": "neutral",
+    "exampleEn": "We'll ride out the storm.",
+    "exampleFr": "Nous tiendrons bon pendant la tempête.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0012.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0013",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "embrigader / enrôler",
+    "frHint": null,
+    "en": [
+      "rope in"
+    ],
+    "register": "informal",
+    "exampleEn": "I got roped into helping.",
+    "exampleFr": "On m'a embrigadé pour aider.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0013.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0014",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "conjurer / repousser",
+    "frHint": null,
+    "en": [
+      "stave off"
+    ],
+    "register": "neutral",
+    "exampleEn": "To stave off hunger.",
+    "exampleFr": "Pour tromper la faim.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0014.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0015",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "bûcher / potasser",
+    "frHint": null,
+    "en": [
+      "swot up",
+      "bone up"
+    ],
+    "register": "informal",
+    "exampleEn": "I need to swot up on history.",
+    "exampleFr": "Je dois potasser l'histoire.",
+    "themes": [
+      "école"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0015.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0016",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "démêler / dégager",
+    "frHint": null,
+    "en": [
+      "tease out"
+    ],
+    "register": "neutral",
+    "exampleEn": "To tease out the meaning.",
+    "exampleFr": "Démêler le sens.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0016.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0017",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "monter de toutes pièces",
+    "frHint": null,
+    "en": [
+      "trump up"
+    ],
+    "register": "neutral",
+    "exampleEn": "Trumped-up charges.",
+    "exampleFr": "Des accusations montées de toutes pièces.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0017.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0018",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "attiser / préparer en vitesse",
+    "frHint": null,
+    "en": [
+      "whip up"
+    ],
+    "register": "neutral",
+    "exampleEn": "He whipped up the crowd.",
+    "exampleFr": "Il a attisé la foule.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0018.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0019",
+    "level": "C2",
+    "type": "expression",
+    "kind": "phrasal",
+    "fr": "se dérober à / se défiler",
+    "frHint": null,
+    "en": [
+      "wriggle out of"
+    ],
+    "register": "informal",
+    "exampleEn": "He wriggled out of paying.",
+    "exampleFr": "Il s'est défilé pour ne pas payer.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0019.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0020",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Une pomme de discorde.",
+    "frHint": null,
+    "en": [
+      "A bone of contention."
+    ],
+    "register": "neutral",
+    "exampleEn": "The budget is a bone of contention.",
+    "exampleFr": "Le budget est une pomme de discorde.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0020.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0021",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Le grain de sable / l'ombre au tableau.",
+    "frHint": null,
+    "en": [
+      "A fly in the ointment."
+    ],
+    "register": "neutral",
+    "exampleEn": "The only fly in the ointment is the cost.",
+    "exampleFr": "La seule ombre au tableau, c'est le coût.",
+    "themes": [
+      "description"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0021.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0022",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Une fausse piste / un leurre.",
+    "frHint": null,
+    "en": [
+      "A red herring."
+    ],
+    "register": "neutral",
+    "exampleEn": "That clue was a red herring.",
+    "exampleFr": "Cet indice était une fausse piste.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0022.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0023",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Une victoire à la Pyrrhus.",
+    "frHint": null,
+    "en": [
+      "A Pyrrhic victory."
+    ],
+    "register": "formal",
+    "exampleEn": "It was a Pyrrhic victory.",
+    "exampleFr": "Ce fut une victoire à la Pyrrhus.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0023.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0024",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Un loup déguisé en agneau.",
+    "frHint": null,
+    "en": [
+      "A wolf in sheep's clothing."
+    ],
+    "register": "neutral",
+    "exampleEn": "Beware, he's a wolf in sheep's clothing.",
+    "exampleFr": "Méfie-toi, c'est un loup déguisé en agneau.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0024.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0025",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Avoir un compte à régler.",
+    "frHint": null,
+    "en": [
+      "Have an axe to grind."
+    ],
+    "register": "neutral",
+    "exampleEn": "He has an axe to grind with the company.",
+    "exampleFr": "Il a un compte à régler avec l'entreprise.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0025.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0026",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Inacceptable / dépasser les bornes.",
+    "frHint": null,
+    "en": [
+      "Beyond the pale."
+    ],
+    "register": "formal",
+    "exampleEn": "His behaviour was beyond the pale.",
+    "exampleFr": "Son comportement a dépassé les bornes.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0026.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0027",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Cracher dans la soupe.",
+    "frHint": null,
+    "en": [
+      "Bite the hand that feeds you."
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't bite the hand that feeds you.",
+    "exampleFr": "Ne crache pas dans la soupe.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0027.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0028",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Enterrer la hache de guerre.",
+    "frHint": null,
+    "en": [
+      "Bury the hatchet."
+    ],
+    "register": "neutral",
+    "exampleEn": "It's time to bury the hatchet.",
+    "exampleFr": "Il est temps d'enterrer la hache de guerre.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0028.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0029",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Pris la main dans le sac.",
+    "frHint": null,
+    "en": [
+      "Caught red-handed."
+    ],
+    "register": "neutral",
+    "exampleEn": "He was caught red-handed.",
+    "exampleFr": "Il a été pris la main dans le sac.",
+    "themes": [
+      "ville"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0029.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0030",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Éreinter sous couvert d'éloges.",
+    "frHint": null,
+    "en": [
+      "Damn with faint praise."
+    ],
+    "register": "formal",
+    "exampleEn": "The review damned it with faint praise.",
+    "exampleFr": "La critique l'a éreinté sous couvert d'éloges.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0030.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0031",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Mettre les points sur les i.",
+    "frHint": null,
+    "en": [
+      "Dot the i's and cross the t's."
+    ],
+    "register": "neutral",
+    "exampleEn": "We need to dot the i's and cross the t's.",
+    "exampleFr": "Il faut régler les derniers détails.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0031.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0032",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Tomber dans l'oreille d'un sourd.",
+    "frHint": null,
+    "en": [
+      "Fall on deaf ears."
+    ],
+    "register": "neutral",
+    "exampleEn": "My warnings fell on deaf ears.",
+    "exampleFr": "Mes avertissements sont tombés dans l'oreille d'un sourd.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0032.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0033",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "S'acharner en vain.",
+    "frHint": null,
+    "en": [
+      "Flog a dead horse."
+    ],
+    "register": "informal",
+    "exampleEn": "Stop flogging a dead horse.",
+    "exampleFr": "Arrête de t'acharner, c'est perdu d'avance.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0033.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0034",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "De source sûre.",
+    "frHint": null,
+    "en": [
+      "Straight from the horse's mouth."
+    ],
+    "register": "informal",
+    "exampleEn": "I heard it straight from the horse's mouth.",
+    "exampleFr": "Je le tiens de source sûre.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0034.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0035",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Être aigri / avoir un complexe.",
+    "frHint": null,
+    "en": [
+      "Have a chip on your shoulder."
+    ],
+    "register": "informal",
+    "exampleEn": "He has a chip on his shoulder.",
+    "exampleFr": "Il est aigri.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0035.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0036",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "D'un seul coup.",
+    "frHint": null,
+    "en": [
+      "In one fell swoop."
+    ],
+    "register": "neutral",
+    "exampleEn": "They sacked everyone in one fell swoop.",
+    "exampleFr": "Ils ont viré tout le monde d'un seul coup.",
+    "themes": [
+      "temps"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0036.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0037",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Se faire discret.",
+    "frHint": null,
+    "en": [
+      "Keep a low profile."
+    ],
+    "register": "neutral",
+    "exampleEn": "He's keeping a low profile.",
+    "exampleFr": "Il se fait discret.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0037.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0038",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Casser sa pipe.",
+    "frHint": null,
+    "en": [
+      "Kick the bucket."
+    ],
+    "register": "informal",
+    "exampleEn": "The old man kicked the bucket.",
+    "exampleFr": "Le vieux a cassé sa pipe.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0038.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0039",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Ne pas réveiller le chat qui dort.",
+    "frHint": null,
+    "en": [
+      "Let sleeping dogs lie."
+    ],
+    "register": "neutral",
+    "exampleEn": "Let sleeping dogs lie.",
+    "exampleFr": "Il ne faut pas réveiller le chat qui dort.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0039.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0040",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "En bloc / avec armes et bagages.",
+    "frHint": null,
+    "en": [
+      "Lock, stock and barrel."
+    ],
+    "register": "informal",
+    "exampleEn": "They sold the business lock, stock and barrel.",
+    "exampleFr": "Ils ont tout vendu en bloc.",
+    "themes": [
+      "argent"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0040.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0041",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Ne pas être fait pour.",
+    "frHint": null,
+    "en": [
+      "Not be cut out for."
+    ],
+    "register": "informal",
+    "exampleEn": "I'm not cut out for teaching.",
+    "exampleFr": "Je ne suis pas fait pour l'enseignement.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0041.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0042",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Être envisageable / probable.",
+    "frHint": null,
+    "en": [
+      "Be on the cards."
+    ],
+    "register": "informal",
+    "exampleEn": "A strike is on the cards.",
+    "exampleFr": "Une grève est à prévoir.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0042.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0043",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Une affaire claire et nette.",
+    "frHint": null,
+    "en": [
+      "An open-and-shut case."
+    ],
+    "register": "neutral",
+    "exampleEn": "It's an open-and-shut case.",
+    "exampleFr": "C'est une affaire classée d'avance.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0043.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0044",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Se renvoyer la balle.",
+    "frHint": null,
+    "en": [
+      "Pass the buck."
+    ],
+    "register": "informal",
+    "exampleEn": "Stop passing the buck!",
+    "exampleFr": "Arrête de rejeter la responsabilité sur les autres !",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0044.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0045",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Jouer pour la galerie.",
+    "frHint": null,
+    "en": [
+      "Play to the gallery."
+    ],
+    "register": "neutral",
+    "exampleEn": "He's just playing to the gallery.",
+    "exampleFr": "Il joue pour la galerie.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0045.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0046",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Mener quelqu'un en bateau.",
+    "frHint": null,
+    "en": [
+      "Pull the wool over someone's eyes."
+    ],
+    "register": "informal",
+    "exampleEn": "Don't try to pull the wool over my eyes.",
+    "exampleFr": "N'essaie pas de me mener en bateau.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0046.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0047",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Se reposer sur ses lauriers.",
+    "frHint": null,
+    "en": [
+      "Rest on your laurels."
+    ],
+    "register": "neutral",
+    "exampleEn": "Don't rest on your laurels.",
+    "exampleFr": "Ne te repose pas sur tes lauriers.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0047.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0048",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "En règle générale / à vue de nez.",
+    "frHint": null,
+    "en": [
+      "Rule of thumb."
+    ],
+    "register": "neutral",
+    "exampleEn": "As a rule of thumb, add a pinch of salt.",
+    "exampleFr": "En règle générale, ajoute une pincée de sel.",
+    "themes": [
+      "quotidien"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0048.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0049",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "C'est de la jalousie.",
+    "frHint": null,
+    "en": [
+      "Sour grapes."
+    ],
+    "register": "informal",
+    "exampleEn": "His criticism is just sour grapes.",
+    "exampleFr": "Ses critiques, c'est juste de la jalousie.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0049.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0050",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Voler la vedette / couper l'herbe sous le pied.",
+    "frHint": null,
+    "en": [
+      "Steal someone's thunder."
+    ],
+    "register": "neutral",
+    "exampleEn": "She stole my thunder.",
+    "exampleFr": "Elle m'a coupé l'herbe sous le pied.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0050.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0051",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Aller à contre-courant.",
+    "frHint": null,
+    "en": [
+      "Swim against the tide."
+    ],
+    "register": "neutral",
+    "exampleEn": "He's always swum against the tide.",
+    "exampleFr": "Il a toujours été à contre-courant.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0051.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0052",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Prendre le taureau par les cornes.",
+    "frHint": null,
+    "en": [
+      "Take the bull by the horns."
+    ],
+    "register": "neutral",
+    "exampleEn": "Take the bull by the horns and call him.",
+    "exampleFr": "Prends le taureau par les cornes et appelle-le.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0052.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0053",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Le débat n'est pas tranché.",
+    "frHint": null,
+    "en": [
+      "The jury is still out."
+    ],
+    "register": "neutral",
+    "exampleEn": "The jury is still out on that.",
+    "exampleFr": "La question n'est pas encore tranchée.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0053.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0054",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Les carottes sont cuites.",
+    "frHint": null,
+    "en": [
+      "The writing is on the wall."
+    ],
+    "register": "neutral",
+    "exampleEn": "The writing is on the wall for the company.",
+    "exampleFr": "Pour l'entreprise, les carottes sont cuites.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0054.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0055",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Jeter toute prudence aux orties.",
+    "frHint": null,
+    "en": [
+      "Throw caution to the wind."
+    ],
+    "register": "neutral",
+    "exampleEn": "She threw caution to the wind.",
+    "exampleFr": "Elle a jeté toute prudence aux orties.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0055.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0056",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Par-dessus le marché.",
+    "frHint": null,
+    "en": [
+      "To boot."
+    ],
+    "register": "informal",
+    "exampleEn": "He's rich, and handsome to boot.",
+    "exampleFr": "Il est riche, et beau par-dessus le marché.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0056.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0057",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Rentrer dans le rang.",
+    "frHint": null,
+    "en": [
+      "Toe the line."
+    ],
+    "register": "neutral",
+    "exampleEn": "You'll have to toe the line.",
+    "exampleFr": "Il faudra rentrer dans le rang.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0057.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0058",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Incertain / sur le fil.",
+    "frHint": null,
+    "en": [
+      "Touch and go."
+    ],
+    "register": "informal",
+    "exampleEn": "It was touch and go for a while.",
+    "exampleFr": "Ça a été tangent pendant un moment.",
+    "themes": [
+      "santé"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0058.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0059",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Tourner la page / repartir sur de bonnes bases.",
+    "frHint": null,
+    "en": [
+      "Turn over a new leaf."
+    ],
+    "register": "neutral",
+    "exampleEn": "I'm going to turn over a new leaf.",
+    "exampleFr": "Je vais repartir sur de bonnes bases.",
+    "themes": [
+      "caractère"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0059.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0060",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Sans fard / avec ses défauts.",
+    "frHint": null,
+    "en": [
+      "Warts and all."
+    ],
+    "register": "informal",
+    "exampleEn": "She loves him, warts and all.",
+    "exampleFr": "Elle l'aime tel qu'il est.",
+    "themes": [
+      "personnes"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0060.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0061",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "S'en laver les mains.",
+    "frHint": null,
+    "en": [
+      "Wash your hands of."
+    ],
+    "register": "neutral",
+    "exampleEn": "I wash my hands of the whole affair.",
+    "exampleFr": "Je m'en lave les mains.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0061.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0062",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "En retenant son souffle.",
+    "frHint": null,
+    "en": [
+      "With bated breath."
+    ],
+    "register": "neutral",
+    "exampleEn": "We waited with bated breath.",
+    "exampleFr": "Nous avons attendu en retenant notre souffle.",
+    "themes": [
+      "émotions"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0062.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0063",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Un baptême du feu.",
+    "frHint": null,
+    "en": [
+      "A baptism of fire."
+    ],
+    "register": "neutral",
+    "exampleEn": "Her first day was a baptism of fire.",
+    "exampleFr": "Son premier jour a été un baptême du feu.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0063.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0064",
+    "level": "C2",
+    "type": "expression",
+    "kind": "idiom",
+    "fr": "Le diable se cache dans les détails.",
+    "frHint": null,
+    "en": [
+      "The devil is in the detail."
+    ],
+    "register": "neutral",
+    "exampleEn": "It sounds simple, but the devil is in the detail.",
+    "exampleFr": "Ça paraît simple, mais le diable se cache dans les détails.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0064.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0065",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Dans la mesure où…",
+    "frHint": null,
+    "en": [
+      "Insofar as…",
+      "Inasmuch as…"
+    ],
+    "register": "formal",
+    "exampleEn": "Insofar as I know, it's true.",
+    "exampleFr": "Pour autant que je sache, c'est vrai.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0065.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0066",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "N'oublions pas.",
+    "frHint": null,
+    "en": [
+      "Lest we forget."
+    ],
+    "register": "formal",
+    "exampleEn": "Lest we forget those who died.",
+    "exampleFr": "N'oublions pas ceux qui sont morts.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0066.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0067",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Loin de moi l'idée de…",
+    "frHint": null,
+    "en": [
+      "Far be it from me to…"
+    ],
+    "register": "formal",
+    "exampleEn": "Far be it from me to criticise.",
+    "exampleFr": "Loin de moi l'idée de critiquer.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0067.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0068",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Si nécessaire, / Au besoin,",
+    "frHint": null,
+    "en": [
+      "If need be,",
+      "If necessary,"
+    ],
+    "register": "formal",
+    "exampleEn": "If need be, we'll start again.",
+    "exampleFr": "Au besoin, nous recommencerons.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0068.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0069",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Pour ainsi dire,",
+    "frHint": null,
+    "en": [
+      "As it were,",
+      "So to speak,"
+    ],
+    "register": "formal",
+    "exampleEn": "He was, as it were, the boss.",
+    "exampleFr": "Il était, pour ainsi dire, le patron.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0069.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0070",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "À propos, / Au fait,",
+    "frHint": null,
+    "en": [
+      "By the by,",
+      "Incidentally,"
+    ],
+    "register": "neutral",
+    "exampleEn": "By the by, I saw your brother.",
+    "exampleFr": "Au fait, j'ai vu ton frère.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0070.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0071",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "À vrai dire, / Pour tout dire,",
+    "frHint": null,
+    "en": [
+      "Truth be told,"
+    ],
+    "register": "neutral",
+    "exampleEn": "Truth be told, I was scared.",
+    "exampleFr": "Pour tout dire, j'avais peur.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0071.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0072",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Au bout du compte / En fin de compte,",
+    "frHint": null,
+    "en": [
+      "When all is said and done,"
+    ],
+    "register": "neutral",
+    "exampleEn": "When all is said and done, family matters most.",
+    "exampleFr": "En fin de compte, la famille compte avant tout.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0072.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0073",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Notamment parce que…",
+    "frHint": null,
+    "en": [
+      "Not least because…"
+    ],
+    "register": "formal",
+    "exampleEn": "It failed, not least because of the cost.",
+    "exampleFr": "Ça a échoué, notamment en raison du coût.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0073.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0074",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "D'autant plus que…",
+    "frHint": null,
+    "en": [
+      "All the more so as…",
+      "All the more since…"
+    ],
+    "register": "formal",
+    "exampleEn": "It's unfair, all the more so as he tried hard.",
+    "exampleFr": "C'est injuste, d'autant plus qu'il a fait des efforts.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0074.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0075",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Sans plus attendre,",
+    "frHint": null,
+    "en": [
+      "Without further ado,"
+    ],
+    "register": "formal",
+    "exampleEn": "Without further ado, let's begin.",
+    "exampleFr": "Sans plus attendre, commençons.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0075.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0076",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "À cette fin,",
+    "frHint": null,
+    "en": [
+      "To that end,",
+      "With this in mind,"
+    ],
+    "register": "formal",
+    "exampleEn": "To that end, we've hired new staff.",
+    "exampleFr": "À cette fin, nous avons embauché.",
+    "themes": [
+      "travail"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0076.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0077",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Certes, …",
+    "frHint": null,
+    "en": [
+      "Granted,…"
+    ],
+    "register": "neutral",
+    "exampleEn": "Granted, it's expensive, but it's worth it.",
+    "exampleFr": "Certes, c'est cher, mais ça vaut le coup.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0077.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0078",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Sauf votre respect,",
+    "frHint": null,
+    "en": [
+      "With all due respect,"
+    ],
+    "register": "formal",
+    "exampleEn": "With all due respect, you're wrong.",
+    "exampleFr": "Sauf votre respect, vous avez tort.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0078.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0079",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Permettez-moi de ne pas être d'accord.",
+    "frHint": null,
+    "en": [
+      "I beg to differ."
+    ],
+    "register": "formal",
+    "exampleEn": "I beg to differ.",
+    "exampleFr": "Permettez-moi d'être d'un autre avis.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0079.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0080",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Bien au contraire.",
+    "frHint": null,
+    "en": [
+      "On the contrary.",
+      "Quite the opposite."
+    ],
+    "register": "neutral",
+    "exampleEn": "Boring? On the contrary!",
+    "exampleFr": "Ennuyeux ? Bien au contraire !",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0080.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0081",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Pour couronner le tout,",
+    "frHint": null,
+    "en": [
+      "To top it all off,",
+      "To crown it all,"
+    ],
+    "register": "informal",
+    "exampleEn": "To top it all off, it started raining.",
+    "exampleFr": "Pour couronner le tout, il s'est mis à pleuvoir.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0081.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0082",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Soit dit en passant,",
+    "frHint": null,
+    "en": [
+      "Incidentally,",
+      "In passing,"
+    ],
+    "register": "neutral",
+    "exampleEn": "Incidentally, the meeting is cancelled.",
+    "exampleFr": "Soit dit en passant, la réunion est annulée.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0082.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0083",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Rien de moins que…",
+    "frHint": null,
+    "en": [
+      "Nothing short of…"
+    ],
+    "register": "neutral",
+    "exampleEn": "It was nothing short of a miracle.",
+    "exampleFr": "Ce n'était rien de moins qu'un miracle.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0083.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0084",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Tout bien pesé,",
+    "frHint": null,
+    "en": [
+      "All in all,",
+      "Taking everything into account,"
+    ],
+    "register": "neutral",
+    "exampleEn": "All in all, it was a success.",
+    "exampleFr": "Tout bien pesé, ce fut un succès.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0084.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  },
+  {
+    "id": "x_c2_0085",
+    "level": "C2",
+    "type": "expression",
+    "kind": "expression",
+    "fr": "Il n'en demeure pas moins que…",
+    "frHint": null,
+    "en": [
+      "The fact remains that…"
+    ],
+    "register": "formal",
+    "exampleEn": "The fact remains that he lied.",
+    "exampleFr": "Il n'en demeure pas moins qu'il a menti.",
+    "themes": [
+      "communication"
+    ],
+    "ipa": null,
+    "audio": "audio/en_US/x_c2_0085.mp3",
+    "falseFriend": null,
+    "spokenForm": null
+  }
+]

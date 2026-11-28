@@ -1,0 +1,99 @@
+# C2 — sentence builders
+# = fr | en1;en2 | note | formeOrale
+# - mini-phrase fr | traduction1;traduction2
+
+= Si je devais… | Were I to…;If I were to… | Hypothèse soutenue : were + sujet + to + verbe (= if + sujet + were to).
+- Si je devais démissionner, que ferais-tu ? | Were I to resign, what would you do?;If I were to resign, what would you do?
+- Si nous devions perdre, ce serait la fin. | Were we to lose, it would be the end.
+- S'il venait à pleuvoir, le match serait annulé. | Were it to rain, the match would be cancelled.
+- Si elle devait apprendre la vérité, elle serait furieuse. | Were she to find out the truth, she'd be furious.
+
+= Pas une seule fois je n'ai… | Not once did I…;Not once have I… | Inversion après not once : auxiliaire + sujet.
+- Pas une seule fois il ne s'est excusé. | Not once did he apologise.;Not once did he apologize.
+- Je n'ai jamais douté de toi, pas une seule fois. | Not once have I doubted you.
+- Pas une fois elle n'a regardé en arrière. | Not once did she look back.
+- Pas une seule fois ils ne nous ont aidés. | Not once did they help us.
+
+= En aucun cas vous ne devez… | Under no circumstances should you…;On no account should you… | Inversion après une négation absolue : interdiction très forte.
+- En aucun cas vous ne devez ouvrir cette porte. | Under no circumstances should you open this door.;On no account should you open this door.
+- Ne le dites à personne, sous aucun prétexte. | On no account should you tell anyone.
+- En aucun cas le personnel ne doit fumer ici. | Under no circumstances should staff smoke here.
+- Il ne faut en aucun cas le réveiller. | On no account must he be woken.
+
+= Rarement ai-je… | Rarely have I…;Seldom have I… | Rarely / seldom en tête de phrase + inversion (registre écrit).
+- Rarement ai-je vu un tel talent. | Rarely have I seen such talent.;Seldom have I seen such talent.
+- On voit rarement une telle générosité. | Rarely do you see such generosity.
+- Il est rare qu'elle se trompe. | Seldom is she wrong.;Rarely is she wrong.
+- Rarement un film m'a autant ému. | Rarely has a film moved me so much.
+
+= Ce n'est pas tant… que… | It's not so much… as…;It isn't so much that… as that… | Nuance : on corrige la cause apparente par la vraie cause.
+- Ce n'est pas tant le prix que la qualité. | It's not so much the price as the quality.
+- Ce n'est pas tant qu'il soit paresseux, c'est qu'il s'ennuie. | It's not so much that he's lazy as that he's bored.
+- Ce n'est pas tant une question d'argent que de temps. | It's not so much a question of money as of time.
+- Ce n'était pas tant de la colère que de la tristesse. | It wasn't so much anger as sadness.
+
+= Loin de… | Far from + -ing;Far from it | far from + -ing ou nom : « loin de » (contraire de ce qu'on attendait).
+- Loin de l'aider, ça l'a enfoncé. | Far from helping him, it made things worse.
+- Loin d'être fini, le travail ne fait que commencer. | Far from being finished, the work is only beginning.
+- Loin de se plaindre, elle a remercié tout le monde. | Far from complaining, she thanked everyone.
+- Je ne suis pas riche, loin de là. | I'm not rich, far from it.
+
+= Entre… et… (accumulation de causes) | What with… and…;What with everything | what with + nom/-ing… and… : énumération de raisons (souvent négatives).
+- Entre le travail et les enfants, je n'ai pas le temps. | What with work and the kids, I don't have time.
+- Entre la pluie et les grèves, le voyage a été un cauchemar. | What with the rain and the strikes, the trip was a nightmare.
+- Avec tout ce qui se passe, j'ai oublié. | What with everything going on, I forgot.
+- Entre la crise et l'inflation, les gens souffrent. | What with the crisis and inflation, people are struggling.
+
+= Malgré tout son… | For all his…;For all that… | for all + nom : concession (« malgré tout son / toute sa »).
+- Malgré tout son argent, il n'est pas heureux. | For all his money, he isn't happy.;For all his wealth, he's not happy.
+- Malgré tous ses défauts, je l'aime. | For all his faults, I love him.
+- Malgré tous leurs efforts, ils ont perdu. | For all their efforts, they lost.
+- Malgré toute son intelligence, elle manque de bon sens. | For all her intelligence, she lacks common sense.
+
+= J'ai beau essayer… | Try as I might,…;Try as I may,… | Inversion concessive figée : « j'ai beau essayer ».
+- J'ai beau essayer, je n'arrive pas à dormir. | Try as I might, I can't sleep.
+- Il a beau essayer, il ne gagne jamais. | Try as he might, he never wins.
+- On a beau chercher, on ne trouve rien. | Try as we might, we can't find anything.
+- Elle a eu beau essayer, elle n'a pas pu oublier. | Try as she might, she couldn't forget.
+
+= Je mentirais si je disais que… | I'd be lying if I said…;It would be a lie to say… | Conditionnel 2 figé pour un aveu nuancé.
+- Je mentirais si je disais que je n'avais pas peur. | I'd be lying if I said I wasn't scared.
+- Je mentirais en disant que ça m'est égal. | I'd be lying if I said I didn't care.
+- Je mentirais si je prétendais tout comprendre. | I'd be lying if I said I understood everything.
+- Je mentirais si je disais que ce n'était pas dur. | I'd be lying if I said it wasn't hard.
+
+= Il n'y a plus qu'à… | There's nothing for it but to…;There's no option but to… | « on n'a pas le choix, il faut… » (britannique, soutenu).
+- Il n'y a plus qu'à attendre. | There's nothing for it but to wait.
+- Il ne nous reste plus qu'à recommencer. | There's nothing for it but to start again.
+- Pas d'autre choix que de marcher. | There's no option but to walk.;There's nothing for it but to walk.
+- Il n'y avait plus qu'à appeler la police. | There was nothing for it but to call the police.
+
+= Sans parler de… | To say nothing of…;Not to mention… | to say nothing of + nom/-ing : ajoute un argument encore plus fort.
+- C'est cher, sans parler du temps perdu. | It's expensive, to say nothing of the time wasted.
+- Il est impoli, sans parler de sa paresse. | He's rude, to say nothing of his laziness.
+- Le voyage est long, sans parler du décalage horaire. | The trip is long, not to mention the jet lag.
+- Ça coûte une fortune, sans même parler de l'entretien. | It costs a fortune, to say nothing of the maintenance.
+
+= La dernière chose que je veux, c'est… | The last thing I want is…;The last thing I need is… | the last + nom : « la dernière chose » = surtout pas.
+- La dernière chose que je veux, c'est te blesser. | The last thing I want is to hurt you.
+- C'est vraiment pas le moment d'avoir un problème. | The last thing I need is a problem.;The last thing we need right now is a problem.
+- Il est la dernière personne que j'aurais soupçonnée. | He's the last person I would have suspected.
+- La dernière chose dont elle a besoin, ce sont des critiques. | The last thing she needs is criticism.
+
+= C'est une chose de…, c'en est une autre de… | It's one thing to…, it's quite another to… | Opposition de deux difficultés.
+- C'est une chose de promettre, c'en est une autre de tenir parole. | It's one thing to promise, it's quite another to keep your word.
+- Parler anglais est une chose, l'enseigner en est une autre. | It's one thing to speak English, it's quite another to teach it.
+- Critiquer est facile, faire mieux est autre chose. | It's one thing to criticise, it's quite another to do better.;It's one thing to criticize, it's another to do better.
+- Avoir une idée est une chose, la réaliser en est une autre. | It's one thing to have an idea, it's quite another to make it happen.
+
+= Non pas que… | Not that…;Not that it matters, but… | Ellipse : « non pas que + subjonctif » (on écarte une interprétation).
+- Il est parti tôt, non pas qu'il s'ennuyait. | He left early, not that he was bored.
+- Non pas que ça ait de l'importance, mais j'avais raison. | Not that it matters, but I was right.
+- Je ne l'ai pas invité, non pas que je ne l'aime pas. | I didn't invite him, not that I don't like him.
+- Non pas que je me plaigne, mais il fait froid. | Not that I'm complaining, but it's cold.
+
+= Comme si ça ne suffisait pas, | As if that weren't enough,;To make matters worse, | Pour enchaîner sur un problème supplémentaire.
+- Comme si ça ne suffisait pas, il s'est mis à pleuvoir. | As if that weren't enough, it started to rain.
+- Pour ne rien arranger, j'ai perdu mes clés. | To make matters worse, I lost my keys.
+- Comme si ça ne suffisait pas, la voiture est tombée en panne. | As if that weren't enough, the car broke down.
+- Et pour couronner le tout, il était en retard. | And to make matters worse, he was late.

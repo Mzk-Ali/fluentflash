@@ -1,0 +1,90 @@
+# C2 — expressions
+# fr | en1;en2 | kind (expr, phrasal, colloc, idiom) | register (inf, neu, for) | exampleEn | exampleFr | themes | frHint | formeOrale | fauxAmi
+# — phrasal verbs
+évoquer à tort et à travers | bandy about;bandy around | phrasal | neu | Big numbers were bandied about. | On a avancé de grands chiffres à tort et à travers. | communication
+s'enliser / s'embourber | get bogged down | phrasal | neu | Don't get bogged down in details. | Ne t'enlise pas dans les détails. | travail
+passer de la pommade | butter up | phrasal | inf | He's buttering up the boss. | Il passe de la pommade au patron. | personnes
+piger / saisir | cotton on | phrasal | inf | She finally cottoned on. | Elle a fini par piger. | communication
+ressortir / déterrer | dredge up | phrasal | neu | Why dredge up the past? | Pourquoi ressortir le passé ? | communication
+se débarrasser de quelqu'un avec des excuses | fob off | phrasal | inf | Don't let them fob you off. | Ne te laisse pas mener en bateau. | communication
+rappeler / remonter à | hark back to | phrasal | neu | The style harks back to the 1920s. | Le style rappelle les années 1920. | temps
+faire des courbettes | kowtow to | phrasal | inf | He kowtows to his boss. | Il fait des courbettes devant son patron. | personnes
+s'essouffler / s'éteindre | peter out | phrasal | neu | The conversation petered out. | La conversation s'est essoufflée. | communication
+se faire un fric fou / ramasser | rake in | phrasal | inf | They're raking in money. | Ils se font un fric fou. | argent
+débiter / réciter | rattle off | phrasal | inf | She rattled off the list. | Elle a débité la liste. | communication
+surmonter / tenir bon pendant | ride out | phrasal | neu | We'll ride out the storm. | Nous tiendrons bon pendant la tempête. | quotidien
+embrigader / enrôler | rope in | phrasal | inf | I got roped into helping. | On m'a embrigadé pour aider. | personnes
+conjurer / repousser | stave off | phrasal | neu | To stave off hunger. | Pour tromper la faim. | quotidien
+bûcher / potasser | swot up;bone up | phrasal | inf | I need to swot up on history. | Je dois potasser l'histoire. | école
+démêler / dégager | tease out | phrasal | neu | To tease out the meaning. | Démêler le sens. | communication
+monter de toutes pièces | trump up | phrasal | neu | Trumped-up charges. | Des accusations montées de toutes pièces. | travail
+attiser / préparer en vitesse | whip up | phrasal | neu | He whipped up the crowd. | Il a attisé la foule. | communication
+se dérober à / se défiler | wriggle out of | phrasal | inf | He wriggled out of paying. | Il s'est défilé pour ne pas payer. | caractère
+# — idioms
+Une pomme de discorde. | A bone of contention. | idiom | neu | The budget is a bone of contention. | Le budget est une pomme de discorde. | communication
+Le grain de sable / l'ombre au tableau. | A fly in the ointment. | idiom | neu | The only fly in the ointment is the cost. | La seule ombre au tableau, c'est le coût. | description
+Une fausse piste / un leurre. | A red herring. | idiom | neu | That clue was a red herring. | Cet indice était une fausse piste. | communication
+Une victoire à la Pyrrhus. | A Pyrrhic victory. | idiom | for | It was a Pyrrhic victory. | Ce fut une victoire à la Pyrrhus. | communication
+Un loup déguisé en agneau. | A wolf in sheep's clothing. | idiom | neu | Beware, he's a wolf in sheep's clothing. | Méfie-toi, c'est un loup déguisé en agneau. | caractère
+Avoir un compte à régler. | Have an axe to grind. | idiom | neu | He has an axe to grind with the company. | Il a un compte à régler avec l'entreprise. | émotions
+Inacceptable / dépasser les bornes. | Beyond the pale. | idiom | for | His behaviour was beyond the pale. | Son comportement a dépassé les bornes. | caractère
+Cracher dans la soupe. | Bite the hand that feeds you. | idiom | neu | Don't bite the hand that feeds you. | Ne crache pas dans la soupe. | travail
+Enterrer la hache de guerre. | Bury the hatchet. | idiom | neu | It's time to bury the hatchet. | Il est temps d'enterrer la hache de guerre. | personnes
+Pris la main dans le sac. | Caught red-handed. | idiom | neu | He was caught red-handed. | Il a été pris la main dans le sac. | ville
+Éreinter sous couvert d'éloges. | Damn with faint praise. | idiom | for | The review damned it with faint praise. | La critique l'a éreinté sous couvert d'éloges. | communication
+Mettre les points sur les i. | Dot the i's and cross the t's. | idiom | neu | We need to dot the i's and cross the t's. | Il faut régler les derniers détails. | travail
+Tomber dans l'oreille d'un sourd. | Fall on deaf ears. | idiom | neu | My warnings fell on deaf ears. | Mes avertissements sont tombés dans l'oreille d'un sourd. | communication
+S'acharner en vain. | Flog a dead horse. | idiom | inf | Stop flogging a dead horse. | Arrête de t'acharner, c'est perdu d'avance. | communication
+De source sûre. | Straight from the horse's mouth. | idiom | inf | I heard it straight from the horse's mouth. | Je le tiens de source sûre. | communication
+Être aigri / avoir un complexe. | Have a chip on your shoulder. | idiom | inf | He has a chip on his shoulder. | Il est aigri. | caractère
+D'un seul coup. | In one fell swoop. | idiom | neu | They sacked everyone in one fell swoop. | Ils ont viré tout le monde d'un seul coup. | temps
+Se faire discret. | Keep a low profile. | idiom | neu | He's keeping a low profile. | Il se fait discret. | caractère
+Casser sa pipe. | Kick the bucket. | idiom | inf | The old man kicked the bucket. | Le vieux a cassé sa pipe. | santé
+Ne pas réveiller le chat qui dort. | Let sleeping dogs lie. | idiom | neu | Let sleeping dogs lie. | Il ne faut pas réveiller le chat qui dort. | communication
+En bloc / avec armes et bagages. | Lock, stock and barrel. | idiom | inf | They sold the business lock, stock and barrel. | Ils ont tout vendu en bloc. | argent
+Ne pas être fait pour. | Not be cut out for. | idiom | inf | I'm not cut out for teaching. | Je ne suis pas fait pour l'enseignement. | travail
+Être envisageable / probable. | Be on the cards. | idiom | inf | A strike is on the cards. | Une grève est à prévoir. | communication
+Une affaire claire et nette. | An open-and-shut case. | idiom | neu | It's an open-and-shut case. | C'est une affaire classée d'avance. | travail
+Se renvoyer la balle. | Pass the buck. | idiom | inf | Stop passing the buck! | Arrête de rejeter la responsabilité sur les autres ! | travail
+Jouer pour la galerie. | Play to the gallery. | idiom | neu | He's just playing to the gallery. | Il joue pour la galerie. | communication
+Mener quelqu'un en bateau. | Pull the wool over someone's eyes. | idiom | inf | Don't try to pull the wool over my eyes. | N'essaie pas de me mener en bateau. | communication
+Se reposer sur ses lauriers. | Rest on your laurels. | idiom | neu | Don't rest on your laurels. | Ne te repose pas sur tes lauriers. | travail
+En règle générale / à vue de nez. | Rule of thumb. | idiom | neu | As a rule of thumb, add a pinch of salt. | En règle générale, ajoute une pincée de sel. | quotidien
+C'est de la jalousie. | Sour grapes. | idiom | inf | His criticism is just sour grapes. | Ses critiques, c'est juste de la jalousie. | émotions
+Voler la vedette / couper l'herbe sous le pied. | Steal someone's thunder. | idiom | neu | She stole my thunder. | Elle m'a coupé l'herbe sous le pied. | travail
+Aller à contre-courant. | Swim against the tide. | idiom | neu | He's always swum against the tide. | Il a toujours été à contre-courant. | caractère
+Prendre le taureau par les cornes. | Take the bull by the horns. | idiom | neu | Take the bull by the horns and call him. | Prends le taureau par les cornes et appelle-le. | caractère
+Le débat n'est pas tranché. | The jury is still out. | idiom | neu | The jury is still out on that. | La question n'est pas encore tranchée. | communication
+Les carottes sont cuites. | The writing is on the wall. | idiom | neu | The writing is on the wall for the company. | Pour l'entreprise, les carottes sont cuites. | communication
+Jeter toute prudence aux orties. | Throw caution to the wind. | idiom | neu | She threw caution to the wind. | Elle a jeté toute prudence aux orties. | caractère
+Par-dessus le marché. | To boot. | idiom | inf | He's rich, and handsome to boot. | Il est riche, et beau par-dessus le marché. | communication
+Rentrer dans le rang. | Toe the line. | idiom | neu | You'll have to toe the line. | Il faudra rentrer dans le rang. | travail
+Incertain / sur le fil. | Touch and go. | idiom | inf | It was touch and go for a while. | Ça a été tangent pendant un moment. | santé
+Tourner la page / repartir sur de bonnes bases. | Turn over a new leaf. | idiom | neu | I'm going to turn over a new leaf. | Je vais repartir sur de bonnes bases. | caractère
+Sans fard / avec ses défauts. | Warts and all. | idiom | inf | She loves him, warts and all. | Elle l'aime tel qu'il est. | personnes
+S'en laver les mains. | Wash your hands of. | idiom | neu | I wash my hands of the whole affair. | Je m'en lave les mains. | communication
+En retenant son souffle. | With bated breath. | idiom | neu | We waited with bated breath. | Nous avons attendu en retenant notre souffle. | émotions
+Un baptême du feu. | A baptism of fire. | idiom | neu | Her first day was a baptism of fire. | Son premier jour a été un baptême du feu. | travail
+Le diable se cache dans les détails. | The devil is in the detail. | idiom | neu | It sounds simple, but the devil is in the detail. | Ça paraît simple, mais le diable se cache dans les détails. | travail
+# — discours soutenu
+Dans la mesure où… | Insofar as…;Inasmuch as… | expr | for | Insofar as I know, it's true. | Pour autant que je sache, c'est vrai. | communication
+N'oublions pas. | Lest we forget. | expr | for | Lest we forget those who died. | N'oublions pas ceux qui sont morts. | communication
+Loin de moi l'idée de… | Far be it from me to… | expr | for | Far be it from me to criticise. | Loin de moi l'idée de critiquer. | communication
+Si nécessaire, / Au besoin, | If need be,;If necessary, | expr | for | If need be, we'll start again. | Au besoin, nous recommencerons. | communication
+Pour ainsi dire, | As it were,;So to speak, | expr | for | He was, as it were, the boss. | Il était, pour ainsi dire, le patron. | communication
+À propos, / Au fait, | By the by,;Incidentally, | expr | neu | By the by, I saw your brother. | Au fait, j'ai vu ton frère. | communication
+À vrai dire, / Pour tout dire, | Truth be told, | expr | neu | Truth be told, I was scared. | Pour tout dire, j'avais peur. | communication
+Au bout du compte / En fin de compte, | When all is said and done, | expr | neu | When all is said and done, family matters most. | En fin de compte, la famille compte avant tout. | communication
+Notamment parce que… | Not least because… | expr | for | It failed, not least because of the cost. | Ça a échoué, notamment en raison du coût. | communication
+D'autant plus que… | All the more so as…;All the more since… | expr | for | It's unfair, all the more so as he tried hard. | C'est injuste, d'autant plus qu'il a fait des efforts. | communication
+Sans plus attendre, | Without further ado, | expr | for | Without further ado, let's begin. | Sans plus attendre, commençons. | communication
+À cette fin, | To that end,;With this in mind, | expr | for | To that end, we've hired new staff. | À cette fin, nous avons embauché. | travail
+Certes, … | Granted,… | expr | neu | Granted, it's expensive, but it's worth it. | Certes, c'est cher, mais ça vaut le coup. | communication
+Sauf votre respect, | With all due respect, | expr | for | With all due respect, you're wrong. | Sauf votre respect, vous avez tort. | communication
+Permettez-moi de ne pas être d'accord. | I beg to differ. | expr | for | I beg to differ. | Permettez-moi d'être d'un autre avis. | communication
+Bien au contraire. | On the contrary.;Quite the opposite. | expr | neu | Boring? On the contrary! | Ennuyeux ? Bien au contraire ! | communication
+Pour couronner le tout, | To top it all off,;To crown it all, | expr | inf | To top it all off, it started raining. | Pour couronner le tout, il s'est mis à pleuvoir. | communication
+Soit dit en passant, | Incidentally,;In passing, | expr | neu | Incidentally, the meeting is cancelled. | Soit dit en passant, la réunion est annulée. | communication
+Rien de moins que… | Nothing short of… | expr | neu | It was nothing short of a miracle. | Ce n'était rien de moins qu'un miracle. | communication
+Tout bien pesé, | All in all,;Taking everything into account, | expr | neu | All in all, it was a success. | Tout bien pesé, ce fut un succès. | communication
+Il n'en demeure pas moins que… | The fact remains that… | expr | for | The fact remains that he lied. | Il n'en demeure pas moins qu'il a menti. | communication

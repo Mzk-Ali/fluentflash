@@ -143,6 +143,12 @@ describe('test de placement', () => {
     ).toBe(true);
   });
 
+  it('placement : toujours 40 cartes, même quand 40 ne se divise pas par le nombre de niveaux', () => {
+    const p = buildPlacement({ A1, A2, B1: A1, B2: A2, C1: A1, C2: A2 }, seededRng(9));
+    // 40 = 6 × 6 + 4 : les quatre premiers niveaux ont une carte de plus.
+    expect(p).toHaveLength(40);
+  });
+
   const r = (level: 'A1' | 'A2', found: boolean): TestResult => ({
     key: 'k',
     category: 'words',

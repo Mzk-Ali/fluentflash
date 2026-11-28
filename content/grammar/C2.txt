@@ -1,0 +1,160 @@
+# C2 — grammaire
+# ## titre / rule: / trap: / ex: en | fr / t: fr | en / c: prompt | options | réponse / f: faux | correct / rel: builders
+
+## Les inversions emphatiques : panorama
+rule: Expressions négatives ou restrictives en tête (never, rarely, seldom, not once, on no account, under no circumstances, little, only by…, not only) + auxiliaire + sujet. Aussi so + adjectif + be + sujet + that, such + be + nom + that.
+trap: L'inversion ne s'applique qu'à la principale : Only by working hard did she succeed (pas d'inversion dans « by working hard »).
+ex: Not once did he thank me. | Pas une seule fois il ne m'a remercié.
+ex: So severe was the storm that the roads closed. | La tempête était si violente que les routes ont fermé.
+t: Ce n'est qu'en travaillant dur qu'elle a réussi. | Only by working hard did she succeed.
+t: Jamais je n'avais été aussi humilié. | Never had I been so humiliated.;Never before had I been so humiliated.
+t: Il ne faut sous aucun prétexte toucher à ça. | On no account should you touch that.;Under no circumstances should you touch that.
+c: So loud ___ that we couldn't talk. | the music was;was the music;did the music | was the music
+c: Seldom ___ such a mess. | I have seen;have I seen;I saw | have I seen
+f: Not only he forgot, but he also lied. | Not only did he forget, but he also lied.
+f: Under no circumstances you must leave. | Under no circumstances must you leave.
+rel: Not once did I…;Under no circumstances should you…;Rarely have I…
+
+## Le subjonctif figé et les formules archaïques
+rule: Quelques formules gardent le subjonctif (base verbale) : Long live the king, God save the Queen, Be that as it may, Come what may, Suffice it to say, Heaven forbid, So be it, If need be, Far be it from me.
+trap: Ces formules sont figées : on ne les conjugue pas (Suffice it to say, et non Suffices it to say).
+ex: Come what may, we'll stay. | Advienne que pourra, nous resterons.
+ex: Heaven forbid that it should happen again. | Pourvu que ça ne se reproduise jamais.
+t: Vive la République ! | Long live the Republic!
+t: Qu'il en soit ainsi. | So be it.
+t: Inutile de dire qu'il était furieux. | Suffice it to say that he was furious.;Suffice it to say he was furious.
+c: Be that as it ___, we must act. | may;might;will | may
+c: ___ it to say, I won't be going back. | Suffice;Suffices;Sufficing | Suffice
+f: Long lives the king! | Long live the king!
+f: Come what can, I'll be there. | Come what may, I'll be there.
+
+## Déduction : will have, would have, should
+rule: will + verbe peut exprimer une déduction sur le présent (That will be the postman = ça doit être le facteur), will have + participe sur le passé (He'll have arrived by now). should exprime une probabilité raisonnable (They should be home by now).
+trap: Ce will n'a rien de futur : It'll be John at the door = c'est sûrement John.
+ex: That'll be my mum on the phone. | Ça doit être ma mère au téléphone.
+ex: They should have landed by now. | Ils devraient avoir atterri, à l'heure qu'il est.
+t: Tu dois être Sarah. | You'll be Sarah.;You must be Sarah.
+t: Il aura sûrement oublié. | He'll have forgotten.;He will have forgotten.
+t: Le colis devrait arriver demain. | The parcel should arrive tomorrow.
+c: The doorbell! That ___ the pizza. | will be;would have;should have been | will be
+c: It's 9 pm. She ___ left the office by now. | will have;would;should | will have
+f: Someone's knocking. It will to be Tom. | Someone's knocking. That will be Tom.
+f: He will have forget by now. | He will have forgotten by now.
+
+## La concession par antéposition
+rule: adjectif / adverbe / nom + as (ou though) + sujet + verbe exprime une forte concession : Tired as she was, she kept going. Aussi much as, try as I might.
+trap: Pas d'article devant le nom antéposé : Child though he was (et non A child though he was).
+ex: Strange though it may seem, I agree. | Aussi étrange que cela paraisse, je suis d'accord.
+ex: Hard as he tried, he failed. | Il a eu beau essayer, il a échoué.
+t: Aussi intelligent qu'il soit, il manque d'expérience. | Clever as he is, he lacks experience.;Clever though he is, he lacks experience.
+t: Bien que j'admire son travail, je ne peux pas le soutenir. | Much as I admire his work, I can't support him.
+t: Aussi incroyable que ça puisse paraître, c'est vrai. | Incredible as it may seem, it's true.
+c: ___ as it was, the hotel was clean. | Cheap;Cheaply;A cheap | Cheap
+c: Try as I ___, I couldn't open it. | might;would;could to | might
+f: As strange it seems, I like it. | Strange as it seems, I like it.
+f: A child though he was, he understood. | Child though he was, he understood.
+rel: Try as I might,…;Much as I…
+
+## Les verbes à double complément au passif
+rule: Avec give, offer, send, show, tell, promise, lend, le passif peut prendre la personne comme sujet (I was given a book), c'est la tournure la plus naturelle. Avec explain, describe, suggest, announce, la personne est introduite par to : It was explained to me.
+trap: On ne dit pas I was explained the problem : The problem was explained to me.
+ex: She was offered a promotion. | On lui a proposé une promotion.
+ex: The rules were explained to us. | On nous a expliqué les règles.
+t: On m'a promis une augmentation. | I was promised a pay rise.;I was promised a raise.
+t: On nous a montré la maison. | We were shown the house.;We were shown around the house.
+t: On lui a décrit la situation. | The situation was described to him.
+c: I ___ a free ticket. | was given;was given to;gave | was given
+c: The plan was ___ to the staff. | explaining;explained;explain | explained
+f: I was explained the rules. | The rules were explained to me.
+f: She was suggested a new idea. | A new idea was suggested to her.
+
+## L'ellipse soutenue
+rule: Pour alléger : if so / if not, if any, if anything, if ever, if necessary ; reprise de l'infinitif par to (I'd love to) ; omission du sujet et de be après when, while, although, if (When in doubt, ask. Although tired, she smiled).
+trap: L'omission n'est possible que si le sujet est le même dans les deux propositions : While in Rome, I visited… (c'est moi qui suis à Rome).
+ex: When in doubt, ask. | Dans le doute, demande.
+ex: Are you coming? If so, bring a coat. | Tu viens ? Si oui, prends un manteau.
+t: Bien que fatiguée, elle a continué. | Although tired, she carried on.;Though tired, she kept going.
+t: Il y a peu d'erreurs, voire aucune. | There are few mistakes, if any.
+t: Tu veux venir ? — J'adorerais. | Do you want to come? — I'd love to.
+c: Few, ___ any, people agreed. | if;when;though | if
+c: ___ in London, he lived in Soho. | While;During;Whilst he | While
+f: Do you want to come? — I'd love. | Do you want to come? — I'd love to.
+f: When arrived, call me. | When you arrive, call me.;On arrival, call me.
+
+## Les connecteurs soutenus
+rule: hence (d'où), thereby (ce faisant), whereby (par lequel), albeit (quoique) + adjectif ou groupe, notwithstanding (nonobstant), insofar as (dans la mesure où), inasmuch as (attendu que), lest (de peur que) + subjonctif ou should.
+trap: albeit ne se construit pas avec une proposition complète : a small, albeit important, change (et non albeit it is important).
+ex: He was ill, hence his absence. | Il était malade, d'où son absence.
+ex: A system whereby users can vote online. | Un système par lequel les utilisateurs peuvent voter en ligne.
+t: Il a accepté, quoique à contrecœur. | He agreed, albeit reluctantly.
+t: Elle a vendu ses actions, s'enrichissant ainsi. | She sold her shares, thereby making a fortune.
+t: Nonobstant ces difficultés, le projet avance. | Notwithstanding these difficulties, the project is progressing.
+c: It was a success, ___ a limited one. | albeit;although;whereby | albeit
+c: Prices rose, ___ the protests. | hence;thereby;albeit | hence
+f: It's good, albeit it is expensive. | It's good, albeit expensive.
+f: He left early, hence he missed the train. | He left early, and hence missed the train.;He left early, hence his missing the train.
+
+## Les adverbes de point de vue
+rule: Un adverbe en tête de phrase peut commenter toute la phrase : frankly, admittedly, arguably, understandably, regrettably, ironically, presumably, conceivably. Il est suivi d'une virgule à l'écrit.
+trap: Hopefully signifie « avec un peu de chance » en tête de phrase, pas « avec espoir » : Hopefully, it will stop raining.
+ex: Admittedly, it was my fault. | Je dois l'admettre, c'était ma faute.
+ex: Understandably, she was upset. | Elle était contrariée, ce qui se comprend.
+t: Malheureusement, la réunion a été annulée. | Regrettably, the meeting was cancelled.;Unfortunately, the meeting has been cancelled.
+t: C'est sans doute le meilleur film de l'année. | It's arguably the best film of the year.
+t: Ironie du sort, il a gagné au loto le lendemain. | Ironically, he won the lottery the next day.
+c: ___, nobody was hurt. | Fortunate;Fortunately;Fortunes | Fortunately
+c: She was, ___, the best candidate. | arguably;arguing;argued | arguably
+f: Frank, I don't care. | Frankly, I don't care.
+f: Regretful, we must decline. | Regrettably, we must decline.
+
+## L'approximation et les quantités
+rule: Pour nuancer un chiffre : upwards of (plus de), in the region of / in the order of (de l'ordre de), the best part of (la majeure partie de), some + nombre (environ), getting on for (près de), or so (à peu près).
+trap: some + nombre = environ (some 200 people), à ne pas confondre avec some = quelques.
+ex: Some 300 people attended. | Quelque 300 personnes étaient présentes.
+ex: It cost in the region of €5,000. | Ça a coûté de l'ordre de 5 000 €.
+t: J'ai attendu la majeure partie de la journée. | I waited for the best part of the day.
+t: Plus de mille personnes ont signé. | Upwards of a thousand people signed.;More than a thousand people signed.
+t: Il y avait cinquante personnes environ. | There were fifty or so people.;There were about fifty people.
+c: It took the ___ part of an hour. | best;most;good | best
+c: Prices are in the ___ of $10. | order;region;area of | region
+f: Some of 500 people came. | Some 500 people came.
+f: It cost in the region from €100. | It cost in the region of €100.
+
+## Le discours rapporté sans concordance
+rule: On peut garder le temps d'origine quand ce qui est rapporté reste vrai ou d'actualité : She said she lives in Rome (elle y vit toujours). Avec un verbe introducteur au présent, il n'y a pas de recul.
+trap: Le recul reste nécessaire si l'information n'est plus vraie ou si l'on veut prendre ses distances : He said he was ill (il ne l'est peut-être plus).
+ex: He told me he's moving to Spain next year. | Il m'a dit qu'il déménage en Espagne l'an prochain.
+ex: The teacher said that water boils at 100°C. | Le prof a dit que l'eau bout à 100 °C.
+t: Elle a dit qu'elle adore le jazz. | She said she loves jazz.;She said she loved jazz.
+t: Il dit qu'il sera en retard. | He says he'll be late.
+t: Ils ont annoncé que le magasin ferme le dimanche. | They announced that the shop closes on Sundays.;They announced the shop is closed on Sundays.
+c: She says she ___ tired. | is;was;had been | is
+c: He told us that the Earth ___ round the Sun. | goes;went;had gone | goes
+f: He says he would come tomorrow. | He says he'll come tomorrow.
+f: She said me that she likes tea. | She told me that she likes tea.
+
+## Le passé de politesse
+rule: Le passé (souvent continu) adoucit une demande ou une suggestion : I was wondering if…, I was hoping you could…, I wanted to ask…, Did you want…? Il n'a pas de sens temporel.
+trap: I was wondering if you could help = je me demandais si (maintenant) ; ce n'est pas une question sur le passé.
+ex: I was wondering if you could help me. | Je me demandais si vous pourriez m'aider.
+ex: Did you want anything else? | Vous désiriez autre chose ?
+t: J'espérais que vous pourriez m'accorder un délai. | I was hoping you could give me an extension.;I was hoping you might give me more time.
+t: Je voulais vous demander une faveur. | I wanted to ask you a favour.;I wanted to ask you a favor.
+t: Je me demandais si on pouvait se voir demain. | I was wondering if we could meet tomorrow.
+c: I ___ if you had a moment. | wonder;was wondering;am wondered | was wondering
+c: We ___ you could join us. | hoped;were hoping;are hoped | were hoping
+f: I wondered if you can help me. | I was wondering if you could help me.
+f: I was hoping you will come. | I was hoping you would come.
+
+## Sujets apparents : it et there
+rule: it ou there servent de sujet grammatical pour déplacer l'information nouvelle en fin de phrase : It is believed that…, There is said to be…, It took me ages to…, It's no use…, There's no point in…
+trap: there + be s'accorde avec le nom qui suit : There are said to be ghosts (pluriel).
+ex: There is thought to be oil under the sea. | On pense qu'il y a du pétrole sous la mer.
+ex: It took me three hours to finish. | J'ai mis trois heures à finir.
+t: On dit qu'il y a un trésor dans le château. | There is said to be treasure in the castle.;It is said that there is treasure in the castle.
+t: Il est inutile de protester. | It's no use protesting.;There's no point in protesting.
+t: On estime qu'il y a des milliers de victimes. | There are estimated to be thousands of victims.
+c: There ___ said to be two survivors. | is;are;be | are
+c: ___ took us a week to decide. | There;It;That | It
+f: There is believed to be many problems. | There are believed to be many problems.
+f: Is necessary to book. | It is necessary to book.

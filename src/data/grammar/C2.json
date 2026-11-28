@@ -1,0 +1,891 @@
+[
+  {
+    "id": "g_c2_0001",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Les inversions emphatiques : panorama",
+    "rule": "Expressions négatives ou restrictives en tête (never, rarely, seldom, not once, on no account, under no circumstances, little, only by…, not only) + auxiliaire + sujet. Aussi so + adjectif + be + sujet + that, such + be + nom + that.",
+    "frTrap": "L'inversion ne s'applique qu'à la principale : Only by working hard did she succeed (pas d'inversion dans « by working hard »).",
+    "examples": [
+      {
+        "en": "Not once did he thank me.",
+        "fr": "Pas une seule fois il ne m'a remercié."
+      },
+      {
+        "en": "So severe was the storm that the roads closed.",
+        "fr": "La tempête était si violente que les routes ont fermé."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Ce n'est qu'en travaillant dur qu'elle a réussi.",
+        "en": [
+          "Only by working hard did she succeed."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Jamais je n'avais été aussi humilié.",
+        "en": [
+          "Never had I been so humiliated.",
+          "Never before had I been so humiliated."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il ne faut sous aucun prétexte toucher à ça.",
+        "en": [
+          "On no account should you touch that.",
+          "Under no circumstances should you touch that."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "So loud ___ that we couldn't talk.",
+        "options": [
+          "the music was",
+          "was the music",
+          "did the music"
+        ],
+        "answer": "was the music"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Seldom ___ such a mess.",
+        "options": [
+          "I have seen",
+          "have I seen",
+          "I saw"
+        ],
+        "answer": "have I seen"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Not only he forgot, but he also lied.",
+        "answer": "Not only did he forget, but he also lied."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Under no circumstances you must leave.",
+        "answer": "Under no circumstances must you leave."
+      }
+    ],
+    "relatedBuilders": [
+      "s_c2_0002",
+      "s_c2_0003",
+      "s_c2_0004"
+    ]
+  },
+  {
+    "id": "g_c2_0002",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Le subjonctif figé et les formules archaïques",
+    "rule": "Quelques formules gardent le subjonctif (base verbale) : Long live the king, God save the Queen, Be that as it may, Come what may, Suffice it to say, Heaven forbid, So be it, If need be, Far be it from me.",
+    "frTrap": "Ces formules sont figées : on ne les conjugue pas (Suffice it to say, et non Suffices it to say).",
+    "examples": [
+      {
+        "en": "Come what may, we'll stay.",
+        "fr": "Advienne que pourra, nous resterons."
+      },
+      {
+        "en": "Heaven forbid that it should happen again.",
+        "fr": "Pourvu que ça ne se reproduise jamais."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Vive la République !",
+        "en": [
+          "Long live the Republic!"
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Qu'il en soit ainsi.",
+        "en": [
+          "So be it."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Inutile de dire qu'il était furieux.",
+        "en": [
+          "Suffice it to say that he was furious.",
+          "Suffice it to say he was furious."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Be that as it ___, we must act.",
+        "options": [
+          "may",
+          "might",
+          "will"
+        ],
+        "answer": "may"
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ it to say, I won't be going back.",
+        "options": [
+          "Suffice",
+          "Suffices",
+          "Sufficing"
+        ],
+        "answer": "Suffice"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Long lives the king!",
+        "answer": "Long live the king!"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Come what can, I'll be there.",
+        "answer": "Come what may, I'll be there."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0003",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Déduction : will have, would have, should",
+    "rule": "will + verbe peut exprimer une déduction sur le présent (That will be the postman = ça doit être le facteur), will have + participe sur le passé (He'll have arrived by now). should exprime une probabilité raisonnable (They should be home by now).",
+    "frTrap": "Ce will n'a rien de futur : It'll be John at the door = c'est sûrement John.",
+    "examples": [
+      {
+        "en": "That'll be my mum on the phone.",
+        "fr": "Ça doit être ma mère au téléphone."
+      },
+      {
+        "en": "They should have landed by now.",
+        "fr": "Ils devraient avoir atterri, à l'heure qu'il est."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Tu dois être Sarah.",
+        "en": [
+          "You'll be Sarah.",
+          "You must be Sarah."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il aura sûrement oublié.",
+        "en": [
+          "He'll have forgotten.",
+          "He will have forgotten."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Le colis devrait arriver demain.",
+        "en": [
+          "The parcel should arrive tomorrow."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "The doorbell! That ___ the pizza.",
+        "options": [
+          "will be",
+          "would have",
+          "should have been"
+        ],
+        "answer": "will be"
+      },
+      {
+        "kind": "choose",
+        "prompt": "It's 9 pm. She ___ left the office by now.",
+        "options": [
+          "will have",
+          "would",
+          "should"
+        ],
+        "answer": "will have"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Someone's knocking. It will to be Tom.",
+        "answer": "Someone's knocking. That will be Tom."
+      },
+      {
+        "kind": "fix",
+        "prompt": "He will have forget by now.",
+        "answer": "He will have forgotten by now."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0004",
+    "level": "C2",
+    "type": "grammar",
+    "title": "La concession par antéposition",
+    "rule": "adjectif / adverbe / nom + as (ou though) + sujet + verbe exprime une forte concession : Tired as she was, she kept going. Aussi much as, try as I might.",
+    "frTrap": "Pas d'article devant le nom antéposé : Child though he was (et non A child though he was).",
+    "examples": [
+      {
+        "en": "Strange though it may seem, I agree.",
+        "fr": "Aussi étrange que cela paraisse, je suis d'accord."
+      },
+      {
+        "en": "Hard as he tried, he failed.",
+        "fr": "Il a eu beau essayer, il a échoué."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Aussi intelligent qu'il soit, il manque d'expérience.",
+        "en": [
+          "Clever as he is, he lacks experience.",
+          "Clever though he is, he lacks experience."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Bien que j'admire son travail, je ne peux pas le soutenir.",
+        "en": [
+          "Much as I admire his work, I can't support him."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Aussi incroyable que ça puisse paraître, c'est vrai.",
+        "en": [
+          "Incredible as it may seem, it's true."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ as it was, the hotel was clean.",
+        "options": [
+          "Cheap",
+          "Cheaply",
+          "A cheap"
+        ],
+        "answer": "Cheap"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Try as I ___, I couldn't open it.",
+        "options": [
+          "might",
+          "would",
+          "could to"
+        ],
+        "answer": "might"
+      },
+      {
+        "kind": "fix",
+        "prompt": "As strange it seems, I like it.",
+        "answer": "Strange as it seems, I like it."
+      },
+      {
+        "kind": "fix",
+        "prompt": "A child though he was, he understood.",
+        "answer": "Child though he was, he understood."
+      }
+    ],
+    "relatedBuilders": [
+      "s_c2_0009",
+      "s_c1_0016"
+    ]
+  },
+  {
+    "id": "g_c2_0005",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Les verbes à double complément au passif",
+    "rule": "Avec give, offer, send, show, tell, promise, lend, le passif peut prendre la personne comme sujet (I was given a book), c'est la tournure la plus naturelle. Avec explain, describe, suggest, announce, la personne est introduite par to : It was explained to me.",
+    "frTrap": "On ne dit pas I was explained the problem : The problem was explained to me.",
+    "examples": [
+      {
+        "en": "She was offered a promotion.",
+        "fr": "On lui a proposé une promotion."
+      },
+      {
+        "en": "The rules were explained to us.",
+        "fr": "On nous a expliqué les règles."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "On m'a promis une augmentation.",
+        "en": [
+          "I was promised a pay rise.",
+          "I was promised a raise."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "On nous a montré la maison.",
+        "en": [
+          "We were shown the house.",
+          "We were shown around the house."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "On lui a décrit la situation.",
+        "en": [
+          "The situation was described to him."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ a free ticket.",
+        "options": [
+          "was given",
+          "was given to",
+          "gave"
+        ],
+        "answer": "was given"
+      },
+      {
+        "kind": "choose",
+        "prompt": "The plan was ___ to the staff.",
+        "options": [
+          "explaining",
+          "explained",
+          "explain"
+        ],
+        "answer": "explained"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I was explained the rules.",
+        "answer": "The rules were explained to me."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She was suggested a new idea.",
+        "answer": "A new idea was suggested to her."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0006",
+    "level": "C2",
+    "type": "grammar",
+    "title": "L'ellipse soutenue",
+    "rule": "Pour alléger : if so / if not, if any, if anything, if ever, if necessary ; reprise de l'infinitif par to (I'd love to) ; omission du sujet et de be après when, while, although, if (When in doubt, ask. Although tired, she smiled).",
+    "frTrap": "L'omission n'est possible que si le sujet est le même dans les deux propositions : While in Rome, I visited… (c'est moi qui suis à Rome).",
+    "examples": [
+      {
+        "en": "When in doubt, ask.",
+        "fr": "Dans le doute, demande."
+      },
+      {
+        "en": "Are you coming? If so, bring a coat.",
+        "fr": "Tu viens ? Si oui, prends un manteau."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Bien que fatiguée, elle a continué.",
+        "en": [
+          "Although tired, she carried on.",
+          "Though tired, she kept going."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il y a peu d'erreurs, voire aucune.",
+        "en": [
+          "There are few mistakes, if any."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Tu veux venir ? — J'adorerais.",
+        "en": [
+          "Do you want to come? — I'd love to."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "Few, ___ any, people agreed.",
+        "options": [
+          "if",
+          "when",
+          "though"
+        ],
+        "answer": "if"
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ in London, he lived in Soho.",
+        "options": [
+          "While",
+          "During",
+          "Whilst he"
+        ],
+        "answer": "While"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Do you want to come? — I'd love.",
+        "answer": "Do you want to come? — I'd love to."
+      },
+      {
+        "kind": "fix",
+        "prompt": "When arrived, call me.",
+        "answer": "When you arrive, call me.;On arrival, call me."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0007",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Les connecteurs soutenus",
+    "rule": "hence (d'où), thereby (ce faisant), whereby (par lequel), albeit (quoique) + adjectif ou groupe, notwithstanding (nonobstant), insofar as (dans la mesure où), inasmuch as (attendu que), lest (de peur que) + subjonctif ou should.",
+    "frTrap": "albeit ne se construit pas avec une proposition complète : a small, albeit important, change (et non albeit it is important).",
+    "examples": [
+      {
+        "en": "He was ill, hence his absence.",
+        "fr": "Il était malade, d'où son absence."
+      },
+      {
+        "en": "A system whereby users can vote online.",
+        "fr": "Un système par lequel les utilisateurs peuvent voter en ligne."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Il a accepté, quoique à contrecœur.",
+        "en": [
+          "He agreed, albeit reluctantly."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Elle a vendu ses actions, s'enrichissant ainsi.",
+        "en": [
+          "She sold her shares, thereby making a fortune."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Nonobstant ces difficultés, le projet avance.",
+        "en": [
+          "Notwithstanding these difficulties, the project is progressing."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "It was a success, ___ a limited one.",
+        "options": [
+          "albeit",
+          "although",
+          "whereby"
+        ],
+        "answer": "albeit"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Prices rose, ___ the protests.",
+        "options": [
+          "hence",
+          "thereby",
+          "albeit"
+        ],
+        "answer": "hence"
+      },
+      {
+        "kind": "fix",
+        "prompt": "It's good, albeit it is expensive.",
+        "answer": "It's good, albeit expensive."
+      },
+      {
+        "kind": "fix",
+        "prompt": "He left early, hence he missed the train.",
+        "answer": "He left early, and hence missed the train.;He left early, hence his missing the train."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0008",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Les adverbes de point de vue",
+    "rule": "Un adverbe en tête de phrase peut commenter toute la phrase : frankly, admittedly, arguably, understandably, regrettably, ironically, presumably, conceivably. Il est suivi d'une virgule à l'écrit.",
+    "frTrap": "Hopefully signifie « avec un peu de chance » en tête de phrase, pas « avec espoir » : Hopefully, it will stop raining.",
+    "examples": [
+      {
+        "en": "Admittedly, it was my fault.",
+        "fr": "Je dois l'admettre, c'était ma faute."
+      },
+      {
+        "en": "Understandably, she was upset.",
+        "fr": "Elle était contrariée, ce qui se comprend."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Malheureusement, la réunion a été annulée.",
+        "en": [
+          "Regrettably, the meeting was cancelled.",
+          "Unfortunately, the meeting has been cancelled."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "C'est sans doute le meilleur film de l'année.",
+        "en": [
+          "It's arguably the best film of the year."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ironie du sort, il a gagné au loto le lendemain.",
+        "en": [
+          "Ironically, he won the lottery the next day."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "___, nobody was hurt.",
+        "options": [
+          "Fortunate",
+          "Fortunately",
+          "Fortunes"
+        ],
+        "answer": "Fortunately"
+      },
+      {
+        "kind": "choose",
+        "prompt": "She was, ___, the best candidate.",
+        "options": [
+          "arguably",
+          "arguing",
+          "argued"
+        ],
+        "answer": "arguably"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Frank, I don't care.",
+        "answer": "Frankly, I don't care."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Regretful, we must decline.",
+        "answer": "Regrettably, we must decline."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0009",
+    "level": "C2",
+    "type": "grammar",
+    "title": "L'approximation et les quantités",
+    "rule": "Pour nuancer un chiffre : upwards of (plus de), in the region of / in the order of (de l'ordre de), the best part of (la majeure partie de), some + nombre (environ), getting on for (près de), or so (à peu près).",
+    "frTrap": "some + nombre = environ (some 200 people), à ne pas confondre avec some = quelques.",
+    "examples": [
+      {
+        "en": "Some 300 people attended.",
+        "fr": "Quelque 300 personnes étaient présentes."
+      },
+      {
+        "en": "It cost in the region of €5,000.",
+        "fr": "Ça a coûté de l'ordre de 5 000 €."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "J'ai attendu la majeure partie de la journée.",
+        "en": [
+          "I waited for the best part of the day."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Plus de mille personnes ont signé.",
+        "en": [
+          "Upwards of a thousand people signed.",
+          "More than a thousand people signed."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il y avait cinquante personnes environ.",
+        "en": [
+          "There were fifty or so people.",
+          "There were about fifty people."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "It took the ___ part of an hour.",
+        "options": [
+          "best",
+          "most",
+          "good"
+        ],
+        "answer": "best"
+      },
+      {
+        "kind": "choose",
+        "prompt": "Prices are in the ___ of $10.",
+        "options": [
+          "order",
+          "region",
+          "area of"
+        ],
+        "answer": "region"
+      },
+      {
+        "kind": "fix",
+        "prompt": "Some of 500 people came.",
+        "answer": "Some 500 people came."
+      },
+      {
+        "kind": "fix",
+        "prompt": "It cost in the region from €100.",
+        "answer": "It cost in the region of €100."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0010",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Le discours rapporté sans concordance",
+    "rule": "On peut garder le temps d'origine quand ce qui est rapporté reste vrai ou d'actualité : She said she lives in Rome (elle y vit toujours). Avec un verbe introducteur au présent, il n'y a pas de recul.",
+    "frTrap": "Le recul reste nécessaire si l'information n'est plus vraie ou si l'on veut prendre ses distances : He said he was ill (il ne l'est peut-être plus).",
+    "examples": [
+      {
+        "en": "He told me he's moving to Spain next year.",
+        "fr": "Il m'a dit qu'il déménage en Espagne l'an prochain."
+      },
+      {
+        "en": "The teacher said that water boils at 100°C.",
+        "fr": "Le prof a dit que l'eau bout à 100 °C."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "Elle a dit qu'elle adore le jazz.",
+        "en": [
+          "She said she loves jazz.",
+          "She said she loved jazz."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il dit qu'il sera en retard.",
+        "en": [
+          "He says he'll be late."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Ils ont annoncé que le magasin ferme le dimanche.",
+        "en": [
+          "They announced that the shop closes on Sundays.",
+          "They announced the shop is closed on Sundays."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "She says she ___ tired.",
+        "options": [
+          "is",
+          "was",
+          "had been"
+        ],
+        "answer": "is"
+      },
+      {
+        "kind": "choose",
+        "prompt": "He told us that the Earth ___ round the Sun.",
+        "options": [
+          "goes",
+          "went",
+          "had gone"
+        ],
+        "answer": "goes"
+      },
+      {
+        "kind": "fix",
+        "prompt": "He says he would come tomorrow.",
+        "answer": "He says he'll come tomorrow."
+      },
+      {
+        "kind": "fix",
+        "prompt": "She said me that she likes tea.",
+        "answer": "She told me that she likes tea."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0011",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Le passé de politesse",
+    "rule": "Le passé (souvent continu) adoucit une demande ou une suggestion : I was wondering if…, I was hoping you could…, I wanted to ask…, Did you want…? Il n'a pas de sens temporel.",
+    "frTrap": "I was wondering if you could help = je me demandais si (maintenant) ; ce n'est pas une question sur le passé.",
+    "examples": [
+      {
+        "en": "I was wondering if you could help me.",
+        "fr": "Je me demandais si vous pourriez m'aider."
+      },
+      {
+        "en": "Did you want anything else?",
+        "fr": "Vous désiriez autre chose ?"
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "J'espérais que vous pourriez m'accorder un délai.",
+        "en": [
+          "I was hoping you could give me an extension.",
+          "I was hoping you might give me more time."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Je voulais vous demander une faveur.",
+        "en": [
+          "I wanted to ask you a favour.",
+          "I wanted to ask you a favor."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Je me demandais si on pouvait se voir demain.",
+        "en": [
+          "I was wondering if we could meet tomorrow."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "I ___ if you had a moment.",
+        "options": [
+          "wonder",
+          "was wondering",
+          "am wondered"
+        ],
+        "answer": "was wondering"
+      },
+      {
+        "kind": "choose",
+        "prompt": "We ___ you could join us.",
+        "options": [
+          "hoped",
+          "were hoping",
+          "are hoped"
+        ],
+        "answer": "were hoping"
+      },
+      {
+        "kind": "fix",
+        "prompt": "I wondered if you can help me.",
+        "answer": "I was wondering if you could help me."
+      },
+      {
+        "kind": "fix",
+        "prompt": "I was hoping you will come.",
+        "answer": "I was hoping you would come."
+      }
+    ],
+    "relatedBuilders": []
+  },
+  {
+    "id": "g_c2_0012",
+    "level": "C2",
+    "type": "grammar",
+    "title": "Sujets apparents : it et there",
+    "rule": "it ou there servent de sujet grammatical pour déplacer l'information nouvelle en fin de phrase : It is believed that…, There is said to be…, It took me ages to…, It's no use…, There's no point in…",
+    "frTrap": "there + be s'accorde avec le nom qui suit : There are said to be ghosts (pluriel).",
+    "examples": [
+      {
+        "en": "There is thought to be oil under the sea.",
+        "fr": "On pense qu'il y a du pétrole sous la mer."
+      },
+      {
+        "en": "It took me three hours to finish.",
+        "fr": "J'ai mis trois heures à finir."
+      }
+    ],
+    "drills": [
+      {
+        "kind": "translate",
+        "fr": "On dit qu'il y a un trésor dans le château.",
+        "en": [
+          "There is said to be treasure in the castle.",
+          "It is said that there is treasure in the castle."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "Il est inutile de protester.",
+        "en": [
+          "It's no use protesting.",
+          "There's no point in protesting."
+        ]
+      },
+      {
+        "kind": "translate",
+        "fr": "On estime qu'il y a des milliers de victimes.",
+        "en": [
+          "There are estimated to be thousands of victims."
+        ]
+      },
+      {
+        "kind": "choose",
+        "prompt": "There ___ said to be two survivors.",
+        "options": [
+          "is",
+          "are",
+          "be"
+        ],
+        "answer": "are"
+      },
+      {
+        "kind": "choose",
+        "prompt": "___ took us a week to decide.",
+        "options": [
+          "There",
+          "It",
+          "That"
+        ],
+        "answer": "It"
+      },
+      {
+        "kind": "fix",
+        "prompt": "There is believed to be many problems.",
+        "answer": "There are believed to be many problems."
+      },
+      {
+        "kind": "fix",
+        "prompt": "Is necessary to book.",
+        "answer": "It is necessary to book."
+      }
+    ],
+    "relatedBuilders": []
+  }
+]
