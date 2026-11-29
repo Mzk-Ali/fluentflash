@@ -4,6 +4,7 @@ import { AudioPacks } from '../ui/AudioPacks';
 import type { Settings } from '../db/db';
 import type { Overview } from '../hooks/useOverview';
 import { card, primaryButton, Ring, Screen, secondaryButton, Toggle } from '../ui/common';
+import { formatMs } from '../ui/format';
 
 const LEVEL_NAMES: Record<Level, string> = {
   A1: 'Débutant',
@@ -21,7 +22,14 @@ interface Props {
   onDailySession: () => void;
   onModules: () => void;
   onProgram: () => void;
+  onStats: () => void;
+  onLibrary: () => void;
+  onSettingsScreen: () => void;
+  onDismissWeekly: (week: string) => void;
 }
+
+const iconButton =
+  'flex h-12 w-12 items-center justify-center rounded-full text-xl active:bg-slate-200 dark:active:bg-slate-800';
 
 export function Home({
   settings,
@@ -30,22 +38,99 @@ export function Home({
   onDailySession,
   onModules,
   onProgram,
+  onStats,
+  onLibrary,
+  onSettingsScreen,
+  onDismissWeekly,
 }: Props) {
   const goal = settings.dailyGoalCards;
   const today = overview?.today ?? 0;
   const available = overview ? overview.modules.mix.due + overview.modules.mix.fresh : 0;
+  const weekly = overview?.weekly;
 
   return (
     <Screen>
-      <header className="flex items-center justify-between py-2">
+      <header className="flex items-center justify-between gap-1 py-2">
         <h1 className="text-2xl font-bold tracking-tight">FluentFlash</h1>
-        <div className="flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1.5 text-sm font-semibold text-amber-900 dark:bg-amber-500/15 dark:text-amber-300">
-          <span aria-hidden>🔥</span>
-          <span>
-            {overview?.streak ?? 0} jour{(overview?.streak ?? 0) > 1 ? 's' : ''}
-          </span>
+        <div className="flex items-center">
+          <div className="mr-1 flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1.5 text-sm font-semibold text-amber-900 dark:bg-amber-500/15 dark:text-amber-300">
+            <span aria-hidden>🔥</span>
+            <span>
+              {overview?.streak ?? 0} jour{(overview?.streak ?? 0) > 1 ? 's' : ''}
+            </span>
+          </div>
+          <button type="button" aria-label="Statistiques" className={iconButton} onClick={onStats}>
+            📊
+          </button>
+          <button
+            type="button"
+            aria-label="Bibliothèque"
+            className={iconButton}
+            onClick={onLibrary}
+          >
+            📚
+          </button>
+          <button
+            type="button"
+            aria-label="Réglages"
+            className={iconButton}
+            onClick={onSettingsScreen}
+          >
+            ⚙️
+          </button>
         </div>
       </header>
+
+      {overview?.backupDue && (
+        <button
+          type="button"
+          onClick={onSettingsScreen}
+          className="mt-2 w-full rounded-2xl bg-blue-50 px-4 py-3 text-left text-sm text-blue-950 ring-1 ring-blue-200 dark:bg-blue-500/10 dark:text-blue-100 dark:ring-blue-500/30"
+        >
+          <span className="font-semibold">💾 Pense à sauvegarder ta progression</span>
+          <span className="block">
+            {settings.lastBackupAt
+              ? 'Ton dernier export date de plus de 7 jours.'
+              : 'Aucun export pour l’instant.'}{' '}
+            Toucher pour exporter.
+          </span>
+        </button>
+      )}
+
+      {weekly && (
+        <section className={`${card} mt-3 p-4`} aria-label="Bilan de la semaine">
+          <div className="flex items-start justify-between gap-2">
+            <h2 className="font-semibold">Bilan de la semaine</h2>
+            <button
+              type="button"
+              aria-label="Fermer le bilan"
+              className="-mt-2 -mr-2 h-10 w-10 rounded-full text-slate-500"
+              onClick={() => onDismissWeekly(weekly.week)}
+            >
+              ✕
+            </button>
+          </div>
+          <ul className="mt-1 space-y-0.5 text-sm text-slate-600 dark:text-slate-300">
+            <li>
+              {weekly.reviews} révisions · {weekly.newlyMastered} nouvelle
+              {weekly.newlyMastered > 1 ? 's' : ''} carte{weekly.newlyMastered > 1 ? 's' : ''}{' '}
+              maîtrisée{weekly.newlyMastered > 1 ? 's' : ''}
+            </li>
+            {weekly.medianMs !== null && (
+              <li>
+                Temps médian {formatMs(weekly.medianMs)}
+                {weekly.previousMedianMs !== null &&
+                  (weekly.medianMs < weekly.previousMedianMs
+                    ? ` (▼ ${formatMs(weekly.previousMedianMs - weekly.medianMs)} plus rapide)`
+                    : weekly.medianMs > weekly.previousMedianMs
+                      ? ` (▲ ${formatMs(weekly.medianMs - weekly.previousMedianMs)} plus lent)`
+                      : ' (stable)')}
+              </li>
+            )}
+            {weekly.topLevel && <li>Niveau le plus travaillé : {weekly.topLevel}</li>}
+          </ul>
+        </section>
+      )}
 
       <section className={`${card} mt-3 p-4`} aria-label="Objectif du jour">
         <div className="flex items-baseline justify-between">

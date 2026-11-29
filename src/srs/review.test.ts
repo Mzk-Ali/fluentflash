@@ -72,4 +72,30 @@ describe('createCardState / applyReview', () => {
     applyReview(fsrs, c, { grade: 'again', latencyMs: 1000, timerMs: 5000, sessionId: 's', now });
     expect(JSON.stringify(c)).toBe(before);
   });
+
+  it('date le premier passage en « maîtrisée », sans la modifier ensuite', () => {
+    let c = createCardState(fsrs, init, at('2026-01-01T09:00:00Z'));
+    // Révisions espacées et rapides jusqu'à une stabilité ≥ 21 jours.
+    let day = 1;
+    while (!c.masteredAt && day < 400) {
+      c = applyReview(fsrs, c, {
+        grade: 'easy',
+        latencyMs: 1000,
+        timerMs: 5000,
+        sessionId: 's',
+        now: new Date(c.fsrs.dueAt),
+      }).card;
+      day++;
+    }
+    expect(c.masteredAt).toBeDefined();
+    const first = c.masteredAt;
+    c = applyReview(fsrs, c, {
+      grade: 'easy',
+      latencyMs: 1000,
+      timerMs: 5000,
+      sessionId: 's',
+      now: new Date(c.fsrs.dueAt),
+    }).card;
+    expect(c.masteredAt).toBe(first);
+  });
 });

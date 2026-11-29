@@ -1,6 +1,7 @@
 import { LATENCY_HISTORY } from './config';
 import type { Fsrs } from './fsrs';
 import { isSuccess } from './grade';
+import { isMastered } from './mastery';
 import type { CardState, Direction, Grade, Level, Module, ReviewLog } from './types';
 import { cardKey } from './types';
 
@@ -44,13 +45,15 @@ export function applyReview(
     isSuccess(grade) && latencyMs !== null
       ? [...card.lastLatencies, latencyMs].slice(-LATENCY_HISTORY)
       : card.lastLatencies;
+  const next: CardState = {
+    ...card,
+    fsrs: fsrs.review(card.fsrs, grade, now),
+    lastLatencies,
+    lapses: grade === 'again' ? card.lapses + 1 : card.lapses,
+  };
+  if (!next.masteredAt && isMastered(next)) next.masteredAt = now.toISOString();
   return {
-    card: {
-      ...card,
-      fsrs: fsrs.review(card.fsrs, grade, now),
-      lastLatencies,
-      lapses: grade === 'again' ? card.lapses + 1 : card.lapses,
-    },
+    card: next,
     log: { key: card.key, ts: now.toISOString(), grade, latencyMs, timerMs, sessionId },
   };
 }

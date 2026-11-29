@@ -624,6 +624,38 @@ export async function loadContent(levels: readonly Level[]): Promise<Content> {
   return { words, expressions, builders, pairs, grammar };
 }
 
+const ALL_MODULES: SessionModule[] = [
+  'word',
+  'image',
+  'expression',
+  'builder',
+  'listening',
+  'grammar',
+  'pronunciation',
+];
+
+/**
+ * Toutes les variantes de cartes d'un contenu (deux sens, dictée, accent,
+ * formes orales…), sans doublon : pour retrouver n'importe quelle clé
+ * enregistrée (séance ciblée, points faibles, bibliothèque).
+ */
+export function allDefs(content: Content, listeningTimerMs = 8000): CardDef[] {
+  const out = new Map<string, CardDef>();
+  const base: BuildOptions = {
+    direction: 'mixed',
+    themeFilter: [],
+    listeningSource: 'mix',
+    listeningOnly: true,
+    listeningTimerMs,
+    pronunciationExercise: 'mix',
+  };
+  for (const dictation of [false, true])
+    for (const m of ALL_MODULES)
+      for (const d of buildDefs(m, content, { ...base, dictation }))
+        if (!out.has(d.key)) out.set(d.key, d);
+  return [...out.values()];
+}
+
 /** Texte court d'une carte, pour les listes (résumé, points faibles). */
 export function defText(def: CardDef): { fr: string; en: string } {
   switch (def.kind) {

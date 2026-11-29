@@ -8,7 +8,7 @@ import type { FluentDB, SessionRecord, Settings } from '../db/db';
 import { allCards, recordAnswer, undoAnswer } from '../db/repo';
 import type { Fsrs } from '../srs/fsrs';
 import { computeGrade } from '../srs/grade';
-import { fastSuccesses, fluencyTimerMs, isMastered } from '../srs/mastery';
+import { fastSuccesses, fluencyTimerMs, isLeech, isMastered } from '../srs/mastery';
 import {
   answer,
   createSession,
@@ -45,6 +45,10 @@ export interface CardView {
   timerMs: number;
   /** Carte maîtrisée : en mode Fluidité, l'écoute passe à 1,2×. */
   mastered: boolean;
+  /** Carte difficile (ratée 6 fois ou plus). */
+  leech: boolean;
+  /** Astuce mémo personnelle (Bibliothèque). */
+  note?: string;
 }
 
 export interface SessionSummary {
@@ -205,7 +209,15 @@ export class SessionEngine {
       this.deps.settings.fluencyMode && card
         ? fluencyTimerMs(base, fastSuccesses(card, base))
         : base;
-    return { key: cur.key, def, isNew: cur.isNew, timerMs, mastered: !!card && isMastered(card) };
+    return {
+      key: cur.key,
+      def,
+      isNew: cur.isNew,
+      timerMs,
+      mastered: !!card && isMastered(card),
+      leech: !!card && isLeech(card),
+      note: card?.note || undefined,
+    };
   }
 
   get finished(): boolean {

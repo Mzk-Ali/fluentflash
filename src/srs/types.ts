@@ -43,6 +43,8 @@ export interface CardState {
   note?: string;
   /** Date ISO de la première révision. */
   firstSeen: string;
+  /** Date ISO du premier passage en « maîtrisée » (bilan hebdo). */
+  masteredAt?: string;
 }
 
 /** Journal des révisions (table `reviews`, section 5). */

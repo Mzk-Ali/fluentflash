@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { levelsFor } from '../content/load';
-import type { Grammar } from '../content/schemas';
+import { LEVELS, type Grammar } from '../content/schemas';
+import { levelOfEntry } from '../stats/stats';
 import { db, type Settings } from '../db/db';
 import { stopAudio } from '../lib/audio';
 import { haptic } from '../lib/haptics';
 import {
+  allDefs,
   buildDefs,
   loadContent,
   rulesByBuilder,
@@ -41,21 +43,27 @@ export function SessionScreen({ settings, fsrs, module, onlyKeys, onDone }: Prop
     let cancelled = false;
     (async () => {
       try {
-        const content = await loadContent(levelsFor(settings.level, settings.includeLowerLevels));
-        setRuleMap(rulesByBuilder(content.grammar));
-        // Cartes à rejouer : on construit toutes les variantes pour retrouver chaque clé.
         const replay = !!onlyKeys;
-        const defs = buildDefs(module, content, {
-          direction: replay ? 'mixed' : settings.direction,
-          themeFilter: replay ? [] : settings.themeFilter,
-          listeningSource: replay ? 'mix' : settings.listeningSource,
-          dictation: replay
-            ? !!onlyKeys?.some((k) => k.endsWith('|audio-write'))
-            : settings.dictation,
-          listeningOnly: replay || settings.listeningOnly,
-          listeningTimerMs: settings.listeningTimerMs,
-          pronunciationExercise: replay ? 'mix' : settings.pronunciationExercise,
-        });
+        // Cartes à rejouer (points faibles, ratées, étoilées) : leurs niveaux sont
+        // chargés aussi, même s'ils ne sont pas le niveau choisi.
+        const levels = levelsFor(settings.level, settings.includeLowerLevels);
+        const keyLevels = new Set((onlyKeys ?? []).flatMap((k) => levelOfEntry(k) ?? []));
+        const content = await loadContent(
+          LEVELS.filter((l) => levels.includes(l) || keyLevels.has(l)),
+        );
+        setRuleMap(rulesByBuilder(content.grammar));
+        // Rejeu : toutes les variantes de cartes, pour retrouver chaque clé.
+        const defs = replay
+          ? allDefs(content, settings.listeningTimerMs)
+          : buildDefs(module, content, {
+              direction: settings.direction,
+              themeFilter: settings.themeFilter,
+              listeningSource: settings.listeningSource,
+              dictation: settings.dictation,
+              listeningOnly: settings.listeningOnly,
+              listeningTimerMs: settings.listeningTimerMs,
+              pronunciationExercise: settings.pronunciationExercise,
+            });
         const e = await SessionEngine.start(
           { db, fsrs, defs, module, settings, level: settings.level },
           { onlyKeys },

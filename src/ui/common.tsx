@@ -87,7 +87,7 @@ export function Chip({
       type="button"
       aria-pressed={selected}
       onClick={onClick}
-      className={`min-h-11 rounded-full px-4 text-sm font-medium transition-colors ${
+      className={`min-h-11 shrink-0 rounded-full px-4 text-sm font-medium whitespace-nowrap transition-colors ${
         selected
           ? 'bg-blue-600 text-white'
           : 'bg-slate-200 text-slate-800 dark:bg-slate-800 dark:text-slate-200'

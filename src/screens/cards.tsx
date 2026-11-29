@@ -560,6 +560,17 @@ export function Answer({
     <div className="flex h-full flex-col">
       <Tag view={view} />
       <div className="flex flex-1 flex-col items-center justify-center gap-3 overflow-y-auto px-5 py-3 text-center">
+        {(view.leech || view.note) && (
+          <div className="w-full rounded-xl bg-amber-50 px-3 py-2 text-left text-sm text-amber-950 dark:bg-amber-500/10 dark:text-amber-200">
+            {view.leech && <span className="font-semibold">⚠ Carte difficile</span>}
+            {view.note && (
+              <span className="block">
+                <span aria-hidden>💡 </span>
+                {view.note}
+              </span>
+            )}
+          </div>
+        )}
         {def.kind === 'grammar' && <GrammarAnswer def={def} choice={extra.choice} />}
         {onShowRule && <RuleLinks rules={rules} onShow={onShowRule} />}
         {def.kind === 'word' && <WordAnswer word={def.word} frToEn={frToEn} def={def} />}

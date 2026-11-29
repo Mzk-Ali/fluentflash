@@ -43,6 +43,10 @@ export interface Settings {
   pronunciationExercise: PronunciationExercise;
   /** Test de placement fait (ou passé) : ne plus le proposer au lancement. */
   placementDone: boolean;
+  /** Date ISO du dernier export (rappel tous les 7 jours). */
+  lastBackupAt: string | null;
+  /** Lundi (AAAA-MM-JJ) de la semaine dont le bilan a été fermé. */
+  weeklyReportSeen: string | null;
 }
 
 export type ListeningSource = 'word' | 'expression' | 'builder' | 'example' | 'mix';
@@ -71,6 +75,8 @@ export const DEFAULT_SETTINGS: Settings = {
   listeningTimerMs: 8000,
   pronunciationExercise: 'mix',
   placementDone: false,
+  lastBackupAt: null,
+  weeklyReportSeen: null,
 };
 
 export interface SessionRecord {

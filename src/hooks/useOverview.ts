@@ -6,6 +6,8 @@ import { allCards, localDay, reviewsPerDay, streak } from '../db/repo';
 import { loadDefs, type SessionModule } from '../session/catalog';
 import { prepareSession } from '../session/prepare';
 import { isMastered } from '../srs/mastery';
+import { backupDue } from '../db/backup';
+import { startOfWeek, weeklyReport, type WeeklyReport } from '../stats/stats';
 
 export interface LevelStats {
   total: number;
@@ -27,6 +29,10 @@ export interface Overview {
   modules: Record<SessionModule, ModuleStats>;
   /** Niveaux dont l'examen de passage est réussi. */
   passed: Level[];
+  /** Bilan de la semaine écoulée, tant qu'il n'a pas été fermé. */
+  weekly: WeeklyReport | null;
+  /** Rappel d'export (aucun export depuis 7 jours). */
+  backupDue: boolean;
 }
 
 const MODULES: SessionModule[] = [
@@ -52,11 +58,17 @@ export function useOverview(settings: Settings | null, version: number): Overvie
     let cancelled = false;
     (async () => {
       const now = new Date();
-      const [cards, perDay, exams] = await Promise.all([
+      const [cards, perDay, exams, reviews] = await Promise.all([
         allCards(db),
         reviewsPerDay(db),
         db.exams.toArray(),
+        // Bilan hebdo : les deux dernières semaines suffisent.
+        db.reviews
+          .where('ts')
+          .aboveOrEqual(new Date(startOfWeek(now).getTime() - 14 * 86_400_000).toISOString())
+          .toArray(),
       ]);
+      const report = weeklyReport(cards, reviews, now);
       const wordCards = cards.filter((c) => c.module === 'word' && c.direction === 'fr-en');
 
       // Maîtrise du niveau = mots maîtrisés dans le sens FR→EN ÷ mots du niveau.
@@ -95,6 +107,8 @@ export function useOverview(settings: Settings | null, version: number): Overvie
         streak: streak(perDay, settings.dailyGoalCards, now),
         modules,
         passed: [...new Set(exams.filter((x) => x.passed).map((x) => x.level))],
+        weekly: report.reviews > 0 && settings.weeklyReportSeen !== report.week ? report : null,
+        backupDue: backupDue(settings, cards.length > 0, now),
       };
       if (!cancelled) setOverview(result);
     })();

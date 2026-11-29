@@ -9,6 +9,9 @@ import { ExamFlow, PlacementFlow } from './screens/Assessment';
 import { Baladeur } from './screens/Baladeur';
 import { Program } from './screens/Program';
 import { Shadowing } from './screens/Shadowing';
+import { Library } from './screens/Library';
+import { SettingsScreen } from './screens/SettingsScreen';
+import { Stats } from './screens/Stats';
 import { applyTheme } from './lib/theme';
 import { Home } from './screens/Home';
 import { ImageReview } from './screens/ImageReview';
@@ -27,6 +30,9 @@ type Route =
   | { name: 'baladeur' }
   | { name: 'shadowing' }
   | { name: 'program' }
+  | { name: 'stats' }
+  | { name: 'library' }
+  | { name: 'settings' }
   | { name: 'exam'; level: Level }
   | { name: 'placement' }
   | { name: 'session'; module: SessionModule; onlyKeys?: string[]; id: number }
@@ -91,6 +97,32 @@ export default function App() {
   const home = () => setRoute({ name: 'home' });
 
   switch (route.name) {
+    case 'stats':
+      return (
+        <Stats settings={settings} onBack={home} onTargeted={(keys) => startSession('mix', keys)} />
+      );
+    case 'library':
+      return (
+        <Library
+          onBack={() => {
+            setVersion((v) => v + 1);
+            home();
+          }}
+          onReview={(keys) => startSession('mix', keys)}
+        />
+      );
+    case 'settings':
+      return (
+        <SettingsScreen
+          settings={settings}
+          onBack={home}
+          onSettings={updateSettings}
+          onReloaded={(s) => {
+            setSettings(s);
+            setVersion((v) => v + 1);
+          }}
+        />
+      );
     case 'placement':
       return (
         <PlacementFlow
@@ -187,6 +219,10 @@ export default function App() {
           onDailySession={() => startSession('mix')}
           onModules={() => setRoute({ name: 'modules' })}
           onProgram={() => setRoute({ name: 'program' })}
+          onStats={() => setRoute({ name: 'stats' })}
+          onLibrary={() => setRoute({ name: 'library' })}
+          onSettingsScreen={() => setRoute({ name: 'settings' })}
+          onDismissWeekly={(week) => void updateSettings({ weeklyReportSeen: week })}
         />
       );
   }

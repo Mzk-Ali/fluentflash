@@ -37,6 +37,8 @@ const viewOf = (def: CardDef): CardView => ({
   isNew: false,
   timerMs: (def.timerBaseMs ?? STANDARD_TIMER_MS) + def.timerBonusMs,
   mastered: false,
+  // Évaluation : ni badge « difficile » ni astuce (elles donneraient la réponse).
+  leech: false,
 });
 
 /** Déroule une liste de cartes, une seule fois chacune, et renvoie les résultats. */
