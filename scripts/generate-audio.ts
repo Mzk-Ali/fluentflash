@@ -28,6 +28,8 @@ const PUBLIC = path.join(ROOT, 'public');
 const AUDIO_DIR = path.join(PUBLIC, 'audio', 'en_US');
 /** Texte de chaque clip généré (pour ne refaire que les clips modifiés). */
 const TEXTS = path.join(DATA_DIR, 'audio', 'texts.json');
+/** Numéro de révision des clips refaits (lu par src/lib/audio.ts). */
+const REVISIONS = path.join(DATA_DIR, 'audio', 'revisions.json');
 const PYTHON = path.join(ROOT, 'tools', 'piper', '.venv', 'Scripts', 'python.exe');
 const VOICE = path.join(ROOT, 'tools', 'piper', 'voices', 'en_US-lessac-medium.onnx');
 const KBPS = 32;
@@ -77,6 +79,16 @@ async function main() {
   const todo = clips.filter(
     (c) => previous[c.id] !== c.text || !existsSync(path.join(PUBLIC, c.file)),
   );
+  // Un clip refait garde son nom de fichier : son numéro de révision change l'URL
+  // côté app, pour que le téléphone ne rejoue pas l'ancienne version en cache.
+  const revisions: Record<string, number> = existsSync(REVISIONS)
+    ? JSON.parse(await readFile(REVISIONS, 'utf8'))
+    : {};
+  for (const c of todo)
+    if (previous[c.id] !== undefined && previous[c.id] !== c.text)
+      revisions[c.file] = (revisions[c.file] ?? 1) + 1;
+  const live = new Set(clips.map((c) => c.file));
+  for (const f of Object.keys(revisions)) if (!live.has(f)) delete revisions[f];
   console.log(`${clips.length} clips, ${todo.length} à générer`);
 
   if (todo.length) {
@@ -103,6 +115,8 @@ async function main() {
     TEXTS,
     JSON.stringify(Object.fromEntries(clips.map((c) => [c.id, c.text])), null, 1) + '\n',
   );
+  const sorted = Object.fromEntries(Object.entries(revisions).sort(([a], [b]) => a.localeCompare(b)));
+  await writeFile(REVISIONS, JSON.stringify(sorted, null, 1) + '\n');
 
   // Packs par niveau (liste des fichiers + taille) pour le téléchargement hors ligne.
   await mkdir(path.join(DATA_DIR, 'audio'), { recursive: true });

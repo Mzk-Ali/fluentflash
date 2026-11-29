@@ -61,5 +61,23 @@ export async function downloadPack(
   }
 }
 
-export const formatMb = (bytes: number): string =>
+/**
+ * Retire du cache les clips qui ne servent plus (ancienne révision, entrée
+ * supprimée) : le cache audio ne dépasse jamais la taille des packs (≈ 66 Mo
+ * si les 6 niveaux sont téléchargés). Appelé une fois par mise à jour de
+ * l'audio (voir `maintainStorage`).
+ */
+export async function pruneAudioCache(): Promise<number> {
+  if (typeof window === 'undefined' || !('caches' in window)) return 0;
+  const cache = await caches.open(AUDIO_CACHE);
+  const keys = await cache.keys();
+  if (!keys.length) return 0;
+  const packs = await Promise.all(Object.values(PACKS).map((load) => load()));
+  const valid = new Set(packs.flatMap((p) => p.default.files.map(absoluteUrl)));
+  const stale = keys.filter((r) => !valid.has(r.url));
+  await Promise.all(stale.map((r) => cache.delete(r)));
+  return stale.length;
+}
+
+export const formatMb =(bytes: number): string =>
   `${(bytes / 1e6).toFixed(1).replace('.', ',')} Mo`;

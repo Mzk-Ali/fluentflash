@@ -122,6 +122,16 @@ export interface Exposure {
   ts: string;
 }
 
+/** Nombre de révisions d'un jour local : série et calendrier sans relire le journal. */
+export interface DayCount {
+  day: string;
+  n: number;
+}
+
+/** Date locale AAAA-MM-JJ. */
+export const localDay = (d: Date): string =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
 export class FluentDB extends Dexie {
   cards!: Table<CardState, string>;
   reviews!: Table<ReviewLog, number>;
@@ -130,6 +140,7 @@ export class FluentDB extends Dexie {
   discovered!: Table<Discovery, string>;
   exposures!: Table<Exposure, number>;
   exams!: Table<ExamRecord, number>;
+  days!: Table<DayCount, string>;
 
   constructor(name = 'fluentflash') {
     super(name);
@@ -145,6 +156,18 @@ export class FluentDB extends Dexie {
     this.version(3).stores({ exposures: '++id, key, ts' });
     // v4 (phase 5.2) : historique des examens de passage.
     this.version(4).stores({ exams: '++id, level, ts' });
+    // v5 : compteur de révisions par jour, calculé une fois depuis le journal.
+    // Le journal détaillé peut ensuite être élagué sans perdre série ni calendrier.
+    this.version(5)
+      .stores({ days: 'day' })
+      .upgrade(async (tx) => {
+        const counts = new Map<string, number>();
+        await tx.table<ReviewLog>('reviews').each((r) => {
+          const day = localDay(new Date(r.ts));
+          counts.set(day, (counts.get(day) ?? 0) + 1);
+        });
+        await tx.table<DayCount>('days').bulkPut([...counts].map(([day, n]) => ({ day, n })));
+      });
   }
 }
 

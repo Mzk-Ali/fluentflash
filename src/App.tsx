@@ -3,7 +3,7 @@ import { db, type Settings } from './db/db';
 import { loadSettings, saveSettings } from './db/repo';
 import { useOverview } from './hooks/useOverview';
 import { unlockAudio } from './lib/audio';
-import { requestPersistentStorage } from './lib/storage';
+import { maintainStorage, requestPersistentStorage } from './lib/storage';
 import type { Level } from './content/schemas';
 // Écrans secondaires chargés à la demande : l'accueil démarre plus vite.
 const ExamFlow = lazy(() => import('./screens/Assessment').then((m) => ({ default: m.ExamFlow })));
@@ -64,6 +64,8 @@ export default function App() {
 
   useEffect(() => {
     void requestPersistentStorage();
+    // Entretien du stockage hors du chemin de démarrage.
+    const maintenance = window.setTimeout(() => void maintainStorage(), 5000);
     void (async () => {
       const s = await loadSettings(db);
       setSettings(s);
@@ -75,7 +77,10 @@ export default function App() {
     // iOS : l'audio n'est autorisé qu'après un geste ; on le débloque au premier toucher.
     const unlock = () => unlockAudio();
     document.addEventListener('pointerdown', unlock, { capture: true });
-    return () => document.removeEventListener('pointerdown', unlock, { capture: true });
+    return () => {
+      window.clearTimeout(maintenance);
+      document.removeEventListener('pointerdown', unlock, { capture: true });
+    };
   }, []);
 
   useEffect(() => applyTheme(settings?.theme ?? 'system'), [settings?.theme]);

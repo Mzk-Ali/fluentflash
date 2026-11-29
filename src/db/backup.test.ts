@@ -11,7 +11,16 @@ import {
   parseBackup,
   resetProgress,
 } from './backup';
-import { loadSettings, saveSettings } from './repo';
+import Dexie from 'dexie';
+import {
+  loadSettings,
+  localDay,
+  pruneHistory,
+  recordAnswer,
+  reviewsPerDay,
+  saveSettings,
+  undoAnswer,
+} from './repo';
 
 let n = 0;
 const dbs: FluentDB[] = [];
@@ -152,14 +161,103 @@ describe('sauvegarde', () => {
     expect(backupDue({ ...s, lastBackupAt: '2026-03-04T12:00:00Z' }, true, now)).toBe(true);
   });
 
+  it('les compteurs par jour suivent la sauvegarde, sans double comptage', async () => {
+    const a = freshDb();
+    await a.reviews.bulkAdd([review('a|fr-en', '2026-03-10T10:00:00Z')]);
+    // Jour ancien dont le détail a été élagué : seul le compteur reste.
+    await a.days.bulkPut([
+      { day: '2025-01-05', n: 120 },
+      { day: localDay(new Date('2026-03-10T10:00:00Z')), n: 1 },
+    ]);
+    const b = freshDb();
+    await importBackup(b, parseBackup(JSON.stringify(await exportBackup(a))));
+    await importBackup(b, await exportBackup(a)); // deuxième import : rien ne double
+    const perDay = await reviewsPerDay(b);
+    expect(perDay.get('2025-01-05')).toBe(120);
+    expect(perDay.get(localDay(new Date('2026-03-10T10:00:00Z')))).toBe(1);
+    // Ancienne sauvegarde sans compteurs : recalculés depuis le journal.
+    expect(parseBackup('{"version":1,"cards":[],"reviews":[]}').days).toEqual([]);
+  });
+
   it('réinitialisation : tout est effacé', async () => {
     const d = freshDb();
     await d.cards.bulkPut([card('a|fr-en', null)]);
     await d.reviews.bulkAdd([review('a|fr-en', '2026-03-10T00:00:00Z')]);
     await saveSettings(d, { dailyGoalCards: 10 });
+    await d.days.put({ day: '2026-03-10', n: 1 });
     await resetProgress(d);
     expect(await d.cards.count()).toBe(0);
     expect(await d.reviews.count()).toBe(0);
+    expect(await d.days.count()).toBe(0);
     expect((await loadSettings(d)).dailyGoalCards).toBe(100);
+  });
+});
+
+describe('stockage borné', () => {
+  const session = {
+    id: 's1',
+    start: '2026-03-10T10:00:00Z',
+    level: 'A1',
+    module: 'word',
+    direction: 'fr-en',
+    cards: 1,
+    correct: 1,
+    newCards: 0,
+    avgLatencyMs: 1000,
+  };
+
+  it('réponse et annulation tiennent le compteur du jour à jour', async () => {
+    const d = freshDb();
+    const log = () => review('a|fr-en', '2026-03-10T10:00:00Z');
+    const c = card('a|fr-en', '2026-03-10T10:00:00Z');
+    const id = await recordAnswer(d, { card: c, log: log(), session });
+    await recordAnswer(d, { card: c, log: log(), session });
+    const day = localDay(new Date(log().ts));
+    expect((await reviewsPerDay(d)).get(day)).toBe(2);
+    await undoAnswer(d, { key: 'a|fr-en', previous: null, logId: id, session });
+    expect((await reviewsPerDay(d)).get(day)).toBe(1);
+  });
+
+  it("l'élagage garde un an de journal, 90 jours d'écoutes, et les compteurs", async () => {
+    const d = freshDb();
+    const now = new Date('2026-03-10T12:00:00Z');
+    const ago = (days: number) => new Date(now.getTime() - days * 86_400_000).toISOString();
+    await d.reviews.bulkAdd([review('a|fr-en', ago(400)), review('a|fr-en', ago(10))]);
+    await d.exposures.bulkAdd([
+      { key: 'a', ts: ago(100) },
+      { key: 'a', ts: ago(5) },
+    ]);
+    await d.sessions.bulkPut([
+      { ...session, id: 'old', start: ago(400) },
+      { ...session, id: 'new', start: ago(10) },
+    ]);
+    await d.days.put({ day: '2025-02-03', n: 50 });
+    expect(await pruneHistory(d, now)).toEqual({ reviews: 1, exposures: 1, sessions: 1 });
+    expect(await d.reviews.count()).toBe(1);
+    expect(await d.exposures.count()).toBe(1);
+    expect((await d.sessions.toArray()).map((s) => s.id)).toEqual(['new']);
+    expect((await reviewsPerDay(d)).get('2025-02-03')).toBe(50);
+  });
+
+  it('mise à niveau v5 : compteurs calculés depuis le journal existant', async () => {
+    const name = `upgrade-test-${++n}`;
+    const old = new Dexie(name);
+    old.version(4).stores({
+      cards: 'key, level, module, fsrs.dueAt, [level+module]',
+      reviews: '++id, key, ts, sessionId',
+      sessions: 'id, start',
+      settings: 'id',
+      discovered: 'id',
+      exposures: '++id, key, ts',
+      exams: '++id, level, ts',
+    });
+    await old.table('reviews').bulkAdd([
+      review('a|fr-en', '2026-03-10T10:00:00Z'),
+      review('b|fr-en', '2026-03-10T11:00:00Z'),
+    ]);
+    old.close();
+    const d = new FluentDB(name);
+    dbs.push(d);
+    expect((await reviewsPerDay(d)).get(localDay(new Date('2026-03-10T10:00:00Z')))).toBe(2);
   });
 });

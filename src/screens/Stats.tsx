@@ -5,13 +5,13 @@ import { db, type ExamRecord, type Settings } from '../db/db';
 import { allDefs, defText, loadContent } from '../session/catalog';
 import {
   activeVocabulary,
-  countPerDay,
   dailySuccessRate,
   fastShare,
   forecast,
   goalCalendar,
   levelOfEntry,
   skillReport,
+  startOfWeek,
   statusByModule,
   weakPoints,
   weeklyMedianLatency,
@@ -20,7 +20,10 @@ import {
   type StatusCounts,
   type WeakPoint,
 } from '../stats/stats';
-import { streak } from '../db/repo';
+import { reviewsPerDay, streak } from '../db/repo';
+
+/** Les graphiques remontent au plus 12 semaines avant la semaine en cours. */
+const STATS_WINDOW_MS = 12 * 7 * 86_400_000;
 import type { CardState, Module, ReviewLog } from '../srs/types';
 import { Bars, GoalCalendar, LineChart, Radar, StackedBar, StatusLegend } from '../ui/charts';
 import { card, Chip, primaryButton, Screen, TopBar } from '../ui/common';
@@ -29,6 +32,8 @@ import { formatMs, formatPct, MODULE_LABELS } from '../ui/format';
 interface Data {
   cards: CardState[];
   reviews: ReviewLog[];
+  /** Révisions par jour, sur toute l'histoire (série, calendrier). */
+  perDay: Map<string, number>;
   exams: ExamRecord[];
   totals: Partial<Record<Level, number>>;
   weak: (WeakPoint & { fr: string; en: string })[];
@@ -50,10 +55,15 @@ export function Stats({ settings, onBack, onTargeted }: Props) {
   useEffect(() => {
     let cancelled = false;
     void (async () => {
-      const [cards, reviews, exams] = await Promise.all([
+      const [cards, reviews, exams, perDay] = await Promise.all([
         db.cards.toArray(),
-        db.reviews.toArray(),
+        // Les graphiques couvrent au plus 12 semaines : inutile de charger tout le journal.
+        db.reviews
+          .where('ts')
+          .aboveOrEqual(new Date(startOfWeek(now).getTime() - STATS_WINDOW_MS).toISOString())
+          .toArray(),
         db.exams.orderBy('ts').reverse().toArray(),
+        reviewsPerDay(db),
       ]);
       const totals: Partial<Record<Level, number>> = {};
       for (const l of WORD_LEVELS) totals[l] = (await loadWords(l)).length;
@@ -79,6 +89,7 @@ export function Stats({ settings, onBack, onTargeted }: Props) {
         setData({
           cards,
           reviews,
+          perDay,
           exams,
           totals,
           weak,
@@ -89,12 +100,12 @@ export function Stats({ settings, onBack, onTargeted }: Props) {
     return () => {
       cancelled = true;
     };
-  }, [settings.level]);
+  }, [settings.level, now]);
 
   const derived = useMemo(() => {
     if (!data) return null;
     const moduleOf = new Map(data.cards.map((c) => [c.key, c.module]));
-    const perDay = countPerDay(data.reviews);
+    const perDay = data.perDay;
     return {
       vocabulary: activeVocabulary(data.cards),
       fast: fastShare(data.reviews, now),

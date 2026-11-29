@@ -3,7 +3,15 @@
  * import par fusion (la révision la plus récente gagne), rappel tous les 7 jours.
  */
 import type { CardState, ReviewLog } from '../srs/types';
-import type { Discovery, ExamRecord, Exposure, FluentDB, SessionRecord, Settings } from './db';
+import type {
+  DayCount,
+  Discovery,
+  ExamRecord,
+  Exposure,
+  FluentDB,
+  SessionRecord,
+  Settings,
+} from './db';
 import { loadSettings, localDay } from './repo';
 
 export const BACKUP_VERSION = 1;
@@ -20,18 +28,22 @@ export interface Backup {
   discovered: Discovery[];
   exposures: Exposure[];
   exams: ExamRecord[];
+  /** Révisions par jour (garde la série même quand le journal ancien est élagué). */
+  days: DayCount[];
 }
 
 export async function exportBackup(db: FluentDB, now = new Date()): Promise<Backup> {
-  const [cards, reviews, sessions, settings, discovered, exposures, exams] = await Promise.all([
-    db.cards.toArray(),
-    db.reviews.toArray(),
-    db.sessions.toArray(),
-    loadSettings(db),
-    db.discovered.toArray(),
-    db.exposures.toArray(),
-    db.exams.toArray(),
-  ]);
+  const [cards, reviews, sessions, settings, discovered, exposures, exams, days] =
+    await Promise.all([
+      db.cards.toArray(),
+      db.reviews.toArray(),
+      db.sessions.toArray(),
+      loadSettings(db),
+      db.discovered.toArray(),
+      db.exposures.toArray(),
+      db.exams.toArray(),
+      db.days.toArray(),
+    ]);
   return {
     app: 'fluentflash',
     version: BACKUP_VERSION,
@@ -43,6 +55,7 @@ export async function exportBackup(db: FluentDB, now = new Date()): Promise<Back
     discovered,
     exposures,
     exams,
+    days,
   };
 }
 
@@ -80,6 +93,9 @@ export function parseBackup(text: string): Backup {
     discovered: Array.isArray(b.discovered) ? b.discovered : [],
     exposures: Array.isArray(b.exposures) ? b.exposures : [],
     exams: Array.isArray(b.exams) ? b.exams : [],
+    days: Array.isArray(b.days)
+      ? b.days.filter((d) => typeof d?.day === 'string' && typeof d.n === 'number')
+      : [],
   };
 }
 
@@ -107,7 +123,16 @@ export async function importBackup(db: FluentDB, backup: Backup): Promise<Import
   const result: ImportResult = { cardsAdded: 0, cardsUpdated: 0, reviewsAdded: 0 };
   await db.transaction(
     'rw',
-    [db.cards, db.reviews, db.sessions, db.settings, db.discovered, db.exposures, db.exams],
+    [
+      db.cards,
+      db.reviews,
+      db.sessions,
+      db.settings,
+      db.discovered,
+      db.exposures,
+      db.exams,
+      db.days,
+    ],
     async () => {
       const fresh = (await db.reviews.count()) === 0 && (await db.cards.count()) === 0;
 
@@ -126,6 +151,19 @@ export async function importBackup(db: FluentDB, backup: Backup): Promise<Import
       const reviews = backup.reviews.filter((r) => !seen.has(`${r.key}|${r.ts}`)).map(withoutId);
       result.reviewsAdded = reviews.length;
       await db.reviews.bulkAdd(reviews);
+
+      // Compteurs par jour : le plus grand entre la base, la sauvegarde et le
+      // journal fusionné (une révision n'est jamais comptée deux fois).
+      const merged = new Map((await db.days.toArray()).map((d) => [d.day, d.n]));
+      const keep = (day: string, n: number) => merged.set(day, Math.max(merged.get(day) ?? 0, n));
+      for (const d of backup.days) keep(d.day, d.n);
+      const fromLog = new Map<string, number>();
+      await db.reviews.each((r) => {
+        const day = localDay(new Date(r.ts));
+        fromLog.set(day, (fromLog.get(day) ?? 0) + 1);
+      });
+      for (const [day, n] of fromLog) keep(day, n);
+      await db.days.bulkPut([...merged].map(([day, n]) => ({ day, n })));
 
       const sessions = new Map((await db.sessions.toArray()).map((s) => [s.id, s]));
       await db.sessions.bulkPut(
@@ -171,9 +209,19 @@ export function backupDue(settings: Settings, hasProgress: boolean, now = new Da
 export async function resetProgress(db: FluentDB): Promise<void> {
   await db.transaction(
     'rw',
-    [db.cards, db.reviews, db.sessions, db.settings, db.discovered, db.exposures, db.exams],
+    [
+      db.cards,
+      db.reviews,
+      db.sessions,
+      db.settings,
+      db.discovered,
+      db.exposures,
+      db.exams,
+      db.days,
+    ],
     async () => {
       await Promise.all([
+        db.days.clear(),
         db.cards.clear(),
         db.reviews.clear(),
         db.sessions.clear(),

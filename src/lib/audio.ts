@@ -10,6 +10,7 @@
  * - Vitesse réglable sans changer la hauteur de la voix.
  * - Secours : si le fichier manque, voix du système.
  */
+import REVISIONS from '../data/audio/revisions.json';
 import { speak, stopSpeaking } from './speech';
 
 export const AUDIO_CACHE = 'fluentflash-audio';
@@ -55,8 +56,16 @@ export function unlockAudio(): void {
   if ('speechSynthesis' in window) window.speechSynthesis.speak(new SpeechSynthesisUtterance(''));
 }
 
-export const absoluteUrl = (src: string): string =>
-  new URL(`${import.meta.env.BASE_URL}${src}`, window.location.href).href;
+/**
+ * URL du clip, avec son numéro de révision s'il a été refait : la clé de cache
+ * change, l'ancienne version n'est plus rejouée (et `pruneAudioCache` la retire).
+ */
+export const absoluteUrl = (src: string): string => {
+  const rev = (REVISIONS as Record<string, number>)[src];
+  const url = new URL(`${import.meta.env.BASE_URL}${src}`, window.location.href);
+  if (rev) url.searchParams.set('r', String(rev));
+  return url.href;
+};
 
 /** Le clip depuis le cache, sinon le réseau (et on le garde en cache). */
 async function objectUrlFor(src: string): Promise<string | null> {
