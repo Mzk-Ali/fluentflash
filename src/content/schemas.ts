@@ -1,8 +1,11 @@
-import { z } from 'zod';
+/**
+ * Types et constantes du contenu, sans dépendance : c'est ce module que l'app
+ * importe. Les schémas de validation (zod) sont dans `zod.ts`, réservés aux
+ * scripts ; ils sont vérifiés identiques à ces types à la compilation.
+ */
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
-export const Level = z.enum(LEVELS);
-export type Level = z.infer<typeof Level>;
+export type Level = (typeof LEVELS)[number];
 
 export const THEMES = [
   'quotidien',
@@ -36,8 +39,7 @@ export const THEMES = [
   'mouvement',
   'grammaire',
 ] as const;
-export const Theme = z.enum(THEMES);
-export type Theme = z.infer<typeof Theme>;
+export type Theme = (typeof THEMES)[number];
 
 export const POS = [
   'noun',
@@ -51,134 +53,99 @@ export const POS = [
   'num',
   'interj',
 ] as const;
-export const Pos = z.enum(POS);
-
-const text = z.string().trim().min(1);
-const translations = z.array(text).min(1);
-const ipa = z.string().regex(/^\/[^/]+\/$/, 'IPA attendue entre barres obliques : /.../');
-const levelId = (prefix: string) =>
-  z.string().regex(new RegExp(`^${prefix}_(a1|a2|b1|b2|c1|c2)_\\d{4}$`), `id ${prefix}_xx_0000`);
+export type Pos = (typeof POS)[number];
 
 /** Champs de prononciation communs (section 2, « Champs de prononciation »). */
-const pronunciation = {
-  audio: text,
-  falseFriend: text.nullable(),
-  spokenForm: text.nullable(),
-};
+interface Pronunciation {
+  audio: string;
+  falseFriend: string | null;
+  spokenForm: string | null;
+}
 
-export const WordSchema = z.object({
-  id: levelId('w'),
-  level: Level,
-  type: z.literal('word'),
-  pos: Pos,
-  fr: text,
+export interface Word extends Pronunciation {
+  id: string;
+  level: Level;
+  type: 'word';
+  pos: Pos;
+  fr: string;
   /** Indice de contexte affiché en gris quand le mot français est ambigu. */
-  frHint: text.nullable(),
+  frHint: string | null;
   /** Traductions principales acceptées ; en[0] est la forme de référence. */
-  en: translations,
+  en: string[];
   /** Indice affiché côté anglais quand le mot anglais est ambigu (sens EN→FR). */
-  enHint: text.nullable(),
-  enAlt: z.array(text),
-  exampleEn: text,
-  exampleFr: text,
-  themes: z.array(Theme).min(1),
-  freqRank: z.number().int().positive(),
-  imageable: z.boolean(),
-  image: text.nullable(),
-  ipa,
+  enHint: string | null;
+  enAlt: string[];
+  exampleEn: string;
+  exampleFr: string;
+  themes: Theme[];
+  freqRank: number;
+  imageable: boolean;
+  image: string | null;
+  ipa: string;
   /** Découpage en syllabes de en[0] (null pour une forme de plusieurs mots). */
-  syllables: z.array(text).min(1).nullable(),
+  syllables: string[] | null;
   /** Index de la syllabe accentuée dans `syllables`. */
-  stress: z.number().int().min(0).nullable(),
-  ...pronunciation,
-});
-export type Word = z.infer<typeof WordSchema>;
+  stress: number | null;
+}
 
-export const ExpressionSchema = z.object({
-  id: levelId('x'),
-  level: Level,
-  type: z.literal('expression'),
-  kind: z.enum(['expression', 'phrasal', 'collocation', 'idiom']),
-  fr: text,
-  frHint: text.nullable(),
-  en: translations,
-  register: z.enum(['informal', 'neutral', 'formal']),
-  exampleEn: text,
-  exampleFr: text,
-  themes: z.array(Theme).min(1),
-  ipa: ipa.nullable(),
-  ...pronunciation,
-});
-export type Expression = z.infer<typeof ExpressionSchema>;
+export interface Expression extends Pronunciation {
+  id: string;
+  level: Level;
+  type: 'expression';
+  kind: 'expression' | 'phrasal' | 'collocation' | 'idiom';
+  fr: string;
+  frHint: string | null;
+  en: string[];
+  register: 'informal' | 'neutral' | 'formal';
+  exampleEn: string;
+  exampleFr: string;
+  themes: Theme[];
+  ipa: string | null;
+}
 
-export const BuilderDrillSchema = z.object({
-  fr: text,
-  en: translations,
-});
-
-export const BuilderSchema = z.object({
-  id: levelId('s'),
-  level: Level,
-  type: z.literal('builder'),
-  fr: text,
-  en: translations,
-  note: text,
-  spokenForm: text.nullable(),
-  audio: text,
+export interface Builder {
+  id: string;
+  level: Level;
+  type: 'builder';
+  fr: string;
+  en: string[];
+  note: string;
+  spokenForm: string | null;
+  audio: string;
   /** Mini-phrases : chacune est une carte (id `${builder.id}#${index}`). */
-  drills: z.array(BuilderDrillSchema).min(4).max(6),
-});
-export type Builder = z.infer<typeof BuilderSchema>;
+  drills: { fr: string; en: string[] }[];
+}
 
-export const GrammarDrillSchema = z.discriminatedUnion('kind', [
-  z.object({ kind: z.literal('translate'), fr: text, en: translations }),
-  z.object({
-    kind: z.literal('choose'),
-    prompt: text,
-    options: z.array(text).min(2).max(4),
-    answer: text,
-  }),
-  z.object({ kind: z.literal('fix'), prompt: text, answer: text }),
-]);
-export type GrammarDrill = z.infer<typeof GrammarDrillSchema>;
+export type GrammarDrill =
+  | { kind: 'translate'; fr: string; en: string[] }
+  | { kind: 'choose'; prompt: string; options: string[]; answer: string }
+  | { kind: 'fix'; prompt: string; answer: string };
 
-export const GrammarSchema = z.object({
-  id: levelId('g'),
-  level: Level,
-  type: z.literal('grammar'),
-  title: text,
-  rule: text,
-  frTrap: text.nullable(),
-  examples: z.array(z.object({ en: text, fr: text })).min(2),
+export interface Grammar {
+  id: string;
+  level: Level;
+  type: 'grammar';
+  title: string;
+  rule: string;
+  frTrap: string | null;
+  examples: { en: string; fr: string }[];
   /** Exercices : chacun est une carte (id `${rule.id}#${index}`). */
-  drills: z.array(GrammarDrillSchema).min(6).max(10),
-  relatedBuilders: z.array(levelId('s')),
-});
-export type Grammar = z.infer<typeof GrammarSchema>;
+  drills: GrammarDrill[];
+  relatedBuilders: string[];
+}
 
-const pairWord = z.object({ word: text, ipa, audio: text });
-
-export const PairSchema = z.object({
-  id: levelId('p'),
-  level: Level,
-  type: z.literal('pair'),
+export interface Pair {
+  id: string;
+  level: Level;
+  type: 'pair';
   /** Opposition travaillée, ex. « /ɪ/ vs /iː/ ». */
-  contrast: text,
-  a: pairWord,
-  b: pairWord,
-});
-export type Pair = z.infer<typeof PairSchema>;
+  contrast: string;
+  a: { word: string; ipa: string; audio: string };
+  b: { word: string; ipa: string; audio: string };
+}
 
 export const CONTENT_KINDS = ['words', 'expressions', 'builders', 'grammar', 'pairs'] as const;
 export type ContentKind = (typeof CONTENT_KINDS)[number];
-
-export const SCHEMA_BY_KIND = {
-  words: WordSchema,
-  expressions: ExpressionSchema,
-  builders: BuilderSchema,
-  grammar: GrammarSchema,
-  pairs: PairSchema,
-} as const;
 
 /** Volumes cibles par niveau (section 2). */
 export const TARGETS: Record<Level, Record<ContentKind, number> & { images: number }> = {

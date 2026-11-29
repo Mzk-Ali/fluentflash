@@ -5,6 +5,9 @@ import type { Settings } from '../db/db';
 import type { Overview } from '../hooks/useOverview';
 import { card, primaryButton, Ring, Screen, secondaryButton, Toggle } from '../ui/common';
 import { formatMs } from '../ui/format';
+import { useEffect } from 'react';
+import { markHomeReady } from '../lib/perf';
+import { shouldSuggestNextLevel } from '../srs/mastery';
 
 const LEVEL_NAMES: Record<Level, string> = {
   A1: 'Débutant',
@@ -43,14 +46,34 @@ export function Home({
   onSettingsScreen,
   onDismissWeekly,
 }: Props) {
+  // Repère de démarrage : accueil peint avec ses chiffres.
+  useEffect(() => {
+    if (!overview) return;
+    const id = requestAnimationFrame(markHomeReady);
+    return () => cancelAnimationFrame(id);
+  }, [overview]);
   const goal = settings.dailyGoalCards;
   const today = overview?.today ?? 0;
   const available = overview ? overview.modules.mix.due + overview.modules.mix.fresh : 0;
   const weekly = overview?.weekly;
 
+  /**
+   * Niveau suivant mis en avant : examen du niveau précédent réussi, ou niveau
+   * précédent bien avancé (80 % des mots vus, 60 % maîtrisés).
+   */
+  const readyFor = (level: Level): boolean => {
+    const prev = LEVELS[LEVELS.indexOf(level) - 1];
+    if (!prev || !overview?.levels[level]) return false;
+    const p = overview.levels[prev];
+    return overview.passed.includes(prev) || (!!p && shouldSuggestNextLevel(p));
+  };
+  const next = LEVELS[LEVELS.indexOf(settings.level) + 1];
+  const current = overview?.levels[settings.level];
+  const suggestNext = !!next && !!current && readyFor(next);
+
   return (
     <Screen>
-      <header className="flex items-center justify-between gap-1 py-2">
+      <header className="flex flex-wrap items-center justify-between gap-1 py-2">
         <h1 className="text-2xl font-bold tracking-tight">FluentFlash</h1>
         <div className="flex items-center">
           <div className="mr-1 flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1.5 text-sm font-semibold text-amber-900 dark:bg-amber-500/15 dark:text-amber-300">
@@ -95,6 +118,30 @@ export function Home({
             Toucher pour exporter.
           </span>
         </button>
+      )}
+
+      {suggestNext && current && next && (
+        <section
+          className="mt-3 rounded-2xl bg-emerald-50 p-4 ring-1 ring-emerald-200 dark:bg-emerald-500/10 dark:ring-emerald-500/30"
+          aria-label="Niveau suivant"
+        >
+          <h2 className="font-semibold text-emerald-950 dark:text-emerald-100">
+            🎯 Prêt pour le niveau {next} ?
+          </h2>
+          <p className="mt-1 text-sm text-emerald-900 dark:text-emerald-200">
+            {overview?.passed.includes(settings.level)
+              ? `Examen ${settings.level} réussi.`
+              : `Tu as vu ${Math.round((current.seen / current.total) * 100)} % des mots ${settings.level} et tu en maîtrises ${Math.round((current.mastered / current.total) * 100)} %.`}{' '}
+            Tes révisions {settings.level} continuent si tu inclus les niveaux inférieurs.
+          </p>
+          <button
+            type="button"
+            className="mt-3 min-h-12 w-full rounded-xl bg-emerald-600 font-semibold text-white active:bg-emerald-700"
+            onClick={() => onSettings({ level: next, includeLowerLevels: true })}
+          >
+            Passer en {next}
+          </button>
+        </section>
       )}
 
       {weekly && (
@@ -158,11 +205,7 @@ export function Home({
             const ratio = stats && stats.total ? stats.mastered / stats.total : 0;
             const passed = overview?.passed.includes(level) ?? false;
             // Niveau suivant mis en avant après un examen réussi (ou un niveau bien avancé).
-            const suggested =
-              !passed &&
-              !!stats &&
-              !selected &&
-              (overview?.passed.includes(LEVELS[LEVELS.indexOf(level) - 1]!) ?? false);
+            const suggested = !passed && !!stats && !selected && readyFor(level);
             return (
               <button
                 key={level}

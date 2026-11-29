@@ -81,6 +81,29 @@ async function playAll(e: SessionEngine, miss: (key: string, n: number) => boole
   return n;
 }
 
+describe('SessionEngine — écritures en arrière-plan (transition < 100 ms)', () => {
+  it('passe à la carte suivante sans attendre la base ; annuler et terminer attendent', async () => {
+    const e = await start();
+    const first = e.view!.key;
+    // Plusieurs réponses à la suite, sans attendre les écritures.
+    const w1 = e.grade('found', 1200);
+    expect(e.view!.key).not.toBe(first);
+    expect(e.progress.done).toBe(1);
+    const second = e.view!.key;
+    const w2 = e.grade('missed', 900);
+    expect(e.progress.done).toBe(2);
+    // Annuler pendant que les écritures sont en cours : la 2e carte revient.
+    await e.undo();
+    expect(e.view!.key).toBe(second);
+    await Promise.all([w1, w2]);
+    expect(await db.reviews.count()).toBe(1);
+    const s = await e.finish();
+    expect(s.answered).toBe(1);
+    expect(s.missed).toHaveLength(0);
+    expect((await db.sessions.toArray())[0]!.cards).toBe(1);
+  });
+});
+
 describe('SessionEngine — module Mots', () => {
   it('première séance : des nouvelles cartes FR→EN, du plus fréquent au moins fréquent', async () => {
     const e = await start();

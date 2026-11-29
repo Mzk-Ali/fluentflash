@@ -1,6 +1,6 @@
+import { SCHEMA_BY_KIND } from '../../src/content/zod.ts';
 import {
   LEVELS,
-  SCHEMA_BY_KIND,
   type Builder,
   type ContentKind,
   type Expression,

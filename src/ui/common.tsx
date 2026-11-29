@@ -3,7 +3,9 @@ import type { ReactNode } from 'react';
 export function Screen({ children }: { children: ReactNode }) {
   return (
     <main className="safe-area flex min-h-full flex-col">
-      <div className="mx-auto flex w-full max-w-md flex-1 flex-col px-5 pt-4 pb-6">{children}</div>
+      <div className="anim-fade-in mx-auto flex w-full max-w-md flex-1 flex-col px-5 pt-4 pb-6">
+        {children}
+      </div>
     </main>
   );
 }

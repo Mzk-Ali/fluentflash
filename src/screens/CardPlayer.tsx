@@ -9,6 +9,7 @@ import type { Grammar } from '../content/schemas';
 import type { Settings } from '../db/db';
 import { play, stopAudio, wait } from '../lib/audio';
 import { haptic } from '../lib/haptics';
+import { markCardShown } from '../lib/perf';
 import { defClip } from '../session/catalog';
 import { checkDictation } from '../session/dictation';
 import type { CardView } from '../session/engine';
@@ -39,6 +40,11 @@ export function CardPlayer({
   rules = [],
   onGrade,
 }: Props) {
+  // Fin de la transition : nouvelle carte peinte à l'écran.
+  useEffect(() => {
+    const id = requestAnimationFrame(markCardShown);
+    return () => cancelAnimationFrame(id);
+  }, []);
   const restored = restoredLatency !== undefined;
   const [phase, setPhase] = useState<'question' | 'answer'>(restored ? 'answer' : 'question');
   const [latency, setLatency] = useState<number | null>(restored ? restoredLatency : null);
@@ -157,7 +163,7 @@ export function CardPlayer({
 
   const suggested = extra.typed ? (extra.typed.result.ok ? 'found' : 'missed') : null;
   const cardFrame =
-    'mt-3 flex flex-1 flex-col rounded-3xl bg-white text-center shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800';
+    'anim-card-in mt-3 flex flex-1 flex-col rounded-3xl bg-white text-center shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800';
   const choiceBtn =
     'min-h-16 rounded-2xl bg-blue-600 px-4 text-xl font-bold text-white active:bg-blue-700';
 
@@ -295,7 +301,7 @@ export function CardPlayer({
         question
       ) : auto ? (
         <>
-          <div className="mt-3 flex-1 overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
+          <div className="anim-fade-in mt-3 flex-1 overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-800">
             {answer}
           </div>
           <button
@@ -391,7 +397,7 @@ function SwipeCard({
         transition: dragging ? 'none' : 'transform 150ms ease-out',
         touchAction: 'pan-y',
       }}
-      className={`mt-3 flex-1 overflow-hidden rounded-3xl bg-white shadow-sm ring-2 dark:bg-slate-900 ${tint}`}
+      className={`anim-fade-in mt-3 flex-1 overflow-hidden rounded-3xl bg-white shadow-sm ring-2 dark:bg-slate-900 ${tint}`}
     >
       {children}
     </div>

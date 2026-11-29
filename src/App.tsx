@@ -1,20 +1,28 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { db, type Settings } from './db/db';
 import { loadSettings, saveSettings } from './db/repo';
 import { useOverview } from './hooks/useOverview';
 import { unlockAudio } from './lib/audio';
 import { requestPersistentStorage } from './lib/storage';
 import type { Level } from './content/schemas';
-import { ExamFlow, PlacementFlow } from './screens/Assessment';
-import { Baladeur } from './screens/Baladeur';
-import { Program } from './screens/Program';
-import { Shadowing } from './screens/Shadowing';
-import { Library } from './screens/Library';
-import { SettingsScreen } from './screens/SettingsScreen';
-import { Stats } from './screens/Stats';
-import { applyTheme } from './lib/theme';
+// Écrans secondaires chargés à la demande : l'accueil démarre plus vite.
+const ExamFlow = lazy(() => import('./screens/Assessment').then((m) => ({ default: m.ExamFlow })));
+const PlacementFlow = lazy(() =>
+  import('./screens/Assessment').then((m) => ({ default: m.PlacementFlow })),
+);
+const Baladeur = lazy(() => import('./screens/Baladeur').then((m) => ({ default: m.Baladeur })));
+const Program = lazy(() => import('./screens/Program').then((m) => ({ default: m.Program })));
+const Shadowing = lazy(() => import('./screens/Shadowing').then((m) => ({ default: m.Shadowing })));
+const Library = lazy(() => import('./screens/Library').then((m) => ({ default: m.Library })));
+const SettingsScreen = lazy(() =>
+  import('./screens/SettingsScreen').then((m) => ({ default: m.SettingsScreen })),
+);
+const Stats = lazy(() => import('./screens/Stats').then((m) => ({ default: m.Stats })));
+const ImageReview = lazy(() =>
+  import('./screens/ImageReview').then((m) => ({ default: m.ImageReview })),
+);
+import { applyTextSize, applyTheme } from './lib/theme';
 import { Home } from './screens/Home';
-import { ImageReview } from './screens/ImageReview';
 import { Modules } from './screens/Modules';
 import { SessionScreen } from './screens/SessionScreen';
 import { SessionSheet } from './screens/SessionSheet';
@@ -37,6 +45,9 @@ type Route =
   | { name: 'placement' }
   | { name: 'session'; module: SessionModule; onlyKeys?: string[]; id: number }
   | { name: 'summary'; module: SessionModule; summary: SessionSummary };
+
+/** Clé de la séance en cours : une nouvelle séance remonte l'écran à zéro. */
+let sessionSeq = 0;
 
 export default function App() {
   const [settings, setSettings] = useState<Settings | null>(null);
@@ -68,6 +79,7 @@ export default function App() {
   }, []);
 
   useEffect(() => applyTheme(settings?.theme ?? 'system'), [settings?.theme]);
+  useEffect(() => applyTextSize(settings?.textSize ?? 'auto'), [settings?.textSize]);
 
   // Chaque écran s'ouvre en haut de page.
   useEffect(() => {
@@ -79,7 +91,7 @@ export default function App() {
   };
 
   const startSession = (module: SessionModule, onlyKeys?: string[]) =>
-    setRoute({ name: 'session', module, onlyKeys, id: Date.now() });
+    setRoute({ name: 'session', module, onlyKeys, id: ++sessionSeq });
 
   const sessionDone = (module: SessionModule) => (summary: SessionSummary) => {
     setVersion((v) => v + 1);
@@ -96,134 +108,150 @@ export default function App() {
 
   const home = () => setRoute({ name: 'home' });
 
-  switch (route.name) {
-    case 'stats':
-      return (
-        <Stats settings={settings} onBack={home} onTargeted={(keys) => startSession('mix', keys)} />
-      );
-    case 'library':
-      return (
-        <Library
-          onBack={() => {
-            setVersion((v) => v + 1);
-            home();
-          }}
-          onReview={(keys) => startSession('mix', keys)}
-        />
-      );
-    case 'settings':
-      return (
-        <SettingsScreen
-          settings={settings}
-          onBack={home}
-          onSettings={updateSettings}
-          onReloaded={(s) => {
-            setSettings(s);
-            setVersion((v) => v + 1);
-          }}
-        />
-      );
-    case 'placement':
-      return (
-        <PlacementFlow
-          settings={settings}
-          onChooseLevel={async (level) => {
-            await updateSettings({ level, placementDone: true });
-            setVersion((v) => v + 1);
-            home();
-          }}
-          onSkip={async () => {
-            await updateSettings({ placementDone: true });
-            home();
-          }}
-        />
-      );
-    case 'program':
-      return (
-        <Program
-          settings={settings}
-          onBack={home}
-          onExam={(level) => setRoute({ name: 'exam', level })}
-          onPlacement={() => setRoute({ name: 'placement' })}
-        />
-      );
-    case 'exam':
-      return (
-        <ExamFlow
-          settings={settings}
-          level={route.level}
-          onBack={() => {
-            setVersion((v) => v + 1);
-            setRoute({ name: 'program' });
-          }}
-          onTargeted={(keys) => startSession('mix', keys)}
-        />
-      );
-    case 'image-review':
-      return <ImageReview onBack={() => setRoute({ name: 'home' })} />;
-    case 'baladeur':
-      return <Baladeur settings={settings} onBack={() => setRoute({ name: 'modules' })} />;
-    case 'shadowing':
-      return <Shadowing settings={settings} onBack={() => setRoute({ name: 'modules' })} />;
-    case 'session':
-      return (
-        <SessionScreen
-          key={route.id}
-          settings={settings}
-          fsrs={fsrs}
-          module={route.module}
-          onlyKeys={route.onlyKeys}
-          onDone={sessionDone(route.module)}
-        />
-      );
-    case 'summary':
-      return (
-        <Summary
-          summary={route.summary}
-          onHome={() => setRoute({ name: 'home' })}
-          onReplayMissed={(keys) => startSession(route.module, keys)}
-        />
-      );
-    case 'modules':
-      return (
-        <>
-          <Modules
+  const screen = (): ReactNode => {
+    switch (route.name) {
+      case 'stats':
+        return (
+          <Stats
+            settings={settings}
+            onBack={home}
+            onTargeted={(keys) => startSession('mix', keys)}
+          />
+        );
+      case 'library':
+        return (
+          <Library
+            onBack={() => {
+              setVersion((v) => v + 1);
+              home();
+            }}
+            onReview={(keys) => startSession('mix', keys)}
+          />
+        );
+      case 'settings':
+        return (
+          <SettingsScreen
+            settings={settings}
+            onBack={home}
+            onSettings={updateSettings}
+            onReloaded={(s) => {
+              setSettings(s);
+              setVersion((v) => v + 1);
+            }}
+          />
+        );
+      case 'placement':
+        return (
+          <PlacementFlow
+            settings={settings}
+            onChooseLevel={async (level) => {
+              await updateSettings({ level, placementDone: true });
+              setVersion((v) => v + 1);
+              home();
+            }}
+            onSkip={async () => {
+              await updateSettings({ placementDone: true });
+              home();
+            }}
+          />
+        );
+      case 'program':
+        return (
+          <Program
+            settings={settings}
+            onBack={home}
+            onExam={(level) => setRoute({ name: 'exam', level })}
+            onPlacement={() => setRoute({ name: 'placement' })}
+          />
+        );
+      case 'exam':
+        return (
+          <ExamFlow
+            settings={settings}
+            level={route.level}
+            onBack={() => {
+              setVersion((v) => v + 1);
+              setRoute({ name: 'program' });
+            }}
+            onTargeted={(keys) => startSession('mix', keys)}
+          />
+        );
+      case 'image-review':
+        return <ImageReview onBack={() => setRoute({ name: 'home' })} />;
+      case 'baladeur':
+        return <Baladeur settings={settings} onBack={() => setRoute({ name: 'modules' })} />;
+      case 'shadowing':
+        return <Shadowing settings={settings} onBack={() => setRoute({ name: 'modules' })} />;
+      case 'session':
+        return (
+          <SessionScreen
+            key={route.id}
+            settings={settings}
+            fsrs={fsrs}
+            module={route.module}
+            onlyKeys={route.onlyKeys}
+            onDone={sessionDone(route.module)}
+          />
+        );
+      case 'summary':
+        return (
+          <Summary
+            summary={route.summary}
+            onHome={() => setRoute({ name: 'home' })}
+            onReplayMissed={(keys) => startSession(route.module, keys)}
+          />
+        );
+      case 'modules':
+        return (
+          <>
+            <Modules
+              settings={settings}
+              overview={overview}
+              onBack={() => setRoute({ name: 'home' })}
+              onPick={(module) => setSheet(module)}
+              onOpen={(screen) =>
+                setRoute(screen === 'baladeur' ? { name: 'baladeur' } : { name: 'shadowing' })
+              }
+            />
+            {sheet && (
+              <SessionSheet
+                settings={settings}
+                module={sheet}
+                onClose={() => setSheet(null)}
+                onStart={async (patch) => {
+                  await updateSettings(patch);
+                  setSheet(null);
+                  startSession(sheet);
+                }}
+              />
+            )}
+          </>
+        );
+      default:
+        return (
+          <Home
             settings={settings}
             overview={overview}
-            onBack={() => setRoute({ name: 'home' })}
-            onPick={(module) => setSheet(module)}
-            onOpen={(screen) =>
-              setRoute(screen === 'baladeur' ? { name: 'baladeur' } : { name: 'shadowing' })
-            }
+            onSettings={(patch) => void updateSettings(patch)}
+            onDailySession={() => startSession('mix')}
+            onModules={() => setRoute({ name: 'modules' })}
+            onProgram={() => setRoute({ name: 'program' })}
+            onStats={() => setRoute({ name: 'stats' })}
+            onLibrary={() => setRoute({ name: 'library' })}
+            onSettingsScreen={() => setRoute({ name: 'settings' })}
+            onDismissWeekly={(week) => void updateSettings({ weeklyReportSeen: week })}
           />
-          {sheet && (
-            <SessionSheet
-              settings={settings}
-              module={sheet}
-              onClose={() => setSheet(null)}
-              onStart={async (patch) => {
-                await updateSettings(patch);
-                setSheet(null);
-                startSession(sheet);
-              }}
-            />
-          )}
-        </>
-      );
-    default:
-      return (
-        <Home
-          settings={settings}
-          overview={overview}
-          onSettings={(patch) => void updateSettings(patch)}
-          onDailySession={() => startSession('mix')}
-          onModules={() => setRoute({ name: 'modules' })}
-          onProgram={() => setRoute({ name: 'program' })}
-          onStats={() => setRoute({ name: 'stats' })}
-          onLibrary={() => setRoute({ name: 'library' })}
-          onSettingsScreen={() => setRoute({ name: 'settings' })}
-          onDismissWeekly={(week) => void updateSettings({ weeklyReportSeen: week })}
-        />
-      );
-  }
+        );
+    }
+  };
+
+  return <Suspense fallback={<Loading />}>{screen()}</Suspense>;
+}
+
+function Loading() {
+  return (
+    <main className="flex h-full items-center justify-center">
+      <p className="text-slate-500">FluentFlash…</p>
+    </main>
+  );
 }

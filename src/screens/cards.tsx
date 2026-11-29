@@ -9,6 +9,7 @@ import { defClip, exampleClip, type CardDef } from '../session/catalog';
 import type { DictationResult } from '../session/dictation';
 import type { CardView } from '../session/engine';
 import { interactionOf } from '../session/interaction';
+import { formatMs } from '../ui/format';
 
 const POS_FR: Record<string, string> = {
   noun: 'nom',
@@ -101,6 +102,14 @@ function Tag({ view }: { view: CardView }) {
         <span className="normal-case">· {KIND_FR[def.expression.kind]}</span>
       )}
       {def.kind === 'pair' && <span className="normal-case">· {def.pair.contrast}</span>}
+      {view.fluent && (
+        <span
+          className="rounded-full bg-emerald-100 px-2 py-0.5 text-emerald-800 normal-case dark:bg-emerald-500/20 dark:text-emerald-300"
+          aria-label={`Mode Fluidité : chrono de ${formatMs(view.timerMs)}`}
+        >
+          ⚡ {formatMs(view.timerMs)}
+        </span>
+      )}
       {view.isNew && (
         <span className="rounded-full bg-amber-100 px-2 py-0.5 text-amber-800 normal-case dark:bg-amber-500/20 dark:text-amber-300">
           nouveau
@@ -724,7 +733,7 @@ export function RuleSheet({ rule, onClose }: { rule: Grammar; onClose: () => voi
         role="dialog"
         aria-modal="true"
         aria-label={rule.title}
-        className="safe-area mx-auto max-h-[88%] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-50 px-5 pt-4 pb-6 dark:bg-slate-950"
+        className="anim-sheet-in safe-area mx-auto max-h-[88%] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-50 px-5 pt-4 pb-6 dark:bg-slate-950"
         onClick={(e) => e.stopPropagation()}
       >
         <span className="text-xs font-semibold tracking-wide text-indigo-500 uppercase">

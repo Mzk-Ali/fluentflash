@@ -24,6 +24,8 @@ export interface Settings {
   autoSpeak: boolean;
   haptics: boolean;
   theme: 'system' | 'light' | 'dark';
+  /** Taille du texte : « auto » suit le réglage d'iOS (Dynamic Type). */
+  textSize: TextSize;
   // Réglages de séance mémorisés (section 3, écran 3).
   level: Level;
   direction: DirectionSetting;
@@ -49,6 +51,7 @@ export interface Settings {
   weeklyReportSeen: string | null;
 }
 
+export type TextSize = 'auto' | 'normal' | 'large' | 'xlarge';
 export type ListeningSource = 'word' | 'expression' | 'builder' | 'example' | 'mix';
 export type PronunciationExercise = 'pairs' | 'stress' | 'spoken' | 'mix';
 
@@ -63,6 +66,7 @@ export const DEFAULT_SETTINGS: Settings = {
   autoSpeak: false,
   haptics: true,
   theme: 'system',
+  textSize: 'auto',
   level: 'A1',
   direction: 'fr-en',
   sessionSize: { kind: 'cards', value: 50 },

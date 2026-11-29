@@ -9,6 +9,7 @@ import {
 } from '../db/backup';
 import { db, type Settings } from '../db/db';
 import { loadSettings } from '../db/repo';
+import { perfReport } from '../lib/perf';
 import { card, Chip, primaryButton, Screen, secondaryButton, Toggle, TopBar } from '../ui/common';
 
 const GOALS = [30, 50, 100, 150, 200];
@@ -181,6 +182,12 @@ export function SettingsScreen({ settings, onBack, onSettings, onReloaded }: Pro
       <section className={`${card} mt-4 p-4`} aria-label="Préférences">
         <h2 className="mb-1 font-semibold">Préférences</h2>
         <Toggle
+          label="Mode Fluidité"
+          hint="Le chrono raccourcit pour une carte au fil de tes réponses rapides (jusqu’à 2 s) ; écoute à 1,2× une fois maîtrisée"
+          checked={settings.fluencyMode}
+          onChange={(fluencyMode) => void onSettings({ fluencyMode })}
+        />
+        <Toggle
           label="Vibrations"
           checked={settings.haptics}
           onChange={(haptics) => void onSettings({ haptics })}
@@ -210,6 +217,32 @@ export function SettingsScreen({ settings, onBack, onSettings, onReloaded }: Pro
               </Chip>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className={`${card} mt-4 p-4`} aria-label="Taille du texte">
+        <h2 className="font-semibold">Taille du texte</h2>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          « Auto » suit le réglage de l’iPhone (Réglages › Luminosité et affichage › Taille du
+          texte).
+        </p>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {(
+            [
+              ['auto', 'Auto'],
+              ['normal', 'Normal'],
+              ['large', 'Grand'],
+              ['xlarge', 'Très grand'],
+            ] as const
+          ).map(([size, label]) => (
+            <Chip
+              key={size}
+              selected={settings.textSize === size}
+              onClick={() => void onSettings({ textSize: size })}
+            >
+              {label}
+            </Chip>
+          ))}
         </div>
       </section>
 
@@ -245,6 +278,20 @@ export function SettingsScreen({ settings, onBack, onSettings, onReloaded }: Pro
           </button>
         )}
       </section>
+
+      <PerfLine />
     </Screen>
+  );
+}
+
+/** Mesures de la session en cours (cibles : démarrage < 1 s, transition < 100 ms). */
+function PerfLine() {
+  const [r] = useState(perfReport);
+  return (
+    <p className="mt-4 text-center text-xs text-slate-400" aria-label="Performance">
+      Démarrage : {r.startupMs === null ? '—' : `${r.startupMs} ms`}
+      {r.transitions > 0 &&
+        ` · transition entre cartes : ${r.medianTransitionMs} ms (médiane), ${r.maxTransitionMs} ms (max), ${r.transitions} cartes`}
+    </p>
   );
 }

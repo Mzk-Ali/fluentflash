@@ -5,6 +5,7 @@ import { levelOfEntry } from '../stats/stats';
 import { db, type Settings } from '../db/db';
 import { stopAudio } from '../lib/audio';
 import { haptic } from '../lib/haptics';
+import { markGrade } from '../lib/perf';
 import {
   allDefs,
   buildDefs,
@@ -98,19 +99,25 @@ export function SessionScreen({ settings, fsrs, module, onlyKeys, onDone }: Prop
   const continueAfterDiscovery = async () => {
     if (!engine) return;
     if (settings.haptics) haptic('tap');
+    // La transition se mesure depuis « Compris », pas depuis la note précédente.
+    markGrade();
     await engine.acknowledgeDiscovery();
     setSeq((s) => s + 1);
   };
 
-  const grade = async (outcome: 'missed' | 'found', latencyMs: number | null) => {
+  const grade = (outcome: 'missed' | 'found', latencyMs: number | null) => {
     if (!engine || busy) return;
-    setBusy(true);
-    await engine.grade(outcome, latencyMs);
-    setBusy(false);
+    markGrade();
+    // Le moteur passe à la carte suivante tout de suite ; l'écriture en base suit.
+    const written = engine.grade(outcome, latencyMs);
     if (engine.finished) {
-      onDone(await engine.finish());
+      setBusy(true);
+      void written
+        .then(async () => onDone(await engine.finish()))
+        .catch((e) => setError(String(e)));
       return;
     }
+    written.catch((e) => setError(String(e)));
     setRestored(undefined);
     setSeq((s) => s + 1);
   };
@@ -206,7 +213,7 @@ export function SessionScreen({ settings, fsrs, module, onlyKeys, onDone }: Prop
             busy={busy}
             restoredLatency={restored}
             rules={rulesFor(view.def)}
-            onGrade={(outcome, ms) => void grade(outcome, ms)}
+            onGrade={grade}
           />
         )}
       </div>

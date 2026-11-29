@@ -47,6 +47,8 @@ export interface CardView {
   mastered: boolean;
   /** Carte difficile (ratée 6 fois ou plus). */
   leech: boolean;
+  /** Mode Fluidité : le chrono de cette carte est raccourci. */
+  fluent?: boolean;
   /** Astuce mémo personnelle (Bibliothèque). */
   note?: string;
 }
@@ -65,7 +67,8 @@ interface UndoEntry {
   queue: SessionState;
   key: string;
   previous: CardState | null;
-  logId: number;
+  /** Id du journal, connu une fois l'écriture terminée. */
+  logId: Promise<number>;
   record: SessionRecord;
   latencyMs: number | null;
   latencies: number[];
@@ -79,6 +82,11 @@ export class SessionEngine {
   private cards = new Map<string, CardState>();
   private discovered = new Set<string>();
   private history: UndoEntry[] = [];
+  /**
+   * Écritures en base, enchaînées dans l'ordre : la carte suivante s'affiche
+   * sans attendre IndexedDB (transition < 100 ms).
+   */
+  private writes: Promise<unknown> = Promise.resolve();
   private latencies: number[] = [];
   private missed: string[] = [];
   private mastered: string[] = [];
@@ -216,6 +224,7 @@ export class SessionEngine {
       timerMs,
       mastered: !!card && isMastered(card),
       leech: !!card && isLeech(card),
+      fluent: timerMs < base,
       note: card?.note || undefined,
     };
   }
@@ -282,24 +291,32 @@ export class SessionEngine {
       avgLatencyMs: average(this.latencies),
       end: now.toISOString(),
     };
-    const logId = await recordAnswer(this.deps.db, { card, log, session: this.record });
+    const session = this.record;
+    const logId = this.writes.then(() => recordAnswer(this.deps.db, { card, log, session }));
+    this.writes = logId;
     this.history.push({ ...entry, logId });
     this.restoredLatency = undefined;
     this.queue = answer(this.queue, grade, this.rng);
     this.current = null;
     this.advance();
+    // L'état est déjà à jour ; la promesse se résout quand la réponse est enregistrée.
+    await logId;
   }
 
   /** Annule la dernière note : la carte précédente revient, prête à être re-notée. */
   async undo(): Promise<void> {
     const entry = this.history.pop();
     if (!entry) return;
-    await undoAnswer(this.deps.db, {
-      key: entry.key,
-      previous: entry.previous,
-      logId: entry.logId,
-      session: entry.record,
-    });
+    const undone = this.writes.then(async () =>
+      undoAnswer(this.deps.db, {
+        key: entry.key,
+        previous: entry.previous,
+        logId: await entry.logId,
+        session: entry.record,
+      }),
+    );
+    this.writes = undone;
+    await undone;
     if (entry.previous) this.cards.set(entry.key, entry.previous);
     else this.cards.delete(entry.key);
     this.queue = entry.queue;
@@ -313,6 +330,7 @@ export class SessionEngine {
 
   /** Termine la séance (fin normale ou bouton « Terminer »). */
   async finish(): Promise<SessionSummary> {
+    await this.writes;
     this.record = { ...this.record, end: this.now().toISOString() };
     if (this.record.cards > 0) await this.deps.db.sessions.put(this.record);
     const defs = (keys: string[]) =>

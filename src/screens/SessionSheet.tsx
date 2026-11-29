@@ -69,7 +69,7 @@ export function SessionSheet({ settings, module, onClose, onStart }: Props) {
         role="dialog"
         aria-modal="true"
         aria-label="Réglages de séance"
-        className="safe-area mx-auto max-h-[92%] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-50 px-5 pt-3 pb-6 dark:bg-slate-950"
+        className="anim-sheet-in safe-area mx-auto max-h-[92%] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-50 px-5 pt-3 pb-6 dark:bg-slate-950"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="mx-auto mb-2 h-1.5 w-10 rounded-full bg-slate-300 dark:bg-slate-700" />
