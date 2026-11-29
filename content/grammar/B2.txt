@@ -291,7 +291,7 @@ rel: I used to…
 rule: Present perfect simple : résultat ou quantité accomplie (I've written three emails). Present perfect continu : durée ou activité en cours, avec un résultat parfois visible (I've been writing emails all morning).
 trap: Avec un nombre ou une quantité, on utilise le simple : I've read 50 pages (et non I've been reading 50 pages).
 ex: I've painted the kitchen. | J'ai peint la cuisine (c'est fini).
-ex: I've been painting the kitchen. | J'ai repeint la cuisine (d'où la peinture sur moi).
+ex: I've been painting the kitchen. | J'étais en train de peindre la cuisine (d'où la peinture sur moi).
 t: J'ai lu trois livres ce mois-ci. | I've read three books this month.
 t: Ça fait une heure que je cherche mes clés. | I've been looking for my keys for an hour.
 t: Tu as l'air fatigué. Tu as travaillé ? | You look tired. Have you been working?

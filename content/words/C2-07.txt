@@ -46,7 +46,7 @@ parity | noun | parité / égalité | | equality | PAR-i-ty | /ˈperəti/ | trav
 parody | noun | parodie | | spoof | PAR-o-dy | /ˈperədi/ | loisirs | A parody of the film. | Une parodie du film. | | |
 paucity | noun | rareté / insuffisance | soutenu | scarcity | PAU-ci-ty | /ˈpɑːsəti/ | description | A paucity of evidence. | Une insuffisance de preuves. | | |
 penchant | noun | penchant / goût | | liking | PEN-chant | /ˈpentʃənt/ | caractère | A penchant for gambling. | Un penchant pour le jeu. | | |
-penury | noun | pénurie / misère | | poverty | PEN-u-ry | /ˈpenjəri/ | argent | They lived in penury. | Ils vivaient dans la misère. | | ≠ pénurie (= shortage) |
+penury | noun | misère / dénuement | | poverty | PEN-u-ry | /ˈpenjəri/ | argent | They lived in penury. | Ils vivaient dans la misère. | | ≠ pénurie (= shortage) |
 perfidy | noun | perfidie / traîtrise | | treachery | PER-fi-dy | /ˈpɝːfədi/ | caractère | An act of perfidy. | Un acte de traîtrise. | | |
 periphery | noun | périphérie / marge | | edge | pe-RIPH-er-y | /pəˈrɪfɚi/ | ville | On the periphery of the city. | À la périphérie de la ville. | | |
 pinnacle | noun | summum / faîte | | peak | PIN-na-cle | /ˈpɪnəkəl/ | travail | The pinnacle of her career. | Le sommet de sa carrière. | | |
@@ -91,7 +91,7 @@ spate | noun | série / vague | | wave | | /speɪt/ | description | A spate of b
 squalor | noun | misère / saleté sordide | | filth | SQUAL-or | /ˈskwɑːlɚ/ | maison | Living in squalor. | Vivre dans des conditions sordides. | | |
 stalemate | noun | impasse / pat | | deadlock | STALE-mate | /ˈsteɪlmeɪt/ | travail | The talks reached a stalemate. | Les pourparlers ont abouti à une impasse totale. | | |
 stamina | noun | endurance / résistance | | endurance | STAM-i-na | /ˈstæmɪnə/ | sport; santé | Marathon runners need stamina. | Les marathoniens ont besoin d'endurance. | | |
-stupor | noun | stupeur / hébétude | | daze | STU-por | /ˈstuːpɚ/ | santé | A drunken stupor. | Une hébétude d'ivrogne. | | |
+stupor | noun | stupeur / hébétude | | daze | STU-por | /ˈstuːpɚ/ | santé | A drunken stupor. | Une torpeur due à l'alcool. | | |
 subterfuge | noun | subterfuge | | trickery | SUB-ter-fuge | /ˈsʌbtɚfjuːdʒ/ | communication | They used subterfuge. | Ils ont eu recours à un subterfuge. | | |
 succour | noun | secours / aide | soutenu | succor; help | SUC-cour | /ˈsʌkɚ/ | santé | To give succour to the wounded. | Porter secours aux blessés. | | |
 surfeit | noun | excès / surabondance | | excess | SUR-feit | /ˈsɝːfɪt/ | description | A surfeit of food. | Un excès de nourriture. | | |

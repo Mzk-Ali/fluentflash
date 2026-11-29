@@ -6,7 +6,7 @@ s'enliser / s'embourber | get bogged down | phrasal | neu | Don't get bogged dow
 passer de la pommade | butter up | phrasal | inf | He's buttering up the boss. | Il passe de la pommade au patron. | personnes
 piger / saisir | cotton on | phrasal | inf | She finally cottoned on. | Elle a fini par piger. | communication
 ressortir / déterrer | dredge up | phrasal | neu | Why dredge up the past? | Pourquoi ressortir le passé ? | communication
-se débarrasser de quelqu'un avec des excuses | fob off | phrasal | inf | Don't let them fob you off. | Ne te laisse pas mener en bateau. | communication
+se débarrasser de quelqu'un avec des excuses | fob off | phrasal | inf | Don't let them fob you off. | Ne les laisse pas te balader avec des excuses. | communication| | | 
 rappeler / remonter à | hark back to | phrasal | neu | The style harks back to the 1920s. | Le style rappelle les années 1920. | temps
 faire des courbettes | kowtow to | phrasal | inf | He kowtows to his boss. | Il fait des courbettes devant son patron. | personnes
 s'essouffler / s'éteindre | peter out | phrasal | neu | The conversation petered out. | La conversation s'est essoufflée. | communication
@@ -21,47 +21,47 @@ monter de toutes pièces | trump up | phrasal | neu | Trumped-up charges. | Des 
 attiser / préparer en vitesse | whip up | phrasal | neu | He whipped up the crowd. | Il a attisé la foule. | communication
 se dérober à / se défiler | wriggle out of | phrasal | inf | He wriggled out of paying. | Il s'est défilé pour ne pas payer. | caractère
 # — idioms
-Une pomme de discorde. | A bone of contention. | idiom | neu | The budget is a bone of contention. | Le budget est une pomme de discorde. | communication
-Le grain de sable / l'ombre au tableau. | A fly in the ointment. | idiom | neu | The only fly in the ointment is the cost. | La seule ombre au tableau, c'est le coût. | description
-Une fausse piste / un leurre. | A red herring. | idiom | neu | That clue was a red herring. | Cet indice était une fausse piste. | communication
+Une pomme de discorde. | A bone of contention. | idiom | neu | The budget is a bone of contention. | Le budget est une pomme de discorde. | communication| idiome ; en anglais : un os | | 
+Le grain de sable / l'ombre au tableau. | A fly in the ointment. | idiom | neu | The only fly in the ointment is the cost. | La seule ombre au tableau, c'est le coût. | description| idiome ; en anglais : une mouche dans la pommade | | 
+Une fausse piste / un leurre. | A red herring. | idiom | neu | That clue was a red herring. | Cet indice était une fausse piste. | communication| idiome ; en anglais : un hareng rouge | | 
 Une victoire à la Pyrrhus. | A Pyrrhic victory. | idiom | for | It was a Pyrrhic victory. | Ce fut une victoire à la Pyrrhus. | communication
 Un loup déguisé en agneau. | A wolf in sheep's clothing. | idiom | neu | Beware, he's a wolf in sheep's clothing. | Méfie-toi, c'est un loup déguisé en agneau. | caractère
-Avoir un compte à régler. | Have an axe to grind. | idiom | neu | He has an axe to grind with the company. | Il a un compte à régler avec l'entreprise. | émotions
-Inacceptable / dépasser les bornes. | Beyond the pale. | idiom | for | His behaviour was beyond the pale. | Son comportement a dépassé les bornes. | caractère
-Cracher dans la soupe. | Bite the hand that feeds you. | idiom | neu | Don't bite the hand that feeds you. | Ne crache pas dans la soupe. | travail
+Avoir un compte à régler. | Have an axe to grind. | idiom | neu | He has an axe to grind with the company. | Il a un compte à régler avec l'entreprise. | émotions| idiome ; en anglais : une hache à aiguiser | | 
+Inacceptable / dépasser les bornes. | Beyond the pale. | idiom | for | His behaviour was beyond the pale. | Son comportement a dépassé les bornes. | caractère| idiome ; en anglais : au-delà de la palissade | | 
+Cracher dans la soupe. | Bite the hand that feeds you. | idiom | neu | Don't bite the hand that feeds you. | Ne crache pas dans la soupe. | travail| idiome ; en anglais : mordre la main qui nourrit | | 
 Enterrer la hache de guerre. | Bury the hatchet. | idiom | neu | It's time to bury the hatchet. | Il est temps d'enterrer la hache de guerre. | personnes
-Pris la main dans le sac. | Caught red-handed. | idiom | neu | He was caught red-handed. | Il a été pris la main dans le sac. | ville
+Pris la main dans le sac. | Caught red-handed. | idiom | neu | He was caught red-handed. | Il a été pris la main dans le sac. | ville| idiome ; en anglais : les mains rouges | | 
 Éreinter sous couvert d'éloges. | Damn with faint praise. | idiom | for | The review damned it with faint praise. | La critique l'a éreinté sous couvert d'éloges. | communication
 Mettre les points sur les i. | Dot the i's and cross the t's. | idiom | neu | We need to dot the i's and cross the t's. | Il faut régler les derniers détails. | travail
 Tomber dans l'oreille d'un sourd. | Fall on deaf ears. | idiom | neu | My warnings fell on deaf ears. | Mes avertissements sont tombés dans l'oreille d'un sourd. | communication
-S'acharner en vain. | Flog a dead horse. | idiom | inf | Stop flogging a dead horse. | Arrête de t'acharner, c'est perdu d'avance. | communication
-De source sûre. | Straight from the horse's mouth. | idiom | inf | I heard it straight from the horse's mouth. | Je le tiens de source sûre. | communication
-Être aigri / avoir un complexe. | Have a chip on your shoulder. | idiom | inf | He has a chip on his shoulder. | Il est aigri. | caractère
+S'acharner en vain. | Flog a dead horse. | idiom | inf | Stop flogging a dead horse. | Arrête de t'acharner, c'est perdu d'avance. | communication| idiome ; en anglais : fouetter un cheval mort | | 
+De source sûre. | Straight from the horse's mouth. | idiom | inf | I heard it straight from the horse's mouth. | Je le tiens de source sûre. | communication| idiome ; en anglais : de la bouche du cheval | | 
+Être aigri / avoir un complexe. | Have a chip on your shoulder. | idiom | inf | He has a chip on his shoulder. | Il est aigri. | caractère| idiome ; en anglais : un copeau sur l'épaule | | 
 D'un seul coup. | In one fell swoop. | idiom | neu | They sacked everyone in one fell swoop. | Ils ont viré tout le monde d'un seul coup. | temps
 Se faire discret. | Keep a low profile. | idiom | neu | He's keeping a low profile. | Il se fait discret. | caractère
-Casser sa pipe. | Kick the bucket. | idiom | inf | The old man kicked the bucket. | Le vieux a cassé sa pipe. | santé
-Ne pas réveiller le chat qui dort. | Let sleeping dogs lie. | idiom | neu | Let sleeping dogs lie. | Il ne faut pas réveiller le chat qui dort. | communication
-En bloc / avec armes et bagages. | Lock, stock and barrel. | idiom | inf | They sold the business lock, stock and barrel. | Ils ont tout vendu en bloc. | argent
+Casser sa pipe. | Kick the bucket. | idiom | inf | The old man kicked the bucket. | Le vieux a cassé sa pipe. | santé| familier ; en anglais : un coup de pied dans le seau | | 
+Ne pas réveiller le chat qui dort. | Let sleeping dogs lie. | idiom | neu | Let sleeping dogs lie. | Il ne faut pas réveiller le chat qui dort. | communication| proverbe ; en anglais, ce sont des chiens qui dorment | | 
+En bloc / avec armes et bagages. | Lock, stock and barrel. | idiom | inf | They sold the business lock, stock and barrel. | Ils ont tout vendu en bloc. | argent| idiome ; en anglais : platine, crosse et canon | | 
 Ne pas être fait pour. | Not be cut out for. | idiom | inf | I'm not cut out for teaching. | Je ne suis pas fait pour l'enseignement. | travail
-Être envisageable / probable. | Be on the cards. | idiom | inf | A strike is on the cards. | Une grève est à prévoir. | communication
+Être envisageable / probable. | Be on the cards. | idiom | inf | A strike is on the cards. | Une grève est à prévoir. | communication| idiome ; en anglais : dans les cartes | | 
 Une affaire claire et nette. | An open-and-shut case. | idiom | neu | It's an open-and-shut case. | C'est une affaire classée d'avance. | travail
-Se renvoyer la balle. | Pass the buck. | idiom | inf | Stop passing the buck! | Arrête de rejeter la responsabilité sur les autres ! | travail
+Se renvoyer la balle. | Pass the buck. | idiom | inf | Stop passing the buck! | Arrête de rejeter la responsabilité sur les autres ! | travail| idiome ; en anglais : passer le jeton (buck) | | 
 Jouer pour la galerie. | Play to the gallery. | idiom | neu | He's just playing to the gallery. | Il joue pour la galerie. | communication
-Mener quelqu'un en bateau. | Pull the wool over someone's eyes. | idiom | inf | Don't try to pull the wool over my eyes. | N'essaie pas de me mener en bateau. | communication
+Mener quelqu'un en bateau. | Pull the wool over someone's eyes. | idiom | inf | Don't try to pull the wool over my eyes. | N'essaie pas de me mener en bateau. | communication| idiome ; en anglais : la laine sur les yeux | | 
 Se reposer sur ses lauriers. | Rest on your laurels. | idiom | neu | Don't rest on your laurels. | Ne te repose pas sur tes lauriers. | travail
-En règle générale / à vue de nez. | Rule of thumb. | idiom | neu | As a rule of thumb, add a pinch of salt. | En règle générale, ajoute une pincée de sel. | quotidien
-C'est de la jalousie. | Sour grapes. | idiom | inf | His criticism is just sour grapes. | Ses critiques, c'est juste de la jalousie. | émotions
-Voler la vedette / couper l'herbe sous le pied. | Steal someone's thunder. | idiom | neu | She stole my thunder. | Elle m'a coupé l'herbe sous le pied. | travail
+En règle générale / à vue de nez. | Rule of thumb. | idiom | neu | As a rule of thumb, add a pinch of salt. | En règle générale, ajoute une pincée de sel. | quotidien| idiome ; en anglais : la règle du pouce | | 
+C'est de la jalousie. | Sour grapes. | idiom | inf | His criticism is just sour grapes. | Ses critiques, c'est juste de la jalousie. | émotions| idiome ; en anglais : des raisins aigres | | 
+Voler la vedette / couper l'herbe sous le pied. | Steal someone's thunder. | idiom | neu | She stole my thunder. | Elle m'a coupé l'herbe sous le pied. | travail| idiome ; en anglais : voler le tonnerre | | 
 Aller à contre-courant. | Swim against the tide. | idiom | neu | He's always swum against the tide. | Il a toujours été à contre-courant. | caractère
 Prendre le taureau par les cornes. | Take the bull by the horns. | idiom | neu | Take the bull by the horns and call him. | Prends le taureau par les cornes et appelle-le. | caractère
-Le débat n'est pas tranché. | The jury is still out. | idiom | neu | The jury is still out on that. | La question n'est pas encore tranchée. | communication
-Les carottes sont cuites. | The writing is on the wall. | idiom | neu | The writing is on the wall for the company. | Pour l'entreprise, les carottes sont cuites. | communication
-Jeter toute prudence aux orties. | Throw caution to the wind. | idiom | neu | She threw caution to the wind. | Elle a jeté toute prudence aux orties. | caractère
+Le débat n'est pas tranché. | The jury is still out. | idiom | neu | The jury is still out on that. | La question n'est pas encore tranchée. | communication| idiome ; en anglais : le jury délibère encore | | 
+Les carottes sont cuites. | The writing is on the wall. | idiom | neu | The writing is on the wall for the company. | Pour l'entreprise, les carottes sont cuites. | communication| idiome ; en anglais : l'écriture sur le mur | | 
+Jeter toute prudence aux orties. | Throw caution to the wind. | idiom | neu | She threw caution to the wind. | Elle a jeté toute prudence aux orties. | caractère| idiome ; en anglais : au vent | | 
 Par-dessus le marché. | To boot. | idiom | inf | He's rich, and handsome to boot. | Il est riche, et beau par-dessus le marché. | communication
-Rentrer dans le rang. | Toe the line. | idiom | neu | You'll have to toe the line. | Il faudra rentrer dans le rang. | travail
+Rentrer dans le rang. | Toe the line. | idiom | neu | You'll have to toe the line. | Il faudra rentrer dans le rang. | travail| idiome ; en anglais : l'orteil sur la ligne | | 
 Incertain / sur le fil. | Touch and go. | idiom | inf | It was touch and go for a while. | Ça a été tangent pendant un moment. | santé
-Tourner la page / repartir sur de bonnes bases. | Turn over a new leaf. | idiom | neu | I'm going to turn over a new leaf. | Je vais repartir sur de bonnes bases. | caractère
-Sans fard / avec ses défauts. | Warts and all. | idiom | inf | She loves him, warts and all. | Elle l'aime tel qu'il est. | personnes
+Tourner la page / repartir sur de bonnes bases. | Turn over a new leaf. | idiom | neu | I'm going to turn over a new leaf. | Je vais repartir sur de bonnes bases. | caractère| idiome ; en anglais : une nouvelle feuille | | 
+Sans fard / avec ses défauts. | Warts and all. | idiom | inf | She loves him, warts and all. | Elle l'aime tel qu'il est. | personnes| idiome ; en anglais : verrues comprises | | 
 S'en laver les mains. | Wash your hands of. | idiom | neu | I wash my hands of the whole affair. | Je m'en lave les mains. | communication
 En retenant son souffle. | With bated breath. | idiom | neu | We waited with bated breath. | Nous avons attendu en retenant notre souffle. | émotions
 Un baptême du feu. | A baptism of fire. | idiom | neu | Her first day was a baptism of fire. | Son premier jour a été un baptême du feu. | travail

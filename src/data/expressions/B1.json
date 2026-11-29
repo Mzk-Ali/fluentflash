@@ -919,7 +919,7 @@
     "level": "B1",
     "type": "expression",
     "kind": "phrasal",
-    "fr": "rattraper / se retrouver",
+    "fr": "prendre des nouvelles / rattraper son retard",
     "frHint": null,
     "en": [
       "catch up"
@@ -1618,7 +1618,7 @@
     "level": "B1",
     "type": "expression",
     "kind": "collocation",
-    "fr": "porter plainte / se plaindre",
+    "fr": "faire une réclamation / se plaindre",
     "frHint": null,
     "en": [
       "make a complaint"
@@ -2772,14 +2772,14 @@
     "level": "B1",
     "type": "expression",
     "kind": "expression",
-    "fr": "C'est justement le problème.",
+    "fr": "C'est justement le but.",
     "frHint": null,
     "en": [
       "That's the point."
     ],
     "register": "neutral",
-    "exampleEn": "It's expensive? That's the point!",
-    "exampleFr": "C'est cher ? C'est bien ça le problème !",
+    "exampleEn": "It's hard? That's the point!",
+    "exampleFr": "C'est difficile ? C'est justement le but !",
     "themes": [
       "communication"
     ],
@@ -3090,7 +3090,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Merde ! / Bonne chance !",
-    "frHint": "avant un spectacle",
+    "frHint": "avant un spectacle ; en anglais : « casse-toi une jambe »",
     "en": [
       "Break a leg!"
     ],
@@ -3111,7 +3111,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être aux anges.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : sur la lune",
     "en": [
       "Be over the moon."
     ],
@@ -3132,7 +3132,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être patraque.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : sous le temps (la météo)",
     "en": [
       "Be under the weather."
     ],
@@ -3153,7 +3153,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Coûter les yeux de la tête.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : un bras et une jambe",
     "en": [
       "Cost an arm and a leg."
     ],
@@ -3174,7 +3174,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Tous les trente-six du mois.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une lune bleue",
     "en": [
       "Once in a blue moon."
     ],
@@ -3195,7 +3195,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Prendre la route.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : frapper la route",
     "en": [
       "Hit the road."
     ],
@@ -3216,7 +3216,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Arrêter pour aujourd'hui.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : appeler ça une journée",
     "en": [
       "Call it a day."
     ],
@@ -3237,13 +3237,13 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Prendre le coup de main.",
-    "frHint": null,
+    "frHint": "idiome avec « hang »",
     "en": [
       "Get the hang of it."
     ],
     "register": "informal",
     "exampleEn": "Skiing is hard, but you'll get the hang of it.",
-    "exampleFr": "Le ski c'est dur, mais tu vas prendre le coup.",
+    "exampleFr": "Le ski, c'est dur, mais tu vas prendre le coup de main.",
     "themes": [
       "loisirs"
     ],
@@ -3300,7 +3300,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Vendre la mèche.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : renverser les haricots",
     "en": [
       "Spill the beans."
     ],
@@ -3321,7 +3321,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Ne pas fermer l'œil.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : pas un clin d'œil",
     "en": [
       "Not sleep a wink."
     ],
@@ -3342,7 +3342,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Il pleut des cordes.",
-    "frHint": null,
+    "frHint": "en anglais : ça verse, ou des chats et des chiens",
     "en": [
       "It's pouring.",
       "It's raining cats and dogs."
@@ -3386,7 +3386,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Avoir le trac.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : des papillons dans le ventre",
     "en": [
       "Have butterflies in your stomach."
     ],
@@ -3449,7 +3449,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Faire d'une pierre deux coups.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : tuer deux oiseaux",
     "en": [
       "Kill two birds with one stone."
     ],
@@ -3491,7 +3491,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Avoir un poil dans la main.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : paresseux jusqu'à l'os",
     "en": [
       "Be bone idle."
     ],
@@ -3533,7 +3533,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Mettre son grain de sel.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : ses deux centimes",
     "en": [
       "Put your two cents in."
     ],

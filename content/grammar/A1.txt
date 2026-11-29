@@ -165,7 +165,7 @@ rel: Where is…?
 
 ## La place de l'adjectif
 rule: L'adjectif se place avant le nom et ne s'accorde jamais : a red car, two red cars.
-trap: « une voiture rouge » = a red car (pas a car red). « des amis anciens » = old friends (pas olds friends).
+trap: « une voiture rouge » = a red car (pas a car red). « de vieux amis » = old friends (pas olds friends).
 ex: She has a big house. | Elle a une grande maison.
 ex: I like old films. | J'aime les vieux films.
 t: Une robe bleue. | A blue dress.

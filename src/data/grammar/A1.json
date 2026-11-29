@@ -894,7 +894,7 @@
     "type": "grammar",
     "title": "La place de l'adjectif",
     "rule": "L'adjectif se place avant le nom et ne s'accorde jamais : a red car, two red cars.",
-    "frTrap": "« une voiture rouge » = a red car (pas a car red). « des amis anciens » = old friends (pas olds friends).",
+    "frTrap": "« une voiture rouge » = a red car (pas a car red). « de vieux amis » = old friends (pas olds friends).",
     "examples": [
       {
         "en": "She has a big house.",

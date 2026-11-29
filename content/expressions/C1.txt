@@ -65,9 +65,9 @@ se donner beaucoup de mal | go to great lengths | colloc | neu | She went to gre
 préparer le terrain | lay the groundwork | colloc | neu | This lays the groundwork for future talks. | Cela prépare le terrain pour les futures négociations. | travail
 se faire pardonner / réparer ses torts | make amends | colloc | neu | He tried to make amends. | Il a essayé de se faire pardonner. | personnes
 progresser / avancer | make headway | colloc | neu | We're making headway. | Nous avançons. | travail
-faire semblant d'adhérer | pay lip service to | colloc | neu | They pay lip service to equality. | Ils ne défendent l'égalité qu'en paroles. | communication
+faire semblant d'adhérer | pay lip service to | colloc | neu | They pay lip service to equality. | Ils ne défendent l'égalité qu'en paroles. | communication| en anglais : un service des lèvres | | 
 jouer un rôle clé | play a key role;play a pivotal role | colloc | neu | She played a key role in the deal. | Elle a joué un rôle clé dans l'accord. | travail
-faire sa part | pull your weight | colloc | inf | Everyone must pull their weight. | Chacun doit faire sa part. | travail
+faire sa part | pull your weight | colloc | inf | Everyone must pull their weight. | Chacun doit faire sa part. | travail| en anglais : tirer son poids | | 
 placer la barre plus haut | raise the bar | colloc | neu | This phone raises the bar. | Ce téléphone place la barre plus haut. | travail
 suivre son cours | run its course | colloc | neu | Let the illness run its course. | Laisse la maladie suivre son cours. | santé
 créer un précédent | set a precedent | colloc | neu | It would set a dangerous precedent. | Cela créerait un dangereux précédent. | travail
@@ -91,7 +91,7 @@ En ce qui concerne… | With regard to…;Regarding… | expr | for | With regar
 Quoi qu'il en soit, | Be that as it may, | expr | for | Be that as it may, we must decide. | Quoi qu'il en soit, nous devons décider. | communication
 C'est le moins qu'on puisse dire. | To put it mildly. | expr | neu | He was annoyed, to put it mildly. | Il était agacé, c'est le moins qu'on puisse dire. | communication
 Pratiquement / À toutes fins utiles | To all intents and purposes | expr | for | To all intents and purposes, it's over. | Pratiquement, c'est terminé. | communication
-Sans parler de… | Not to mention…;Let alone… | expr | neu | It's expensive, not to mention ugly. | C'est cher, sans parler de la laideur. | communication
+Sans parler de… | Not to mention…;Let alone… | expr | neu | It's expensive, not to mention ugly. | C'est cher, sans parler du fait que c'est moche. | communication| | | 
 En règle générale, | As a rule, | expr | neu | As a rule, I don't eat meat. | En règle générale, je ne mange pas de viande. | communication
 Pour ce que ça vaut, | For what it's worth, | expr | neu | For what it's worth, I think you're right. | Pour ce que ça vaut, je pense que tu as raison. | communication
 À première vue, | On the face of it, | expr | neu | On the face of it, it looks easy. | À première vue, ça a l'air facile. | communication
@@ -102,45 +102,45 @@ Le problème, c'est que… | The thing is,… | expr | inf | The thing is, I can
 Retiens bien ce que je te dis. | Mark my words. | expr | inf | Mark my words, he'll regret it. | Crois-moi, il le regrettera. | communication
 Dans le grand ordre des choses, | In the grand scheme of things, | expr | neu | In the grand scheme of things, it doesn't matter. | À l'échelle des choses, ça n'a pas d'importance. | communication
 # — idioms
-Très loin de… / Rien à voir avec… | A far cry from | idiom | neu | It's a far cry from what we expected. | C'est très loin de ce que nous attendions. | description
+Très loin de… / Rien à voir avec… | A far cry from | idiom | neu | It's a far cry from what we expected. | C'est très loin de ce que nous attendions. | description| idiome ; en anglais : un cri lointain | | 
 Une arme à double tranchant. | A double-edged sword. | idiom | neu | Fame is a double-edged sword. | La célébrité est une arme à double tranchant. | communication
-Des règles du jeu équitables. | A level playing field. | idiom | neu | We want a level playing field. | Nous voulons les mêmes règles pour tous. | travail
-Un pari risqué / peu de chances. | A long shot. | idiom | inf | It's a long shot, but try it. | C'est peu probable, mais essaie. | quotidien
+Des règles du jeu équitables. | A level playing field. | idiom | neu | We want a level playing field. | Nous voulons les mêmes règles pour tous. | travail| idiome ; en anglais : un terrain de jeu plat | | 
+Un pari risqué / peu de chances. | A long shot. | idiom | inf | It's a long shot, but try it. | C'est peu probable, mais essaie. | quotidien| idiome ; en anglais : un tir de loin | | 
 Une pente glissante. | A slippery slope. | idiom | neu | It's a slippery slope. | C'est une pente glissante. | communication
-En avance sur son temps. | Ahead of the curve. | idiom | neu | The company is ahead of the curve. | L'entreprise a une longueur d'avance. | travail
-Au pied levé / Sans hésiter. | At the drop of a hat. | idiom | inf | He'd travel at the drop of a hat. | Il partirait en voyage sans hésiter. | quotidien
+En avance sur son temps. | Ahead of the curve. | idiom | neu | The company is ahead of the curve. | L'entreprise a une longueur d'avance. | travail| idiome ; en anglais : devant la courbe | | 
+Au pied levé / Sans hésiter. | At the drop of a hat. | idiom | inf | He'd travel at the drop of a hat. | Il partirait en voyage sans hésiter. | quotidien| idiome ; en anglais : la chute d'un chapeau | | 
 Retour à la case départ. | Back to square one. | idiom | inf | The plan failed, so it's back to square one. | Le plan a échoué, retour à la case départ. | quotidien
-Se tromper de cible. | Bark up the wrong tree. | idiom | inf | If you think I did it, you're barking up the wrong tree. | Si tu crois que c'est moi, tu te trompes de cible. | communication
-Se plier en quatre. | Bend over backwards. | idiom | inf | They bent over backwards to help us. | Ils se sont pliés en quatre pour nous aider. | caractère
-Serrer les dents. | Bite the bullet. | idiom | inf | I bit the bullet and called him. | J'ai pris mon courage à deux mains et je l'ai appelé. | émotions
-Faire la loi / Mener la danse. | Call the shots. | idiom | inf | Who calls the shots here? | Qui commande ici ? | travail
+Se tromper de cible. | Bark up the wrong tree. | idiom | inf | If you think I did it, you're barking up the wrong tree. | Si tu crois que c'est moi, tu te trompes de cible. | communication| idiome ; en anglais : aboyer au pied du mauvais arbre | | 
+Se plier en quatre. | Bend over backwards. | idiom | inf | They bent over backwards to help us. | Ils se sont pliés en quatre pour nous aider. | caractère| idiome ; en anglais : se plier en arrière | | 
+Serrer les dents. | Bite the bullet. | idiom | inf | I bit the bullet and called him. | J'ai pris mon courage à deux mains et je l'ai appelé. | émotions| idiome ; en anglais : mordre la balle | | 
+Faire la loi / Mener la danse. | Call the shots. | idiom | inf | Who calls the shots here? | Qui commande ici ? | travail| idiome ; en anglais : décider des tirs | | 
 Boucler la boucle. | Come full circle. | idiom | neu | My career has come full circle. | Ma carrière a bouclé la boucle. | temps
-Aller droit au but. | Cut to the chase. | idiom | inf | Let's cut to the chase. | Allons droit au but. | communication
+Aller droit au but. | Cut to the chase. | idiom | inf | Let's cut to the chase. | Allons droit au but. | communication| idiome ; en anglais : couper jusqu'à la poursuite | | 
 Se faire l'avocat du diable. | Play devil's advocate. | idiom | neu | Let me play devil's advocate. | Laissez-moi me faire l'avocat du diable. | communication
-Faire une bourde / Laisser tomber. | Drop the ball. | idiom | inf | Someone dropped the ball. | Quelqu'un a fait une boulette. | travail
-Lancer les choses. | Get the ball rolling. | idiom | inf | Let's get the ball rolling. | Lançons les choses. | travail
-Être opérationnel tout de suite. | Hit the ground running. | idiom | inf | The new manager hit the ground running. | La nouvelle responsable a été opérationnelle tout de suite. | travail
-In extremis / Juste à temps. | In the nick of time. | idiom | inf | We arrived in the nick of time. | Nous sommes arrivés juste à temps. | temps
-Agir prématurément. | Jump the gun. | idiom | inf | Let's not jump the gun. | Ne nous précipitons pas. | temps
-Apprendre les ficelles. | Learn the ropes. | idiom | inf | It takes time to learn the ropes. | Il faut du temps pour apprendre les ficelles du métier. | travail
-Remuer ciel et terre. | Leave no stone unturned. | idiom | neu | Police left no stone unturned. | La police a remué ciel et terre. | travail
-S'en mettre plein les poches. | Make a killing. | idiom | inf | They made a killing on the stock market. | Ils se sont fait un fric fou en Bourse. | argent
-Changer les règles en cours de route. | Move the goalposts. | idiom | inf | They keep moving the goalposts. | Ils n'arrêtent pas de changer les règles. | travail
-Étouffer dans l'œuf. | Nip it in the bud. | idiom | inf | We must nip this in the bud. | Il faut étouffer ça dans l'œuf. | quotidien
+Faire une bourde / Laisser tomber. | Drop the ball. | idiom | inf | Someone dropped the ball. | Quelqu'un a fait une boulette. | travail| idiome ; en anglais : lâcher la balle | | 
+Lancer les choses. | Get the ball rolling. | idiom | inf | Let's get the ball rolling. | Lançons les choses. | travail| idiome ; en anglais : faire rouler la balle | | 
+Être opérationnel tout de suite. | Hit the ground running. | idiom | inf | The new manager hit the ground running. | La nouvelle responsable a été opérationnelle tout de suite. | travail| idiome ; en anglais : toucher le sol en courant | | 
+In extremis / Juste à temps. | In the nick of time. | idiom | inf | We arrived in the nick of time. | Nous sommes arrivés juste à temps. | temps| idiome ; en anglais : l'entaille du temps | | 
+Agir prématurément. | Jump the gun. | idiom | inf | Let's not jump the gun. | Ne nous précipitons pas. | temps| idiome ; en anglais : partir avant le coup de pistolet | | 
+Apprendre les ficelles. | Learn the ropes. | idiom | inf | It takes time to learn the ropes. | Il faut du temps pour apprendre les ficelles du métier. | travail| idiome ; en anglais : les cordes | | 
+Remuer ciel et terre. | Leave no stone unturned. | idiom | neu | Police left no stone unturned. | La police a remué ciel et terre. | travail| idiome ; en anglais : ne laisser aucune pierre sans la retourner | | 
+S'en mettre plein les poches. | Make a killing. | idiom | inf | They made a killing on the stock market. | Ils se sont fait un fric fou en Bourse. | argent| idiome ; en anglais : faire un massacre | | 
+Changer les règles en cours de route. | Move the goalposts. | idiom | inf | They keep moving the goalposts. | Ils n'arrêtent pas de changer les règles. | travail| idiome ; en anglais : déplacer les poteaux de but | | 
+Étouffer dans l'œuf. | Nip it in the bud. | idiom | inf | We must nip this in the bud. | Il faut étouffer ça dans l'œuf. | quotidien| idiome ; en anglais : pincer le bourgeon | | 
 Comme ça, de tête. | Off the top of my head. | idiom | inf | Off the top of my head, I'd say fifty. | Comme ça, de tête, je dirais cinquante. | communication
-Être sur la corde raide. | Be on thin ice. | idiom | inf | You're on thin ice. | Tu es sur la corde raide. | communication
-Rien d'inhabituel / Le lot habituel. | Par for the course. | idiom | neu | Delays are par for the course. | Les retards, c'est habituel. | quotidien
+Être sur la corde raide. | Be on thin ice. | idiom | inf | You're on thin ice. | Tu es sur la corde raide. | communication| idiome ; en anglais : sur la glace mince | | 
+Rien d'inhabituel / Le lot habituel. | Par for the course. | idiom | neu | Delays are par for the course. | Les retards, c'est habituel. | quotidien| idiome ; en anglais : le par du parcours (golf) | | 
 Mettre tous ses œufs dans le même panier. | Put all your eggs in one basket. | idiom | neu | Don't put all your eggs in one basket. | Ne mets pas tous tes œufs dans le même panier. | argent
 Lire entre les lignes. | Read between the lines. | idiom | neu | You have to read between the lines. | Il faut lire entre les lignes. | communication
-Faire des vagues. | Rock the boat. | idiom | inf | Don't rock the boat. | Ne fais pas de vagues. | travail
-Ordinaire / Quelconque. | Run-of-the-mill. | idiom | neu | It's a run-of-the-mill hotel. | C'est un hôtel quelconque. | description
-Le sujet que tout le monde évite. | The elephant in the room. | idiom | neu | Let's talk about the elephant in the room. | Parlons du sujet qui fâche. | communication
+Faire des vagues. | Rock the boat. | idiom | inf | Don't rock the boat. | Ne fais pas de vagues. | travail| idiome ; en anglais : secouer le bateau | | 
+Ordinaire / Quelconque. | Run-of-the-mill. | idiom | neu | It's a run-of-the-mill hotel. | C'est un hôtel quelconque. | description| idiome ; en anglais : tout droit sorti du moulin | | 
+Le sujet que tout le monde évite. | The elephant in the room. | idiom | neu | Let's talk about the elephant in the room. | Parlons du sujet qui fâche. | communication| idiome ; en anglais : l'éléphant dans la pièce | | 
 La partie émergée de l'iceberg. | The tip of the iceberg. | idiom | neu | This is just the tip of the iceberg. | Ce n'est que la partie émergée de l'iceberg. | communication
-Sortir des sentiers battus. | Think outside the box. | idiom | neu | We need to think outside the box. | Il faut sortir des sentiers battus. | travail
+Sortir des sentiers battus. | Think outside the box. | idiom | neu | We need to think outside the box. | Il faut sortir des sentiers battus. | travail| idiome ; en anglais : penser hors de la boîte | | 
 Pour faire court. | To cut a long story short. | idiom | inf | To cut a long story short, we got married. | Pour faire court, on s'est mariés. | communication
-Une lutte difficile. | An uphill battle;An uphill struggle. | idiom | neu | It's an uphill battle. | C'est une bataille difficile. | travail
+Une lutte difficile. | An uphill battle;An uphill struggle. | idiom | neu | It's an uphill battle. | C'est une bataille difficile. | travail| idiome ; en anglais : une bataille en montée | | 
 Le bouche-à-oreille. | Word of mouth. | idiom | neu | The restaurant grew by word of mouth. | Le restaurant s'est fait connaître par le bouche-à-oreille. | communication
-Ouvrir la boîte de Pandore. | Open a can of worms. | idiom | inf | That question opens a can of worms. | Cette question ouvre la boîte de Pandore. | communication
-Garder ses distances. | Keep someone at arm's length. | idiom | neu | She keeps people at arm's length. | Elle garde les gens à distance. | personnes
+Ouvrir la boîte de Pandore. | Open a can of worms. | idiom | inf | That question opens a can of worms. | Cette question ouvre la boîte de Pandore. | communication| idiome ; en anglais : une boîte de vers | | 
+Garder ses distances. | Keep someone at arm's length. | idiom | neu | She keeps people at arm's length. | Elle garde les gens à distance. | personnes| idiome ; en anglais : à longueur de bras | | 
 Un point discutable / sans intérêt. | A moot point. | idiom | for | Whether he knew is a moot point. | Savoir s'il était au courant n'a plus d'importance. | communication
-Couper la poire en deux. | Meet halfway. | idiom | neu | Let's meet halfway on the price. | Coupons la poire en deux sur le prix. | argent
+Couper la poire en deux. | Meet halfway. | idiom | neu | Let's meet halfway on the price. | Coupons la poire en deux sur le prix. | argent| idiome ; en anglais : se retrouver à mi-chemin | | 

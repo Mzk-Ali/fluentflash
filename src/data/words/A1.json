@@ -10606,8 +10606,8 @@
     "level": "A1",
     "type": "word",
     "pos": "noun",
-    "fr": "carte",
-    "frHint": "géographique",
+    "fr": "carte / plan",
+    "frHint": "géographique, d'une ville",
     "en": [
       "map"
     ],

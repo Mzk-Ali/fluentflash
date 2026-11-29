@@ -338,7 +338,7 @@ rel: I wish I…
 rule: had better ('d better) + base verbale : conseil fort. would rather ('d rather) + base verbale : préférence. Les deux sans to.
 trap: Le 'd ne veut pas dire would dans 'd better : c'est had. Négation : 'd better not, 'd rather not.
 ex: You'd better hurry. | Tu ferais mieux de te dépêcher.
-ex: I'd rather stay here. | Je préfère rester ici.
+ex: I'd rather stay here. | Je préférerais rester ici.
 t: Tu ferais mieux de prendre un parapluie. | You'd better take an umbrella.
 t: Je préférerais ne pas y aller. | I'd rather not go.
 t: On ferait mieux de rentrer. | We'd better go home.;We'd better go back.

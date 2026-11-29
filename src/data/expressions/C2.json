@@ -117,7 +117,7 @@
     ],
     "register": "informal",
     "exampleEn": "Don't let them fob you off.",
-    "exampleFr": "Ne te laisse pas mener en bateau.",
+    "exampleFr": "Ne les laisse pas te balader avec des excuses.",
     "themes": [
       "communication"
     ],
@@ -406,7 +406,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Une pomme de discorde.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : un os",
     "en": [
       "A bone of contention."
     ],
@@ -427,7 +427,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Le grain de sable / l'ombre au tableau.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une mouche dans la pommade",
     "en": [
       "A fly in the ointment."
     ],
@@ -448,7 +448,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Une fausse piste / un leurre.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : un hareng rouge",
     "en": [
       "A red herring."
     ],
@@ -511,7 +511,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Avoir un compte à régler.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une hache à aiguiser",
     "en": [
       "Have an axe to grind."
     ],
@@ -532,7 +532,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Inacceptable / dépasser les bornes.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : au-delà de la palissade",
     "en": [
       "Beyond the pale."
     ],
@@ -553,7 +553,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Cracher dans la soupe.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : mordre la main qui nourrit",
     "en": [
       "Bite the hand that feeds you."
     ],
@@ -595,7 +595,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Pris la main dans le sac.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : les mains rouges",
     "en": [
       "Caught red-handed."
     ],
@@ -679,7 +679,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "S'acharner en vain.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : fouetter un cheval mort",
     "en": [
       "Flog a dead horse."
     ],
@@ -700,7 +700,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "De source sûre.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : de la bouche du cheval",
     "en": [
       "Straight from the horse's mouth."
     ],
@@ -721,7 +721,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être aigri / avoir un complexe.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : un copeau sur l'épaule",
     "en": [
       "Have a chip on your shoulder."
     ],
@@ -784,7 +784,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Casser sa pipe.",
-    "frHint": null,
+    "frHint": "familier ; en anglais : un coup de pied dans le seau",
     "en": [
       "Kick the bucket."
     ],
@@ -805,7 +805,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Ne pas réveiller le chat qui dort.",
-    "frHint": null,
+    "frHint": "proverbe ; en anglais, ce sont des chiens qui dorment",
     "en": [
       "Let sleeping dogs lie."
     ],
@@ -826,7 +826,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "En bloc / avec armes et bagages.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : platine, crosse et canon",
     "en": [
       "Lock, stock and barrel."
     ],
@@ -868,7 +868,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être envisageable / probable.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : dans les cartes",
     "en": [
       "Be on the cards."
     ],
@@ -910,7 +910,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Se renvoyer la balle.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : passer le jeton (buck)",
     "en": [
       "Pass the buck."
     ],
@@ -952,7 +952,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Mener quelqu'un en bateau.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : la laine sur les yeux",
     "en": [
       "Pull the wool over someone's eyes."
     ],
@@ -994,7 +994,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "En règle générale / à vue de nez.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : la règle du pouce",
     "en": [
       "Rule of thumb."
     ],
@@ -1015,7 +1015,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "C'est de la jalousie.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : des raisins aigres",
     "en": [
       "Sour grapes."
     ],
@@ -1036,7 +1036,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Voler la vedette / couper l'herbe sous le pied.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : voler le tonnerre",
     "en": [
       "Steal someone's thunder."
     ],
@@ -1099,7 +1099,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Le débat n'est pas tranché.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : le jury délibère encore",
     "en": [
       "The jury is still out."
     ],
@@ -1120,7 +1120,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Les carottes sont cuites.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : l'écriture sur le mur",
     "en": [
       "The writing is on the wall."
     ],
@@ -1141,7 +1141,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Jeter toute prudence aux orties.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : au vent",
     "en": [
       "Throw caution to the wind."
     ],
@@ -1183,7 +1183,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Rentrer dans le rang.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : l'orteil sur la ligne",
     "en": [
       "Toe the line."
     ],
@@ -1225,7 +1225,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Tourner la page / repartir sur de bonnes bases.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une nouvelle feuille",
     "en": [
       "Turn over a new leaf."
     ],
@@ -1246,7 +1246,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Sans fard / avec ses défauts.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : verrues comprises",
     "en": [
       "Warts and all."
     ],

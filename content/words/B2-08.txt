@@ -29,7 +29,7 @@ confusion | noun | confusion | | | con-FU-sion | /kənˈfjuːʒən/ | émotions 
 contempt | noun | mépris | | | con-TEMPT | /kənˈtempt/ | émotions | He looked at me with contempt. | Il m'a regardé avec mépris. | | |
 craving | noun | envie irrésistible | | | CRAV-ing | /ˈkreɪvɪŋ/ | nourriture; émotions | I have a craving for chocolate. | J'ai une envie folle de chocolat. | | |
 cruelty | noun | cruauté | | | CRU-el-ty | /ˈkruːəlti/ | caractère | We fight against cruelty to animals. | Nous luttons contre la cruauté envers les animaux. | | |
-curiosity | noun | curiosité | | | cu-ri-OS-i-ty | /ˌkjʊriˈɑːsəti/ | caractère | Curiosity killed the cat. | La curiosité est un vilain défaut. | | |
+curiosity | noun | curiosité | | | cu-ri-OS-i-ty | /ˌkjʊriˈɑːsəti/ | caractère | I asked out of curiosity. | J'ai demandé par curiosité. | | |
 delight | noun | plaisir / joie | | joy | de-LIGHT | /dɪˈlaɪt/ | émotions | To my delight, she said yes. | À ma grande joie, elle a dit oui. | | |
 despair | noun | désespoir | | | de-SPAIR | /dɪˈsper/ | émotions | He was in despair. | Il était au désespoir. | | |
 devotion | noun | dévouement | | dedication | de-VO-tion | /dɪˈvoʊʃən/ | caractère | Her devotion to her work is amazing. | Son dévouement au travail est incroyable. | | |
@@ -71,7 +71,7 @@ obsession | noun | obsession | | | ob-SES-sion | /əbˈseʃən/ | émotions | Fo
 offspring | noun | progéniture / descendance | | children | OFF-spring | /ˈɑːfsprɪŋ/ | famille; animaux | Animals protect their offspring. | Les animaux protègent leurs petits. | | |
 optimism | noun | optimisme | | | OP-ti-mi-sm | /ˈɑːptɪmɪzəm/ | caractère | There's reason for optimism. | Il y a des raisons d'être optimiste. | | |
 outrage | noun | indignation / scandale | | anger | OUT-rage | /ˈaʊtreɪdʒ/ | émotions | The decision caused public outrage. | La décision a provoqué l'indignation générale. | | ≠ outrage (= insult) |
-panic | noun | panique | | | PAN-ic | /ˈpænɪk/ | émotions | Don't panic! There's no need for panic. | Pas de panique ! | | |
+panic | noun | panique | | | PAN-ic | /ˈpænɪk/ | émotions | Don't panic! There's no need for panic. | Ne panique pas ! Il n'y a pas de quoi paniquer. | | |
 peer | noun | pair / camarade | du même âge | | | /pɪr/ | personnes; école | Teenagers feel pressure from their peers. | Les ados subissent la pression de leurs camarades. | | |
 persistence | noun | persévérance / persistance | | perseverance | per-SIST-ence | /pɚˈsɪstəns/ | caractère | Success takes persistence. | Le succès demande de la persévérance. | | |
 pessimism | noun | pessimisme | | | PES-si-mi-sm | /ˈpesəmɪzəm/ | caractère | There's a mood of pessimism. | Il règne un climat de pessimisme. | | |

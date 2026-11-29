@@ -3670,8 +3670,8 @@
     ],
     "enHint": null,
     "enAlt": [],
-    "exampleEn": "Bend your knees.",
-    "exampleFr": "Plie les genoux.",
+    "exampleEn": "Bend down and pick it up.",
+    "exampleFr": "Penche-toi et ramasse-le.",
     "themes": [
       "corps"
     ],
@@ -11440,8 +11440,8 @@
     ],
     "enHint": null,
     "enAlt": [],
-    "exampleEn": "The car has a flat wheel.",
-    "exampleFr": "La voiture a une roue crevée.",
+    "exampleEn": "A bike has two wheels.",
+    "exampleFr": "Un vélo a deux roues.",
     "themes": [
       "transports"
     ],

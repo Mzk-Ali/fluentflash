@@ -121,7 +121,7 @@ shoot | verb | tirer | avec une arme | | | /ʃuːt/ | quotidien | Don't shoot! |
 sink | verb | couler | dans l'eau | | | /sɪŋk/ | nature | The boat sank in the storm. | Le bateau a coulé pendant la tempête. | | |
 float | verb | flotter | | | | /floʊt/ | nature | Wood floats on water. | Le bois flotte sur l'eau. | | |
 fold | verb | plier | | | | /foʊld/ | maison | Fold your clothes. | Plie tes vêtements. | | |
-bend | verb | se pencher / courber | | | | /bend/ | corps | Bend your knees. | Plie les genoux. | | |
+bend | verb | se pencher / courber | | | | /bend/ | corps | Bend down and pick it up. | Penche-toi et ramasse-le. | | |
 tear | verb | déchirer | | rip | | /ter/ | quotidien | I tore my jeans. | J'ai déchiré mon jean. | | |
 bite | verb | mordre | | | | /baɪt/ | animaux | Does your dog bite? | Ton chien mord ? | | |
 blow | verb | souffler | | | | /bloʊ/ | météo | Blow out the candles! | Souffle les bougies ! | | |

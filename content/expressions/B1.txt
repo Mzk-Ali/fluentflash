@@ -44,7 +44,7 @@ gronder / passer un savon | tell off | phrasal | inf | The teacher told him off.
 travailler sur | work on | phrasal | neu | I'm working on a new project. | Je travaille sur un nouveau projet. | travail
 éteindre | put out | phrasal | neu | Firefighters put out the fire. | Les pompiers ont éteint l'incendie. | maison | un feu
 rompre / se séparer | break up;split up | phrasal | neu | They broke up last month. | Ils se sont séparés le mois dernier. | personnes | un couple
-rattraper / se retrouver | catch up | phrasal | inf | Let's meet and catch up. | Voyons-nous pour prendre des nouvelles. | personnes
+prendre des nouvelles / rattraper son retard | catch up | phrasal | inf | Let's meet and catch up. | Voyons-nous pour prendre des nouvelles. | personnes| | | 
 remonter le moral | cheer up | phrasal | neu | Cheer up! It's not that bad. | Courage ! Ce n'est pas si grave. | émotions
 compter sur | count on;rely on | phrasal | neu | You can count on me. | Tu peux compter sur moi. | personnes
 se passer de | do without | phrasal | neu | I can't do without coffee. | Je ne peux pas me passer de café. | quotidien
@@ -78,7 +78,7 @@ faire des progrès | make progress | colloc | neu | You're making real progress.
 faire un effort | make an effort | colloc | neu | Please make an effort. | Fais un effort, s'il te plaît. | caractère
 avoir du sens | make sense | colloc | neu | That doesn't make sense. | Ça n'a pas de sens. | communication
 faire une différence | make a difference | colloc | neu | Every little gesture makes a difference. | Chaque petit geste compte. | quotidien
-porter plainte / se plaindre | make a complaint | colloc | for | I'd like to make a complaint. | J'aimerais faire une réclamation. | shopping
+faire une réclamation / se plaindre | make a complaint | colloc | for | I'd like to make a complaint. | J'aimerais faire une réclamation. | shopping| | | 
 prendre rendez-vous | make an appointment;book an appointment | colloc | neu | I need to make an appointment with the dentist. | Je dois prendre rendez-vous chez le dentiste. | santé
 rendre service | do someone a favour;do a favour | colloc | neu | Can you do me a favour? | Tu peux me rendre un service ? | communication
 prendre un risque | take a risk | colloc | neu | Don't take any risks. | Ne prends aucun risque. | caractère
@@ -133,7 +133,7 @@ Exprès. | On purpose. | expr | neu | Sorry, I didn't do it on purpose. | Désol
 Par accident. / Sans le faire exprès. | By accident.;By mistake. | expr | neu | I deleted the file by accident. | J'ai supprimé le fichier sans le faire exprès. | quotidien
 Dès que possible. | As soon as possible.;ASAP. | expr | neu | Call me back as soon as possible. | Rappelle-moi dès que possible. | travail; temps
 À ma connaissance. | As far as I know. | expr | neu | As far as I know, he's still in London. | À ma connaissance, il est toujours à Londres. | communication
-C'est justement le problème. | That's the point. | expr | neu | It's expensive? That's the point! | C'est cher ? C'est bien ça le problème ! | communication
+C'est justement le but. | That's the point. | expr | neu | It's hard? That's the point! | C'est difficile ? C'est justement le but ! | communication| | | 
 Ça ne me dit rien. | It doesn't ring a bell. | expr | neu | His name doesn't ring a bell. | Son nom ne me dit rien. | communication
 Il était temps ! | About time! | expr | inf | You're here! About time! | Tu es là ! Il était temps ! | temps
 Rien de spécial. | Nothing much.;Not much. | expr | inf | What's up? — Nothing much. | Quoi de neuf ? — Rien de spécial. | communication
@@ -149,26 +149,26 @@ Si j'étais toi… | If I were you… | expr | neu | If I were you, I'd take the
 C'est pas mes oignons. | It's none of my business. | expr | inf | I won't say anything, it's none of my business. | Je ne dirai rien, ce ne sont pas mes affaires. | communication
 # — idioms
 C'est du gâteau. | It's a piece of cake. | idiom | inf | The test was a piece of cake. | Le test, c'était du gâteau. | école
-Merde ! / Bonne chance ! | Break a leg! | idiom | inf | Your first show tonight? Break a leg! | Ta première ce soir ? Merde ! | loisirs | avant un spectacle
-Être aux anges. | Be over the moon. | idiom | inf | She was over the moon with her results. | Elle était aux anges avec ses résultats. | émotions
-Être patraque. | Be under the weather. | idiom | inf | I'm a bit under the weather today. | Je suis un peu patraque aujourd'hui. | santé
-Coûter les yeux de la tête. | Cost an arm and a leg. | idiom | inf | That car cost an arm and a leg. | Cette voiture a coûté les yeux de la tête. | argent
-Tous les trente-six du mois. | Once in a blue moon. | idiom | inf | I go to the cinema once in a blue moon. | Je vais au cinéma tous les trente-six du mois. | temps
-Prendre la route. | Hit the road. | idiom | inf | It's late, let's hit the road. | Il est tard, prenons la route. | voyage
-Arrêter pour aujourd'hui. | Call it a day. | idiom | inf | I'm tired, let's call it a day. | Je suis fatigué, arrêtons-nous là pour aujourd'hui. | travail
-Prendre le coup de main. | Get the hang of it. | idiom | inf | Skiing is hard, but you'll get the hang of it. | Le ski c'est dur, mais tu vas prendre le coup. | loisirs
+Merde ! / Bonne chance ! | Break a leg! | idiom | inf | Your first show tonight? Break a leg! | Ta première ce soir ? Merde ! | loisirs | avant un spectacle ; en anglais : « casse-toi une jambe » | | 
+Être aux anges. | Be over the moon. | idiom | inf | She was over the moon with her results. | Elle était aux anges avec ses résultats. | émotions| idiome ; en anglais : sur la lune | | 
+Être patraque. | Be under the weather. | idiom | inf | I'm a bit under the weather today. | Je suis un peu patraque aujourd'hui. | santé| idiome ; en anglais : sous le temps (la météo) | | 
+Coûter les yeux de la tête. | Cost an arm and a leg. | idiom | inf | That car cost an arm and a leg. | Cette voiture a coûté les yeux de la tête. | argent| idiome ; en anglais : un bras et une jambe | | 
+Tous les trente-six du mois. | Once in a blue moon. | idiom | inf | I go to the cinema once in a blue moon. | Je vais au cinéma tous les trente-six du mois. | temps| idiome ; en anglais : une lune bleue | | 
+Prendre la route. | Hit the road. | idiom | inf | It's late, let's hit the road. | Il est tard, prenons la route. | voyage| idiome ; en anglais : frapper la route | | 
+Arrêter pour aujourd'hui. | Call it a day. | idiom | inf | I'm tired, let's call it a day. | Je suis fatigué, arrêtons-nous là pour aujourd'hui. | travail| idiome ; en anglais : appeler ça une journée | | 
+Prendre le coup de main. | Get the hang of it. | idiom | inf | Skiing is hard, but you'll get the hang of it. | Le ski, c'est dur, mais tu vas prendre le coup de main. | loisirs| idiome avec « hang » | | 
 Être dans le même bateau. | Be in the same boat. | idiom | inf | Don't worry, we're all in the same boat. | Ne t'inquiète pas, on est tous dans le même bateau. | personnes
 Avoir sur le bout de la langue. | Be on the tip of my tongue. | idiom | neu | His name is on the tip of my tongue. | J'ai son nom sur le bout de la langue. | communication
-Vendre la mèche. | Spill the beans. | idiom | inf | Come on, spill the beans! | Allez, vends la mèche ! | communication
-Ne pas fermer l'œil. | Not sleep a wink. | idiom | inf | I didn't sleep a wink last night. | Je n'ai pas fermé l'œil de la nuit. | quotidien
-Il pleut des cordes. | It's pouring.;It's raining cats and dogs. | idiom | inf | Take an umbrella, it's pouring. | Prends un parapluie, il pleut des cordes. | météo
+Vendre la mèche. | Spill the beans. | idiom | inf | Come on, spill the beans! | Allez, vends la mèche ! | communication| idiome ; en anglais : renverser les haricots | | 
+Ne pas fermer l'œil. | Not sleep a wink. | idiom | inf | I didn't sleep a wink last night. | Je n'ai pas fermé l'œil de la nuit. | quotidien| idiome ; en anglais : pas un clin d'œil | | 
+Il pleut des cordes. | It's pouring.;It's raining cats and dogs. | idiom | inf | Take an umbrella, it's pouring. | Prends un parapluie, il pleut des cordes. | météo| en anglais : ça verse, ou des chats et des chiens | | 
 Faire la grasse matinée. | Have a lie-in;Sleep in. | idiom | inf | On Sundays I have a lie-in. | Le dimanche, je fais la grasse matinée. | quotidien
-Avoir le trac. | Have butterflies in your stomach. | idiom | inf | I have butterflies in my stomach before exams. | J'ai le trac avant les examens. | émotions
+Avoir le trac. | Have butterflies in your stomach. | idiom | inf | I have butterflies in my stomach before exams. | J'ai le trac avant les examens. | émotions| idiome ; en anglais : des papillons dans le ventre | | 
 Briser la glace. | Break the ice. | idiom | neu | A joke can help break the ice. | Une blague peut aider à briser la glace. | personnes
 Être une perte de temps. | Be a waste of time. | colloc | neu | That meeting was a waste of time. | Cette réunion était une perte de temps. | travail
-Faire d'une pierre deux coups. | Kill two birds with one stone. | idiom | neu | I'll visit my aunt and see the museum: two birds with one stone. | Je visite ma tante et le musée : d'une pierre deux coups. | quotidien
+Faire d'une pierre deux coups. | Kill two birds with one stone. | idiom | neu | I'll visit my aunt and see the museum: two birds with one stone. | Je visite ma tante et le musée : d'une pierre deux coups. | quotidien| idiome ; en anglais : tuer deux oiseaux | | 
 Garder la tête froide. | Keep a cool head. | idiom | neu | In a crisis, keep a cool head. | En cas de crise, garde la tête froide. | caractère
-Avoir un poil dans la main. | Be bone idle. | idiom | inf | He never helps, he's bone idle. | Il n'aide jamais, il a un poil dans la main. | caractère
+Avoir un poil dans la main. | Be bone idle. | idiom | inf | He never helps, he's bone idle. | Il n'aide jamais, il a un poil dans la main. | caractère| idiome ; en anglais : paresseux jusqu'à l'os | | 
 Être sur la même longueur d'onde. | Be on the same wavelength. | idiom | inf | We're on the same wavelength. | Nous sommes sur la même longueur d'onde. | personnes
-Mettre son grain de sel. | Put your two cents in. | idiom | inf | Everyone wants to put their two cents in. | Tout le monde veut mettre son grain de sel. | communication
+Mettre son grain de sel. | Put your two cents in. | idiom | inf | Everyone wants to put their two cents in. | Tout le monde veut mettre son grain de sel. | communication| idiome ; en anglais : ses deux centimes | | 
 Se serrer la ceinture. | Tighten your belt. | idiom | neu | We'll have to tighten our belts this year. | On va devoir se serrer la ceinture cette année. | argent

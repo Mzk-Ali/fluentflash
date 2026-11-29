@@ -5011,7 +5011,7 @@
     "enHint": null,
     "enAlt": [],
     "exampleEn": "The teacher praised her work.",
-    "exampleFr": "Le prof a félicité son travail.",
+    "exampleFr": "Le prof a fait l'éloge de son travail.",
     "themes": [
       "communication"
     ],
@@ -6977,7 +6977,7 @@
     "type": "word",
     "pos": "verb",
     "fr": "s'attaquer à / plaquer",
-    "frHint": "un problème",
+    "frHint": "un problème ; au rugby",
     "en": [
       "tackle"
     ],
@@ -14279,35 +14279,6 @@
     "spokenForm": null
   },
   {
-    "id": "w_b2_0454",
-    "level": "B2",
-    "type": "word",
-    "pos": "noun",
-    "fr": "petits pois",
-    "frHint": null,
-    "en": [
-      "peas"
-    ],
-    "enHint": null,
-    "enAlt": [],
-    "exampleEn": "Eat your peas!",
-    "exampleFr": "Mange tes petits pois !",
-    "themes": [
-      "nourriture"
-    ],
-    "freqRank": 2741,
-    "imageable": true,
-    "image": "images/w_b2_0454.svg",
-    "ipa": "/piːz/",
-    "syllables": [
-      "peas"
-    ],
-    "stress": 0,
-    "audio": "audio/en_US/w_b2_0454.mp3",
-    "falseFriend": null,
-    "spokenForm": null
-  },
-  {
     "id": "w_b2_0455",
     "level": "B2",
     "type": "word",
@@ -14325,7 +14296,7 @@
       "nourriture",
       "nature"
     ],
-    "freqRank": 2742,
+    "freqRank": 2741,
     "imageable": true,
     "image": "images/w_b2_0455.svg",
     "ipa": "/ˈtʃesnʌt/",
@@ -14355,7 +14326,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 2743,
+    "freqRank": 2742,
     "imageable": true,
     "image": "images/w_b2_0456.svg",
     "ipa": "/ˈhɑːt dɑːɡ/",
@@ -14383,7 +14354,7 @@
       "nourriture",
       "loisirs"
     ],
-    "freqRank": 2744,
+    "freqRank": 2743,
     "imageable": true,
     "image": "images/w_b2_0457.svg",
     "ipa": "/ˈkɑːkteɪl/",
@@ -14414,7 +14385,7 @@
       "nourriture",
       "loisirs"
     ],
-    "freqRank": 2745,
+    "freqRank": 2744,
     "imageable": true,
     "image": "images/w_b2_0458.svg",
     "ipa": "/ʃæmˈpeɪn/",
@@ -14444,7 +14415,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2746,
+    "freqRank": 2745,
     "imageable": true,
     "image": "images/w_b2_0459.svg",
     "ipa": "/ˈmaʊstræp/",
@@ -14474,7 +14445,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2747,
+    "freqRank": 2746,
     "imageable": true,
     "image": "images/w_b2_0460.svg",
     "ipa": "/ˈfaɪr ɪkˌstɪŋɡwɪʃɚ/",
@@ -14503,7 +14474,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 2748,
+    "freqRank": 2747,
     "imageable": true,
     "image": "images/w_b2_0461.svg",
     "ipa": "/ˈɡreɪvstoʊn/",
@@ -14534,7 +14505,7 @@
       "maison",
       "loisirs"
     ],
-    "freqRank": 2749,
+    "freqRank": 2748,
     "imageable": true,
     "image": "images/w_b2_0462.svg",
     "ipa": "/hʊk/",
@@ -14563,7 +14534,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2750,
+    "freqRank": 2749,
     "imageable": true,
     "image": "images/w_b2_0463.svg",
     "ipa": "/ˈtest tuːb/",
@@ -14590,7 +14561,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 2751,
+    "freqRank": 2750,
     "imageable": true,
     "image": "images/w_b2_0464.svg",
     "ipa": "/ˈsteθəskoʊp/",
@@ -14623,7 +14594,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2752,
+    "freqRank": 2751,
     "imageable": true,
     "image": "images/w_b2_0465.svg",
     "ipa": "/tɔːrtʃ/",
@@ -14652,7 +14623,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2753,
+    "freqRank": 2752,
     "imageable": true,
     "image": "images/w_b2_0466.svg",
     "ipa": "/ˈlæntɚn/",
@@ -14682,7 +14653,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2754,
+    "freqRank": 2753,
     "imageable": true,
     "image": "images/w_b2_0467.svg",
     "ipa": "/məˈrɑːkəz/",
@@ -14713,7 +14684,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2755,
+    "freqRank": 2754,
     "imageable": true,
     "image": "images/w_b2_0468.svg",
     "ipa": "/fluːt/",
@@ -14743,7 +14714,7 @@
       "maison",
       "santé"
     ],
-    "freqRank": 2756,
+    "freqRank": 2755,
     "imageable": true,
     "image": "images/w_b2_0469.svg",
     "ipa": "/skeɪlz/",
@@ -14772,7 +14743,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2757,
+    "freqRank": 2756,
     "imageable": true,
     "image": "images/w_b2_0470.svg",
     "ipa": "/ˈtuːlbɑːks/",
@@ -14802,7 +14773,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2758,
+    "freqRank": 2757,
     "imageable": true,
     "image": "images/w_b2_0471.svg",
     "ipa": "/ˈbuːməræŋ/",
@@ -14834,7 +14805,7 @@
       "sport",
       "loisirs"
     ],
-    "freqRank": 2759,
+    "freqRank": 2758,
     "imageable": true,
     "image": "images/w_b2_0472.svg",
     "ipa": "/ˈroʊlɚ skeɪts/",
@@ -14861,7 +14832,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2760,
+    "freqRank": 2759,
     "imageable": true,
     "image": "images/w_b2_0473.svg",
     "ipa": "/ˈjoʊjoʊ/",
@@ -14888,7 +14859,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 2761,
+    "freqRank": 2760,
     "imageable": true,
     "image": "images/w_b2_0474.svg",
     "ipa": "/nɑːt/",
@@ -14917,7 +14888,7 @@
     "themes": [
       "sport"
     ],
-    "freqRank": 2762,
+    "freqRank": 2761,
     "imageable": true,
     "image": "images/w_b2_0475.svg",
     "ipa": "/ˈɡɑːɡəlz/",
@@ -14948,7 +14919,7 @@
       "vêtements",
       "travail"
     ],
-    "freqRank": 2763,
+    "freqRank": 2762,
     "imageable": true,
     "image": "images/w_b2_0476.svg",
     "ipa": "/ˈlæb koʊt/",
@@ -14975,7 +14946,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 2764,
+    "freqRank": 2763,
     "imageable": true,
     "image": "images/w_b2_0477.svg",
     "ipa": "/ʃɔːrts/",
@@ -15004,7 +14975,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 2765,
+    "freqRank": 2764,
     "imageable": true,
     "image": "images/w_b2_0478.svg",
     "ipa": "/bɪˈkiːni/",
@@ -15035,7 +15006,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 2766,
+    "freqRank": 2765,
     "imageable": true,
     "image": "images/w_b2_0479.svg",
     "ipa": "/kɪˈmoʊnoʊ/",
@@ -15068,7 +15039,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 2767,
+    "freqRank": 2766,
     "imageable": true,
     "image": "images/w_b2_0480.svg",
     "ipa": "/ˈflɪpflɑːps/",
@@ -15097,7 +15068,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 2768,
+    "freqRank": 2767,
     "imageable": true,
     "image": "images/w_b2_0481.svg",
     "ipa": "/ˌhaɪ ˈhiːlz/",
@@ -15124,7 +15095,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 2769,
+    "freqRank": 2768,
     "imageable": true,
     "image": "images/w_b2_0482.svg",
     "ipa": "/ˈsændəl/",
@@ -15154,7 +15125,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2770,
+    "freqRank": 2769,
     "imageable": true,
     "image": "images/w_b2_0483.svg",
     "ipa": "/ˈmɔːrtɚbɔːrd/",
@@ -15188,7 +15159,7 @@
       "maison",
       "météo"
     ],
-    "freqRank": 2771,
+    "freqRank": 2770,
     "imageable": true,
     "image": "images/w_b2_0484.svg",
     "ipa": "/ˈhænd fæn/",
@@ -15215,7 +15186,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2772,
+    "freqRank": 2771,
     "imageable": true,
     "image": "images/w_b2_0485.svg",
     "ipa": "/ˈplʌndʒɚ/",
@@ -15245,7 +15216,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 2773,
+    "freqRank": 2772,
     "imageable": true,
     "image": "images/w_b2_0486.svg",
     "ipa": "/ˈfaɪlɪŋ ˌkæbɪnət/",
@@ -15275,7 +15246,7 @@
       "école",
       "travail"
     ],
-    "freqRank": 2774,
+    "freqRank": 2773,
     "imageable": true,
     "image": "images/w_b2_0487.svg",
     "ipa": "/ˈdrɑːɪŋ pɪn/",
@@ -15304,7 +15275,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2775,
+    "freqRank": 2774,
     "imageable": true,
     "image": "images/w_b2_0488.svg",
     "ipa": "/ˈset skwer/",
@@ -15331,7 +15302,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2776,
+    "freqRank": 2775,
     "imageable": true,
     "image": "images/w_b2_0489.svg",
     "ipa": "/ˈfaʊntən pen/",
@@ -15359,7 +15330,7 @@
       "école",
       "loisirs"
     ],
-    "freqRank": 2777,
+    "freqRank": 2776,
     "imageable": true,
     "image": "images/w_b2_0490.svg",
     "ipa": "/ˈkreɪɑːn/",
@@ -15389,7 +15360,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2778,
+    "freqRank": 2777,
     "imageable": true,
     "image": "images/w_b2_0491.svg",
     "ipa": "/ˈbælət bɑːks/",
@@ -15416,7 +15387,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 2779,
+    "freqRank": 2778,
     "imageable": true,
     "image": "images/w_b2_0492.svg",
     "ipa": "/ˈberəl/",
@@ -15448,7 +15419,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 2780,
+    "freqRank": 2779,
     "imageable": true,
     "image": "images/w_b2_0493.svg",
     "ipa": "/ˈkæmpsaɪt/",
@@ -15480,7 +15451,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2781,
+    "freqRank": 2780,
     "imageable": true,
     "image": "images/w_b2_0494.svg",
     "ipa": "/ˌkerəˈsel/",
@@ -15511,7 +15482,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2782,
+    "freqRank": 2781,
     "imageable": true,
     "image": "images/w_b2_0495.svg",
     "ipa": "/slaɪd/",
@@ -15540,7 +15511,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2783,
+    "freqRank": 2782,
     "imageable": true,
     "image": "images/w_b2_0496.svg",
     "ipa": "/ˈɡæləksi/",
@@ -15571,7 +15542,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2784,
+    "freqRank": 2783,
     "imageable": true,
     "image": "images/w_b2_0497.svg",
     "ipa": "/ˌʃuːtɪŋ ˈstɑːr/",
@@ -15598,7 +15569,7 @@
     "themes": [
       "météo"
     ],
-    "freqRank": 2785,
+    "freqRank": 2784,
     "imageable": true,
     "image": "images/w_b2_0498.svg",
     "ipa": "/ˈhɝːəkeɪn/",
@@ -15629,7 +15600,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2786,
+    "freqRank": 2785,
     "imageable": true,
     "image": "images/w_b2_0499.svg",
     "ipa": "/ˈloʊtəs/",
@@ -15659,7 +15630,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2787,
+    "freqRank": 2786,
     "imageable": true,
     "image": "images/w_b2_0500.svg",
     "ipa": "/ˈdeɪzi/",
@@ -15689,7 +15660,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2788,
+    "freqRank": 2787,
     "imageable": true,
     "image": "images/w_b2_0501.svg",
     "ipa": "/ˈmeɪpəl liːf/",
@@ -15717,7 +15688,7 @@
       "nature",
       "nourriture"
     ],
-    "freqRank": 2789,
+    "freqRank": 2788,
     "imageable": true,
     "image": "images/w_b2_0502.svg",
     "ipa": "/wiːt/",
@@ -15748,7 +15719,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2790,
+    "freqRank": 2789,
     "imageable": true,
     "image": "images/w_b2_0503.svg",
     "ipa": "/ˈkloʊvɚ/",
@@ -15778,7 +15749,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2791,
+    "freqRank": 2790,
     "imageable": true,
     "image": "images/w_b2_0504.svg",
     "ipa": "/ˈfʊtprɪnt/",
@@ -15808,7 +15779,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 2792,
+    "freqRank": 2791,
     "imageable": true,
     "image": "images/w_b2_0506.svg",
     "ipa": "/ˈspiːdboʊt/",
@@ -15839,7 +15810,7 @@
       "transports",
       "voyage"
     ],
-    "freqRank": 2793,
+    "freqRank": 2792,
     "imageable": true,
     "image": "images/w_b2_0507.svg",
     "ipa": "/ˈferi/",
@@ -15869,7 +15840,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 2794,
+    "freqRank": 2793,
     "imageable": true,
     "image": "images/w_b2_0508.svg",
     "ipa": "/ˈkeɪbəl kɑːr/",
@@ -15896,7 +15867,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 2795,
+    "freqRank": 2794,
     "imageable": true,
     "image": "images/w_b2_0509.svg",
     "ipa": "/ˈmɪnibʌs/",
@@ -15930,7 +15901,7 @@
       "transports",
       "ville"
     ],
-    "freqRank": 2796,
+    "freqRank": 2795,
     "imageable": true,
     "image": "images/w_b2_0510.svg",
     "ipa": "/pəˈliːs kɑːr/",
@@ -15957,7 +15928,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 2797,
+    "freqRank": 2796,
     "imageable": true,
     "image": "images/w_b2_0511.svg",
     "ipa": "/ˈpɪkʌp trʌk/",
@@ -15987,7 +15958,7 @@
       "transports",
       "sport"
     ],
-    "freqRank": 2798,
+    "freqRank": 2797,
     "imageable": true,
     "image": "images/w_b2_0512.svg",
     "ipa": "/ˈreɪsɪŋ kɑːr/",
@@ -16014,7 +15985,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 2799,
+    "freqRank": 2798,
     "imageable": true,
     "image": "images/w_b2_0513.svg",
     "ipa": "/ˈsætəlaɪt/",
@@ -16045,7 +16016,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 2800,
+    "freqRank": 2799,
     "imageable": true,
     "image": "images/w_b2_0514.svg",
     "ipa": "/ˈstiːm treɪn/",
@@ -16074,7 +16045,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 2801,
+    "freqRank": 2800,
     "imageable": true,
     "image": "images/w_b2_0515.svg",
     "ipa": "/ˌhaɪspiːd ˈtreɪn/",
@@ -16102,7 +16073,7 @@
       "voyage",
       "nature"
     ],
-    "freqRank": 2802,
+    "freqRank": 2801,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlaɪthaʊs/",
@@ -16132,7 +16103,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2803,
+    "freqRank": 2802,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmædʒɪk trɪk/",
@@ -16161,7 +16132,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 2804,
+    "freqRank": 2803,
     "imageable": true,
     "image": "images/w_b2_0518.svg",
     "ipa": "/dʒɝːm/",
@@ -16191,7 +16162,7 @@
       "vêtements",
       "sport"
     ],
-    "freqRank": 2805,
+    "freqRank": 2804,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhaɪkɪŋ buːts/",
@@ -16219,7 +16190,7 @@
       "école",
       "nombres"
     ],
-    "freqRank": 2806,
+    "freqRank": 2805,
     "imageable": true,
     "image": "images/w_b2_0520.svg",
     "ipa": "/ˈæbəkəs/",
@@ -16250,7 +16221,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2807,
+    "freqRank": 2806,
     "imageable": true,
     "image": "images/w_b2_0521.svg",
     "ipa": "/ˈbʌbəl/",
@@ -16282,7 +16253,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2808,
+    "freqRank": 2807,
     "imageable": false,
     "image": null,
     "ipa": "/əbˈsɝːd/",
@@ -16312,7 +16283,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2809,
+    "freqRank": 2808,
     "imageable": false,
     "image": null,
     "ipa": "/ˌækəˈdemɪk/",
@@ -16346,7 +16317,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2810,
+    "freqRank": 2809,
     "imageable": false,
     "image": null,
     "ipa": "/ˈædɪkwət/",
@@ -16379,7 +16350,7 @@
     "themes": [
       "argent"
     ],
-    "freqRank": 2811,
+    "freqRank": 2810,
     "imageable": false,
     "image": null,
     "ipa": "/əˈfɔːrdəbəl/",
@@ -16411,7 +16382,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2812,
+    "freqRank": 2811,
     "imageable": false,
     "image": null,
     "ipa": "/əˈlɝːt/",
@@ -16441,7 +16412,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2813,
+    "freqRank": 2812,
     "imageable": false,
     "image": null,
     "ipa": "/æmˈbɪʃəs/",
@@ -16474,7 +16445,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2814,
+    "freqRank": 2813,
     "imageable": false,
     "image": null,
     "ipa": "/əˈperənt/",
@@ -16507,7 +16478,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2815,
+    "freqRank": 2814,
     "imageable": false,
     "image": null,
     "ipa": "/əˈproʊpriət/",
@@ -16542,7 +16513,7 @@
       "description",
       "tech"
     ],
-    "freqRank": 2816,
+    "freqRank": 2815,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɑːrtɪˈfɪʃəl/",
@@ -16574,7 +16545,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2817,
+    "freqRank": 2816,
     "imageable": false,
     "image": null,
     "ipa": "/əˈʃeɪmd/",
@@ -16606,7 +16577,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2818,
+    "freqRank": 2817,
     "imageable": false,
     "image": null,
     "ipa": "/əˈsɝːtɪv/",
@@ -16640,7 +16611,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2819,
+    "freqRank": 2818,
     "imageable": false,
     "image": null,
     "ipa": "/ɑːˈθentɪk/",
@@ -16671,7 +16642,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2820,
+    "freqRank": 2819,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɑːkwɚd/",
@@ -16702,7 +16673,7 @@
       "nourriture",
       "émotions"
     ],
-    "freqRank": 2821,
+    "freqRank": 2820,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbɪtɚ/",
@@ -16734,7 +16705,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2822,
+    "freqRank": 2821,
     "imageable": false,
     "image": null,
     "ipa": "/bɪˈzɑːr/",
@@ -16766,7 +16737,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2823,
+    "freqRank": 2822,
     "imageable": false,
     "image": null,
     "ipa": "/boʊld/",
@@ -16795,7 +16766,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2824,
+    "freqRank": 2823,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbruːtəl/",
@@ -16827,7 +16798,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 2825,
+    "freqRank": 2824,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkæʒuəl/",
@@ -16860,7 +16831,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2826,
+    "freqRank": 2825,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːʃəs/",
@@ -16892,7 +16863,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 2827,
+    "freqRank": 2826,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtʃælɪndʒɪŋ/",
@@ -16924,7 +16895,7 @@
       "caractère",
       "description"
     ],
-    "freqRank": 2828,
+    "freqRank": 2827,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtʃɑːrmɪŋ/",
@@ -16954,7 +16925,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 2829,
+    "freqRank": 2828,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkrɑːnɪk/",
@@ -16984,7 +16955,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2830,
+    "freqRank": 2829,
     "imageable": false,
     "image": null,
     "ipa": "/ˈklʌmzi/",
@@ -17016,7 +16987,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 2831,
+    "freqRank": 2830,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːmpɪtənt/",
@@ -17048,7 +17019,7 @@
       "sport",
       "travail"
     ],
-    "freqRank": 2832,
+    "freqRank": 2831,
     "imageable": false,
     "image": null,
     "ipa": "/kəmˈpetətɪv/",
@@ -17082,7 +17053,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2833,
+    "freqRank": 2832,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːmpleks/",
@@ -17114,7 +17085,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2834,
+    "freqRank": 2833,
     "imageable": false,
     "image": null,
     "ipa": "/ˌkɑːmprɪˈhensɪv/",
@@ -17148,7 +17119,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2835,
+    "freqRank": 2834,
     "imageable": false,
     "image": null,
     "ipa": "/kəmˈpʌlsəri/",
@@ -17182,7 +17153,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 2836,
+    "freqRank": 2835,
     "imageable": false,
     "image": null,
     "ipa": "/ˌkɑːnfɪˈdenʃəl/",
@@ -17214,7 +17185,7 @@
     "themes": [
       "nombres"
     ],
-    "freqRank": 2837,
+    "freqRank": 2836,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈsɪdɚəbəl/",
@@ -17248,7 +17219,7 @@
       "caractère",
       "travail"
     ],
-    "freqRank": 2838,
+    "freqRank": 2837,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈsɪstənt/",
@@ -17281,7 +17252,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 2839,
+    "freqRank": 2838,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈtempəreri/",
@@ -17314,7 +17285,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2840,
+    "freqRank": 2839,
     "imageable": false,
     "image": null,
     "ipa": "/ˌkɑːntrəˈvɝːʃəl/",
@@ -17348,7 +17319,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2841,
+    "freqRank": 2840,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈvenʃənəl/",
@@ -17380,7 +17351,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2842,
+    "freqRank": 2841,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈvɪnsɪŋ/",
@@ -17413,7 +17384,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2843,
+    "freqRank": 2842,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkoʊzi/",
@@ -17445,7 +17416,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2844,
+    "freqRank": 2843,
     "imageable": false,
     "image": null,
     "ipa": "/kəˈreɪdʒəs/",
@@ -17478,7 +17449,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2845,
+    "freqRank": 2844,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkruːʃəl/",
@@ -17508,7 +17479,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2846,
+    "freqRank": 2845,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdiːsənt/",
@@ -17540,7 +17511,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2847,
+    "freqRank": 2846,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈlɪbɚət/",
@@ -17572,7 +17543,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2848,
+    "freqRank": 2847,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdelɪkət/",
@@ -17605,7 +17576,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2849,
+    "freqRank": 2848,
     "imageable": false,
     "image": null,
     "ipa": "/dens/",
@@ -17634,7 +17605,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2850,
+    "freqRank": 2849,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdespɚət/",
@@ -17666,7 +17637,7 @@
       "caractère",
       "famille"
     ],
-    "freqRank": 2851,
+    "freqRank": 2850,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈvoʊtɪd/",
@@ -17699,7 +17670,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2852,
+    "freqRank": 2851,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈstɪŋkt/",
@@ -17731,7 +17702,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2853,
+    "freqRank": 2852,
     "imageable": false,
     "image": null,
     "ipa": "/daɪˈvɝːs/",
@@ -17761,7 +17732,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2854,
+    "freqRank": 2853,
     "imageable": false,
     "image": null,
     "ipa": "/drəˈmætɪk/",
@@ -17794,7 +17765,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2855,
+    "freqRank": 2854,
     "imageable": false,
     "image": null,
     "ipa": "/dʌl/",
@@ -17823,7 +17794,7 @@
     "themes": [
       "shopping"
     ],
-    "freqRank": 2856,
+    "freqRank": 2855,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdʊrəbəl/",
@@ -17856,7 +17827,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2857,
+    "freqRank": 2856,
     "imageable": false,
     "image": null,
     "ipa": "/ˈiːɡɚ/",
@@ -17886,7 +17857,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2858,
+    "freqRank": 2857,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈlæbɚət/",
@@ -17918,7 +17889,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 2859,
+    "freqRank": 2858,
     "imageable": false,
     "image": null,
     "ipa": "/ˈelɪdʒəbəl/",
@@ -17952,7 +17923,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2860,
+    "freqRank": 2859,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈnɔːrməs/",
@@ -17985,7 +17956,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2861,
+    "freqRank": 2860,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˌθuːziˈæstɪk/",
@@ -18020,7 +17991,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 2862,
+    "freqRank": 2861,
     "imageable": false,
     "image": null,
     "ipa": "/ˈeθɪkəl/",
@@ -18053,7 +18024,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2863,
+    "freqRank": 2862,
     "imageable": false,
     "image": null,
     "ipa": "/ˈevɪdənt/",
@@ -18086,7 +18057,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2864,
+    "freqRank": 2863,
     "imageable": false,
     "image": null,
     "ipa": "/ɪkˈsepʃənəl/",
@@ -18118,7 +18089,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2865,
+    "freqRank": 2864,
     "imageable": false,
     "image": null,
     "ipa": "/ɪkˈsesɪv/",
@@ -18149,7 +18120,7 @@
     "themes": [
       "shopping"
     ],
-    "freqRank": 2866,
+    "freqRank": 2865,
     "imageable": false,
     "image": null,
     "ipa": "/ɪkˈskluːsɪv/",
@@ -18182,7 +18153,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2867,
+    "freqRank": 2866,
     "imageable": false,
     "image": null,
     "ipa": "/ɪkˈstensɪv/",
@@ -18214,7 +18185,7 @@
       "animaux",
       "caractère"
     ],
-    "freqRank": 2868,
+    "freqRank": 2867,
     "imageable": false,
     "image": null,
     "ipa": "/fɪrs/",
@@ -18243,7 +18214,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2869,
+    "freqRank": 2868,
     "imageable": false,
     "image": null,
     "ipa": "/fɑːnd/",
@@ -18274,7 +18245,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2870,
+    "freqRank": 2869,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfrædʒəl/",
@@ -18307,7 +18278,7 @@
       "caractère",
       "communication"
     ],
-    "freqRank": 2871,
+    "freqRank": 2870,
     "imageable": false,
     "image": null,
     "ipa": "/fræŋk/",
@@ -18336,7 +18307,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2872,
+    "freqRank": 2871,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfrʌstreɪtɪd/",
@@ -18369,7 +18340,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2873,
+    "freqRank": 2872,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdʒenjuɪn/",
@@ -18403,7 +18374,7 @@
       "émotions",
       "météo"
     ],
-    "freqRank": 2874,
+    "freqRank": 2873,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡluːmi/",
@@ -18435,7 +18406,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2875,
+    "freqRank": 2874,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡreɪsfəl/",
@@ -18465,7 +18436,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2876,
+    "freqRank": 2875,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡrædʒuəl/",
@@ -18496,7 +18467,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2877,
+    "freqRank": 2876,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡriːdi/",
@@ -18529,7 +18500,7 @@
       "caractère",
       "météo"
     ],
-    "freqRank": 2878,
+    "freqRank": 2877,
     "imageable": false,
     "image": null,
     "ipa": "/hɑːrʃ/",
@@ -18560,7 +18531,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2879,
+    "freqRank": 2878,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhɑːstəl/",
@@ -18590,7 +18561,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2880,
+    "freqRank": 2879,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhʌmbəl/",
@@ -18622,7 +18593,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2881,
+    "freqRank": 2880,
     "imageable": false,
     "image": null,
     "ipa": "/aɪˈdentɪkəl/",
@@ -18654,7 +18625,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2882,
+    "freqRank": 2881,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪɡnərənt/",
@@ -18687,7 +18658,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2883,
+    "freqRank": 2882,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈmens/",
@@ -18717,7 +18688,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2884,
+    "freqRank": 2883,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈnevɪtəbəl/",
@@ -18752,7 +18723,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 2885,
+    "freqRank": 2884,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɪnfluˈenʃəl/",
@@ -18784,7 +18755,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2886,
+    "freqRank": 2885,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈtens/",
@@ -18814,7 +18785,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 2887,
+    "freqRank": 2886,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪntɪmət/",
@@ -18847,7 +18818,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2888,
+    "freqRank": 2887,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪrɪteɪtɪŋ/",
@@ -18879,7 +18850,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 2889,
+    "freqRank": 2888,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlɪtɚəl/",
@@ -18912,7 +18883,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2890,
+    "freqRank": 2889,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlɔɪəl/",
@@ -18944,7 +18915,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2891,
+    "freqRank": 2890,
     "imageable": false,
     "image": null,
     "ipa": "/məˈtʊr/",
@@ -18976,7 +18947,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2892,
+    "freqRank": 2891,
     "imageable": false,
     "image": null,
     "ipa": "/ˌmiːdiˈoʊkɚ/",
@@ -19008,7 +18979,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2893,
+    "freqRank": 2892,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɑːdɚət/",
@@ -19041,7 +19012,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2894,
+    "freqRank": 2893,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɑːdɪst/",
@@ -19071,7 +19042,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2895,
+    "freqRank": 2894,
     "imageable": false,
     "image": null,
     "ipa": "/naɪˈiːv/",
@@ -19104,7 +19075,7 @@
       "maison",
       "description"
     ],
-    "freqRank": 2896,
+    "freqRank": 2895,
     "imageable": false,
     "image": null,
     "ipa": "/niːt/",
@@ -19133,7 +19104,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2897,
+    "freqRank": 2896,
     "imageable": false,
     "image": null,
     "ipa": "/nɑːˈstældʒɪk/",
@@ -19166,7 +19137,7 @@
     "themes": [
       "nombres"
     ],
-    "freqRank": 2898,
+    "freqRank": 2897,
     "imageable": false,
     "image": null,
     "ipa": "/ˈnuːmərəs/",
@@ -19198,7 +19169,7 @@
       "caractère",
       "animaux"
     ],
-    "freqRank": 2899,
+    "freqRank": 2898,
     "imageable": false,
     "image": null,
     "ipa": "/oʊˈbiːdiənt/",
@@ -19230,7 +19201,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2900,
+    "freqRank": 2899,
     "imageable": false,
     "image": null,
     "ipa": "/əbˈsest/",
@@ -19262,7 +19233,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2901,
+    "freqRank": 2900,
     "imageable": false,
     "image": null,
     "ipa": "/əˈfensɪv/",
@@ -19295,7 +19266,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2902,
+    "freqRank": 2901,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɑːptɪˈmɪstɪk/",
@@ -19329,7 +19300,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2903,
+    "freqRank": 2902,
     "imageable": false,
     "image": null,
     "ipa": "/aʊtˈstændɪŋ/",
@@ -19360,7 +19331,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2904,
+    "freqRank": 2903,
     "imageable": false,
     "image": null,
     "ipa": "/ˌoʊvɚˈwelmɪŋ/",
@@ -19394,7 +19365,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 2905,
+    "freqRank": 2904,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpeɪnfəl/",
@@ -19424,7 +19395,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2906,
+    "freqRank": 2905,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpæʃənət/",
@@ -19457,7 +19428,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2907,
+    "freqRank": 2906,
     "imageable": false,
     "image": null,
     "ipa": "/ˌpesɪˈmɪstɪk/",
@@ -19491,7 +19462,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2908,
+    "freqRank": 2907,
     "imageable": false,
     "image": null,
     "ipa": "/prɪˈsaɪs/",
@@ -19521,7 +19492,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2909,
+    "freqRank": 2908,
     "imageable": false,
     "image": null,
     "ipa": "/prɪˈdɪktəbəl/",
@@ -19553,7 +19524,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2910,
+    "freqRank": 2909,
     "imageable": false,
     "image": null,
     "ipa": "/ˈprɑːmɪsɪŋ/",
@@ -19586,7 +19557,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 2911,
+    "freqRank": 2910,
     "imageable": false,
     "image": null,
     "ipa": "/prɑːmpt/",
@@ -19617,7 +19588,7 @@
     "themes": [
       "argent"
     ],
-    "freqRank": 2912,
+    "freqRank": 2911,
     "imageable": false,
     "image": null,
     "ipa": "/ˈprɑːspɚəs/",
@@ -19648,7 +19619,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2913,
+    "freqRank": 2912,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrædɪkəl/",
@@ -19681,7 +19652,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2914,
+    "freqRank": 2913,
     "imageable": false,
     "image": null,
     "ipa": "/ˈræʃənəl/",
@@ -19712,7 +19683,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2915,
+    "freqRank": 2914,
     "imageable": false,
     "image": null,
     "ipa": "/ˌriːəˈlɪstɪk/",
@@ -19746,7 +19717,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2916,
+    "freqRank": 2915,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrekləs/",
@@ -19776,7 +19747,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2917,
+    "freqRank": 2916,
     "imageable": false,
     "image": null,
     "ipa": "/ˈreləvənt/",
@@ -19809,7 +19780,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2918,
+    "freqRank": 2917,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈlʌktənt/",
@@ -19840,7 +19811,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2919,
+    "freqRank": 2918,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈmɑːrkəbəl/",
@@ -19874,7 +19845,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 2920,
+    "freqRank": 2919,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈmoʊt/",
@@ -19904,7 +19875,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2921,
+    "freqRank": 2920,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈspektəbəl/",
@@ -19936,7 +19907,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2922,
+    "freqRank": 2921,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrestləs/",
@@ -19968,7 +19939,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2923,
+    "freqRank": 2922,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrɪdʒɪd/",
@@ -19999,7 +19970,7 @@
       "nature",
       "ville"
     ],
-    "freqRank": 2924,
+    "freqRank": 2923,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrʊrəl/",
@@ -20031,7 +20002,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2925,
+    "freqRank": 2924,
     "imageable": false,
     "image": null,
     "ipa": "/ˈskeptɪkəl/",
@@ -20064,7 +20035,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2926,
+    "freqRank": 2925,
     "imageable": false,
     "image": null,
     "ipa": "/sɪˈlektɪv/",
@@ -20096,7 +20067,7 @@
       "nature",
       "caractère"
     ],
-    "freqRank": 2927,
+    "freqRank": 2926,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʃæloʊ/",
@@ -20126,7 +20097,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2928,
+    "freqRank": 2927,
     "imageable": false,
     "image": null,
     "ipa": "/sɪɡˈnɪfɪkənt/",
@@ -20158,7 +20129,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2929,
+    "freqRank": 2928,
     "imageable": false,
     "image": null,
     "ipa": "/səˈfɪstɪkeɪtɪd/",
@@ -20191,7 +20162,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2930,
+    "freqRank": 2929,
     "imageable": false,
     "image": null,
     "ipa": "/spɑːnˈteɪniəs/",
@@ -20225,7 +20196,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2931,
+    "freqRank": 2930,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsteɪbəl/",
@@ -20255,7 +20226,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2932,
+    "freqRank": 2931,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstedi/",
@@ -20287,7 +20258,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2933,
+    "freqRank": 2932,
     "imageable": false,
     "image": null,
     "ipa": "/ˌstreɪtˈfɔːrwɚd/",
@@ -20318,7 +20289,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2934,
+    "freqRank": 2933,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstraɪkɪŋ/",
@@ -20348,7 +20319,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2935,
+    "freqRank": 2934,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstʌbɚn/",
@@ -20378,7 +20349,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2936,
+    "freqRank": 2935,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsʌtl̩/",
@@ -20410,7 +20381,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2937,
+    "freqRank": 2936,
     "imageable": false,
     "image": null,
     "ipa": "/səˈfɪʃənt/",
@@ -20444,7 +20415,7 @@
       "caractère",
       "santé"
     ],
-    "freqRank": 2938,
+    "freqRank": 2937,
     "imageable": false,
     "image": null,
     "ipa": "/ˌsuːpɚˈfɪʃəl/",
@@ -20478,7 +20449,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2939,
+    "freqRank": 2938,
     "imageable": false,
     "image": null,
     "ipa": "/suˈpɪriɚ/",
@@ -20510,7 +20481,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2940,
+    "freqRank": 2939,
     "imageable": false,
     "image": null,
     "ipa": "/səˈspɪʃəs/",
@@ -20543,7 +20514,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 2941,
+    "freqRank": 2940,
     "imageable": false,
     "image": null,
     "ipa": "/səˈsteɪnəbəl/",
@@ -20578,7 +20549,7 @@
       "nourriture",
       "émotions"
     ],
-    "freqRank": 2942,
+    "freqRank": 2941,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtendɚ/",
@@ -20610,7 +20581,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2943,
+    "freqRank": 2942,
     "imageable": false,
     "image": null,
     "ipa": "/tens/",
@@ -20641,7 +20612,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 2944,
+    "freqRank": 2943,
     "imageable": false,
     "image": null,
     "ipa": "/ˈθɝːoʊ/",
@@ -20673,7 +20644,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2945,
+    "freqRank": 2944,
     "imageable": false,
     "image": null,
     "ipa": "/ˈθɑːtfəl/",
@@ -20703,7 +20674,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 2946,
+    "freqRank": 2945,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtaɪdi/",
@@ -20735,7 +20706,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2947,
+    "freqRank": 2946,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtɑːlɚənt/",
@@ -20768,7 +20739,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2948,
+    "freqRank": 2947,
     "imageable": false,
     "image": null,
     "ipa": "/trænsˈperənt/",
@@ -20801,7 +20772,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2949,
+    "freqRank": 2948,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtrɪviəl/",
@@ -20834,7 +20805,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2950,
+    "freqRank": 2949,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʌltɪmət/",
@@ -20865,7 +20836,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 2951,
+    "freqRank": 2950,
     "imageable": false,
     "image": null,
     "ipa": "/ʌnˈberəbəl/",
@@ -20897,7 +20868,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 2952,
+    "freqRank": 2951,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɝːbən/",
@@ -20929,7 +20900,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2953,
+    "freqRank": 2952,
     "imageable": false,
     "image": null,
     "ipa": "/veɪɡ/",
@@ -20958,7 +20929,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 2954,
+    "freqRank": 2953,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvælɪd/",
@@ -20990,7 +20961,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2955,
+    "freqRank": 2954,
     "imageable": false,
     "image": null,
     "ipa": "/væst/",
@@ -21021,7 +20992,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 2956,
+    "freqRank": 2955,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvaɪtəl/",
@@ -21053,7 +21024,7 @@
     "themes": [
       "couleurs"
     ],
-    "freqRank": 2957,
+    "freqRank": 2956,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvɪvɪd/",
@@ -21083,7 +21054,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 2958,
+    "freqRank": 2957,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvʌlnɚəbəl/",
@@ -21117,7 +21088,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2959,
+    "freqRank": 2958,
     "imageable": false,
     "image": null,
     "ipa": "/wɪrd/",
@@ -21148,7 +21119,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 2960,
+    "freqRank": 2959,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɪti/",
@@ -21178,7 +21149,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2961,
+    "freqRank": 2960,
     "imageable": false,
     "image": null,
     "ipa": "/ˌwɝːθˈwaɪl/",
@@ -21208,7 +21179,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2962,
+    "freqRank": 2961,
     "imageable": false,
     "image": null,
     "ipa": "/əˈkɔːrdɪŋli/",
@@ -21240,7 +21211,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2963,
+    "freqRank": 2962,
     "imageable": false,
     "image": null,
     "ipa": "/ədˈmɪtɪdli/",
@@ -21274,7 +21245,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2964,
+    "freqRank": 2963,
     "imageable": false,
     "image": null,
     "ipa": "/ɑːlˈtɝːnətɪvli/",
@@ -21307,7 +21278,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2965,
+    "freqRank": 2964,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɑːrɡjuəbli/",
@@ -21341,7 +21312,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 2966,
+    "freqRank": 2965,
     "imageable": false,
     "image": null,
     "ipa": "/ˈberli/",
@@ -21373,7 +21344,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2967,
+    "freqRank": 2966,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːnsəkwentli/",
@@ -21407,7 +21378,7 @@
     "themes": [
       "nombres"
     ],
-    "freqRank": 2968,
+    "freqRank": 2967,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈsɪdɚəbli/",
@@ -21440,7 +21411,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2969,
+    "freqRank": 2968,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈvɝːsli/",
@@ -21473,7 +21444,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2970,
+    "freqRank": 2969,
     "imageable": false,
     "image": null,
     "ipa": "/ˈevɪdəntli/",
@@ -21507,7 +21478,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2971,
+    "freqRank": 2970,
     "imageable": false,
     "image": null,
     "ipa": "/ɪkˈskluːsɪvli/",
@@ -21541,7 +21512,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2972,
+    "freqRank": 2971,
     "imageable": false,
     "image": null,
     "ipa": "/ˈferli/",
@@ -21573,7 +21544,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2973,
+    "freqRank": 2972,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfɝːðɚmɔːr/",
@@ -21606,7 +21577,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2974,
+    "freqRank": 2973,
     "imageable": false,
     "image": null,
     "ipa": "/hens/",
@@ -21635,7 +21606,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 2975,
+    "freqRank": 2974,
     "imageable": false,
     "image": null,
     "ipa": "/aɪˈdiːəli/",
@@ -21667,7 +21638,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 2976,
+    "freqRank": 2975,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈnevɪtəbli/",
@@ -21702,7 +21673,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 2977,
+    "freqRank": 2976,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈnɪʃəli/",
@@ -21737,7 +21708,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2978,
+    "freqRank": 2977,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɪrli/",
@@ -21769,7 +21740,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2979,
+    "freqRank": 2978,
     "imageable": false,
     "image": null,
     "ipa": "/mɔːrˈoʊvɚ/",
@@ -21802,7 +21773,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2980,
+    "freqRank": 2979,
     "imageable": false,
     "image": null,
     "ipa": "/ˈneɪmli/",
@@ -21834,7 +21805,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2981,
+    "freqRank": 2980,
     "imageable": false,
     "image": null,
     "ipa": "/ˌnevɚðəˈles/",
@@ -21868,7 +21839,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2982,
+    "freqRank": 2981,
     "imageable": false,
     "image": null,
     "ipa": "/ˌnʌnðəˈles/",
@@ -21901,7 +21872,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 2983,
+    "freqRank": 2982,
     "imageable": false,
     "image": null,
     "ipa": "/ˈnoʊtəbli/",
@@ -21934,7 +21905,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2984,
+    "freqRank": 2983,
     "imageable": false,
     "image": null,
     "ipa": "/ˌoʊvɚˈɑːl/",
@@ -21967,7 +21938,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 2985,
+    "freqRank": 2984,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpɝːmənəntli/",
@@ -22001,7 +21972,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2986,
+    "freqRank": 2985,
     "imageable": false,
     "image": null,
     "ipa": "/prɪˈsaɪsli/",
@@ -22034,7 +22005,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2987,
+    "freqRank": 2986,
     "imageable": false,
     "image": null,
     "ipa": "/prɪˈzuːməbli/",
@@ -22068,7 +22039,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2988,
+    "freqRank": 2987,
     "imageable": false,
     "image": null,
     "ipa": "/praɪˈmerəli/",
@@ -22102,7 +22073,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 2989,
+    "freqRank": 2988,
     "imageable": false,
     "image": null,
     "ipa": "/ˈredəli/",
@@ -22135,7 +22106,7 @@
     "themes": [
       "nombres"
     ],
-    "freqRank": 2990,
+    "freqRank": 2989,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrʌfli/",
@@ -22167,7 +22138,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2991,
+    "freqRank": 2990,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsiːmɪŋli/",
@@ -22200,7 +22171,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 2992,
+    "freqRank": 2991,
     "imageable": false,
     "image": null,
     "ipa": "/ˈseldəm/",
@@ -22232,7 +22203,7 @@
     "themes": [
       "nombres"
     ],
-    "freqRank": 2993,
+    "freqRank": 2992,
     "imageable": false,
     "image": null,
     "ipa": "/sɪɡˈnɪfɪkəntli/",
@@ -22267,7 +22238,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 2994,
+    "freqRank": 2993,
     "imageable": false,
     "image": null,
     "ipa": "/ˌsaɪməlˈteɪniəsli/",
@@ -22303,7 +22274,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 2995,
+    "freqRank": 2994,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsʌmwʌt/",
@@ -22335,7 +22306,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2996,
+    "freqRank": 2995,
     "imageable": false,
     "image": null,
     "ipa": "/spəˈsɪfɪkəli/",
@@ -22368,7 +22339,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 2997,
+    "freqRank": 2996,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstrɪktli/",
@@ -22400,7 +22371,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 2998,
+    "freqRank": 2997,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsʌbsɪkwəntli/",
@@ -22434,7 +22405,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 2999,
+    "freqRank": 2998,
     "imageable": false,
     "image": null,
     "ipa": "/səˈpoʊzɪdli/",
@@ -22466,7 +22437,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3000,
+    "freqRank": 2999,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʃʊrli/",
@@ -22496,7 +22467,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3001,
+    "freqRank": 3000,
     "imageable": false,
     "image": null,
     "ipa": "/ˌtempəˈrerəli/",
@@ -22529,7 +22500,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 3002,
+    "freqRank": 3001,
     "imageable": false,
     "image": null,
     "ipa": "/ðerˈbaɪ/",
@@ -22561,7 +22532,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3003,
+    "freqRank": 3002,
     "imageable": false,
     "image": null,
     "ipa": "/ˈθɝːoʊli/",
@@ -22595,7 +22566,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 3004,
+    "freqRank": 3003,
     "imageable": false,
     "image": null,
     "ipa": "/ðʌs/",
@@ -22626,7 +22597,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3005,
+    "freqRank": 3004,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʌltɪmətli/",
@@ -22660,7 +22631,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3006,
+    "freqRank": 3005,
     "imageable": false,
     "image": null,
     "ipa": "/ʌnˈdaʊtɪdli/",
@@ -22694,7 +22665,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3007,
+    "freqRank": 3006,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʌtɚli/",
@@ -22727,7 +22698,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3008,
+    "freqRank": 3007,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvɝːtʃuəli/",
@@ -22759,7 +22730,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 3009,
+    "freqRank": 3008,
     "imageable": false,
     "image": null,
     "ipa": "/werˈevɚ/",
@@ -22787,12 +22758,12 @@
     "enAlt": [
       "while"
     ],
-    "exampleEn": "Whilst I agree, I can't help.",
-    "exampleFr": "Bien que je sois d'accord, je ne peux pas aider.",
+    "exampleEn": "Whilst I was waiting, I read a book.",
+    "exampleFr": "Pendant que j'attendais, j'ai lu un livre.",
     "themes": [
       "grammaire"
     ],
-    "freqRank": 3010,
+    "freqRank": 3009,
     "imageable": false,
     "image": null,
     "ipa": "/waɪlst/",
@@ -22823,7 +22794,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3011,
+    "freqRank": 3010,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlaɪkwaɪz/",
@@ -22855,7 +22826,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3012,
+    "freqRank": 3011,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈɡɑːrdləs/",
@@ -22888,7 +22859,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 3013,
+    "freqRank": 3012,
     "imageable": false,
     "image": null,
     "ipa": "/bɪˈniːθ/",
@@ -22920,7 +22891,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 3014,
+    "freqRank": 3013,
     "imageable": false,
     "image": null,
     "ipa": "/əˈmɪd/",
@@ -22952,7 +22923,7 @@
     "themes": [
       "grammaire"
     ],
-    "freqRank": 3015,
+    "freqRank": 3014,
     "imageable": false,
     "image": null,
     "ipa": "/əˈpɑːn/",
@@ -22985,7 +22956,7 @@
       "voyage",
       "communication"
     ],
-    "freqRank": 3016,
+    "freqRank": 3015,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvaɪə/",
@@ -23017,7 +22988,7 @@
     "themes": [
       "nombres"
     ],
-    "freqRank": 3017,
+    "freqRank": 3016,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɑːltəˈɡeðɚ/",
@@ -23051,7 +23022,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3018,
+    "freqRank": 3017,
     "imageable": false,
     "image": null,
     "ipa": "/ˌwʌtsoʊˈevɚ/",
@@ -23085,7 +23056,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3019,
+    "freqRank": 3018,
     "imageable": false,
     "image": null,
     "ipa": "/ˈelswer/",
@@ -23117,7 +23088,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3020,
+    "freqRank": 3019,
     "imageable": false,
     "image": null,
     "ipa": "/ðerˈæftɚ/",
@@ -23148,7 +23119,7 @@
     "themes": [
       "mouvement"
     ],
-    "freqRank": 3021,
+    "freqRank": 3020,
     "imageable": false,
     "image": null,
     "ipa": "/əˈsaɪd/",
@@ -23178,7 +23149,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 3022,
+    "freqRank": 3021,
     "imageable": false,
     "image": null,
     "ipa": "/əˈpɑːrt/",
@@ -23210,7 +23181,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 3023,
+    "freqRank": 3022,
     "imageable": false,
     "image": null,
     "ipa": "/əˌlɑːŋˈsaɪd/",
@@ -23243,7 +23214,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3024,
+    "freqRank": 3023,
     "imageable": false,
     "image": null,
     "ipa": "/ˌnɪrˈbaɪ/",
@@ -23275,7 +23246,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3025,
+    "freqRank": 3024,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɪnˈdɔːrz/",
@@ -23307,7 +23278,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3026,
+    "freqRank": 3025,
     "imageable": false,
     "image": null,
     "ipa": "/ˌaʊtˈdɔːrz/",
@@ -23339,7 +23310,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3027,
+    "freqRank": 3026,
     "imageable": false,
     "image": null,
     "ipa": "/ˌoʊvɚˈsiːz/",
@@ -23370,7 +23341,7 @@
     "themes": [
       "mouvement"
     ],
-    "freqRank": 3028,
+    "freqRank": 3027,
     "imageable": false,
     "image": null,
     "ipa": "/fɔːrθ/",
@@ -23399,7 +23370,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3029,
+    "freqRank": 3028,
     "imageable": false,
     "image": null,
     "ipa": "/ˈælɡərɪðəm/",
@@ -23431,7 +23402,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3030,
+    "freqRank": 3029,
     "imageable": false,
     "image": null,
     "ipa": "/əˈplaɪəns/",
@@ -23462,7 +23433,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3031,
+    "freqRank": 3030,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɑːrkɪtekt/",
@@ -23494,7 +23465,7 @@
       "travail",
       "argent"
     ],
-    "freqRank": 3032,
+    "freqRank": 3031,
     "imageable": false,
     "image": null,
     "ipa": "/ˈæset/",
@@ -23525,7 +23496,7 @@
       "tech",
       "émotions"
     ],
-    "freqRank": 3033,
+    "freqRank": 3032,
     "imageable": false,
     "image": null,
     "ipa": "/əˈtætʃmənt/",
@@ -23557,7 +23528,7 @@
       "travail",
       "argent"
     ],
-    "freqRank": 3034,
+    "freqRank": 3033,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɑːdɪt/",
@@ -23587,7 +23558,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3035,
+    "freqRank": 3034,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbændwɪdθ/",
@@ -23618,7 +23589,7 @@
       "tech",
       "santé"
     ],
-    "freqRank": 3036,
+    "freqRank": 3035,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbreɪkθruː/",
@@ -23648,7 +23619,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3037,
+    "freqRank": 3036,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbraʊzɚ/",
@@ -23678,7 +23649,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3038,
+    "freqRank": 3037,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːrbən/",
@@ -23709,7 +23680,7 @@
       "nature",
       "travail"
     ],
-    "freqRank": 3039,
+    "freqRank": 3038,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkemɪkəl/",
@@ -23741,7 +23712,7 @@
       "tech",
       "sport"
     ],
-    "freqRank": 3040,
+    "freqRank": 3039,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsɝːkɪt/",
@@ -23772,7 +23743,7 @@
       "transports",
       "travail"
     ],
-    "freqRank": 3041,
+    "freqRank": 3040,
     "imageable": false,
     "image": null,
     "ipa": "/kəˈmjuːt/",
@@ -23804,7 +23775,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3042,
+    "freqRank": 3041,
     "imageable": false,
     "image": null,
     "ipa": "/kəmˈpoʊnənt/",
@@ -23835,7 +23806,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3043,
+    "freqRank": 3042,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːntræktɚ/",
@@ -23867,7 +23838,7 @@
       "loisirs",
       "travail"
     ],
-    "freqRank": 3044,
+    "freqRank": 3043,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːpiraɪt/",
@@ -23900,7 +23871,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3045,
+    "freqRank": 3044,
     "imageable": false,
     "image": null,
     "ipa": "/krɑːp/",
@@ -23931,7 +23902,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 3046,
+    "freqRank": 3045,
     "imageable": false,
     "image": null,
     "ipa": "/kəˈrɪkjələm/",
@@ -23963,7 +23934,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3047,
+    "freqRank": 3046,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdeɪtəbeɪs/",
@@ -23994,7 +23965,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3048,
+    "freqRank": 3047,
     "imageable": false,
     "image": null,
     "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
@@ -24026,7 +23997,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3049,
+    "freqRank": 3048,
     "imageable": false,
     "image": null,
     "ipa": "/ˌdɪsəˈbɪləti/",
@@ -24060,7 +24031,7 @@
       "école",
       "caractère"
     ],
-    "freqRank": 3050,
+    "freqRank": 3049,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdɪsəplɪn/",
@@ -24091,7 +24062,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3051,
+    "freqRank": 3050,
     "imageable": false,
     "image": null,
     "ipa": "/doʊs/",
@@ -24121,7 +24092,7 @@
       "météo",
       "nature"
     ],
-    "freqRank": 3052,
+    "freqRank": 3051,
     "imageable": false,
     "image": null,
     "ipa": "/draʊt/",
@@ -24150,7 +24121,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3053,
+    "freqRank": 3052,
     "imageable": false,
     "image": null,
     "ipa": "/ˈiːkoʊsɪstəm/",
@@ -24183,7 +24154,7 @@
       "communication",
       "travail"
     ],
-    "freqRank": 3054,
+    "freqRank": 3053,
     "imageable": false,
     "image": null,
     "ipa": "/ˈedɪtɚ/",
@@ -24214,7 +24185,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3055,
+    "freqRank": 3054,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɑːntrəprəˈnɝː/",
@@ -24246,7 +24217,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3056,
+    "freqRank": 3055,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈroʊʒən/",
@@ -24279,7 +24250,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3057,
+    "freqRank": 3056,
     "imageable": false,
     "image": null,
     "ipa": "/ˌekspɚˈtiːz/",
@@ -24311,7 +24282,7 @@
       "animaux",
       "nature"
     ],
-    "freqRank": 3058,
+    "freqRank": 3057,
     "imageable": false,
     "image": null,
     "ipa": "/ɪkˈstɪŋkʃən/",
@@ -24344,7 +24315,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3059,
+    "freqRank": 3058,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfɝːtəlaɪzɚ/",
@@ -24376,7 +24347,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3060,
+    "freqRank": 3059,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡædʒɪt/",
@@ -24407,7 +24378,7 @@
       "santé",
       "école"
     ],
-    "freqRank": 3061,
+    "freqRank": 3060,
     "imageable": false,
     "image": null,
     "ipa": "/dʒiːn/",
@@ -24436,7 +24407,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3062,
+    "freqRank": 3061,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʒɑːnrə/",
@@ -24466,7 +24437,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3063,
+    "freqRank": 3062,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡriːnhaʊs/",
@@ -24497,7 +24468,7 @@
       "animaux",
       "nature"
     ],
-    "freqRank": 3064,
+    "freqRank": 3063,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhæbɪtæt/",
@@ -24528,7 +24499,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3065,
+    "freqRank": 3064,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhɑːrdwer/",
@@ -24558,7 +24529,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3066,
+    "freqRank": 3065,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhɑːrvɪst/",
@@ -24590,7 +24561,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3067,
+    "freqRank": 3066,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhedkwɔːrtɚz/",
@@ -24621,7 +24592,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3068,
+    "freqRank": 3067,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈfekʃən/",
@@ -24655,7 +24626,7 @@
       "travail",
       "école"
     ],
-    "freqRank": 3069,
+    "freqRank": 3068,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪntɝːnʃɪp/",
@@ -24687,7 +24658,7 @@
       "travail",
       "shopping"
     ],
-    "freqRank": 3070,
+    "freqRank": 3069,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪnvəntɔːri/",
@@ -24719,7 +24690,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3071,
+    "freqRank": 3070,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdʒɝːnəlɪzəm/",
@@ -24753,7 +24724,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3072,
+    "freqRank": 3071,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlændfɪl/",
@@ -24783,7 +24754,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3073,
+    "freqRank": 3072,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlændlɔːrd/",
@@ -24814,7 +24785,7 @@
       "maison",
       "tech"
     ],
-    "freqRank": 3074,
+    "freqRank": 3073,
     "imageable": false,
     "image": null,
     "ipa": "/ˈleɪaʊt/",
@@ -24845,7 +24816,7 @@
       "quotidien",
       "santé"
     ],
-    "freqRank": 3075,
+    "freqRank": 3074,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlaɪfstaɪl/",
@@ -24877,7 +24848,7 @@
     "themes": [
       "animaux"
     ],
-    "freqRank": 3076,
+    "freqRank": 3075,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlaɪvstɑːk/",
@@ -24907,7 +24878,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3077,
+    "freqRank": 3076,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmænjəskrɪpt/",
@@ -24939,7 +24910,7 @@
       "école",
       "argent"
     ],
-    "freqRank": 3078,
+    "freqRank": 3077,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɑːrdʒɪn/",
@@ -24969,7 +24940,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3079,
+    "freqRank": 3078,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmæstɚpiːs/",
@@ -25002,7 +24973,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3080,
+    "freqRank": 3079,
     "imageable": false,
     "image": null,
     "ipa": "/ˌmedɪˈkeɪʃən/",
@@ -25035,7 +25006,7 @@
       "santé",
       "nourriture"
     ],
-    "freqRank": 3081,
+    "freqRank": 3080,
     "imageable": false,
     "image": null,
     "ipa": "/nuˈtrɪʃən/",
@@ -25068,7 +25039,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3082,
+    "freqRank": 3081,
     "imageable": false,
     "image": null,
     "ipa": "/ˈaʊtbreɪk/",
@@ -25098,7 +25069,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3083,
+    "freqRank": 3082,
     "imageable": false,
     "image": null,
     "ipa": "/ˈoʊvɚtaɪm/",
@@ -25130,7 +25101,7 @@
       "tech",
       "travail"
     ],
-    "freqRank": 3084,
+    "freqRank": 3083,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpætənt/",
@@ -25160,7 +25131,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3085,
+    "freqRank": 3084,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpestɪsaɪd/",
@@ -25191,7 +25162,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3086,
+    "freqRank": 3085,
     "imageable": false,
     "image": null,
     "ipa": "/pɔːrtˈfoʊlioʊ/",
@@ -25223,7 +25194,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3087,
+    "freqRank": 3086,
     "imageable": false,
     "image": null,
     "ipa": "/prɪˈmɪr/",
@@ -25253,7 +25224,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3088,
+    "freqRank": 3087,
     "imageable": false,
     "image": null,
     "ipa": "/ˈproʊtətaɪp/",
@@ -25285,7 +25256,7 @@
       "loisirs",
       "travail"
     ],
-    "freqRank": 3089,
+    "freqRank": 3088,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpʌblɪʃɚ/",
@@ -25318,7 +25289,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3090,
+    "freqRank": 3089,
     "imageable": false,
     "image": null,
     "ipa": "/ˌkwestʃəˈner/",
@@ -25350,7 +25321,7 @@
       "santé",
       "tech"
     ],
-    "freqRank": 3091,
+    "freqRank": 3090,
     "imageable": false,
     "image": null,
     "ipa": "/ˌreɪdiˈeɪʃən/",
@@ -25384,7 +25355,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3092,
+    "freqRank": 3091,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈkruːtmənt/",
@@ -25416,7 +25387,7 @@
       "nature",
       "maison"
     ],
-    "freqRank": 3093,
+    "freqRank": 3092,
     "imageable": false,
     "image": null,
     "ipa": "/riːˈsaɪklɪŋ/",
@@ -25447,7 +25418,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3094,
+    "freqRank": 3093,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈtaɪrmənt/",
@@ -25479,7 +25450,7 @@
       "santé",
       "shopping"
     ],
-    "freqRank": 3095,
+    "freqRank": 3094,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsæmpəl/",
@@ -25509,7 +25480,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3096,
+    "freqRank": 3095,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsiːkwəl/",
@@ -25539,7 +25510,7 @@
     "themes": [
       "argent"
     ],
-    "freqRank": 3097,
+    "freqRank": 3096,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʃerhoʊldɚ/",
@@ -25570,7 +25541,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3098,
+    "freqRank": 3097,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsaʊndtræk/",
@@ -25603,7 +25574,7 @@
       "santé",
       "travail"
     ],
-    "freqRank": 3099,
+    "freqRank": 3098,
     "imageable": false,
     "image": null,
     "ipa": "/ˈspeʃəlɪst/",
@@ -25635,7 +25606,7 @@
       "tech",
       "travail"
     ],
-    "freqRank": 3100,
+    "freqRank": 3099,
     "imageable": false,
     "image": null,
     "ipa": "/ˈspredʃiːt/",
@@ -25666,7 +25637,7 @@
       "shopping",
       "argent"
     ],
-    "freqRank": 3101,
+    "freqRank": 3100,
     "imageable": false,
     "image": null,
     "ipa": "/stɑːk/",
@@ -25695,7 +25666,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3102,
+    "freqRank": 3101,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsʌbtaɪtl̩/",
@@ -25726,7 +25697,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3103,
+    "freqRank": 3102,
     "imageable": false,
     "image": null,
     "ipa": "/səˈplaɪɚ/",
@@ -25758,7 +25729,7 @@
       "santé",
       "travail"
     ],
-    "freqRank": 3104,
+    "freqRank": 3103,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsɝːdʒən/",
@@ -25790,7 +25761,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3105,
+    "freqRank": 3104,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsɝːdʒəri/",
@@ -25823,7 +25794,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3106,
+    "freqRank": 3105,
     "imageable": false,
     "image": null,
     "ipa": "/ˈθerəpi/",
@@ -25854,7 +25825,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3107,
+    "freqRank": 3106,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtrænsplænt/",
@@ -25885,7 +25856,7 @@
       "tech",
       "voyage"
     ],
-    "freqRank": 3108,
+    "freqRank": 3107,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʌpɡreɪd/",
@@ -25917,7 +25888,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3109,
+    "freqRank": 3108,
     "imageable": false,
     "image": null,
     "ipa": "/vækˈsiːn/",
@@ -25948,7 +25919,7 @@
       "santé",
       "tech"
     ],
-    "freqRank": 3110,
+    "freqRank": 3109,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvaɪrəs/",
@@ -25980,7 +25951,7 @@
     "themes": [
       "shopping"
     ],
-    "freqRank": 3111,
+    "freqRank": 3110,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɔːrənti/",
@@ -26014,7 +25985,7 @@
       "nature",
       "météo"
     ],
-    "freqRank": 3112,
+    "freqRank": 3111,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwaɪldfaɪr/",
@@ -26046,7 +26017,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3113,
+    "freqRank": 3112,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɝːkfɔːrs/",
@@ -26076,7 +26047,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3114,
+    "freqRank": 3113,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɝːkloʊd/",
@@ -26107,7 +26078,7 @@
       "travail",
       "loisirs"
     ],
-    "freqRank": 3115,
+    "freqRank": 3114,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɝːkʃɑːp/",
@@ -26137,7 +26108,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3116,
+    "freqRank": 3115,
     "imageable": false,
     "image": null,
     "ipa": "/ˈælɚdʒi/",
@@ -26169,7 +26140,7 @@
       "santé",
       "nourriture"
     ],
-    "freqRank": 3117,
+    "freqRank": 3116,
     "imageable": false,
     "image": null,
     "ipa": "/ˈæpɪtaɪt/",
@@ -26201,7 +26172,7 @@
       "santé",
       "corps"
     ],
-    "freqRank": 3118,
+    "freqRank": 3117,
     "imageable": false,
     "image": null,
     "ipa": "/bruːz/",
@@ -26232,7 +26203,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3119,
+    "freqRank": 3118,
     "imageable": false,
     "image": null,
     "ipa": "/fəˈtiːɡ/",
@@ -26264,7 +26235,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3120,
+    "freqRank": 3119,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfræktʃɚ/",
@@ -26294,7 +26265,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3121,
+    "freqRank": 3120,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈsɑːmniə/",
@@ -26326,7 +26297,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3122,
+    "freqRank": 3121,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmaɪɡreɪn/",
@@ -26356,7 +26327,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3123,
+    "freqRank": 3122,
     "imageable": false,
     "image": null,
     "ipa": "/oʊˈbiːsəti/",
@@ -26389,7 +26360,7 @@
       "santé",
       "famille"
     ],
-    "freqRank": 3124,
+    "freqRank": 3123,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpreɡnənsi/",
@@ -26420,7 +26391,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3125,
+    "freqRank": 3124,
     "imageable": false,
     "image": null,
     "ipa": "/ræʃ/",
@@ -26450,7 +26421,7 @@
       "santé",
       "argent"
     ],
-    "freqRank": 3126,
+    "freqRank": 3125,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈkʌvɚi/",
@@ -26482,7 +26453,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3127,
+    "freqRank": 3126,
     "imageable": false,
     "image": null,
     "ipa": "/stroʊk/",
@@ -26511,7 +26482,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3128,
+    "freqRank": 3127,
     "imageable": false,
     "image": null,
     "ipa": "/spreɪn/",
@@ -26543,7 +26514,7 @@
       "santé",
       "émotions"
     ],
-    "freqRank": 3129,
+    "freqRank": 3128,
     "imageable": false,
     "image": null,
     "ipa": "/ˌwelˈbiːɪŋ/",
@@ -26576,7 +26547,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3130,
+    "freqRank": 3129,
     "imageable": false,
     "image": null,
     "ipa": "/səˈlebrəti/",
@@ -26608,7 +26579,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3131,
+    "freqRank": 3130,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːləm/",
@@ -26638,7 +26609,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3132,
+    "freqRank": 3131,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkʌvɚɪdʒ/",
@@ -26669,7 +26640,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3133,
+    "freqRank": 3132,
     "imageable": false,
     "image": null,
     "ipa": "/ˌedɪˈtɔːriəl/",
@@ -26702,7 +26673,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3134,
+    "freqRank": 3133,
     "imageable": false,
     "image": null,
     "ipa": "/ˈepɪsoʊd/",
@@ -26733,7 +26704,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3135,
+    "freqRank": 3134,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfʊtɪdʒ/",
@@ -26764,7 +26735,7 @@
       "tech",
       "communication"
     ],
-    "freqRank": 3136,
+    "freqRank": 3135,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪnfluənsɚ/",
@@ -26797,7 +26768,7 @@
       "tech",
       "loisirs"
     ],
-    "freqRank": 3137,
+    "freqRank": 3136,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpɑːdkæst/",
@@ -26829,7 +26800,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3138,
+    "freqRank": 3137,
     "imageable": false,
     "image": null,
     "ipa": "/pres/",
@@ -26858,7 +26829,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3139,
+    "freqRank": 3138,
     "imageable": false,
     "image": null,
     "ipa": "/ˈspɔɪlɚ/",
@@ -26888,7 +26859,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3140,
+    "freqRank": 3139,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtæblɔɪd/",
@@ -26918,7 +26889,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3141,
+    "freqRank": 3140,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtreɪlɚ/",
@@ -26948,7 +26919,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3142,
+    "freqRank": 3141,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvjuːɚ/",
@@ -26980,7 +26951,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3143,
+    "freqRank": 3142,
     "imageable": false,
     "image": null,
     "ipa": "/ˈæplɪkənt/",
@@ -27011,7 +26982,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3144,
+    "freqRank": 3143,
     "imageable": false,
     "image": null,
     "ipa": "/prəˈmoʊʃən/",
@@ -27042,7 +27013,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3145,
+    "freqRank": 3144,
     "imageable": false,
     "image": null,
     "ipa": "/ˌrezɪɡˈneɪʃən/",
@@ -27074,7 +27045,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3146,
+    "freqRank": 3145,
     "imageable": false,
     "image": null,
     "ipa": "/ʃɪft/",
@@ -27105,7 +27076,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3147,
+    "freqRank": 3146,
     "imageable": false,
     "image": null,
     "ipa": "/treɪˈniː/",
@@ -27135,7 +27106,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 3148,
+    "freqRank": 3147,
     "imageable": false,
     "image": null,
     "ipa": "/əˈkweɪntəns/",
@@ -27166,7 +27137,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 3149,
+    "freqRank": 3148,
     "imageable": false,
     "image": null,
     "ipa": "/ˌædəˈlesəns/",
@@ -27198,7 +27169,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 3150,
+    "freqRank": 3149,
     "imageable": false,
     "image": null,
     "ipa": "/ˈædʌlthʊd/",
@@ -27229,7 +27200,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3151,
+    "freqRank": 3150,
     "imageable": false,
     "image": null,
     "ipa": "/ˈænsestɚ/",
@@ -27262,7 +27233,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3152,
+    "freqRank": 3151,
     "imageable": false,
     "image": null,
     "ipa": "/əˈnɔɪəns/",
@@ -27293,7 +27264,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3153,
+    "freqRank": 3152,
     "imageable": false,
     "image": null,
     "ipa": "/ænˌtɪsɪˈpeɪʃən/",
@@ -27328,7 +27299,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3154,
+    "freqRank": 3153,
     "imageable": false,
     "image": null,
     "ipa": "/əˈprentɪs/",
@@ -27359,7 +27330,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3155,
+    "freqRank": 3154,
     "imageable": false,
     "image": null,
     "ipa": "/ˈerəɡəns/",
@@ -27392,7 +27363,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3156,
+    "freqRank": 3155,
     "imageable": false,
     "image": null,
     "ipa": "/əˈsɑːlt/",
@@ -27423,7 +27394,7 @@
       "personnes",
       "école"
     ],
-    "freqRank": 3157,
+    "freqRank": 3156,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbætʃəlɚ/",
@@ -27454,7 +27425,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3158,
+    "freqRank": 3157,
     "imageable": false,
     "image": null,
     "ipa": "/bɪˈtreɪəl/",
@@ -27488,7 +27459,7 @@
       "personnes",
       "famille"
     ],
-    "freqRank": 3159,
+    "freqRank": 3158,
     "imageable": false,
     "image": null,
     "ipa": "/bɑːnd/",
@@ -27517,7 +27488,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3160,
+    "freqRank": 3159,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbɔːrdəm/",
@@ -27549,7 +27520,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3161,
+    "freqRank": 3160,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbreɪvəri/",
@@ -27581,7 +27552,7 @@
       "transports",
       "santé"
     ],
-    "freqRank": 3162,
+    "freqRank": 3161,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbreɪkdaʊn/",
@@ -27611,7 +27582,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3163,
+    "freqRank": 3162,
     "imageable": false,
     "image": null,
     "ipa": "/braɪd/",
@@ -27642,7 +27613,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3164,
+    "freqRank": 3163,
     "imageable": false,
     "image": null,
     "ipa": "/ɡruːm/",
@@ -27673,7 +27644,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3165,
+    "freqRank": 3164,
     "imageable": false,
     "image": null,
     "ipa": "/broʊˈʃʊr/",
@@ -27706,7 +27677,7 @@
       "maison",
       "ville"
     ],
-    "freqRank": 3166,
+    "freqRank": 3165,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbɝːɡləri/",
@@ -27739,7 +27710,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3167,
+    "freqRank": 3166,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbaɪstændɚ/",
@@ -27770,7 +27741,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3168,
+    "freqRank": 3167,
     "imageable": false,
     "image": null,
     "ipa": "/tʃɔːr/",
@@ -27801,7 +27772,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3169,
+    "freqRank": 3168,
     "imageable": false,
     "image": null,
     "ipa": "/kluː/",
@@ -27830,7 +27801,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 3170,
+    "freqRank": 3169,
     "imageable": false,
     "image": null,
     "ipa": "/koʊˈɪnsɪdəns/",
@@ -27862,7 +27833,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 3171,
+    "freqRank": 3170,
     "imageable": false,
     "image": null,
     "ipa": "/kəmˈpænjən/",
@@ -27893,7 +27864,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3172,
+    "freqRank": 3171,
     "imageable": false,
     "image": null,
     "ipa": "/kəmˈpæʃən/",
@@ -27924,7 +27895,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3173,
+    "freqRank": 3172,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈfjuːʒən/",
@@ -27955,7 +27926,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3174,
+    "freqRank": 3173,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈtempt/",
@@ -27986,7 +27957,7 @@
       "nourriture",
       "émotions"
     ],
-    "freqRank": 3175,
+    "freqRank": 3174,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkreɪvɪŋ/",
@@ -28016,7 +27987,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3176,
+    "freqRank": 3175,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkruːəlti/",
@@ -28042,12 +28013,12 @@
     ],
     "enHint": null,
     "enAlt": [],
-    "exampleEn": "Curiosity killed the cat.",
-    "exampleFr": "La curiosité est un vilain défaut.",
+    "exampleEn": "I asked out of curiosity.",
+    "exampleFr": "J'ai demandé par curiosité.",
     "themes": [
       "caractère"
     ],
-    "freqRank": 3177,
+    "freqRank": 3176,
     "imageable": false,
     "image": null,
     "ipa": "/ˌkjʊriˈɑːsəti/",
@@ -28082,7 +28053,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3178,
+    "freqRank": 3177,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈlaɪt/",
@@ -28112,7 +28083,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3179,
+    "freqRank": 3178,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈsper/",
@@ -28144,7 +28115,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3180,
+    "freqRank": 3179,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈvoʊʃən/",
@@ -28175,7 +28146,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3181,
+    "freqRank": 3180,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdɪɡnəti/",
@@ -28206,7 +28177,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3182,
+    "freqRank": 3181,
     "imageable": false,
     "image": null,
     "ipa": "/dɪsˈɡʌst/",
@@ -28236,7 +28207,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3183,
+    "freqRank": 3182,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈstres/",
@@ -28266,7 +28237,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3184,
+    "freqRank": 3183,
     "imageable": false,
     "image": null,
     "ipa": "/ɪmˈberəsmənt/",
@@ -28298,7 +28269,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3185,
+    "freqRank": 3184,
     "imageable": false,
     "image": null,
     "ipa": "/ˈempəθi/",
@@ -28329,7 +28300,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3186,
+    "freqRank": 3185,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈθuːziæzəm/",
@@ -28362,7 +28333,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3187,
+    "freqRank": 3186,
     "imageable": false,
     "image": null,
     "ipa": "/feɪm/",
@@ -28391,7 +28362,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3188,
+    "freqRank": 3187,
     "imageable": false,
     "image": null,
     "ipa": "/frʌˈstreɪʃən/",
@@ -28422,7 +28393,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3189,
+    "freqRank": 3188,
     "imageable": false,
     "image": null,
     "ipa": "/ˌdʒenəˈrɑːsəti/",
@@ -28457,7 +28428,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3190,
+    "freqRank": 3189,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡrætɪtuːd/",
@@ -28488,7 +28459,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3191,
+    "freqRank": 3190,
     "imageable": false,
     "image": null,
     "ipa": "/ɡriːd/",
@@ -28519,7 +28490,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3192,
+    "freqRank": 3191,
     "imageable": false,
     "image": null,
     "ipa": "/ɡriːf/",
@@ -28548,7 +28519,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3193,
+    "freqRank": 3192,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡɑːrdiən/",
@@ -28582,7 +28553,7 @@
       "argent",
       "émotions"
     ],
-    "freqRank": 3194,
+    "freqRank": 3193,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhɑːrdʃɪp/",
@@ -28614,7 +28585,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3195,
+    "freqRank": 3194,
     "imageable": false,
     "image": null,
     "ipa": "/ˈheɪtrɪd/",
@@ -28644,7 +28615,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3196,
+    "freqRank": 3195,
     "imageable": false,
     "image": null,
     "ipa": "/ˈherɪtɪdʒ/",
@@ -28677,7 +28648,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3197,
+    "freqRank": 3196,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɑːnɚ/",
@@ -28707,7 +28678,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3198,
+    "freqRank": 3197,
     "imageable": false,
     "image": null,
     "ipa": "/hɑːˈstɪləti/",
@@ -28741,7 +28712,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3199,
+    "freqRank": 3198,
     "imageable": false,
     "image": null,
     "ipa": "/hjuːˈmɪləti/",
@@ -28775,7 +28746,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3200,
+    "freqRank": 3199,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhjuːmɚ/",
@@ -28805,7 +28776,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3201,
+    "freqRank": 3200,
     "imageable": false,
     "image": null,
     "ipa": "/hɪˈpɑːkrəsi/",
@@ -28837,7 +28808,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3202,
+    "freqRank": 3201,
     "imageable": false,
     "image": null,
     "ipa": "/ɪmˈpeɪʃəns/",
@@ -28870,7 +28841,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3203,
+    "freqRank": 3202,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪmpʌls/",
@@ -28900,7 +28871,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3204,
+    "freqRank": 3203,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɪnsɪˈkjʊrəti/",
@@ -28933,7 +28904,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3205,
+    "freqRank": 3204,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɪnspəˈreɪʃən/",
@@ -28967,7 +28938,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3206,
+    "freqRank": 3205,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɪntuˈɪʃən/",
@@ -29001,7 +28972,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3207,
+    "freqRank": 3206,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdʒeləsi/",
@@ -29034,7 +29005,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3208,
+    "freqRank": 3207,
     "imageable": false,
     "image": null,
     "ipa": "/dʒɔɪ/",
@@ -29063,7 +29034,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3209,
+    "freqRank": 3208,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkaɪndnəs/",
@@ -29093,7 +29064,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3210,
+    "freqRank": 3209,
     "imageable": false,
     "image": null,
     "ipa": "/ˈleɪzinəs/",
@@ -29124,7 +29095,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3211,
+    "freqRank": 3210,
     "imageable": false,
     "image": null,
     "ipa": "/ˈloʊnlinəs/",
@@ -29155,7 +29126,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3212,
+    "freqRank": 3211,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɪzəri/",
@@ -29186,7 +29157,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3213,
+    "freqRank": 3212,
     "imageable": false,
     "image": null,
     "ipa": "/ˌmɪsʌndɚˈstændɪŋ/",
@@ -29219,7 +29190,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3214,
+    "freqRank": 3213,
     "imageable": false,
     "image": null,
     "ipa": "/nɑːˈstældʒə/",
@@ -29250,7 +29221,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3215,
+    "freqRank": 3214,
     "imageable": false,
     "image": null,
     "ipa": "/əbˈseʃən/",
@@ -29284,7 +29255,7 @@
       "famille",
       "animaux"
     ],
-    "freqRank": 3216,
+    "freqRank": 3215,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɑːfsprɪŋ/",
@@ -29314,7 +29285,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3217,
+    "freqRank": 3216,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɑːptɪmɪzəm/",
@@ -29348,7 +29319,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3218,
+    "freqRank": 3217,
     "imageable": false,
     "image": null,
     "ipa": "/ˈaʊtreɪdʒ/",
@@ -29374,11 +29345,11 @@
     "enHint": null,
     "enAlt": [],
     "exampleEn": "Don't panic! There's no need for panic.",
-    "exampleFr": "Pas de panique !",
+    "exampleFr": "Ne panique pas ! Il n'y a pas de quoi paniquer.",
     "themes": [
       "émotions"
     ],
-    "freqRank": 3219,
+    "freqRank": 3218,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpænɪk/",
@@ -29409,7 +29380,7 @@
       "personnes",
       "école"
     ],
-    "freqRank": 3220,
+    "freqRank": 3219,
     "imageable": false,
     "image": null,
     "ipa": "/pɪr/",
@@ -29440,7 +29411,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3221,
+    "freqRank": 3220,
     "imageable": false,
     "image": null,
     "ipa": "/pɚˈsɪstəns/",
@@ -29471,7 +29442,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3222,
+    "freqRank": 3221,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpesəmɪzəm/",
@@ -29503,7 +29474,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3223,
+    "freqRank": 3222,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpɪti/",
@@ -29535,7 +29506,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3224,
+    "freqRank": 3223,
     "imageable": false,
     "image": null,
     "ipa": "/præŋk/",
@@ -29564,7 +29535,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3225,
+    "freqRank": 3224,
     "imageable": false,
     "image": null,
     "ipa": "/praɪd/",
@@ -29593,7 +29564,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3226,
+    "freqRank": 3225,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈliːf/",
@@ -29625,7 +29596,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3227,
+    "freqRank": 3226,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈmɔːrs/",
@@ -29655,7 +29626,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3228,
+    "freqRank": 3227,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈzentmənt/",
@@ -29686,7 +29657,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3229,
+    "freqRank": 3228,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈvendʒ/",
@@ -29719,7 +29690,7 @@
       "sport",
       "personnes"
     ],
-    "freqRank": 3230,
+    "freqRank": 3229,
     "imageable": false,
     "image": null,
     "ipa": "/ˈraɪvəlri/",
@@ -29752,7 +29723,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3231,
+    "freqRank": 3230,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsædnəs/",
@@ -29782,7 +29753,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3232,
+    "freqRank": 3231,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsɑːrkæzəm/",
@@ -29813,7 +29784,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3233,
+    "freqRank": 3232,
     "imageable": false,
     "image": null,
     "ipa": "/ˌsætɪsˈfækʃən/",
@@ -29847,7 +29818,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3234,
+    "freqRank": 3233,
     "imageable": false,
     "image": null,
     "ipa": "/ˌself ɪˈstiːm/",
@@ -29874,7 +29845,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3235,
+    "freqRank": 3234,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsɪblɪŋ/",
@@ -29906,7 +29877,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3236,
+    "freqRank": 3235,
     "imageable": false,
     "image": null,
     "ipa": "/sɪnˈserəti/",
@@ -29941,7 +29912,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3237,
+    "freqRank": 3236,
     "imageable": false,
     "image": null,
     "ipa": "/spaʊs/",
@@ -29970,7 +29941,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3238,
+    "freqRank": 3237,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstepmʌðɚ/",
@@ -30001,7 +29972,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3239,
+    "freqRank": 3238,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsɪmpəθi/",
@@ -30033,7 +30004,7 @@
       "caractère",
       "émotions"
     ],
-    "freqRank": 3240,
+    "freqRank": 3239,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtempɚ/",
@@ -30063,7 +30034,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3241,
+    "freqRank": 3240,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtendɚnəs/",
@@ -30094,7 +30065,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3242,
+    "freqRank": 3241,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtɑːdlɚ/",
@@ -30126,7 +30097,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3243,
+    "freqRank": 3242,
     "imageable": false,
     "image": null,
     "ipa": "/treɪt/",
@@ -30157,7 +30128,7 @@
     "themes": [
       "sport"
     ],
-    "freqRank": 3244,
+    "freqRank": 3243,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtraɪʌmf/",
@@ -30187,7 +30158,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3245,
+    "freqRank": 3244,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʌpbrɪŋɪŋ/",
@@ -30218,7 +30189,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3246,
+    "freqRank": 3245,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvænəti/",
@@ -30249,7 +30220,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3247,
+    "freqRank": 3246,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɪdoʊ/",
@@ -30279,7 +30250,7 @@
     "themes": [
       "famille"
     ],
-    "freqRank": 3248,
+    "freqRank": 3247,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɪdoʊɚ/",
@@ -30310,7 +30281,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3249,
+    "freqRank": 3248,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɪzdəm/",
@@ -30341,7 +30312,7 @@
       "nature",
       "météo"
     ],
-    "freqRank": 3250,
+    "freqRank": 3249,
     "imageable": false,
     "image": null,
     "ipa": "/ˈævəlæntʃ/",
@@ -30372,7 +30343,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3251,
+    "freqRank": 3250,
     "imageable": false,
     "image": null,
     "ipa": "/beɪ/",
@@ -30401,7 +30372,7 @@
     "themes": [
       "météo"
     ],
-    "freqRank": 3252,
+    "freqRank": 3251,
     "imageable": false,
     "image": null,
     "ipa": "/briːz/",
@@ -30430,7 +30401,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3253,
+    "freqRank": 3252,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkænjən/",
@@ -30460,7 +30431,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3254,
+    "freqRank": 3253,
     "imageable": false,
     "image": null,
     "ipa": "/klɪf/",
@@ -30491,7 +30462,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3255,
+    "freqRank": 3254,
     "imageable": false,
     "image": null,
     "ipa": "/kriːk/",
@@ -30522,7 +30493,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3256,
+    "freqRank": 3255,
     "imageable": false,
     "image": null,
     "ipa": "/dɑːn/",
@@ -30553,7 +30524,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3257,
+    "freqRank": 3256,
     "imageable": false,
     "image": null,
     "ipa": "/dʌsk/",
@@ -30582,7 +30553,7 @@
     "themes": [
       "météo"
     ],
-    "freqRank": 3258,
+    "freqRank": 3257,
     "imageable": false,
     "image": null,
     "ipa": "/frɑːst/",
@@ -30611,7 +30582,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3259,
+    "freqRank": 3258,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡleɪʃɚ/",
@@ -30641,7 +30612,7 @@
     "themes": [
       "météo"
     ],
-    "freqRank": 3260,
+    "freqRank": 3259,
     "imageable": false,
     "image": null,
     "ipa": "/heɪl/",
@@ -30670,7 +30641,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3261,
+    "freqRank": 3260,
     "imageable": false,
     "image": null,
     "ipa": "/həˈraɪzən/",
@@ -30701,7 +30672,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3262,
+    "freqRank": 3261,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlændslaɪd/",
@@ -30733,7 +30704,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3263,
+    "freqRank": 3262,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmedoʊ/",
@@ -30766,7 +30737,7 @@
       "nature",
       "nombres"
     ],
-    "freqRank": 3264,
+    "freqRank": 3263,
     "imageable": false,
     "image": null,
     "ipa": "/piːk/",
@@ -30795,7 +30766,7 @@
     "themes": [
       "météo"
     ],
-    "freqRank": 3265,
+    "freqRank": 3264,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpʌdl̩/",
@@ -30825,7 +30796,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3266,
+    "freqRank": 3265,
     "imageable": false,
     "image": null,
     "ipa": "/rɪdʒ/",
@@ -30856,7 +30827,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3267,
+    "freqRank": 3266,
     "imageable": false,
     "image": null,
     "ipa": "/ʃɔːr/",
@@ -30886,7 +30857,7 @@
       "nature",
       "sport"
     ],
-    "freqRank": 3268,
+    "freqRank": 3267,
     "imageable": false,
     "image": null,
     "ipa": "/sloʊp/",
@@ -30915,7 +30886,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3269,
+    "freqRank": 3268,
     "imageable": false,
     "image": null,
     "ipa": "/striːm/",
@@ -30944,7 +30915,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3270,
+    "freqRank": 3269,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsʌmɪt/",
@@ -30976,7 +30947,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3271,
+    "freqRank": 3270,
     "imageable": false,
     "image": null,
     "ipa": "/swɑːmp/",
@@ -31005,7 +30976,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3272,
+    "freqRank": 3271,
     "imageable": false,
     "image": null,
     "ipa": "/taɪd/",
@@ -31036,7 +31007,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3273,
+    "freqRank": 3272,
     "imageable": false,
     "image": null,
     "ipa": "/wʊdz/",
@@ -31066,7 +31037,7 @@
       "shopping",
       "transports"
     ],
-    "freqRank": 3274,
+    "freqRank": 3273,
     "imageable": false,
     "image": null,
     "ipa": "/aɪl/",
@@ -31097,7 +31068,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3275,
+    "freqRank": 3274,
     "imageable": false,
     "image": null,
     "ipa": "/ˈætɪk/",
@@ -31127,7 +31098,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3276,
+    "freqRank": 3275,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbeɪsmənt/",
@@ -31157,7 +31128,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3277,
+    "freqRank": 3276,
     "imageable": false,
     "image": null,
     "ipa": "/bəˈfeɪ/",
@@ -31188,7 +31159,7 @@
       "shopping",
       "travail"
     ],
-    "freqRank": 3278,
+    "freqRank": 3277,
     "imageable": false,
     "image": null,
     "ipa": "/kæˈʃɪr/",
@@ -31218,7 +31189,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3279,
+    "freqRank": 3278,
     "imageable": false,
     "image": null,
     "ipa": "/ˈselɚ/",
@@ -31250,7 +31221,7 @@
     "themes": [
       "shopping"
     ],
-    "freqRank": 3280,
+    "freqRank": 3279,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtʃekaʊt/",
@@ -31280,7 +31251,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3281,
+    "freqRank": 3280,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtʃɪmni/",
@@ -31310,7 +31281,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 3282,
+    "freqRank": 3281,
     "imageable": false,
     "image": null,
     "ipa": "/kəˈmjuːtɚ/",
@@ -31341,7 +31312,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3283,
+    "freqRank": 3282,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːtɪdʒ/",
@@ -31371,7 +31342,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3284,
+    "freqRank": 3283,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɔːrtjɑːrd/",
@@ -31404,7 +31375,7 @@
       "transports",
       "ville"
     ],
-    "freqRank": 3285,
+    "freqRank": 3284,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkrɑːsroʊdz/",
@@ -31434,7 +31405,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3286,
+    "freqRank": 3285,
     "imageable": false,
     "image": null,
     "ipa": "/kwɪˈziːn/",
@@ -31467,7 +31438,7 @@
       "maison",
       "nourriture"
     ],
-    "freqRank": 3287,
+    "freqRank": 3286,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkʌtləri/",
@@ -31500,7 +31471,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 3288,
+    "freqRank": 3287,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdiːtʊr/",
@@ -31532,7 +31503,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 3289,
+    "freqRank": 3288,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdɔːrmətɔːri/",
@@ -31564,7 +31535,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3290,
+    "freqRank": 3289,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdraɪvweɪ/",
@@ -31595,7 +31566,7 @@
       "ville",
       "shopping"
     ],
-    "freqRank": 3291,
+    "freqRank": 3290,
     "imageable": false,
     "image": null,
     "ipa": "/ˈeskəleɪtɚ/",
@@ -31628,7 +31599,7 @@
       "maison",
       "ville"
     ],
-    "freqRank": 3292,
+    "freqRank": 3291,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡʌtɚ/",
@@ -31659,7 +31630,7 @@
       "maison",
       "nature"
     ],
-    "freqRank": 3293,
+    "freqRank": 3292,
     "imageable": false,
     "image": null,
     "ipa": "/hedʒ/",
@@ -31688,7 +31659,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3294,
+    "freqRank": 3293,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhɪtʃhaɪkɚ/",
@@ -31719,7 +31690,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3295,
+    "freqRank": 3294,
     "imageable": false,
     "image": null,
     "ipa": "/aɪˈtɪnəreri/",
@@ -31752,7 +31723,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 3296,
+    "freqRank": 3295,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdʒʌŋkʃən/",
@@ -31784,7 +31755,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3297,
+    "freqRank": 3296,
     "imageable": false,
     "image": null,
     "ipa": "/kɝːb/",
@@ -31814,7 +31785,7 @@
       "transports",
       "ville"
     ],
-    "freqRank": 3298,
+    "freqRank": 3297,
     "imageable": false,
     "image": null,
     "ipa": "/leɪn/",
@@ -31846,7 +31817,7 @@
       "maison",
       "nature"
     ],
-    "freqRank": 3299,
+    "freqRank": 3298,
     "imageable": false,
     "image": null,
     "ipa": "/lɑːn/",
@@ -31878,7 +31849,7 @@
       "voyage",
       "transports"
     ],
-    "freqRank": 3300,
+    "freqRank": 3299,
     "imageable": false,
     "image": null,
     "ipa": "/ˈleɪoʊvɚ/",
@@ -31911,7 +31882,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3301,
+    "freqRank": 3300,
     "imageable": false,
     "image": null,
     "ipa": "/ˈliːflət/",
@@ -31941,7 +31912,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3302,
+    "freqRank": 3301,
     "imageable": false,
     "image": null,
     "ipa": "/lɑːdʒ/",
@@ -31972,7 +31943,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3303,
+    "freqRank": 3302,
     "imageable": false,
     "image": null,
     "ipa": "/lɑːft/",
@@ -32001,7 +31972,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3304,
+    "freqRank": 3303,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmænʃən/",
@@ -32031,7 +32002,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3305,
+    "freqRank": 3304,
     "imageable": false,
     "image": null,
     "ipa": "/moʊˈtel/",
@@ -32063,7 +32034,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3306,
+    "freqRank": 3305,
     "imageable": false,
     "image": null,
     "ipa": "/ˈaʊtskɝːts/",
@@ -32094,7 +32065,7 @@
       "ville",
       "transports"
     ],
-    "freqRank": 3307,
+    "freqRank": 3306,
     "imageable": false,
     "image": null,
     "ipa": "/pəˈdestriən/",
@@ -32126,7 +32097,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3308,
+    "freqRank": 3307,
     "imageable": false,
     "image": null,
     "ipa": "/pɔːrtʃ/",
@@ -32155,7 +32126,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 3309,
+    "freqRank": 3308,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpɑːthoʊl/",
@@ -32185,7 +32156,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3310,
+    "freqRank": 3309,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpremɪsɪz/",
@@ -32216,7 +32187,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 3311,
+    "freqRank": 3310,
     "imageable": false,
     "image": null,
     "ipa": "/reɪl/",
@@ -32245,7 +32216,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3312,
+    "freqRank": 3311,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈhɝːsəl/",
@@ -32276,7 +32247,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3313,
+    "freqRank": 3312,
     "imageable": false,
     "image": null,
     "ipa": "/ˌrenəˈveɪʃən/",
@@ -32308,7 +32279,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3314,
+    "freqRank": 3313,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈzɔːrt/",
@@ -32340,7 +32311,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 3315,
+    "freqRank": 3314,
     "imageable": false,
     "image": null,
     "ipa": "/ˈraʊndəbaʊt/",
@@ -32372,7 +32343,7 @@
       "transports",
       "tech"
     ],
-    "freqRank": 3316,
+    "freqRank": 3315,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʃɔːrtkʌt/",
@@ -32402,7 +32373,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3317,
+    "freqRank": 3316,
     "imageable": false,
     "image": null,
     "ipa": "/ˈskaɪlaɪn/",
@@ -32433,7 +32404,7 @@
       "santé",
       "loisirs"
     ],
-    "freqRank": 3318,
+    "freqRank": 3317,
     "imageable": false,
     "image": null,
     "ipa": "/spɑː/",
@@ -32464,7 +32435,7 @@
     "themes": [
       "shopping"
     ],
-    "freqRank": 3319,
+    "freqRank": 3318,
     "imageable": false,
     "image": null,
     "ipa": "/stɑːl/",
@@ -32497,7 +32468,7 @@
       "ville",
       "maison"
     ],
-    "freqRank": 3320,
+    "freqRank": 3319,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstɔːri/",
@@ -32528,7 +32499,7 @@
       "maison",
       "loisirs"
     ],
-    "freqRank": 3321,
+    "freqRank": 3320,
     "imageable": false,
     "image": null,
     "ipa": "/ˈterəs/",
@@ -32558,7 +32529,7 @@
     "themes": [
       "transports"
     ],
-    "freqRank": 3322,
+    "freqRank": 3321,
     "imageable": false,
     "image": null,
     "ipa": "/toʊl/",
@@ -32589,7 +32560,7 @@
     "themes": [
       "shopping"
     ],
-    "freqRank": 3323,
+    "freqRank": 3322,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvaʊtʃɚ/",
@@ -32620,7 +32591,7 @@
       "maison",
       "tech"
     ],
-    "freqRank": 3324,
+    "freqRank": 3323,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɑːlpeɪpɚ/",
@@ -32651,7 +32622,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3325,
+    "freqRank": 3324,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwerhaʊs/",
@@ -32681,7 +32652,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3326,
+    "freqRank": 3325,
     "imageable": false,
     "image": null,
     "ipa": "/jɑːrd/",
@@ -32713,7 +32684,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3327,
+    "freqRank": 3326,
     "imageable": false,
     "image": null,
     "ipa": "/ˈæpɪtaɪzɚ/",
@@ -32745,7 +32716,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3328,
+    "freqRank": 3327,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbætɚ/",
@@ -32777,7 +32748,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3329,
+    "freqRank": 3328,
     "imageable": false,
     "image": null,
     "ipa": "/brɑːθ/",
@@ -32806,7 +32777,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3330,
+    "freqRank": 3329,
     "imageable": false,
     "image": null,
     "ipa": "/krʌm/",
@@ -32835,7 +32806,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3331,
+    "freqRank": 3330,
     "imageable": false,
     "image": null,
     "ipa": "/doʊ/",
@@ -32864,7 +32835,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3332,
+    "freqRank": 3331,
     "imageable": false,
     "image": null,
     "ipa": "/ɡrɪl/",
@@ -32893,7 +32864,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3333,
+    "freqRank": 3332,
     "imageable": false,
     "image": null,
     "ipa": "/ɝːb/",
@@ -32922,7 +32893,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3334,
+    "freqRank": 3333,
     "imageable": false,
     "image": null,
     "ipa": "/ˈleftoʊvɚz/",
@@ -32953,7 +32924,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3335,
+    "freqRank": 3334,
     "imageable": false,
     "image": null,
     "ipa": "/loʊf/",
@@ -32982,7 +32953,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3336,
+    "freqRank": 3335,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpeɪstri/",
@@ -33014,7 +32985,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3337,
+    "freqRank": 3336,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpɔːrʃən/",
@@ -33044,7 +33015,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3338,
+    "freqRank": 3337,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsiːzənɪŋ/",
@@ -33075,7 +33046,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3339,
+    "freqRank": 3338,
     "imageable": false,
     "image": null,
     "ipa": "/spaɪs/",
@@ -33104,7 +33075,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3340,
+    "freqRank": 3339,
     "imageable": false,
     "image": null,
     "ipa": "/stuː/",
@@ -33133,7 +33104,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3341,
+    "freqRank": 3340,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvɪnɪɡɚ/",
@@ -33164,7 +33135,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3342,
+    "freqRank": 3341,
     "imageable": false,
     "image": null,
     "ipa": "/jiːst/",
@@ -33193,7 +33164,7 @@
     "themes": [
       "sport"
     ],
-    "freqRank": 3343,
+    "freqRank": 3342,
     "imageable": false,
     "image": null,
     "ipa": "/ˈæθliːt/",
@@ -33223,7 +33194,7 @@
     "themes": [
       "sport"
     ],
-    "freqRank": 3344,
+    "freqRank": 3343,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈfendɚ/",
@@ -33256,7 +33227,7 @@
     "themes": [
       "sport"
     ],
-    "freqRank": 3345,
+    "freqRank": 3344,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡoʊlkiːpɚ/",
@@ -33288,7 +33259,7 @@
       "sport",
       "corps"
     ],
-    "freqRank": 3346,
+    "freqRank": 3345,
     "imageable": false,
     "image": null,
     "ipa": "/læp/",
@@ -33319,7 +33290,7 @@
     "themes": [
       "sport"
     ],
-    "freqRank": 3347,
+    "freqRank": 3346,
     "imageable": false,
     "image": null,
     "ipa": "/ˌrefəˈriː/",
@@ -33351,7 +33322,7 @@
       "sport",
       "loisirs"
     ],
-    "freqRank": 3348,
+    "freqRank": 3347,
     "imageable": false,
     "image": null,
     "ipa": "/ˈspekteɪtɚ/",
@@ -33384,7 +33355,7 @@
     "themes": [
       "sport"
     ],
-    "freqRank": 3349,
+    "freqRank": 3348,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtroʊfi/",
@@ -33415,7 +33386,7 @@
       "sport",
       "santé"
     ],
-    "freqRank": 3350,
+    "freqRank": 3349,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɝːkaʊt/",
@@ -33445,7 +33416,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3351,
+    "freqRank": 3350,
     "imageable": false,
     "image": null,
     "ipa": "/əˈrest/",
@@ -33475,7 +33446,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3352,
+    "freqRank": 3351,
     "imageable": false,
     "image": null,
     "ipa": "/beɪl/",
@@ -33504,7 +33475,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3353,
+    "freqRank": 3352,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkʌlprɪt/",
@@ -33534,7 +33505,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3354,
+    "freqRank": 3353,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈfendənt/",
@@ -33565,7 +33536,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3355,
+    "freqRank": 3354,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhɑːstɪdʒ/",
@@ -33595,7 +33566,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3356,
+    "freqRank": 3355,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdʒʊri/",
@@ -33627,7 +33598,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3357,
+    "freqRank": 3356,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɪdnæpɪŋ/",
@@ -33660,7 +33631,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3358,
+    "freqRank": 3357,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlɑːsuːt/",
@@ -33692,7 +33663,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3359,
+    "freqRank": 3358,
     "imageable": false,
     "image": null,
     "ipa": "/əˈfendɚ/",
@@ -33723,7 +33694,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3360,
+    "freqRank": 3359,
     "imageable": false,
     "image": null,
     "ipa": "/ˈprɑːsɪkjuːtɚ/",
@@ -33755,7 +33726,7 @@
     "themes": [
       "argent"
     ],
-    "freqRank": 3361,
+    "freqRank": 3360,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrænsəm/",
@@ -33787,7 +33758,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3362,
+    "freqRank": 3361,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrɑːbəri/",
@@ -33821,7 +33792,7 @@
       "ville",
       "voyage"
     ],
-    "freqRank": 3363,
+    "freqRank": 3362,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsmʌɡlɪŋ/",
@@ -33851,7 +33822,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3364,
+    "freqRank": 3363,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvɝːdɪkt/",
@@ -33881,7 +33852,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3365,
+    "freqRank": 3364,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɔːrənt/",
@@ -33912,7 +33883,7 @@
       "travail",
       "argent"
     ],
-    "freqRank": 3366,
+    "freqRank": 3365,
     "imageable": false,
     "image": null,
     "ipa": "/ˈæləkeɪt/",
@@ -33943,7 +33914,7 @@
     "themes": [
       "animaux"
     ],
-    "freqRank": 3367,
+    "freqRank": 3366,
     "imageable": false,
     "image": null,
     "ipa": "/briːd/",
@@ -33974,7 +33945,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 3368,
+    "freqRank": 3367,
     "imageable": false,
     "image": null,
     "ipa": "/saɪt/",
@@ -34005,7 +33976,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3369,
+    "freqRank": 3368,
     "imageable": false,
     "image": null,
     "ipa": "/kəmˈpraɪz/",
@@ -34037,7 +34008,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3370,
+    "freqRank": 3369,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈfaɪn/",
@@ -34069,7 +34040,7 @@
     "themes": [
       "nature"
     ],
-    "freqRank": 3371,
+    "freqRank": 3370,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈsɝːv/",
@@ -34099,7 +34070,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3372,
+    "freqRank": 3371,
     "imageable": false,
     "image": null,
     "ipa": "/kənˈvɪkt/",
@@ -34131,7 +34102,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3373,
+    "freqRank": 3372,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈpɪkt/",
@@ -34163,7 +34134,7 @@
     "themes": [
       "école"
     ],
-    "freqRank": 3374,
+    "freqRank": 3373,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈraɪv/",
@@ -34195,7 +34166,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3375,
+    "freqRank": 3374,
     "imageable": false,
     "image": null,
     "ipa": "/dɪsˈkloʊz/",
@@ -34227,7 +34198,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3376,
+    "freqRank": 3375,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈspoʊz/",
@@ -34259,7 +34230,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3377,
+    "freqRank": 3376,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈstɔːrt/",
@@ -34289,7 +34260,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3378,
+    "freqRank": 3377,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈfɔːrs/",
@@ -34319,7 +34290,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3379,
+    "freqRank": 3378,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈlɑːrdʒ/",
@@ -34349,7 +34320,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3380,
+    "freqRank": 3379,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈtaɪtl̩/",
@@ -34382,7 +34353,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3381,
+    "freqRank": 3380,
     "imageable": false,
     "image": null,
     "ipa": "/ˈeksɪkjuːt/",
@@ -34415,7 +34386,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3382,
+    "freqRank": 3381,
     "imageable": false,
     "image": null,
     "ipa": "/fɔːrˈsiː/",
@@ -34447,7 +34418,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3383,
+    "freqRank": 3382,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡʌvɚn/",
@@ -34477,7 +34448,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3384,
+    "freqRank": 3383,
     "imageable": false,
     "image": null,
     "ipa": "/ɡraɪnd/",
@@ -34508,7 +34479,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 3385,
+    "freqRank": 3384,
     "imageable": false,
     "image": null,
     "ipa": "/hɑːlt/",
@@ -34539,7 +34510,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3386,
+    "freqRank": 3385,
     "imageable": false,
     "image": null,
     "ipa": "/ɪmˈprɪzən/",
@@ -34571,7 +34542,7 @@
       "santé",
       "argent"
     ],
-    "freqRank": 3387,
+    "freqRank": 3386,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈdʒekt/",
@@ -34603,7 +34574,7 @@
     "themes": [
       "personnes"
     ],
-    "freqRank": 3388,
+    "freqRank": 3387,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɪntɪɡreɪt/",
@@ -34636,7 +34607,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3389,
+    "freqRank": 3388,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɪntɚˈviːn/",
@@ -34667,7 +34638,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3390,
+    "freqRank": 3389,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlɪŋɡɚ/",
@@ -34699,7 +34670,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3391,
+    "freqRank": 3390,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɪnɪmaɪz/",
@@ -34732,7 +34703,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3392,
+    "freqRank": 3391,
     "imageable": false,
     "image": null,
     "ipa": "/əˈblaɪdʒ/",
@@ -34762,7 +34733,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3393,
+    "freqRank": 3392,
     "imageable": false,
     "image": null,
     "ipa": "/poʊz/",
@@ -34793,7 +34764,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3394,
+    "freqRank": 3393,
     "imageable": false,
     "image": null,
     "ipa": "/prɪˈsiːd/",
@@ -34825,7 +34796,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3395,
+    "freqRank": 3394,
     "imageable": false,
     "image": null,
     "ipa": "/prəˈlɑːŋ/",
@@ -34850,14 +34821,14 @@
     ],
     "enHint": null,
     "enAlt": [
-      "sue"
+      "charge"
     ],
     "exampleEn": "Trespassers will be prosecuted.",
     "exampleFr": "Les intrus seront poursuivis.",
     "themes": [
       "travail"
     ],
-    "freqRank": 3396,
+    "freqRank": 3395,
     "imageable": false,
     "image": null,
     "ipa": "/ˈprɑːsɪkjuːt/",
@@ -34890,7 +34861,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3397,
+    "freqRank": 3396,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈfreɪn/",
@@ -34923,7 +34894,7 @@
       "nature",
       "école"
     ],
-    "freqRank": 3398,
+    "freqRank": 3397,
     "imageable": false,
     "image": null,
     "ipa": "/ˌriːprəˈduːs/",
@@ -34956,7 +34927,7 @@
     "themes": [
       "mouvement"
     ],
-    "freqRank": 3399,
+    "freqRank": 3398,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈtriːt/",
@@ -34989,7 +34960,7 @@
       "tech",
       "mouvement"
     ],
-    "freqRank": 3400,
+    "freqRank": 3399,
     "imageable": false,
     "image": null,
     "ipa": "/ˈroʊteɪt/",
@@ -35021,7 +34992,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3401,
+    "freqRank": 3400,
     "imageable": false,
     "image": null,
     "ipa": "/ˈspekjəleɪt/",
@@ -35054,7 +35025,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3402,
+    "freqRank": 3401,
     "imageable": false,
     "image": null,
     "ipa": "/straɪv/",
@@ -35086,7 +35057,7 @@
       "santé",
       "travail"
     ],
-    "freqRank": 3403,
+    "freqRank": 3402,
     "imageable": false,
     "image": null,
     "ipa": "/səˈsteɪn/",
@@ -35118,7 +35089,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3404,
+    "freqRank": 3403,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtɝːmɪneɪt/",
@@ -35149,7 +35120,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3405,
+    "freqRank": 3404,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtestɪfaɪ/",
@@ -35183,7 +35154,7 @@
       "nature",
       "travail"
     ],
-    "freqRank": 3406,
+    "freqRank": 3405,
     "imageable": false,
     "image": null,
     "ipa": "/θraɪv/",
@@ -35214,7 +35185,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3407,
+    "freqRank": 3406,
     "imageable": false,
     "image": null,
     "ipa": "/vaʊ/",
@@ -35243,7 +35214,7 @@
     "themes": [
       "ville"
     ],
-    "freqRank": 3408,
+    "freqRank": 3407,
     "imageable": false,
     "image": null,
     "ipa": "/əkˈsesəbəl/",
@@ -35276,7 +35247,7 @@
       "santé",
       "tech"
     ],
-    "freqRank": 3409,
+    "freqRank": 3408,
     "imageable": false,
     "image": null,
     "ipa": "/əˈdɪktɪv/",
@@ -35309,7 +35280,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3410,
+    "freqRank": 3409,
     "imageable": false,
     "image": null,
     "ipa": "/əˈdɔːrəbəl/",
@@ -35343,7 +35314,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3411,
+    "freqRank": 3410,
     "imageable": false,
     "image": null,
     "ipa": "/əˈlɑːrmɪŋ/",
@@ -35374,7 +35345,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3412,
+    "freqRank": 3411,
     "imageable": false,
     "image": null,
     "ipa": "/əˈnɑːnɪməs/",
@@ -35408,7 +35379,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3413,
+    "freqRank": 3412,
     "imageable": false,
     "image": null,
     "ipa": "/əˈpiːlɪŋ/",
@@ -35441,7 +35412,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3414,
+    "freqRank": 3413,
     "imageable": false,
     "image": null,
     "ipa": "/əˈstɑːnɪʃɪŋ/",
@@ -35474,7 +35445,7 @@
       "corps",
       "description"
     ],
-    "freqRank": 3415,
+    "freqRank": 3414,
     "imageable": false,
     "image": null,
     "ipa": "/bɑːld/",
@@ -35505,7 +35476,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3416,
+    "freqRank": 3415,
     "imageable": false,
     "image": null,
     "ipa": "/ˌbenɪˈfɪʃəl/",
@@ -35539,7 +35510,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3417,
+    "freqRank": 3416,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbaɪəst/",
@@ -35569,7 +35540,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3418,
+    "freqRank": 3417,
     "imageable": false,
     "image": null,
     "ipa": "/baɪˈlɪŋɡwəl/",
@@ -35588,8 +35559,8 @@
     "level": "B2",
     "type": "word",
     "pos": "adj",
-    "fr": "brusque / émoussé",
-    "frHint": "franc, sans détour",
+    "fr": "franc / brusque",
+    "frHint": "sans détour ; lame : émoussé",
     "en": [
       "blunt"
     ],
@@ -35600,7 +35571,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3419,
+    "freqRank": 3418,
     "imageable": false,
     "image": null,
     "ipa": "/blʌnt/",
@@ -35632,7 +35603,7 @@
       "nature",
       "description"
     ],
-    "freqRank": 3420,
+    "freqRank": 3419,
     "imageable": false,
     "image": null,
     "ipa": "/ˈbreθteɪkɪŋ/",
@@ -35665,7 +35636,7 @@
     "themes": [
       "météo"
     ],
-    "freqRank": 3421,
+    "freqRank": 3420,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtʃɪli/",
@@ -35695,7 +35666,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3422,
+    "freqRank": 3421,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkluːləs/",
@@ -35727,7 +35698,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3423,
+    "freqRank": 3422,
     "imageable": false,
     "image": null,
     "ipa": "/kəmˈpæʃənət/",
@@ -35762,7 +35733,7 @@
       "santé",
       "émotions"
     ],
-    "freqRank": 3424,
+    "freqRank": 3423,
     "imageable": false,
     "image": null,
     "ipa": "/ˈkɑːnʃəs/",
@@ -35794,7 +35765,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3425,
+    "freqRank": 3424,
     "imageable": false,
     "image": null,
     "ipa": "/koʊˈɑːpɚətɪv/",
@@ -35830,7 +35801,7 @@
       "maison",
       "météo"
     ],
-    "freqRank": 3426,
+    "freqRank": 3425,
     "imageable": false,
     "image": null,
     "ipa": "/dæmp/",
@@ -35861,7 +35832,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3427,
+    "freqRank": 3426,
     "imageable": false,
     "image": null,
     "ipa": "/ˈderɪŋ/",
@@ -35893,7 +35864,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3428,
+    "freqRank": 3427,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈseptɪv/",
@@ -35925,7 +35896,7 @@
       "travail",
       "caractère"
     ],
-    "freqRank": 3429,
+    "freqRank": 3428,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈmændɪŋ/",
@@ -35958,7 +35929,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3430,
+    "freqRank": 3429,
     "imageable": false,
     "image": null,
     "ipa": "/dɪˈpendəbəl/",
@@ -35990,7 +35961,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3431,
+    "freqRank": 3430,
     "imageable": false,
     "image": null,
     "ipa": "/ˈdɪzi/",
@@ -36022,7 +35993,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3432,
+    "freqRank": 3431,
     "imageable": false,
     "image": null,
     "ipa": "/ɪkˈsentrɪk/",
@@ -36054,7 +36025,7 @@
       "nourriture",
       "nature"
     ],
-    "freqRank": 3433,
+    "freqRank": 3432,
     "imageable": false,
     "image": null,
     "ipa": "/ˈedəbəl/",
@@ -36086,7 +36057,7 @@
       "travail",
       "santé"
     ],
-    "freqRank": 3434,
+    "freqRank": 3433,
     "imageable": false,
     "image": null,
     "ipa": "/ɪˈfektɪv/",
@@ -36120,7 +36091,7 @@
       "vêtements",
       "description"
     ],
-    "freqRank": 3435,
+    "freqRank": 3434,
     "imageable": false,
     "image": null,
     "ipa": "/ˈelɪɡənt/",
@@ -36153,7 +36124,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3436,
+    "freqRank": 3435,
     "imageable": false,
     "image": null,
     "ipa": "/ˌenɚˈdʒetɪk/",
@@ -36185,7 +36156,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3437,
+    "freqRank": 3436,
     "imageable": false,
     "image": null,
     "ipa": "/ɪɡˈzɑːtɪk/",
@@ -36216,7 +36187,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3438,
+    "freqRank": 3437,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfæsɪneɪtɪŋ/",
@@ -36251,7 +36222,7 @@
       "shopping",
       "tech"
     ],
-    "freqRank": 3439,
+    "freqRank": 3438,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfɑːlti/",
@@ -36283,7 +36254,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3440,
+    "freqRank": 3439,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfuːlɪʃ/",
@@ -36315,7 +36286,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3441,
+    "freqRank": 3440,
     "imageable": false,
     "image": null,
     "ipa": "/ˈfjʊriəs/",
@@ -36349,7 +36320,7 @@
       "école",
       "caractère"
     ],
-    "freqRank": 3442,
+    "freqRank": 3441,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡɪftɪd/",
@@ -36379,7 +36350,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3443,
+    "freqRank": 3442,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡlæmɚəs/",
@@ -36412,7 +36383,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3444,
+    "freqRank": 3443,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡɔːrdʒəs/",
@@ -36444,7 +36415,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3445,
+    "freqRank": 3444,
     "imageable": false,
     "image": null,
     "ipa": "/ˈɡʌləbəl/",
@@ -36477,7 +36448,7 @@
     "themes": [
       "quotidien"
     ],
-    "freqRank": 3446,
+    "freqRank": 3445,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhændi/",
@@ -36509,7 +36480,7 @@
     "themes": [
       "loisirs"
     ],
-    "freqRank": 3447,
+    "freqRank": 3446,
     "imageable": false,
     "image": null,
     "ipa": "/hɪˈleriəs/",
@@ -36541,7 +36512,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3448,
+    "freqRank": 3447,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhoʊpləs/",
@@ -36571,7 +36542,7 @@
     "themes": [
       "météo"
     ],
-    "freqRank": 3449,
+    "freqRank": 3448,
     "imageable": false,
     "image": null,
     "ipa": "/ˈhjuːmɪd/",
@@ -36601,7 +36572,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3450,
+    "freqRank": 3449,
     "imageable": false,
     "image": null,
     "ipa": "/ɪmˈpʌlsɪv/",
@@ -36632,7 +36603,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3451,
+    "freqRank": 3450,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈædɪkwət/",
@@ -36664,7 +36635,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3452,
+    "freqRank": 3451,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈdɪfɚənt/",
@@ -36696,7 +36667,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3453,
+    "freqRank": 3452,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɪnsɪˈkjʊr/",
@@ -36727,7 +36698,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3454,
+    "freqRank": 3453,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈtækt/",
@@ -36757,7 +36728,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3455,
+    "freqRank": 3454,
     "imageable": false,
     "image": null,
     "ipa": "/ɪnˈvɪzəbəl/",
@@ -36792,7 +36763,7 @@
       "émotions",
       "voyage"
     ],
-    "freqRank": 3456,
+    "freqRank": 3455,
     "imageable": false,
     "image": null,
     "ipa": "/ˈaɪsəleɪtɪd/",
@@ -36826,7 +36797,7 @@
     "themes": [
       "temps"
     ],
-    "freqRank": 3457,
+    "freqRank": 3456,
     "imageable": false,
     "image": null,
     "ipa": "/ˈleŋθi/",
@@ -36858,7 +36829,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3458,
+    "freqRank": 3457,
     "imageable": false,
     "image": null,
     "ipa": "/ˈliːθəl/",
@@ -36890,7 +36861,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3459,
+    "freqRank": 3458,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlaɪkəbəl/",
@@ -36922,7 +36893,7 @@
       "ville",
       "caractère"
     ],
-    "freqRank": 3460,
+    "freqRank": 3459,
     "imageable": false,
     "image": null,
     "ipa": "/ˈlaɪvli/",
@@ -36954,7 +36925,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3461,
+    "freqRank": 3460,
     "imageable": false,
     "image": null,
     "ipa": "/ˌluːkˈwɔːrm/",
@@ -36986,7 +36957,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3462,
+    "freqRank": 3461,
     "imageable": false,
     "image": null,
     "ipa": "/mæɡˈnɪfɪsənt/",
@@ -37020,7 +36991,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3463,
+    "freqRank": 3462,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmændətɔːri/",
@@ -37054,7 +37025,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3464,
+    "freqRank": 3463,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɑːrvələs/",
@@ -37087,7 +37058,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3465,
+    "freqRank": 3464,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmæsɪv/",
@@ -37117,7 +37088,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3466,
+    "freqRank": 3465,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmiːnɪŋfəl/",
@@ -37150,7 +37121,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3467,
+    "freqRank": 3466,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmesi/",
@@ -37180,7 +37151,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3468,
+    "freqRank": 3467,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɪnɪməl/",
@@ -37213,7 +37184,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3469,
+    "freqRank": 3468,
     "imageable": false,
     "image": null,
     "ipa": "/ˈmɪzɚəbəl/",
@@ -37245,7 +37216,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3470,
+    "freqRank": 3469,
     "imageable": false,
     "image": null,
     "ipa": "/mɪˈstɪriəs/",
@@ -37279,7 +37250,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3471,
+    "freqRank": 3470,
     "imageable": false,
     "image": null,
     "ipa": "/ˈnæsti/",
@@ -37309,7 +37280,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3472,
+    "freqRank": 3471,
     "imageable": false,
     "image": null,
     "ipa": "/ˈnoʊtəbəl/",
@@ -37342,7 +37313,7 @@
     "themes": [
       "tech"
     ],
-    "freqRank": 3473,
+    "freqRank": 3472,
     "imageable": false,
     "image": null,
     "ipa": "/ˌɑːbsəˈliːt/",
@@ -37376,7 +37347,7 @@
       "argent",
       "temps"
     ],
-    "freqRank": 3474,
+    "freqRank": 3473,
     "imageable": false,
     "image": null,
     "ipa": "/ˌoʊvɚˈduː/",
@@ -37407,7 +37378,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3475,
+    "freqRank": 3474,
     "imageable": false,
     "image": null,
     "ipa": "/ˌoʊvɚˈweɪt/",
@@ -37440,7 +37411,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3476,
+    "freqRank": 3475,
     "imageable": false,
     "image": null,
     "ipa": "/pɚˈsweɪsɪv/",
@@ -37471,7 +37442,7 @@
     "themes": [
       "voyage"
     ],
-    "freqRank": 3477,
+    "freqRank": 3476,
     "imageable": false,
     "image": null,
     "ipa": "/ˌpɪktʃəˈresk/",
@@ -37504,7 +37475,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3478,
+    "freqRank": 3477,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpɔɪntləs/",
@@ -37537,7 +37508,7 @@
       "santé",
       "famille"
     ],
-    "freqRank": 3479,
+    "freqRank": 3478,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpreɡnənt/",
@@ -37570,7 +37541,7 @@
       "caractère",
       "temps"
     ],
-    "freqRank": 3480,
+    "freqRank": 3479,
     "imageable": false,
     "image": null,
     "ipa": "/ˈpʌŋktʃuəl/",
@@ -37601,7 +37572,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3481,
+    "freqRank": 3480,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈbeljəs/",
@@ -37632,7 +37603,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3482,
+    "freqRank": 3481,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈfreʃɪŋ/",
@@ -37665,7 +37636,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3483,
+    "freqRank": 3482,
     "imageable": false,
     "image": null,
     "ipa": "/rɪˈnaʊnd/",
@@ -37697,7 +37668,7 @@
     "themes": [
       "nourriture"
     ],
-    "freqRank": 3484,
+    "freqRank": 3483,
     "imageable": false,
     "image": null,
     "ipa": "/ˈrɑːtən/",
@@ -37729,7 +37700,7 @@
     "themes": [
       "vêtements"
     ],
-    "freqRank": 3485,
+    "freqRank": 3484,
     "imageable": false,
     "image": null,
     "ipa": "/ˈskrʌfi/",
@@ -37761,7 +37732,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3486,
+    "freqRank": 3485,
     "imageable": false,
     "image": null,
     "ipa": "/ˈʃæbi/",
@@ -37793,7 +37764,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3487,
+    "freqRank": 3486,
     "imageable": false,
     "image": null,
     "ipa": "/skɪld/",
@@ -37824,7 +37795,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3488,
+    "freqRank": 3487,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsliːpi/",
@@ -37855,7 +37826,7 @@
       "météo",
       "ville"
     ],
-    "freqRank": 3489,
+    "freqRank": 3488,
     "imageable": false,
     "image": null,
     "ipa": "/ˈslɪpɚi/",
@@ -37886,7 +37857,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3490,
+    "freqRank": 3489,
     "imageable": false,
     "image": null,
     "ipa": "/ˈsoʊbɚ/",
@@ -37918,7 +37889,7 @@
     "themes": [
       "maison"
     ],
-    "freqRank": 3491,
+    "freqRank": 3490,
     "imageable": false,
     "image": null,
     "ipa": "/ˈspeɪʃəs/",
@@ -37950,7 +37921,7 @@
     "themes": [
       "santé"
     ],
-    "freqRank": 3492,
+    "freqRank": 3491,
     "imageable": false,
     "image": null,
     "ipa": "/sɔːr/",
@@ -37981,7 +37952,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3493,
+    "freqRank": 3492,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstʌnɪŋ/",
@@ -38013,7 +37984,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3494,
+    "freqRank": 3493,
     "imageable": false,
     "image": null,
     "ipa": "/ˈstɝːdi/",
@@ -38045,7 +38016,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3495,
+    "freqRank": 3494,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtiːdiəs/",
@@ -38078,7 +38049,7 @@
     "themes": [
       "émotions"
     ],
-    "freqRank": 3496,
+    "freqRank": 3495,
     "imageable": false,
     "image": null,
     "ipa": "/θrɪld/",
@@ -38109,7 +38080,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3497,
+    "freqRank": 3496,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtɪmɪd/",
@@ -38142,7 +38113,7 @@
       "santé",
       "nature"
     ],
-    "freqRank": 3498,
+    "freqRank": 3497,
     "imageable": false,
     "image": null,
     "ipa": "/ˈtɑːksɪk/",
@@ -38174,7 +38145,7 @@
     "themes": [
       "description"
     ],
-    "freqRank": 3499,
+    "freqRank": 3498,
     "imageable": false,
     "image": null,
     "ipa": "/trəˈmendəs/",
@@ -38205,7 +38176,7 @@
     "themes": [
       "communication"
     ],
-    "freqRank": 3500,
+    "freqRank": 3499,
     "imageable": false,
     "image": null,
     "ipa": "/ˌʌnəˈwer/",
@@ -38238,7 +38209,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3501,
+    "freqRank": 3500,
     "imageable": false,
     "image": null,
     "ipa": "/ˌʌnɪmˈplɔɪd/",
@@ -38270,7 +38241,7 @@
       "description",
       "météo"
     ],
-    "freqRank": 3502,
+    "freqRank": 3501,
     "imageable": false,
     "image": null,
     "ipa": "/ˌʌnprɪˈdɪktəbəl/",
@@ -38304,7 +38275,7 @@
       "travail",
       "tech"
     ],
-    "freqRank": 3503,
+    "freqRank": 3502,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvɝːsətəl/",
@@ -38338,7 +38309,7 @@
       "ville",
       "couleurs"
     ],
-    "freqRank": 3504,
+    "freqRank": 3503,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvaɪbrənt/",
@@ -38368,7 +38339,7 @@
     "themes": [
       "travail"
     ],
-    "freqRank": 3505,
+    "freqRank": 3504,
     "imageable": false,
     "image": null,
     "ipa": "/ˈvɑːlənteri/",
@@ -38402,7 +38373,7 @@
     "themes": [
       "caractère"
     ],
-    "freqRank": 3506,
+    "freqRank": 3505,
     "imageable": false,
     "image": null,
     "ipa": "/ˈweri/",
@@ -38432,7 +38403,7 @@
     "themes": [
       "argent"
     ],
-    "freqRank": 3507,
+    "freqRank": 3506,
     "imageable": false,
     "image": null,
     "ipa": "/ˈwɝːθləs/",

@@ -84,11 +84,26 @@ async function assignIds(
   let next = Math.max(0, ...previous.map((e) => Number(e.id.slice(-4)))) + 1;
   const prefix = `${PREFIX[kind]}_${level.toLowerCase()}_`;
   const seen = new Set<string>();
+  const current = new Set(entries.map((e) => KEY[kind](e)));
+  /** Ajouter ou modifier un indice FR ne doit pas changer l'id (progression conservée) :
+   *  on retombe sur l'ancienne entrée de même texte FR, si elle était unique et a disparu. */
+  const byFr = new Map<string, string[]>();
+  if (kind === 'expressions') {
+    for (const k of known.keys()) {
+      const fr = k.slice(0, k.lastIndexOf('|'));
+      byFr.set(fr, [...(byFr.get(fr) ?? []), k]);
+    }
+  }
+  const fallback = (e: Record<string, unknown>): string | undefined => {
+    if (kind !== 'expressions') return undefined;
+    const olds = byFr.get((e.fr as string).toLowerCase()) ?? [];
+    return olds.length === 1 && !current.has(olds[0]!) ? known.get(olds[0]!) : undefined;
+  };
   return entries.map((e) => {
     const key = KEY[kind](e);
     if (seen.has(key)) throw new ParseError(`${kind} ${level} : entrée en double « ${key} »`);
     seen.add(key);
-    const id = known.get(key) ?? `${prefix}${String(next++).padStart(4, '0')}`;
+    const id = known.get(key) ?? fallback(e) ?? `${prefix}${String(next++).padStart(4, '0')}`;
     return { id, ...e };
   });
 }

@@ -6784,7 +6784,7 @@
     ],
     "freqRank": 797,
     "imageable": true,
-    "image": null,
+    "image": "images/w_a2_0227.svg",
     "ipa": "/piː/",
     "syllables": [
       "pea"
@@ -10666,7 +10666,7 @@
     "level": "A2",
     "type": "word",
     "pos": "noun",
-    "fr": "tambour",
+    "fr": "tambour / batterie",
     "frHint": null,
     "en": [
       "drum"
@@ -19976,7 +19976,7 @@
       "though"
     ],
     "exampleEn": "Although it was cold, we went out.",
-    "exampleFr": "Bien qu'il fasse froid, nous sommes sortis.",
+    "exampleFr": "Même s'il faisait froid, nous sommes sortis.",
     "themes": [
       "grammaire"
     ],

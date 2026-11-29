@@ -116,47 +116,47 @@ Je suis tout à fait d'accord. | I couldn't agree more.;I totally agree. | expr 
 Je comprends ton point de vue, mais… | I see your point, but… | expr | neu | I see your point, but it's too risky. | Je comprends ton point de vue, mais c'est trop risqué. | communication
 Message reçu. / Bien noté. | Point taken. | expr | inf | OK, point taken, I'll be on time. | D'accord, message reçu, je serai à l'heure. | communication
 Bonne remarque. | Fair point.;Good point. | expr | inf | Fair point, I hadn't thought of that. | Bonne remarque, je n'y avais pas pensé. | communication
-Ce n'est pas mon truc. | It's not my cup of tea. | idiom | inf | Opera isn't my cup of tea. | L'opéra, ce n'est pas mon truc. | loisirs
+Ce n'est pas mon truc. | It's not my cup of tea. | idiom | inf | Opera isn't my cup of tea. | L'opéra, ce n'est pas mon truc. | loisirs| idiome ; en anglais : ma tasse de thé | | 
 Je suis tout ouïe. | I'm all ears. | idiom | inf | Go on, I'm all ears. | Vas-y, je suis tout ouïe. | communication
-On improvisera. | Let's play it by ear. | idiom | inf | We'll see tomorrow, let's play it by ear. | On verra demain, on improvisera. | communication
-Rien n'est encore décidé. | It's up in the air. | idiom | inf | Our plans are still up in the air. | Nos projets ne sont pas encore fixés. | communication
+On improvisera. | Let's play it by ear. | idiom | inf | We'll see tomorrow, let's play it by ear. | On verra demain, on improvisera. | communication| idiome ; en anglais : jouer à l'oreille | | 
+Rien n'est encore décidé. | It's up in the air. | idiom | inf | Our plans are still up in the air. | Nos projets ne sont pas encore fixés. | communication| idiome ; en anglais : en l'air | | 
 Je vous écoute. / Allez-y. | Go on.;I'm listening. | expr | neu | Go on, what happened next? | Continue, que s'est-il passé ensuite ? | communication
 C'est à prendre ou à laisser. | Take it or leave it. | expr | inf | That's my last offer, take it or leave it. | C'est ma dernière offre, c'est à prendre ou à laisser. | argent
 # — idioms
-Un mal pour un bien. | A blessing in disguise. | idiom | neu | Losing that job was a blessing in disguise. | Perdre ce travail a été un mal pour un bien. | émotions
+Un mal pour un bien. | A blessing in disguise. | idiom | neu | Losing that job was a blessing in disguise. | Perdre ce travail a été un mal pour un bien. | émotions| idiome ; en anglais : une bénédiction déguisée | | 
 Une goutte d'eau dans l'océan. | A drop in the ocean. | idiom | neu | Our donation is a drop in the ocean. | Notre don est une goutte d'eau dans l'océan. | argent
-Tourner autour du pot. | Beat around the bush. | idiom | inf | Stop beating around the bush! | Arrête de tourner autour du pot ! | communication
-Avoir les yeux plus gros que le ventre. | Bite off more than you can chew. | idiom | inf | I bit off more than I could chew with this project. | J'ai eu les yeux plus gros que le ventre avec ce projet. | travail
-Travailler tard dans la nuit. | Burn the midnight oil. | idiom | neu | I burned the midnight oil before the exam. | J'ai bossé tard dans la nuit avant l'examen. | travail; école
-Bâcler le travail. | Cut corners. | idiom | neu | Don't cut corners on safety. | Ne bâcle pas la sécurité. | travail
-Se dégonfler. | Get cold feet. | idiom | inf | He got cold feet before the wedding. | Il s'est dégonflé avant le mariage. | émotions
-Battre froid à quelqu'un. | Give someone the cold shoulder. | idiom | inf | She gave me the cold shoulder. | Elle m'a battu froid. | personnes
-Faire un effort supplémentaire. | Go the extra mile. | idiom | neu | Our staff always go the extra mile. | Notre personnel en fait toujours un peu plus. | travail
-Mettre le doigt dessus. | Hit the nail on the head. | idiom | neu | You've hit the nail on the head. | Tu as mis le doigt dessus. | communication
-Être dans le pétrin. | Be in hot water. | idiom | inf | He's in hot water with his boss. | Il est dans le pétrin avec son patron. | travail
-Suivre le mouvement. | Jump on the bandwagon. | idiom | inf | Everyone's jumping on the bandwagon. | Tout le monde suit le mouvement. | communication
+Tourner autour du pot. | Beat around the bush. | idiom | inf | Stop beating around the bush! | Arrête de tourner autour du pot ! | communication| idiome ; en anglais : autour du buisson | | 
+Avoir les yeux plus gros que le ventre. | Bite off more than you can chew. | idiom | inf | I bit off more than I could chew with this project. | J'ai eu les yeux plus gros que le ventre avec ce projet. | travail| idiome ; en anglais : mordre plus qu'on ne peut mâcher | | 
+Travailler tard dans la nuit. | Burn the midnight oil. | idiom | neu | I burned the midnight oil before the exam. | J'ai bossé tard dans la nuit avant l'examen. | travail; école| idiome ; en anglais : brûler l'huile de minuit | | 
+Bâcler le travail. | Cut corners. | idiom | neu | Don't cut corners on safety. | Ne bâcle pas la sécurité. | travail| idiome ; en anglais : couper les virages | | 
+Se dégonfler. | Get cold feet. | idiom | inf | He got cold feet before the wedding. | Il s'est dégonflé avant le mariage. | émotions| idiome ; en anglais : avoir les pieds froids | | 
+Battre froid à quelqu'un. | Give someone the cold shoulder. | idiom | inf | She gave me the cold shoulder. | Elle m'a battu froid. | personnes| idiome ; en anglais : l'épaule froide | | 
+Faire un effort supplémentaire. | Go the extra mile. | idiom | neu | Our staff always go the extra mile. | Notre personnel en fait toujours un peu plus. | travail| idiome ; en anglais : le mile de plus | | 
+Mettre le doigt dessus. | Hit the nail on the head. | idiom | neu | You've hit the nail on the head. | Tu as mis le doigt dessus. | communication| idiome ; en anglais : taper sur la tête du clou | | 
+Être dans le pétrin. | Be in hot water. | idiom | inf | He's in hot water with his boss. | Il est dans le pétrin avec son patron. | travail| idiome ; en anglais : dans l'eau chaude | | 
+Suivre le mouvement. | Jump on the bandwagon. | idiom | inf | Everyone's jumping on the bandwagon. | Tout le monde suit le mouvement. | communication| idiome ; en anglais : sauter dans le char de la fanfare | | 
 Croiser les doigts. | Keep your fingers crossed. | idiom | inf | Keep your fingers crossed for me! | Croise les doigts pour moi ! | émotions
-Rater le coche. | Miss the boat. | idiom | inf | Book now or you'll miss the boat. | Réserve maintenant ou tu vas rater le coche. | quotidien
-Ne pas savoir sur quel pied danser. | Be on the fence;Sit on the fence. | idiom | inf | I'm still on the fence about it. | J'hésite encore. | communication
-Faire marcher quelqu'un. | Pull someone's leg. | idiom | inf | Relax, I'm just pulling your leg. | Détends-toi, je te fais marcher. | communication
-Être du même avis. | See eye to eye. | idiom | neu | We don't always see eye to eye. | Nous ne sommes pas toujours d'accord. | personnes
+Rater le coche. | Miss the boat. | idiom | inf | Book now or you'll miss the boat. | Réserve maintenant ou tu vas rater le coche. | quotidien| idiome ; en anglais : rater le bateau | | 
+Ne pas prendre parti / hésiter. | Be on the fence;Sit on the fence. | idiom | inf | I'm still on the fence about it. | J'hésite encore. | communication| idiome ; en anglais : assis sur la clôture | | 
+Faire marcher quelqu'un. | Pull someone's leg. | idiom | inf | Relax, I'm just pulling your leg. | Détends-toi, je te fais marcher. | communication| idiome ; en anglais : tirer la jambe | | 
+Être du même avis. | See eye to eye. | idiom | neu | We don't always see eye to eye. | Nous ne sommes pas toujours d'accord. | personnes| idiome ; en anglais : œil à œil | | 
 La balle est dans ton camp. | The ball is in your court. | idiom | neu | I've made my offer, the ball is in your court. | J'ai fait mon offre, la balle est dans ton camp. | communication
-Contre vents et marées. | Through thick and thin. | idiom | neu | She stood by him through thick and thin. | Elle l'a soutenu contre vents et marées. | personnes
-Quand les poules auront des dents. | When pigs fly. | idiom | inf | He'll clean his room when pigs fly. | Il rangera sa chambre quand les poules auront des dents. | communication
-La goutte d'eau qui fait déborder le vase. | The last straw. | idiom | neu | His lie was the last straw. | Son mensonge a été la goutte d'eau qui fait déborder le vase. | émotions
-Une tempête dans un verre d'eau. | A storm in a teacup. | idiom | neu | Don't worry, it's a storm in a teacup. | Ne t'inquiète pas, c'est une tempête dans un verre d'eau. | émotions
+Contre vents et marées. | Through thick and thin. | idiom | neu | She stood by him through thick and thin. | Elle l'a soutenu contre vents et marées. | personnes| idiome ; en anglais : à travers l'épais et le mince | | 
+Quand les poules auront des dents. | When pigs fly. | idiom | inf | He'll clean his room when pigs fly. | Il rangera sa chambre quand les poules auront des dents. | communication| idiome ; en anglais : quand les cochons voleront | | 
+La goutte d'eau qui fait déborder le vase. | The last straw. | idiom | neu | His lie was the last straw. | Son mensonge a été la goutte d'eau qui fait déborder le vase. | émotions| idiome ; en anglais : la dernière paille | | 
+Une tempête dans un verre d'eau. | A storm in a teacup. | idiom | neu | Don't worry, it's a storm in a teacup. | Ne t'inquiète pas, c'est une tempête dans un verre d'eau. | émotions| idiome ; en anglais : dans une tasse à thé | | 
 Jeter de l'huile sur le feu. | Add fuel to the fire. | idiom | neu | Don't add fuel to the fire. | Ne jette pas de l'huile sur le feu. | communication
-De justesse. | By the skin of your teeth. | idiom | inf | I passed by the skin of my teeth. | J'ai réussi de justesse. | école
-Ce qui est fait est fait. | No use crying over spilt milk. | idiom | neu | It's broken. No use crying over spilt milk. | C'est cassé. Ce qui est fait est fait. | émotions
-À quelque chose malheur est bon. | Every cloud has a silver lining. | idiom | neu | Don't be sad, every cloud has a silver lining. | Ne sois pas triste, à quelque chose malheur est bon. | émotions
-Sans prévenir / Tout à coup. | Out of the blue. | idiom | inf | He called me out of the blue. | Il m'a appelé sans prévenir. | communication
+De justesse. | By the skin of your teeth. | idiom | inf | I passed by the skin of my teeth. | J'ai réussi de justesse. | école| idiome ; en anglais : par la peau des dents | | 
+Ce qui est fait est fait. | No use crying over spilt milk. | idiom | neu | It's broken. No use crying over spilt milk. | C'est cassé. Ce qui est fait est fait. | émotions| proverbe ; en anglais : le lait renversé | | 
+À quelque chose malheur est bon. | Every cloud has a silver lining. | idiom | neu | Don't be sad, every cloud has a silver lining. | Ne sois pas triste, à quelque chose malheur est bon. | émotions| proverbe ; en anglais : chaque nuage a une doublure d'argent | | 
+Sans prévenir / Tout à coup. | Out of the blue. | idiom | inf | He called me out of the blue. | Il m'a appelé sans prévenir. | communication| idiome ; en anglais : surgi du bleu | | 
 Voler la vedette. | Steal the show. | idiom | neu | The little girl stole the show. | La petite fille a volé la vedette. | loisirs
-Prendre avec des pincettes. | Take it with a pinch of salt. | idiom | neu | Take his advice with a pinch of salt. | Prends ses conseils avec des pincettes. | communication
-Jeter l'éponge. | Throw in the towel. | idiom | inf | Don't throw in the towel now! | Ne jette pas l'éponge maintenant ! | caractère
-Être débordé / jusqu'au cou. | Be up to your ears. | idiom | inf | I'm up to my ears in work. | Je suis débordé de travail. | travail
-Coûter une fortune. | Break the bank. | idiom | inf | A weekend away won't break the bank. | Un week-end ne va pas nous ruiner. | argent
+Prendre avec des pincettes. | Take it with a pinch of salt. | idiom | neu | Take his advice with a pinch of salt. | Prends ses conseils avec des pincettes. | communication| idiome ; en anglais : une pincée de sel | | 
+Jeter l'éponge. | Throw in the towel. | idiom | inf | Don't throw in the towel now! | Ne jette pas l'éponge maintenant ! | caractère| idiome ; en anglais : la serviette | | 
+Être débordé / jusqu'au cou. | Be up to your ears. | idiom | inf | I'm up to my ears in work. | Je suis débordé de travail. | travail| idiome ; en anglais : jusqu'aux oreilles | | 
+Coûter une fortune. | Break the bank. | idiom | inf | A weekend away won't break the bank. | Un week-end ne va pas nous ruiner. | argent| souvent au négatif ; en anglais : casser la banque | | 
 Faire la sourde oreille. | Turn a deaf ear. | idiom | neu | He turned a deaf ear to our complaints. | Il a fait la sourde oreille à nos plaintes. | communication
-Avoir la main verte. | Have green fingers. | idiom | inf | My grandma has green fingers. | Ma grand-mère a la main verte. | nature
+Avoir la main verte. | Have green fingers. | idiom | inf | My grandma has green fingers. | Ma grand-mère a la main verte. | nature| idiome ; en anglais : les doigts verts | | 
 Être un jeu d'enfant. | Be child's play. | idiom | inf | For her, maths is child's play. | Pour elle, les maths sont un jeu d'enfant. | école
-Mettre la charrue avant les bœufs. | Put the cart before the horse. | idiom | neu | Buying a car before passing your test is putting the cart before the horse. | Acheter une voiture avant le permis, c'est mettre la charrue avant les bœufs. | quotidien
+Mettre la charrue avant les bœufs. | Put the cart before the horse. | idiom | neu | Buying a car before passing your test is putting the cart before the horse. | Acheter une voiture avant le permis, c'est mettre la charrue avant les bœufs. | quotidien| proverbe ; en anglais : la charrette avant le cheval | | 
 Tuer le temps. | Kill time. | colloc | neu | We played cards to kill time. | On a joué aux cartes pour tuer le temps. | temps

@@ -1337,7 +1337,7 @@
     "type": "expression",
     "kind": "collocation",
     "fr": "faire semblant d'adhérer",
-    "frHint": null,
+    "frHint": "en anglais : un service des lèvres",
     "en": [
       "pay lip service to"
     ],
@@ -1380,7 +1380,7 @@
     "type": "expression",
     "kind": "collocation",
     "fr": "faire sa part",
-    "frHint": null,
+    "frHint": "en anglais : tirer son poids",
     "en": [
       "pull your weight"
     ],
@@ -1875,7 +1875,7 @@
     ],
     "register": "neutral",
     "exampleEn": "It's expensive, not to mention ugly.",
-    "exampleFr": "C'est cher, sans parler de la laideur.",
+    "exampleFr": "C'est cher, sans parler du fait que c'est moche.",
     "themes": [
       "communication"
     ],
@@ -2079,7 +2079,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Très loin de… / Rien à voir avec…",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : un cri lointain",
     "en": [
       "A far cry from"
     ],
@@ -2121,7 +2121,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Des règles du jeu équitables.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : un terrain de jeu plat",
     "en": [
       "A level playing field."
     ],
@@ -2142,7 +2142,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Un pari risqué / peu de chances.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : un tir de loin",
     "en": [
       "A long shot."
     ],
@@ -2184,7 +2184,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "En avance sur son temps.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : devant la courbe",
     "en": [
       "Ahead of the curve."
     ],
@@ -2205,7 +2205,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Au pied levé / Sans hésiter.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : la chute d'un chapeau",
     "en": [
       "At the drop of a hat."
     ],
@@ -2247,7 +2247,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Se tromper de cible.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : aboyer au pied du mauvais arbre",
     "en": [
       "Bark up the wrong tree."
     ],
@@ -2268,7 +2268,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Se plier en quatre.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : se plier en arrière",
     "en": [
       "Bend over backwards."
     ],
@@ -2289,7 +2289,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Serrer les dents.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : mordre la balle",
     "en": [
       "Bite the bullet."
     ],
@@ -2310,7 +2310,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Faire la loi / Mener la danse.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : décider des tirs",
     "en": [
       "Call the shots."
     ],
@@ -2352,7 +2352,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Aller droit au but.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : couper jusqu'à la poursuite",
     "en": [
       "Cut to the chase."
     ],
@@ -2394,7 +2394,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Faire une bourde / Laisser tomber.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : lâcher la balle",
     "en": [
       "Drop the ball."
     ],
@@ -2415,7 +2415,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Lancer les choses.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : faire rouler la balle",
     "en": [
       "Get the ball rolling."
     ],
@@ -2436,7 +2436,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être opérationnel tout de suite.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : toucher le sol en courant",
     "en": [
       "Hit the ground running."
     ],
@@ -2457,7 +2457,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "In extremis / Juste à temps.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : l'entaille du temps",
     "en": [
       "In the nick of time."
     ],
@@ -2478,7 +2478,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Agir prématurément.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : partir avant le coup de pistolet",
     "en": [
       "Jump the gun."
     ],
@@ -2499,7 +2499,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Apprendre les ficelles.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : les cordes",
     "en": [
       "Learn the ropes."
     ],
@@ -2520,7 +2520,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Remuer ciel et terre.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : ne laisser aucune pierre sans la retourner",
     "en": [
       "Leave no stone unturned."
     ],
@@ -2541,7 +2541,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "S'en mettre plein les poches.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : faire un massacre",
     "en": [
       "Make a killing."
     ],
@@ -2562,7 +2562,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Changer les règles en cours de route.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : déplacer les poteaux de but",
     "en": [
       "Move the goalposts."
     ],
@@ -2583,7 +2583,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Étouffer dans l'œuf.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : pincer le bourgeon",
     "en": [
       "Nip it in the bud."
     ],
@@ -2625,7 +2625,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être sur la corde raide.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : sur la glace mince",
     "en": [
       "Be on thin ice."
     ],
@@ -2646,7 +2646,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Rien d'inhabituel / Le lot habituel.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : le par du parcours (golf)",
     "en": [
       "Par for the course."
     ],
@@ -2709,7 +2709,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Faire des vagues.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : secouer le bateau",
     "en": [
       "Rock the boat."
     ],
@@ -2730,7 +2730,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Ordinaire / Quelconque.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : tout droit sorti du moulin",
     "en": [
       "Run-of-the-mill."
     ],
@@ -2751,7 +2751,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Le sujet que tout le monde évite.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : l'éléphant dans la pièce",
     "en": [
       "The elephant in the room."
     ],
@@ -2793,7 +2793,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Sortir des sentiers battus.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : penser hors de la boîte",
     "en": [
       "Think outside the box."
     ],
@@ -2835,7 +2835,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Une lutte difficile.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une bataille en montée",
     "en": [
       "An uphill battle",
       "An uphill struggle."
@@ -2878,7 +2878,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Ouvrir la boîte de Pandore.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une boîte de vers",
     "en": [
       "Open a can of worms."
     ],
@@ -2899,7 +2899,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Garder ses distances.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : à longueur de bras",
     "en": [
       "Keep someone at arm's length."
     ],
@@ -2941,7 +2941,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Couper la poire en deux.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : se retrouver à mi-chemin",
     "en": [
       "Meet halfway."
     ],

@@ -74,7 +74,7 @@ taxi | noun | taxi | | cab | TAX-i | /ˈtæksi/ | transports | Let's take a taxi
 boat | noun | bateau | | | | /boʊt/ | transports | We crossed the lake by boat. | Nous avons traversé le lac en bateau. | i | |
 road | noun | route | | | | /roʊd/ | transports | This road goes to the sea. | Cette route mène à la mer. | i | |
 ticket | noun | billet / ticket | | | TICK-et | /ˈtɪkɪt/ | transports; voyage | Two tickets for London, please. | Deux billets pour Londres, s'il vous plaît. | i | |
-map | noun | carte | géographique | | | /mæp/ | voyage | Do you have a map of the city? | Vous avez un plan de la ville ? | i | |
+map | noun | carte / plan | géographique, d'une ville | | | /mæp/ | voyage | Do you have a map of the city? | Vous avez un plan de la ville ? | i | |
 clothes | noun | vêtements | | | | /kloʊðz/ | vêtements | I need new clothes. | J'ai besoin de nouveaux vêtements. | i | |
 shirt | noun | chemise | | | | /ʃɝːt/ | vêtements | He wears a white shirt. | Il porte une chemise blanche. | i | |
 T-shirt | noun | tee-shirt | | | | /ˈtiː ʃɝːt/ | vêtements | I wear a T-shirt in summer. | Je porte un tee-shirt en été. | i | |

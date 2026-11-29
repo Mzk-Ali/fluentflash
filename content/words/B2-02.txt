@@ -4,7 +4,7 @@ participate | verb | participer | | take part | par-TIC-i-pate | /pɑːrˈtɪsɪ
 persist | verb | persister / s'obstiner | | carry on | per-SIST | /pɚˈsɪst/ | caractère | If the pain persists, see a doctor. | Si la douleur persiste, consulte un médecin. | | |
 possess | verb | posséder | une qualité, soutenu | own | pos-SESS | /pəˈzes/ | argent | He possesses great talent. | Il possède un grand talent. | | |
 postpone | verb | reporter / ajourner | | put off | post-PONE | /poʊstˈpoʊn/ | temps | The match was postponed. | Le match a été reporté. | | |
-praise | verb | féliciter / faire l'éloge de | | | | /preɪz/ | communication | The teacher praised her work. | Le prof a félicité son travail. | | |
+praise | verb | féliciter / faire l'éloge de | | | | /preɪz/ | communication | The teacher praised her work. | Le prof a fait l'éloge de son travail. | | |
 proceed | verb | poursuivre / procéder | | go on | pro-CEED | /prəˈsiːd/ | travail | Please proceed to gate 12. | Veuillez vous rendre à la porte 12. | | |
 prohibit | verb | interdire | officiellement | ban | pro-HIB-it | /proʊˈhɪbɪt/ | ville | Parking is prohibited here. | Le stationnement est interdit ici. | | |
 promote | verb | promouvoir | | | pro-MOTE | /prəˈmoʊt/ | travail | She was promoted to manager. | Elle a été promue responsable. | | |
@@ -67,7 +67,7 @@ survey | verb | interroger / sonder | | | sur-VEY | /sɚˈveɪ/ | communication 
 suspend | verb | suspendre | | | sus-PEND | /səˈspend/ | école; sport | He was suspended from school. | Il a été exclu temporairement de l'école. | | |
 sweep | verb | balayer | | | | /swiːp/ | maison | Can you sweep the kitchen floor? | Tu peux balayer la cuisine ? | | |
 swell | verb | gonfler / enfler | | | | /swel/ | santé; corps | My ankle has swollen. | Ma cheville a enflé. | | |
-tackle | verb | s'attaquer à / plaquer | un problème | deal with | TACK-le | /ˈtækəl/ | travail; sport | We must tackle climate change. | Nous devons nous attaquer au changement climatique. | | |
+tackle | verb | s'attaquer à / plaquer | un problème ; au rugby | deal with | TACK-le | /ˈtækəl/ | travail; sport | We must tackle climate change. | Nous devons nous attaquer au changement climatique. | | |
 tease | verb | taquiner | | | | /tiːz/ | personnes | Stop teasing your sister! | Arrête de taquiner ta sœur ! | | |
 tempt | verb | tenter | séduire | | | /tempt/ | émotions | Are you tempted? | Ça te tente ? | | |
 tolerate | verb | tolérer | | put up with | TOL-er-ate | /ˈtɑːləreɪt/ | caractère | I won't tolerate this behaviour. | Je ne tolérerai pas ce comportement. | | |

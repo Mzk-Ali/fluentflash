@@ -571,7 +571,7 @@ cupcake/noun | 🧁
 baguette/noun | 🥖
 fondue/noun | 🫕
 sweet potato/noun | 🍠
-peas/noun | 🫛
+pea/noun | 🫛
 chestnut/noun | 🌰
 hot dog/noun | 🌭
 cocktail/noun | 🍸

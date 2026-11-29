@@ -2409,7 +2409,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Ce n'est pas mon truc.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : ma tasse de thé",
     "en": [
       "It's not my cup of tea."
     ],
@@ -2451,7 +2451,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "On improvisera.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : jouer à l'oreille",
     "en": [
       "Let's play it by ear."
     ],
@@ -2472,7 +2472,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Rien n'est encore décidé.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : en l'air",
     "en": [
       "It's up in the air."
     ],
@@ -2536,7 +2536,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Un mal pour un bien.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une bénédiction déguisée",
     "en": [
       "A blessing in disguise."
     ],
@@ -2578,7 +2578,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Tourner autour du pot.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : autour du buisson",
     "en": [
       "Beat around the bush."
     ],
@@ -2599,7 +2599,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Avoir les yeux plus gros que le ventre.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : mordre plus qu'on ne peut mâcher",
     "en": [
       "Bite off more than you can chew."
     ],
@@ -2620,7 +2620,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Travailler tard dans la nuit.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : brûler l'huile de minuit",
     "en": [
       "Burn the midnight oil."
     ],
@@ -2642,7 +2642,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Bâcler le travail.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : couper les virages",
     "en": [
       "Cut corners."
     ],
@@ -2663,7 +2663,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Se dégonfler.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : avoir les pieds froids",
     "en": [
       "Get cold feet."
     ],
@@ -2684,7 +2684,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Battre froid à quelqu'un.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : l'épaule froide",
     "en": [
       "Give someone the cold shoulder."
     ],
@@ -2705,7 +2705,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Faire un effort supplémentaire.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : le mile de plus",
     "en": [
       "Go the extra mile."
     ],
@@ -2726,7 +2726,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Mettre le doigt dessus.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : taper sur la tête du clou",
     "en": [
       "Hit the nail on the head."
     ],
@@ -2747,7 +2747,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être dans le pétrin.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : dans l'eau chaude",
     "en": [
       "Be in hot water."
     ],
@@ -2768,7 +2768,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Suivre le mouvement.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : sauter dans le char de la fanfare",
     "en": [
       "Jump on the bandwagon."
     ],
@@ -2810,7 +2810,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Rater le coche.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : rater le bateau",
     "en": [
       "Miss the boat."
     ],
@@ -2830,8 +2830,8 @@
     "level": "B2",
     "type": "expression",
     "kind": "idiom",
-    "fr": "Ne pas savoir sur quel pied danser.",
-    "frHint": null,
+    "fr": "Ne pas prendre parti / hésiter.",
+    "frHint": "idiome ; en anglais : assis sur la clôture",
     "en": [
       "Be on the fence",
       "Sit on the fence."
@@ -2853,7 +2853,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Faire marcher quelqu'un.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : tirer la jambe",
     "en": [
       "Pull someone's leg."
     ],
@@ -2874,7 +2874,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être du même avis.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : œil à œil",
     "en": [
       "See eye to eye."
     ],
@@ -2916,7 +2916,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Contre vents et marées.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : à travers l'épais et le mince",
     "en": [
       "Through thick and thin."
     ],
@@ -2937,7 +2937,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Quand les poules auront des dents.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : quand les cochons voleront",
     "en": [
       "When pigs fly."
     ],
@@ -2958,7 +2958,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "La goutte d'eau qui fait déborder le vase.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : la dernière paille",
     "en": [
       "The last straw."
     ],
@@ -2979,7 +2979,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Une tempête dans un verre d'eau.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : dans une tasse à thé",
     "en": [
       "A storm in a teacup."
     ],
@@ -3021,7 +3021,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "De justesse.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : par la peau des dents",
     "en": [
       "By the skin of your teeth."
     ],
@@ -3042,7 +3042,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Ce qui est fait est fait.",
-    "frHint": null,
+    "frHint": "proverbe ; en anglais : le lait renversé",
     "en": [
       "No use crying over spilt milk."
     ],
@@ -3063,7 +3063,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "À quelque chose malheur est bon.",
-    "frHint": null,
+    "frHint": "proverbe ; en anglais : chaque nuage a une doublure d'argent",
     "en": [
       "Every cloud has a silver lining."
     ],
@@ -3084,7 +3084,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Sans prévenir / Tout à coup.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : surgi du bleu",
     "en": [
       "Out of the blue."
     ],
@@ -3126,7 +3126,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Prendre avec des pincettes.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : une pincée de sel",
     "en": [
       "Take it with a pinch of salt."
     ],
@@ -3147,7 +3147,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Jeter l'éponge.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : la serviette",
     "en": [
       "Throw in the towel."
     ],
@@ -3168,7 +3168,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Être débordé / jusqu'au cou.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : jusqu'aux oreilles",
     "en": [
       "Be up to your ears."
     ],
@@ -3189,7 +3189,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Coûter une fortune.",
-    "frHint": null,
+    "frHint": "souvent au négatif ; en anglais : casser la banque",
     "en": [
       "Break the bank."
     ],
@@ -3231,7 +3231,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Avoir la main verte.",
-    "frHint": null,
+    "frHint": "idiome ; en anglais : les doigts verts",
     "en": [
       "Have green fingers."
     ],
@@ -3273,7 +3273,7 @@
     "type": "expression",
     "kind": "idiom",
     "fr": "Mettre la charrue avant les bœufs.",
-    "frHint": null,
+    "frHint": "proverbe ; en anglais : la charrette avant le cheval",
     "en": [
       "Put the cart before the horse."
     ],
