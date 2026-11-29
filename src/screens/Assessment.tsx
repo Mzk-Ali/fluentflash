@@ -30,12 +30,14 @@ import { CardPlayer } from './CardPlayer';
 
 /** Chrono « standard » des évaluations (indépendant du réglage et du mode Fluidité). */
 const STANDARD_TIMER_MS = 5000;
+/** Test de placement : plus de temps, on découvre l'app et on mesure le niveau, pas la vitesse. */
+export const PLACEMENT_TIMER_MS = 8000;
 
-const viewOf = (def: CardDef): CardView => ({
+const viewOf = (def: CardDef, baseMs: number): CardView => ({
   key: def.key,
   def,
   isNew: false,
-  timerMs: (def.timerBaseMs ?? STANDARD_TIMER_MS) + def.timerBonusMs,
+  timerMs: (def.timerBaseMs ?? baseMs) + def.timerBonusMs,
   mastered: false,
   // Évaluation : ni badge « difficile » ni astuce (elles donneraient la réponse).
   leech: false,
@@ -48,9 +50,12 @@ function TestRunner({
   settings,
   onDone,
   onQuit,
+  timerMs = STANDARD_TIMER_MS,
 }: {
   title: string;
   defs: CardDef[];
+  /** Chrono de base par carte. */
+  timerMs?: number;
   settings: Settings;
   onDone: (results: TestResult[]) => void;
   onQuit: () => void;
@@ -62,7 +67,7 @@ function TestRunner({
   const testSettings = { ...settings, fluencyMode: false, playbackRate: 1 };
 
   if (!def) return null;
-  const view = viewOf(def);
+  const view = viewOf(def, timerMs);
 
   const grade = (outcome: 'missed' | 'found', latencyMs: number | null) => {
     const next = [
@@ -143,6 +148,7 @@ export function PlacementFlow({
       <TestRunner
         title="Test de placement"
         defs={defs}
+        timerMs={PLACEMENT_TIMER_MS}
         settings={settings}
         onQuit={onSkip}
         onDone={(r) => {
@@ -199,7 +205,8 @@ export function PlacementFlow({
         </span>
         <h1 className="text-2xl font-bold">Test de placement</h1>
         <p className="text-slate-600 dark:text-slate-300">
-          40 cartes de tous les niveaux disponibles, environ 5 minutes. Réponds comme en séance : «
+          40 cartes de tous les niveaux disponibles, 8 secondes par carte, environ 5 minutes.
+          Réponds comme en séance : «
           Je l'ai » puis Raté ou Trouvé, honnêtement. Je te proposerai un niveau de départ.
         </p>
       </div>
